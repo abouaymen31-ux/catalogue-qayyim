@@ -29,15 +29,17 @@ a.ed:active{transform:scale(.98)}
 <p class="sub">Choisis une maison d'édition pour voir ses livres et les quantités en stock.</p>
 </div></header>
 <div class="w"><input id="s" type="search" placeholder="Rechercher une maison d'édition…" aria-label="Rechercher" style="width:100%;font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:10px 16px;margin-top:10px"></div>
-<main class="w"><div class="grid" id="g"></div></main>
+<main class="w"><div id="g"></div></main>
 <script>
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const norm=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 let E=[];
 const href=e=>e.slug==="al-hadith"?"al-hadith/":"editeur.html?e="+encodeURIComponent(e.slug);
+function card(e){return `<a class="ed" href="${href(e)}"><b>${esc(e.nom)}</b><span>${e.s==null?"…":e.s>0?e.s+" titres en stock · "+e.q+" exemplaires":"Aucun stock pour l'instant"}</span></a>`}
 function draw(){const q=norm(s.value.trim());
  const a=E.filter(e=>norm(e.nom).includes(q)).sort((x,y)=>x.nom.localeCompare(y.nom,"fr")).sort((x,y)=>((y.q||0)>0)-((x.q||0)>0));
- g.innerHTML=a.map(e=>`<a class="ed" href="${href(e)}"><b>${esc(e.nom)}</b><span>${e.s==null?"…":e.s>0?e.s+" titres en stock · "+e.q+" exemplaires":"Aucun stock pour l'instant"}</span></a>`).join("")}
+ const cats=["Livres","Parfums","Jeux"];
+ g.className="";g.innerHTML=cats.map(c=>{const l=a.filter(e=>(e.cat||"Livres")===c);return l.length?`<h2 style="margin:22px 0 8px;font-size:1.1rem">${c}</h2><div class="grid">${l.map(card).join("")}</div>`:""}).join("")}
 fetch("editeurs.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(d=>{E=d;draw();
  d.forEach(e=>{if(!e.rempli){e.s=0;e.q=0;return}
   fetch(e.slug+"/livres.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(L=>{e.s=L.filter(b=>(b.qte||0)>0).length;e.q=L.reduce((a,b)=>a+(b.qte||0),0);draw()})})});
