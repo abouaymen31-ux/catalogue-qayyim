@@ -1,0 +1,56 @@
+[
+ {
+  "n": 1,
+  "titre": "Jeu des 7 familles sur le Hajj et la 'Omra",
+  "qte": 0,
+  "cover": "covers/001.jpg"
+ },
+ {
+  "n": 2,
+  "titre": "Jeu des 7 familles sur la Zakât",
+  "qte": 0,
+  "cover": "covers/002.jpg"
+ },
+ {
+  "n": 3,
+  "titre": "Le jeu des 7 familles : la famille du Prophète",
+  "qte": 0,
+  "cover": "covers/003.jpg"
+ },
+ {
+  "n": 4,
+  "titre": "Jeu des 7 familles sur les règles de la prière",
+  "qte": 0,
+  "cover": "covers/004.jpg"
+ },
+ {
+  "n": 5,
+  "titre": "Jeu des 7 familles sur les règles du jeûne",
+  "qte": 0,
+  "cover": "covers/005.jpg"
+ },
+ {
+  "n": 6,
+  "titre": "Le jeu des 7 familles : la purification",
+  "qte": 0,
+  "cover": "covers/006.jpg"
+ },
+ {
+  "n": 7,
+  "titre": "Le jeu des 7 familles : les piliers de la foi",
+  "qte": 0,
+  "cover": "covers/007.jpg"
+ },
+ {
+  "n": 8,
+  "titre": "Jeu des 7 familles : le Coran l'ultime révélation",
+  "qte": 0,
+  "cover": "covers/008.jpg"
+ },
+ {
+  "n": 9,
+  "titre": "Jeu des 7 familles : Muhammad l'ultime Prophète",
+  "qte": 0,
+  "cover": "covers/009.jpg"
+ }
+]

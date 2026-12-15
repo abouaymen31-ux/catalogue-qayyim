@@ -1,0 +1,32 @@
+[
+ {
+  "n": 1,
+  "titre": "Puzzle l'attestation de foi (Ashahada)",
+  "qte": 0,
+  "cover": "covers/001.jpg"
+ },
+ {
+  "n": 2,
+  "titre": "Puzzle sur l’aumône (Zakat)",
+  "qte": 0,
+  "cover": "covers/002.jpg"
+ },
+ {
+  "n": 3,
+  "titre": "Puzzle la Prière (Salat)",
+  "qte": 0,
+  "cover": "covers/003.jpg"
+ },
+ {
+  "n": 4,
+  "titre": "Puzzle Ma première CARTO-BOX",
+  "qte": 0,
+  "cover": "covers/004.jpg"
+ },
+ {
+  "n": 5,
+  "titre": "TA'LIM-CUBE - 10 cubes à empiler - Apprendre sa religion et l'arabe",
+  "qte": 0,
+  "cover": "covers/005.jpg"
+ }
+]

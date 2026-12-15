@@ -1,0 +1,20 @@
+[
+ {
+  "n": 1,
+  "titre": "Quiz Le Hajj",
+  "qte": 0,
+  "cover": "covers/001.jpg"
+ },
+ {
+  "n": 2,
+  "titre": "Quiz Spécial Ramadan - 50 Questions & Réponses",
+  "qte": 0,
+  "cover": "covers/002.jpg"
+ },
+ {
+  "n": 3,
+  "titre": "Quiz autour des six piliers de la foi - Apprends-moi le Tawhid - 50 Questions & Réponses",
+  "qte": 0,
+  "cover": "covers/003.jpg"
+ }
+]
