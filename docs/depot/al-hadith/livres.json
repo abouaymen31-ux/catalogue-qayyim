@@ -57,7 +57,7 @@
   "n": 10,
   "titre": "La confiance en Allah",
   "qte": 21,
-  "cover": null
+  "cover": "covers/10.jpg"
  },
  {
   "n": 11,
@@ -147,7 +147,7 @@
   "n": 25,
   "titre": "Ne désespère pas",
   "qte": 6,
-  "cover": null
+  "cover": "covers/25.jpg"
  },
  {
   "n": 26,
@@ -182,7 +182,7 @@
  {
   "n": 31,
   "titre": "À la découverte de l'islam",
-  "qte": null,
+  "qte": 12,
   "cover": "covers/31.jpg"
  }
 ]
