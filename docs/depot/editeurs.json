@@ -6,15 +6,18 @@
  },
  {
   "slug": "al-bayyinah",
-  "nom": "Al Bayyinah"
+  "nom": "Al Bayyinah",
+  "rempli": true
  },
  {
   "slug": "imam-malik",
-  "nom": "Imam Malik"
+  "nom": "Imam Malik",
+  "rempli": true
  },
  {
   "slug": "al-qamar",
-  "nom": "Al Qamar"
+  "nom": "Al Qamar",
+  "rempli": true
  },
  {
   "slug": "ibn-badis",
@@ -23,11 +26,13 @@
  },
  {
   "slug": "athariya-kids-jeunesse",
-  "nom": "Athariya Kids (Jeunesse)"
+  "nom": "Athariya Kids (Jeunesse)",
+  "rempli": true
  },
  {
   "slug": "wadi-shibam",
-  "nom": "Wadi Shibam"
+  "nom": "Wadi Shibam",
+  "rempli": true
  },
  {
   "slug": "assil",
@@ -35,35 +40,43 @@
  },
  {
   "slug": "bayane",
-  "nom": "Bayane"
+  "nom": "Bayane",
+  "rempli": true
  },
  {
   "slug": "graines-de-foi",
-  "nom": "Graines de foi"
+  "nom": "Graines de foi",
+  "rempli": true
  },
  {
   "slug": "orientica",
-  "nom": "Orientica"
+  "nom": "Orientica",
+  "rempli": true
  },
  {
   "slug": "maison-d-ennour",
-  "nom": "Maison d'Ennour"
+  "nom": "Maison d'Ennour",
+  "rempli": true
  },
  {
   "slug": "al-bidar",
-  "nom": "Al Bidar"
+  "nom": "Al Bidar",
+  "rempli": true
  },
  {
   "slug": "iiph",
-  "nom": "IIPH"
+  "nom": "IIPH",
+  "rempli": true
  },
  {
   "slug": "le-relais",
-  "nom": "Le Relais"
+  "nom": "Le Relais",
+  "rempli": true
  },
  {
   "slug": "dar-al-muslim",
-  "nom": "Dar Al Muslim"
+  "nom": "Dar Al Muslim",
+  "rempli": true
  },
  {
   "slug": "dar-al-kotob-a-ilmiyah",
@@ -71,19 +84,23 @@
  },
  {
   "slug": "al-qalam",
-  "nom": "Al Qalam"
+  "nom": "Al Qalam",
+  "rempli": true
  },
  {
   "slug": "assia",
-  "nom": "Assia"
+  "nom": "Assia",
+  "rempli": true
  },
  {
   "slug": "universel",
-  "nom": "Universel"
+  "nom": "Universel",
+  "rempli": true
  },
  {
   "slug": "tawhid",
-  "nom": "Tawhid"
+  "nom": "Tawhid",
+  "rempli": true
  },
  {
   "slug": "ibn-hazm",

@@ -1,0 +1,44 @@
+[
+ {
+  "n": 1,
+  "titre": "J'apprends mes premiers mots - Les légumes",
+  "qte": 0,
+  "cover": "covers/001.jpg"
+ },
+ {
+  "n": 2,
+  "titre": "J'apprends mes premières phrases - La Mer",
+  "qte": 0,
+  "cover": "covers/002.jpg"
+ },
+ {
+  "n": 3,
+  "titre": "J'apprends mes premières phrases - La Mosquée",
+  "qte": 0,
+  "cover": "covers/003.jpg"
+ },
+ {
+  "n": 4,
+  "titre": "J'apprends mes premières phrases - Les métiers",
+  "qte": 0,
+  "cover": "covers/004.jpg"
+ },
+ {
+  "n": 5,
+  "titre": "J'apprends mes premiers mots - Les Fruits",
+  "qte": 0,
+  "cover": "covers/005.jpg"
+ },
+ {
+  "n": 6,
+  "titre": "Le halal et le haram expliqués aux enfants 6/9 ans",
+  "qte": 0,
+  "cover": "covers/006.jpg"
+ },
+ {
+  "n": 7,
+  "titre": "Le Halal et le Haram expliqués aux Enfants +10 ans",
+  "qte": 0,
+  "cover": "covers/007.jpg"
+ }
+]
