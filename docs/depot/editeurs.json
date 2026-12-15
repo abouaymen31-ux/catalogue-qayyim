@@ -319,8 +319,9 @@
  },
  {
   "slug": "karamats",
-  "nom": "Karamats",
-  "cat": "Livres"
+  "nom": "Karamat Collection",
+  "cat": "Parfums",
+  "rempli": true
  },
  {
   "slug": "dine-al-haqq",
@@ -384,7 +385,8 @@
  {
   "slug": "dar-al-firdaws",
   "nom": "Dar Al-Firdaws",
-  "cat": "Livres"
+  "cat": "Livres",
+  "rempli": true
  },
  {
   "slug": "al-albani",
@@ -957,7 +959,8 @@
  {
   "slug": "misericordia",
   "nom": "Misericordia",
-  "cat": "Livres"
+  "cat": "Livres",
+  "rempli": true
  },
  {
   "slug": "bolide",
@@ -1093,7 +1096,8 @@
  {
   "slug": "adn",
   "nom": "ADN",
-  "cat": "Parfums"
+  "cat": "Parfums",
+  "rempli": true
  },
  {
   "slug": "al-qamar-jeux",
