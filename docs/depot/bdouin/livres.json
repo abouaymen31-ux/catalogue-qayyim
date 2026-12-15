@@ -3,163 +3,190 @@
   "n": 1,
   "titre": "La Famille Foulane - Tome 1",
   "qte": 0,
-  "cover": "covers/001.jpg"
+  "cover": "covers/001.jpg",
+  "serie": "La Famille Foulane"
  },
  {
   "n": 2,
   "titre": "La Famille Foulane - Tome 2",
   "qte": 0,
-  "cover": "covers/002.jpg"
+  "cover": "covers/002.jpg",
+  "serie": "La Famille Foulane"
  },
  {
   "n": 3,
   "titre": "La Famille Foulane - Tome 3",
   "qte": 0,
-  "cover": "covers/003.jpg"
+  "cover": "covers/003.jpg",
+  "serie": "La Famille Foulane"
  },
  {
   "n": 4,
   "titre": "La Famille Foulane - Tome 4",
   "qte": 0,
-  "cover": "covers/004.jpg"
+  "cover": "covers/004.jpg",
+  "serie": "La Famille Foulane"
  },
  {
   "n": 5,
   "titre": "La Famille Foulane - Tome 5",
   "qte": 0,
-  "cover": "covers/005.jpg"
+  "cover": "covers/005.jpg",
+  "serie": "La Famille Foulane"
  },
  {
   "n": 6,
   "titre": "La Famille Foulane - Tome 6",
   "qte": 0,
-  "cover": "covers/006.jpg"
+  "cover": "covers/006.jpg",
+  "serie": "La Famille Foulane"
  },
  {
   "n": 7,
   "titre": "La Famille Foulane - Tome 7",
   "qte": 0,
-  "cover": "covers/007.jpg"
+  "cover": "covers/007.jpg",
+  "serie": "La Famille Foulane"
  },
  {
   "n": 8,
   "titre": "La Famille Foulane - Tome 8",
   "qte": 0,
-  "cover": "covers/008.jpg"
+  "cover": "covers/008.jpg",
+  "serie": "La Famille Foulane"
  },
  {
   "n": 9,
   "titre": "La Famille Foulane - Tome 9",
   "qte": 0,
-  "cover": "covers/009.jpg"
+  "cover": "covers/009.jpg",
+  "serie": "La Famille Foulane"
  },
  {
   "n": 10,
   "titre": "La Famille Foulane - Tome 10 : En 'Omra, partie 1 (Madinah)",
   "qte": 2,
-  "cover": "covers/010.jpg"
+  "cover": "covers/010.jpg",
+  "serie": "La Famille Foulane"
  },
  {
   "n": 11,
   "titre": "La Famille Foulane - Tome 11 : En 'Omra, partie 2 (Makkah)",
   "qte": 2,
-  "cover": "covers/011.jpg"
+  "cover": "covers/011.jpg",
+  "serie": "La Famille Foulane"
  },
  {
   "n": 13,
   "titre": "Foulane Adventures - Tome 1 : Les filets fantômes",
   "qte": 0,
-  "cover": "covers/013.jpg"
+  "cover": "covers/013.jpg",
+  "serie": "Foulane Adventures"
  },
  {
   "n": 14,
   "titre": "Foulane Adventures - Tome 2 : L'or du Mont Botak",
   "qte": 0,
-  "cover": "covers/014.jpg"
+  "cover": "covers/014.jpg",
+  "serie": "Foulane Adventures"
  },
  {
   "n": 15,
   "titre": "L'agence règle tout - Tome 1",
   "qte": 4,
-  "cover": "covers/015.jpg"
+  "cover": "covers/015.jpg",
+  "serie": "L'agence règle tout"
  },
  {
   "n": 16,
   "titre": "L'agence règle tout - Tome 2",
   "qte": 4,
-  "cover": "covers/016.jpg"
+  "cover": "covers/016.jpg",
+  "serie": "L'agence règle tout"
  },
  {
   "n": 17,
   "titre": "L'agence règle tout - Tome 3",
   "qte": 5,
-  "cover": "covers/017.jpg"
+  "cover": "covers/017.jpg",
+  "serie": "L'agence règle tout"
  },
  {
   "n": 18,
   "titre": "L'agence règle tout - Tome 4",
   "qte": 0,
-  "cover": "covers/018.jpg"
+  "cover": "covers/018.jpg",
+  "serie": "L'agence règle tout"
  },
  {
   "n": 19,
   "titre": "L'agence règle tout - Tome 5",
   "qte": 1,
-  "cover": "covers/019.jpg"
+  "cover": "covers/019.jpg",
+  "serie": "L'agence règle tout"
  },
  {
   "n": 20,
   "titre": "L'agence règle tout - Tome 6",
   "qte": 0,
-  "cover": "covers/020.jpg"
+  "cover": "covers/020.jpg",
+  "serie": "L'agence règle tout"
  },
  {
   "n": 21,
   "titre": "Walad découvre Médine",
   "qte": 2,
-  "cover": "covers/021.jpg"
+  "cover": "covers/021.jpg",
+  "serie": "Walad découvre"
  },
  {
   "n": 22,
   "titre": "Walad découvre La Mecque",
   "qte": 2,
-  "cover": "covers/022.jpg"
+  "cover": "covers/022.jpg",
+  "serie": "Walad découvre"
  },
  {
   "n": 23,
   "titre": "Le recueil du Muslim Show - Tome 1",
   "qte": 0,
-  "cover": "covers/023.jpg"
+  "cover": "covers/023.jpg",
+  "serie": "Muslim Show"
  },
  {
   "n": 24,
   "titre": "Le recueil du Muslim Show - Tome 2",
   "qte": 0,
-  "cover": "covers/024.jpg"
+  "cover": "covers/024.jpg",
+  "serie": "Muslim Show"
  },
  {
   "n": 25,
   "titre": "Le recueil du Muslim Show - Tome 3",
   "qte": 0,
-  "cover": "covers/025.jpg"
+  "cover": "covers/025.jpg",
+  "serie": "Muslim Show"
  },
  {
   "n": 26,
   "titre": "Le recueil du Muslim Show - Tome 4",
   "qte": 0,
-  "cover": "covers/026.jpg"
+  "cover": "covers/026.jpg",
+  "serie": "Muslim Show"
  },
  {
   "n": 27,
   "titre": "WLD BNT - Tome 1 : Walad 3.0 (manga)",
   "qte": 0,
-  "cover": "covers/027.jpg"
+  "cover": "covers/027.jpg",
+  "serie": "WLD BNT"
  },
  {
   "n": 28,
   "titre": "WLD BNT - Tome 2 : La révolte des bannis",
   "qte": 3,
-  "cover": "covers/028.jpg"
+  "cover": "covers/028.jpg",
+  "serie": "WLD BNT"
  },
  {
   "n": 29,
@@ -195,31 +222,36 @@
   "n": 34,
   "titre": "Walad et Binti - Tome 1 : Le bien gagne toujours",
   "qte": 12,
-  "cover": "covers/034.jpg"
+  "cover": "covers/034.jpg",
+  "serie": "Walad et Binti"
  },
  {
   "n": 35,
   "titre": "Walad et Binti - Tome 2 : Des héros supers",
   "qte": 2,
-  "cover": "covers/035.jpg"
+  "cover": "covers/035.jpg",
+  "serie": "Walad et Binti"
  },
  {
   "n": 36,
   "titre": "Walad et Binti - Tome 3 : Enquêtes et imbroglios",
   "qte": 2,
-  "cover": "covers/036.jpg"
+  "cover": "covers/036.jpg",
+  "serie": "Walad et Binti"
  },
  {
   "n": 37,
   "titre": "Salât et ablutions - filles",
   "qte": 11,
-  "cover": "covers/037.jpg"
+  "cover": "covers/037.jpg",
+  "serie": "Salât et ablutions"
  },
  {
   "n": 38,
   "titre": "Salât et ablutions - garçons",
   "qte": 8,
-  "cover": "covers/038.jpg"
+  "cover": "covers/038.jpg",
+  "serie": "Salât et ablutions"
  },
  {
   "n": 39,
@@ -231,37 +263,43 @@
   "n": 40,
   "titre": "Awlad School - J'apprends du vocabulaire (Tome 1)",
   "qte": 0,
-  "cover": "covers/040.jpg"
+  "cover": "covers/040.jpg",
+  "serie": "Awlad School"
  },
  {
   "n": 41,
   "titre": "Awlad School - J'apprends à m'exprimer (Tome 1)",
   "qte": 0,
-  "cover": "covers/041.jpg"
+  "cover": "covers/041.jpg",
+  "serie": "Awlad School"
  },
  {
   "n": 42,
   "titre": "Awlad School - J'apprends à m'exprimer (Tome 2)",
   "qte": 0,
-  "cover": "covers/042.jpg"
+  "cover": "covers/042.jpg",
+  "serie": "Awlad School"
  },
  {
   "n": 43,
   "titre": "Awlad School - J'apprends à m'exprimer (Tome 3)",
   "qte": 0,
-  "cover": "covers/043.jpg"
+  "cover": "covers/043.jpg",
+  "serie": "Awlad School"
  },
  {
   "n": 44,
   "titre": "Apprendre à lire et écrire l'arabe (Awlad School)",
   "qte": 14,
-  "cover": "covers/044.jpg"
+  "cover": "covers/044.jpg",
+  "serie": "Awlad School"
  },
  {
   "n": 45,
   "titre": "Muslim Show : le Collector - 15 ans",
   "qte": 0,
-  "cover": "covers/045.jpg"
+  "cover": "covers/045.jpg",
+  "serie": "Muslim Show"
  },
  {
   "n": 46,
@@ -279,6 +317,7 @@
   "n": 48,
   "titre": "Voisin voisin - Muslim Show - Tome 3",
   "qte": 0,
-  "cover": "covers/048.jpg"
+  "cover": "covers/048.jpg",
+  "serie": "Muslim Show"
  }
 ]

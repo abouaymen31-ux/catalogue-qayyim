@@ -189,37 +189,43 @@
   "n": 32,
   "titre": "Tome de Médine – volume 1",
   "qte": 0,
-  "cover": "covers/032.jpg"
+  "cover": "covers/032.jpg",
+  "serie": "Tome de Médine"
  },
  {
   "n": 33,
   "titre": "Tome de Médine – volume 2",
   "qte": 0,
-  "cover": "covers/033.jpg"
+  "cover": "covers/033.jpg",
+  "serie": "Tome de Médine"
  },
  {
   "n": 34,
   "titre": "Tome de Médine – volume 3",
   "qte": 0,
-  "cover": "covers/034.jpg"
+  "cover": "covers/034.jpg",
+  "serie": "Tome de Médine"
  },
  {
   "n": 35,
   "titre": "Tome de Médine – volume 4",
   "qte": 0,
-  "cover": "covers/035.jpg"
+  "cover": "covers/035.jpg",
+  "serie": "Tome de Médine"
  },
  {
   "n": 36,
   "titre": "Nouveau départ avec mon épouse",
   "qte": 0,
-  "cover": "covers/036.jpg"
+  "cover": "covers/036.jpg",
+  "serie": "Nouveau départ"
  },
  {
   "n": 37,
   "titre": "Nouveau départ avec mon mari",
   "qte": 0,
-  "cover": "covers/037.jpg"
+  "cover": "covers/037.jpg",
+  "serie": "Nouveau départ"
  },
  {
   "n": 38,
@@ -285,109 +291,127 @@
   "n": 48,
   "titre": "La corruption du cœur – 01 Le luxe",
   "qte": 0,
-  "cover": "covers/048.jpg"
+  "cover": "covers/048.jpg",
+  "serie": "La corruption du cœur"
  },
  {
   "n": 49,
   "titre": "La corruption du cœur – 02 L'hypocrisie",
   "qte": 0,
-  "cover": "covers/049.jpg"
+  "cover": "covers/049.jpg",
+  "serie": "La corruption du cœur"
  },
  {
   "n": 50,
   "titre": "La corruption du cœur – 03 L'insouciance",
   "qte": 0,
-  "cover": "covers/050.jpg"
+  "cover": "covers/050.jpg",
+  "serie": "La corruption du cœur"
  },
  {
   "n": 51,
   "titre": "La corruption du cœur – 04 Les passions",
   "qte": 0,
-  "cover": "covers/051.jpg"
+  "cover": "covers/051.jpg",
+  "serie": "La corruption du cœur"
  },
  {
   "n": 52,
   "titre": "La corruption du cœur – 05 L'amour du pouvoir",
   "qte": 0,
-  "cover": "covers/052.jpg"
+  "cover": "covers/052.jpg",
+  "serie": "La corruption du cœur"
  },
  {
   "n": 53,
   "titre": "La corruption du cœur – 06 L'amour du bas monde",
   "qte": 0,
-  "cover": "covers/053.jpg"
+  "cover": "covers/053.jpg",
+  "serie": "La corruption du cœur"
  },
  {
   "n": 54,
   "titre": "La corruption du cœur – 07 La polémique",
   "qte": 0,
-  "cover": "covers/054.jpg"
+  "cover": "covers/054.jpg",
+  "serie": "La corruption du cœur"
  },
  {
   "n": 55,
   "titre": "La corruption du cœur – 08 L'orgueil",
   "qte": 0,
-  "cover": "covers/055.jpg"
+  "cover": "covers/055.jpg",
+  "serie": "La corruption du cœur"
  },
  {
   "n": 56,
   "titre": "La purification du cœur – 01 La sincérité",
   "qte": 0,
-  "cover": "covers/056.jpg"
+  "cover": "covers/056.jpg",
+  "serie": "La purification du cœur"
  },
  {
   "n": 57,
   "titre": "La purification du cœur – 02 La confiance en Allah",
   "qte": 0,
-  "cover": "covers/057.jpg"
+  "cover": "covers/057.jpg",
+  "serie": "La purification du cœur"
  },
  {
   "n": 58,
   "titre": "La purification du cœur – 03 La crainte",
   "qte": 0,
-  "cover": "covers/058.jpg"
+  "cover": "covers/058.jpg",
+  "serie": "La purification du cœur"
  },
  {
   "n": 59,
   "titre": "La purification du cœur – 04 L'espérance",
   "qte": 0,
-  "cover": "covers/059.jpg"
+  "cover": "covers/059.jpg",
+  "serie": "La purification du cœur"
  },
  {
   "n": 60,
   "titre": "La purification du cœur – 05 La piété",
   "qte": 0,
-  "cover": "covers/060.jpg"
+  "cover": "covers/060.jpg",
+  "serie": "La purification du cœur"
  },
  {
   "n": 61,
   "titre": "La purification du cœur – 06 La satisfaction",
   "qte": 0,
-  "cover": "covers/061.jpg"
+  "cover": "covers/061.jpg",
+  "serie": "La purification du cœur"
  },
  {
   "n": 62,
   "titre": "La purification du cœur – 07 La gratitude",
   "qte": 0,
-  "cover": "covers/062.jpg"
+  "cover": "covers/062.jpg",
+  "serie": "La purification du cœur"
  },
  {
   "n": 63,
   "titre": "La purification du cœur – 08 Le scrupule",
   "qte": 0,
-  "cover": "covers/063.jpg"
+  "cover": "covers/063.jpg",
+  "serie": "La purification du cœur"
  },
  {
   "n": 64,
   "titre": "La purification du cœur – 09 La méditation",
   "qte": 0,
-  "cover": "covers/064.jpg"
+  "cover": "covers/064.jpg",
+  "serie": "La purification du cœur"
  },
  {
   "n": 65,
   "titre": "La purification du cœur – 10 La remise en question",
   "qte": 0,
-  "cover": "covers/065.jpg"
+  "cover": "covers/065.jpg",
+  "serie": "La purification du cœur"
  },
  {
   "n": 66,
@@ -399,13 +423,15 @@
   "n": 67,
   "titre": "J'apprends ma langue – les lettres arabes",
   "qte": 0,
-  "cover": "covers/067.jpg"
+  "cover": "covers/067.jpg",
+  "serie": "J'apprends ma langue"
  },
  {
   "n": 68,
   "titre": "J'apprends ma langue – Ataalamu lughati – 1re primaire",
   "qte": 0,
-  "cover": "covers/068.jpg"
+  "cover": "covers/068.jpg",
+  "serie": "J'apprends ma langue"
  },
  {
   "n": 69,
@@ -615,43 +641,50 @@
   "n": 103,
   "titre": "Arc-en-ciel – Manuel d'enseignement des bases de l'islam – volume 1",
   "qte": 0,
-  "cover": "covers/103.jpg"
+  "cover": "covers/103.jpg",
+  "serie": "Arc-en-ciel"
  },
  {
   "n": 104,
   "titre": "Arc-en-ciel – Manuel d'enseignement des bases de l'islam – volume 2",
   "qte": 0,
-  "cover": "covers/104.jpg"
+  "cover": "covers/104.jpg",
+  "serie": "Arc-en-ciel"
  },
  {
   "n": 105,
   "titre": "Arc-en-ciel – Manuel d'enseignement des bases de l'islam – volume 3",
   "qte": 0,
-  "cover": "covers/105.jpg"
+  "cover": "covers/105.jpg",
+  "serie": "Arc-en-ciel"
  },
  {
   "n": 106,
   "titre": "Arc-en-ciel – Manuel d'enseignement des bases de l'islam – volume 4",
   "qte": 0,
-  "cover": "covers/106.jpg"
+  "cover": "covers/106.jpg",
+  "serie": "Arc-en-ciel"
  },
  {
   "n": 107,
   "titre": "Arc-en-ciel – Manuel d'enseignement des bases de l'islam – volume 5",
   "qte": 0,
-  "cover": "covers/107.jpg"
+  "cover": "covers/107.jpg",
+  "serie": "Arc-en-ciel"
  },
  {
   "n": 108,
   "titre": "Arc-en-ciel – Manuel d'enseignement des bases de l'islam – volume 6",
   "qte": 0,
-  "cover": "covers/108.jpg"
+  "cover": "covers/108.jpg",
+  "serie": "Arc-en-ciel"
  },
  {
   "n": 109,
   "titre": "Arc-en-ciel – Manuel d'enseignement des bases de l'islam – volume 7",
   "qte": 0,
-  "cover": "covers/109.jpg"
+  "cover": "covers/109.jpg",
+  "serie": "Arc-en-ciel"
  },
  {
   "n": 110,
@@ -747,43 +780,50 @@
   "n": 125,
   "titre": "La réforme de soi – Valeurs de l'Islam",
   "qte": 0,
-  "cover": "covers/125.jpg"
+  "cover": "covers/125.jpg",
+  "serie": "Valeurs de l'Islam"
  },
  {
   "n": 126,
   "titre": "La spiritualité musulmane – Valeurs de l'Islam",
   "qte": 0,
-  "cover": "covers/126.jpg"
+  "cover": "covers/126.jpg",
+  "serie": "Valeurs de l'Islam"
  },
  {
   "n": 127,
   "titre": "L'Islam : principes essentiels – Valeurs de l'Islam",
   "qte": 0,
-  "cover": "covers/127.jpg"
+  "cover": "covers/127.jpg",
+  "serie": "Valeurs de l'Islam"
  },
  {
   "n": 128,
   "titre": "Le Coran, sa nature, son message – Valeurs de l'Islam",
   "qte": 0,
-  "cover": "covers/128.jpg"
+  "cover": "covers/128.jpg",
+  "serie": "Valeurs de l'Islam"
  },
  {
   "n": 129,
   "titre": "La justice en islam – Valeurs de l'Islam",
   "qte": 0,
-  "cover": "covers/129.jpg"
+  "cover": "covers/129.jpg",
+  "serie": "Valeurs de l'Islam"
  },
  {
   "n": 130,
   "titre": "Muhammad : le dernier Messager – Valeurs de l'Islam",
   "qte": 0,
-  "cover": "covers/130.jpg"
+  "cover": "covers/130.jpg",
+  "serie": "Valeurs de l'Islam"
  },
  {
   "n": 131,
   "titre": "La foi musulmane – Valeurs de l'Islam",
   "qte": 0,
-  "cover": "covers/131.jpg"
+  "cover": "covers/131.jpg",
+  "serie": "Valeurs de l'Islam"
  },
  {
   "n": 132,
@@ -927,7 +967,8 @@
   "n": 155,
   "titre": "Les plus belles citations spirituelles d'Ibn Taymiyya",
   "qte": 0,
-  "cover": "covers/155.jpg"
+  "cover": "covers/155.jpg",
+  "serie": "Les plus belles citations spirituelles"
  },
  {
   "n": 156,
@@ -1131,7 +1172,8 @@
   "n": 189,
   "titre": "Les plus belles citations spirituelles d'Ibn al-Qayyim",
   "qte": 0,
-  "cover": "covers/189.jpg"
+  "cover": "covers/189.jpg",
+  "serie": "Les plus belles citations spirituelles"
  },
  {
   "n": 190,
@@ -1185,25 +1227,29 @@
   "n": 198,
   "titre": "L'histoire du compagnon : Omar ibn al-Khattâb",
   "qte": 0,
-  "cover": "covers/198.jpg"
+  "cover": "covers/198.jpg",
+  "serie": "L'histoire du compagnon"
  },
  {
   "n": 199,
   "titre": "L'histoire du compagnon : Abu Bakr as-Siddîq",
   "qte": 0,
-  "cover": "covers/199.jpg"
+  "cover": "covers/199.jpg",
+  "serie": "L'histoire du compagnon"
  },
  {
   "n": 200,
   "titre": "L'histoire du compagnon : Othman ibn Affân",
   "qte": 0,
-  "cover": "covers/200.jpg"
+  "cover": "covers/200.jpg",
+  "serie": "L'histoire du compagnon"
  },
  {
   "n": 201,
   "titre": "L'histoire du compagnon : Ali ibn Abi Tâlib",
   "qte": 0,
-  "cover": "covers/201.jpg"
+  "cover": "covers/201.jpg",
+  "serie": "L'histoire du compagnon"
  },
  {
   "n": 202,
@@ -1365,7 +1411,8 @@
   "n": 228,
   "titre": "Les plus belles citations spirituelles d'Ibn al-Jawzî",
   "qte": 0,
-  "cover": "covers/228.jpg"
+  "cover": "covers/228.jpg",
+  "serie": "Les plus belles citations spirituelles"
  },
  {
   "n": 229,

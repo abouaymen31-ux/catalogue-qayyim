@@ -3,79 +3,92 @@
   "n": 1,
   "titre": "Les leçons importantes - Tome 1 : 40 hadiths d'An-Nawawi (Al-Fawzân)",
   "qte": 5,
-  "cover": "covers/001.jpg"
+  "cover": "covers/001.jpg",
+  "serie": "Les leçons importantes"
  },
  {
   "n": 2,
   "titre": "Les leçons importantes - Tome 2 : Poème Al-Hâ'iyah (Al-Fawzân)",
   "qte": 7,
-  "cover": "covers/002.jpg"
+  "cover": "covers/002.jpg",
+  "serie": "Les leçons importantes"
  },
  {
   "n": 3,
   "titre": "Les leçons importantes - Tome 3 : Les fondements de la foi (Al-Fawzân)",
   "qte": 5,
-  "cover": "covers/003.jpg"
+  "cover": "covers/003.jpg",
+  "serie": "Les leçons importantes"
  },
  {
   "n": 4,
   "titre": "Les leçons importantes - Tome 4 : La profession de foi Al-Wasitiyya (Al-Fawzân)",
   "qte": 2,
-  "cover": "covers/004.jpg"
+  "cover": "covers/004.jpg",
+  "serie": "Les leçons importantes"
  },
  {
   "n": 5,
   "titre": "Les leçons importantes - Tome 5 : La croyance d'At-Tahawi (Tahawiyya) (Al-Fawzân)",
   "qte": 0,
-  "cover": "covers/005.jpg"
+  "cover": "covers/005.jpg",
+  "serie": "Les leçons importantes"
  },
  {
   "n": 6,
   "titre": "Les leçons importantes - Tome 6 : La vertu de l'islam (Al-Fawzân)",
   "qte": 7,
-  "cover": "covers/006.jpg"
+  "cover": "covers/006.jpg",
+  "serie": "Les leçons importantes"
  },
  {
   "n": 7,
   "titre": "Les leçons importantes - Tome 7 : La dissipation des ambiguïtés (Al-Fawzân)",
   "qte": 0,
-  "cover": "covers/007.jpg"
+  "cover": "covers/007.jpg",
+  "serie": "Les leçons importantes"
  },
  {
   "n": 8,
   "titre": "Les leçons importantes - Tome 8 : Aspects de l'époque de l'ignorance (Al-Fawzân)",
   "qte": 4,
-  "cover": "covers/008.jpg"
+  "cover": "covers/008.jpg",
+  "serie": "Les leçons importantes"
  },
  {
   "n": 9,
   "titre": "Les leçons importantes - Tome 9 : Les annulatifs de l'islam (Al-Fawzân)",
   "qte": 1,
-  "cover": "covers/009.jpg"
+  "cover": "covers/009.jpg",
+  "serie": "Les leçons importantes"
  },
  {
   "n": 10,
   "titre": "Les leçons importantes - Tome 10 : Le livre de la foi d'Al-Bukhari (Al-Fawzân)",
   "qte": 0,
-  "cover": "covers/010.jpg"
+  "cover": "covers/010.jpg",
+  "serie": "Les leçons importantes"
  },
  {
   "n": 11,
   "titre": "Les leçons importantes - Tome 11 : La croyance d'Ibn Zayd Al-Qayrawani (Al-Fawzân)",
   "qte": 3,
-  "cover": "covers/011.jpg"
+  "cover": "covers/011.jpg",
+  "serie": "Les leçons importantes"
  },
  {
   "n": 12,
   "titre": "Les leçons importantes - Tome 12 : Al-Fatwâ Al-Hamawiyyah (Al-Fawzân)",
   "qte": 3,
-  "cover": "covers/012.jpg"
+  "cover": "covers/012.jpg",
+  "serie": "Les leçons importantes"
  },
  {
   "n": 13,
   "titre": "Les leçons importantes - Tome 13 : L'épître de la servitude (Al-Fawzân)",
   "qte": 3,
-  "cover": "covers/013.jpg"
+  "cover": "covers/013.jpg",
+  "serie": "Les leçons importantes"
  },
  {
   "n": 14,
@@ -315,13 +328,15 @@
   "n": 53,
   "titre": "Invocations authentiques – fille (enfants)",
   "qte": 84,
-  "cover": "covers/053.jpg"
+  "cover": "covers/053.jpg",
+  "serie": "Invocations authentiques"
  },
  {
   "n": 54,
   "titre": "Invocations authentiques – garçon (enfants)",
   "qte": 36,
-  "cover": "covers/054.jpg"
+  "cover": "covers/054.jpg",
+  "serie": "Invocations authentiques"
  },
  {
   "n": 55,

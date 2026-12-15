@@ -79,10 +79,11 @@ fetch(B+"livres.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():[]
 function draw(){
  const q=norm(s.value.trim());let a=L.filter(b=>norm(b.titre).includes(q));
  const k=o.value;a.sort((x,y)=>x.titre.localeCompare(y.titre,"fr"));
- if(k==="n")a.sort((x,y)=>x.titre.localeCompare(y.titre,"fr"));
- if(k==="qd")a.sort((x,y)=>(y.qte||0)-(x.qte||0)||x.titre.localeCompare(y.titre,"fr"));
+  if(k==="qd")a.sort((x,y)=>(y.qte||0)-(x.qte||0)||x.titre.localeCompare(y.titre,"fr"));
  if(k==="qa")a.sort((x,y)=>(x.qte||0)-(y.qte||0)||x.titre.localeCompare(y.titre,"fr"));
- a.sort((x,y)=>((x.qte||0)===0)-((y.qte||0)===0));
+ const key=b=>b.serie||b.titre;const st={};a.forEach(b=>{if((b.qte||0)>0)st[key(b)]=1});
+ if(k==="n")a.sort((x,y)=>(st[key(x)]?0:1)-(st[key(y)]?0:1)||key(x).localeCompare(key(y),"fr")||x.n-y.n);
+ else a.sort((x,y)=>((x.qte||0)===0)-((y.qte||0)===0));
  VIS=a;g.innerHTML=a.map(b=>{
   const ph=`<div class="ph">${esc(b.titre)}</div>`;
   const img=!b.cover?ph:`<img loading="lazy" referrerpolicy="no-referrer" src="${b.cover}" alt="Couverture : ${esc(b.titre)}" onerror="this.parentNode.innerHTML=this.dataset.ph" data-ph="${esc(ph)}">`;

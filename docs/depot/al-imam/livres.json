@@ -69,7 +69,8 @@
   "n": 12,
   "titre": "Mon Coran à tracer",
   "qte": 0,
-  "cover": "covers/012.jpg"
+  "cover": "covers/012.jpg",
+  "serie": "Mon Coran à tracer"
  },
  {
   "n": 13,
@@ -105,19 +106,22 @@
   "n": 18,
   "titre": "Mon Coran à tracer - Rose",
   "qte": 0,
-  "cover": "covers/018.jpg"
+  "cover": "covers/018.jpg",
+  "serie": "Mon Coran à tracer"
  },
  {
   "n": 19,
   "titre": "Mon Coran en français expliqué, tafsir - rose",
   "qte": 0,
-  "cover": "covers/019.jpg"
+  "cover": "covers/019.jpg",
+  "serie": "Mon Coran en français expliqué"
  },
  {
   "n": 20,
   "titre": "Mon Coran en français expliqué, tafsir - blanc",
   "qte": 0,
-  "cover": "covers/020.jpg"
+  "cover": "covers/020.jpg",
+  "serie": "Mon Coran en français expliqué"
  },
  {
   "n": 21,
@@ -141,49 +145,57 @@
   "n": 24,
   "titre": "Mon premier mot : Bismillah - garçons",
   "qte": 0,
-  "cover": "covers/024.jpg"
+  "cover": "covers/024.jpg",
+  "serie": "Mon premier mot"
  },
  {
   "n": 25,
   "titre": "Mon premier mot : Bismillah - filles",
   "qte": 0,
-  "cover": "covers/025.jpg"
+  "cover": "covers/025.jpg",
+  "serie": "Mon premier mot"
  },
  {
   "n": 26,
   "titre": "Mon premier mot : Al Hamdulillah - garçons",
   "qte": 0,
-  "cover": "covers/026.jpg"
+  "cover": "covers/026.jpg",
+  "serie": "Mon premier mot"
  },
  {
   "n": 27,
   "titre": "Mon premier mot : Al Hamdulillah - filles",
   "qte": 0,
-  "cover": "covers/027.jpg"
+  "cover": "covers/027.jpg",
+  "serie": "Mon premier mot"
  },
  {
   "n": 28,
   "titre": "Mon premier mot : Allah - garçons",
   "qte": 0,
-  "cover": "covers/028.jpg"
+  "cover": "covers/028.jpg",
+  "serie": "Mon premier mot"
  },
  {
   "n": 29,
   "titre": "Mon premier mot : Allah - filles",
   "qte": 0,
-  "cover": "covers/029.jpg"
+  "cover": "covers/029.jpg",
+  "serie": "Mon premier mot"
  },
  {
   "n": 30,
   "titre": "Coran bilingue arabe-français - blanc",
   "qte": 0,
-  "cover": "covers/030.jpg"
+  "cover": "covers/030.jpg",
+  "serie": "Coran bilingue"
  },
  {
   "n": 31,
   "titre": "Coran bilingue arabe-français - rose",
   "qte": 0,
-  "cover": "covers/031.jpg"
+  "cover": "covers/031.jpg",
+  "serie": "Coran bilingue"
  },
  {
   "n": 32,
@@ -213,72 +225,84 @@
   "n": 36,
   "titre": "Ma citadelle - Al-Albani - blanche",
   "qte": 0,
-  "cover": "covers/036.jpg"
+  "cover": "covers/036.jpg",
+  "serie": "Ma citadelle"
  },
  {
   "n": 37,
   "titre": "Ma citadelle - Al-Albani - bleu",
   "qte": 0,
-  "cover": "covers/037.jpg"
+  "cover": "covers/037.jpg",
+  "serie": "Ma citadelle"
  },
  {
   "n": 38,
   "titre": "Ma citadelle - Al-Albani - rose foncé",
   "qte": 0,
-  "cover": "covers/038.jpg"
+  "cover": "covers/038.jpg",
+  "serie": "Ma citadelle"
  },
  {
   "n": 39,
   "titre": "Ma citadelle - Al-Albani - rose clair",
   "qte": 0,
-  "cover": "covers/039.jpg"
+  "cover": "covers/039.jpg",
+  "serie": "Ma citadelle"
  },
  {
   "n": 40,
   "titre": "Ma citadelle - Al-Albani - bleu ciel",
   "qte": 0,
-  "cover": "covers/040.jpg"
+  "cover": "covers/040.jpg",
+  "serie": "Ma citadelle"
  },
  {
   "n": 41,
   "titre": "Ma citadelle - Al-Albani - noire",
   "qte": 0,
-  "cover": "covers/041.jpg"
+  "cover": "covers/041.jpg",
+  "serie": "Ma citadelle"
  },
  {
   "n": 42,
   "titre": "Ma citadelle - Al-Albani",
   "qte": 0,
-  "cover": "covers/042.jpg"
+  "cover": "covers/042.jpg",
+  "serie": "Ma citadelle"
  },
  {
   "n": 43,
   "titre": "Découvre le Maroc - livre de coloriage",
   "qte": 0,
-  "cover": "covers/043.jpg"
+  "cover": "covers/043.jpg",
+  "serie": "Livres de coloriage"
  },
  {
   "n": 44,
   "titre": "Découvre le Sénégal - livre de coloriage",
   "qte": 0,
-  "cover": "covers/044.jpg"
+  "cover": "covers/044.jpg",
+  "serie": "Livres de coloriage"
  },
  {
   "n": 45,
   "titre": "Découvre l'Arabie Saoudite - livre de coloriage",
   "qte": 0,
-  "cover": "covers/045.jpg"
+  "cover": "covers/045.jpg",
+  "serie": "Livres de coloriage"
  },
  {
   "n": 46,
   "titre": "Découvre la Turquie - livre de coloriage",
   "qte": 0,
-  "cover": "covers/046.jpg"
+  "cover": "covers/046.jpg",
+  "serie": "Livres de coloriage"
  },
  {
   "n": 47,
   "titre": "Découvre l'Algérie - livre de coloriage",
   "qte": 0,
-  "cover": "covers/047.jpg"
+  "cover": "covers/047.jpg",
+  "serie": "Livres de coloriage"
  }
 ]
