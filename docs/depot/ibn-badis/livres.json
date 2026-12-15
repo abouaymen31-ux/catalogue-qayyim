@@ -1,79 +1,79 @@
 [
  {
   "n": 1,
-  "titre": "Tome 1",
+  "titre": "Les leçons importantes - Tome 1 (Al-Fawzân)",
   "qte": 5,
-  "cover": null
+  "cover": "covers/001.jpg"
  },
  {
   "n": 2,
-  "titre": "Tome 2",
+  "titre": "Les leçons importantes - Tome 2 (Al-Fawzân)",
   "qte": 7,
   "cover": null
  },
  {
   "n": 3,
-  "titre": "Tome 3",
+  "titre": "Les leçons importantes - Tome 3 (Al-Fawzân)",
   "qte": 5,
   "cover": null
  },
  {
   "n": 4,
-  "titre": "Tome 4",
+  "titre": "Les leçons importantes - Tome 4 (Al-Fawzân)",
   "qte": 2,
   "cover": null
  },
  {
   "n": 5,
-  "titre": "Tome 5",
+  "titre": "Les leçons importantes - Tome 5 (Al-Fawzân)",
   "qte": 0,
   "cover": null
  },
  {
   "n": 6,
-  "titre": "Tome 6",
+  "titre": "Les leçons importantes - Tome 6 (Al-Fawzân)",
   "qte": 7,
   "cover": null
  },
  {
   "n": 7,
-  "titre": "Tome 7",
+  "titre": "Les leçons importantes - Tome 7 (Al-Fawzân)",
   "qte": 0,
   "cover": null
  },
  {
   "n": 8,
-  "titre": "Tome 8",
+  "titre": "Les leçons importantes - Tome 8 (Al-Fawzân)",
   "qte": 4,
   "cover": null
  },
  {
   "n": 9,
-  "titre": "Tome 9",
+  "titre": "Les leçons importantes - Tome 9 (Al-Fawzân)",
   "qte": 1,
   "cover": null
  },
  {
   "n": 10,
-  "titre": "Tome 10",
+  "titre": "Les leçons importantes - Tome 10 (Al-Fawzân)",
   "qte": 0,
   "cover": null
  },
  {
   "n": 11,
-  "titre": "Tome 11",
+  "titre": "Les leçons importantes - Tome 11 (Al-Fawzân)",
   "qte": 3,
   "cover": null
  },
  {
   "n": 12,
-  "titre": "Tome 12",
+  "titre": "Les leçons importantes - Tome 12 (Al-Fawzân)",
   "qte": 3,
   "cover": null
  },
  {
   "n": 13,
-  "titre": "Tome 13",
+  "titre": "Les leçons importantes - Tome 13 (Al-Fawzân)",
   "qte": 3,
   "cover": null
  },
