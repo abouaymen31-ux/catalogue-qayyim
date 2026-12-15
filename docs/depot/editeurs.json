@@ -142,11 +142,6 @@
   "rempli": true
  },
  {
-  "slug": "la-decouverte",
-  "nom": "La Découverte",
-  "rempli": true
- },
- {
   "slug": "awladi",
   "nom": "Awladi",
   "rempli": true
@@ -427,11 +422,6 @@
   "rempli": true
  },
  {
-  "slug": "cnrs",
-  "nom": "CNRS",
-  "rempli": true
- },
- {
   "slug": "bachari",
   "nom": "Bachari",
   "rempli": true
@@ -454,21 +444,6 @@
  {
   "slug": "sabil-al-haqq",
   "nom": "Sabil Al Haqq",
-  "rempli": true
- },
- {
-  "slug": "points",
-  "nom": "Points",
-  "rempli": true
- },
- {
-  "slug": "le-seuil",
-  "nom": "Le Seuil",
-  "rempli": true
- },
- {
-  "slug": "texto",
-  "nom": "Texto",
   "rempli": true
  },
  {
@@ -497,11 +472,6 @@
   "rempli": true
  },
  {
-  "slug": "tallandier",
-  "nom": "Tallandier",
-  "rempli": true
- },
- {
   "slug": "tilawa",
   "nom": "Tilawa",
   "rempli": true
@@ -509,11 +479,6 @@
  {
   "slug": "dervy-livres",
   "nom": "Dervy Livres",
-  "rempli": true
- },
- {
-  "slug": "du-cerf",
-  "nom": "Du Cerf",
   "rempli": true
  },
  {
@@ -527,18 +492,8 @@
   "rempli": true
  },
  {
-  "slug": "fayard",
-  "nom": "Fayard",
-  "rempli": true
- },
- {
   "slug": "le-renouveau",
   "nom": "Le Renouveau",
-  "rempli": true
- },
- {
-  "slug": "thierry-souccar",
-  "nom": "Thierry Souccar",
   "rempli": true
  },
  {
@@ -547,18 +502,8 @@
   "rempli": true
  },
  {
-  "slug": "publisud",
-  "nom": "Publisud",
-  "rempli": true
- },
- {
   "slug": "afpi",
   "nom": "Afpi",
-  "rempli": true
- },
- {
-  "slug": "tempus-perrin",
-  "nom": "Tempus Perrin",
   "rempli": true
  },
  {
@@ -578,26 +523,6 @@
  {
   "slug": "alcazar",
   "nom": "Alcazar",
-  "rempli": true
- },
- {
-  "slug": "massot",
-  "nom": "Massot",
-  "rempli": true
- },
- {
-  "slug": "hemispheres",
-  "nom": "Hémisphères",
-  "rempli": true
- },
- {
-  "slug": "retz",
-  "nom": "Retz",
-  "rempli": true
- },
- {
-  "slug": "plume-de-carotte",
-  "nom": "Plume de Carotte",
   "rempli": true
  },
  {
@@ -627,11 +552,6 @@
  {
   "slug": "sahaba-heroes",
   "nom": "Sahaba Heroes"
- },
- {
-  "slug": "investigaction",
-  "nom": "InvestigAction",
-  "rempli": true
  },
  {
   "slug": "mondes-des-houroufs",
@@ -762,11 +682,6 @@
  {
   "slug": "al-iqraiyyah",
   "nom": "Al-Iqraiyyah",
-  "rempli": true
- },
- {
-  "slug": "steinkis",
-  "nom": "Steinkis",
   "rempli": true
  },
  {
@@ -942,11 +857,6 @@
   "rempli": true
  },
  {
-  "slug": "amsterdam",
-  "nom": "Amsterdam",
-  "rempli": true
- },
- {
   "slug": "alqosbah",
   "nom": "AlQosbah",
   "rempli": true
@@ -1020,11 +930,6 @@
  {
   "slug": "zeino",
   "nom": "Zeino",
-  "rempli": true
- },
- {
-  "slug": "sorbonne",
-  "nom": "Éditions de la Sorbonne",
   "rempli": true
  }
 ]
