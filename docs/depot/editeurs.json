@@ -104,7 +104,8 @@
  },
  {
   "slug": "ibn-hazm",
-  "nom": "Ibn Hazm"
+  "nom": "Ibn Hazm",
+  "rempli": true
  },
  {
   "slug": "bdouin",
@@ -113,7 +114,8 @@
  },
  {
   "slug": "la-maison-de-la-sagesse",
-  "nom": "La Maison de la Sagesse"
+  "nom": "La Maison de la Sagesse",
+  "rempli": true
  },
  {
   "slug": "dar-el-ilm-lil-malayin",
@@ -121,35 +123,43 @@
  },
  {
   "slug": "daroussalam",
-  "nom": "Daroussalam"
+  "nom": "Daroussalam",
+  "rempli": true
  },
  {
   "slug": "al-baida",
-  "nom": "Al Baida"
+  "nom": "Al Baida",
+  "rempli": true
  },
  {
   "slug": "muwahhid-publications",
-  "nom": "Muwahhid Publications"
+  "nom": "Muwahhid Publications",
+  "rempli": true
  },
  {
   "slug": "islam-chroniques",
-  "nom": "Islam chroniques"
+  "nom": "Islam chroniques",
+  "rempli": true
  },
  {
   "slug": "la-decouverte",
-  "nom": "La Découverte"
+  "nom": "La Découverte",
+  "rempli": true
  },
  {
   "slug": "awladi",
-  "nom": "Awladi"
+  "nom": "Awladi",
+  "rempli": true
  },
  {
   "slug": "modern-guide",
-  "nom": "Modern Guide"
+  "nom": "Modern Guide",
+  "rempli": true
  },
  {
   "slug": "pocket-agora",
-  "nom": "Pocket Agora"
+  "nom": "Pocket Agora",
+  "rempli": true
  },
  {
   "slug": "miswa",
@@ -157,27 +167,33 @@
  },
  {
   "slug": "editions-iqra",
-  "nom": "Éditions Iqra"
+  "nom": "Éditions Iqra",
+  "rempli": true
  },
  {
   "slug": "la-ruche",
-  "nom": "La Ruche"
+  "nom": "La Ruche",
+  "rempli": true
  },
  {
   "slug": "creadif-livres",
-  "nom": "Créadif Livres"
+  "nom": "Créadif Livres",
+  "rempli": true
  },
  {
   "slug": "arrissala",
-  "nom": "Arrissala"
+  "nom": "Arrissala",
+  "rempli": true
  },
  {
   "slug": "el-bab",
-  "nom": "El Bab"
+  "nom": "El Bab",
+  "rempli": true
  },
  {
   "slug": "al-bustane",
-  "nom": "Al-Bustane"
+  "nom": "Al-Bustane",
+  "rempli": true
  },
  {
   "slug": "al-farouq",
@@ -185,7 +201,8 @@
  },
  {
   "slug": "le-savoir",
-  "nom": "Le Savoir"
+  "nom": "Le Savoir",
+  "rempli": true
  },
  {
   "slug": "note-33",
@@ -193,7 +210,8 @@
  },
  {
   "slug": "al-istiqama",
-  "nom": "Al-Istiqama"
+  "nom": "Al-Istiqama",
+  "rempli": true
  },
  {
   "slug": "el-nabil",
@@ -205,31 +223,38 @@
  },
  {
   "slug": "osratouna",
-  "nom": "Osratouna"
+  "nom": "Osratouna",
+  "rempli": true
  },
  {
   "slug": "sarrazins",
-  "nom": "Sarrazins"
+  "nom": "Sarrazins",
+  "rempli": true
  },
  {
   "slug": "la-madrassah",
-  "nom": "La Madrassah"
+  "nom": "La Madrassah",
+  "rempli": true
  },
  {
   "slug": "muslimkid",
-  "nom": "MuslimKid"
+  "nom": "MuslimKid",
+  "rempli": true
  },
  {
   "slug": "el-kiteb",
-  "nom": "El Kiteb"
+  "nom": "El Kiteb",
+  "rempli": true
  },
  {
   "slug": "essalam",
-  "nom": "Essalam"
+  "nom": "Essalam",
+  "rempli": true
  },
  {
   "slug": "ribat",
-  "nom": "Ribât"
+  "nom": "Ribât",
+  "rempli": true
  },
  {
   "slug": "educatfal",
