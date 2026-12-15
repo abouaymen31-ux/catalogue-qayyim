@@ -60,8 +60,7 @@ footer{max-width:1100px;margin:0 auto;padding:0 16px 30px;color:var(--muted);fon
 <div class="w bar">
 <input id="s" type="search" placeholder="Rechercher un titre…" aria-label="Rechercher un titre">
 <select id="o" aria-label="Trier">
-<option value="n">Ordre de la liste</option>
-<option value="a">Titre A → Z</option>
+<option value="n">Titre A → Z</option>
 <option value="qd">Quantité ↓</option>
 <option value="qa">Quantité ↑</option>
 </select>
@@ -79,10 +78,10 @@ fetch(B+"livres.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():[]
  nt.textContent=L.length;ns.textContent=L.filter(b=>(b.qte||0)>0).length;nq.textContent=L.reduce((a,b)=>a+(b.qte||0),0);draw()});
 function draw(){
  const q=norm(s.value.trim());let a=L.filter(b=>norm(b.titre).includes(q));
- const k=o.value;
- if(k==="a")a.sort((x,y)=>x.titre.localeCompare(y.titre,"fr"));
- if(k==="qd")a.sort((x,y)=>(y.qte||0)-(x.qte||0));
- if(k==="qa")a.sort((x,y)=>(x.qte||0)-(y.qte||0));
+ const k=o.value;a.sort((x,y)=>x.titre.localeCompare(y.titre,"fr"));
+ if(k==="n")a.sort((x,y)=>x.titre.localeCompare(y.titre,"fr"));
+ if(k==="qd")a.sort((x,y)=>(y.qte||0)-(x.qte||0)||x.titre.localeCompare(y.titre,"fr"));
+ if(k==="qa")a.sort((x,y)=>(x.qte||0)-(y.qte||0)||x.titre.localeCompare(y.titre,"fr"));
  a.sort((x,y)=>((x.qte||0)===0)-((y.qte||0)===0));
  VIS=a;g.innerHTML=a.map(b=>{
   const ph=`<div class="ph">${esc(b.titre)}</div>`;
