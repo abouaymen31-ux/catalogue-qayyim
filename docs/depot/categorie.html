@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Dépôt de Colomiers</title>
+<style>
+:root{--paper:#fffcf5;--card:#fff;--ink:#141414;--muted:#6b6457;--line:#ebe1cb;--gold:#b08d57}
+@media (prefers-color-scheme:dark){:root{--paper:#121110;--card:#1c1a17;--ink:#f5efe2;--muted:#a79e8c;--line:#37322a;--gold:#e3c996}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.w{max-width:1100px;margin:0 auto;padding:0 16px}
+header{padding:28px 0 8px}
+.eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--gold)}
+h1{margin:4px 0 0;font-size:clamp(24px,4vw,34px);line-height:1.1}
+.sub{color:var(--muted);margin:6px 0 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;padding:18px 0 40px}
+a.ed{display:flex;flex-direction:column;gap:6px;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:14px;padding:18px;color:inherit;text-decoration:none}
+a.ed:active{transform:scale(.98)}
+.ed b{font-size:18px}
+.ed span{color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<header><div class="w">
+<div class="eyebrow">Dépôt de Colomiers</div>
+<a href="./" style="color:var(--gold);text-decoration:none;font-weight:600">← Accueil</a>
+<h1 id="t"></h1>
+<p class="sub" id="u"></p>
+</div></header>
+<div class="w"><input id="s" type="search" placeholder="Rechercher…" aria-label="Rechercher" style="width:100%;font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:10px 16px;margin-top:10px"></div>
+<main class="w"><div id="g"></div></main>
+<script>
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const norm=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+const C=["Livres","Jeux","Parfums"].includes(new URLSearchParams(location.search).get("c"))?new URLSearchParams(location.search).get("c"):"Livres";
+t.textContent={Livres:"Maisons d'édition",Jeux:"Jeux",Parfums:"Parfums"}[C];document.title="Dépôt de Colomiers – "+t.textContent;
+let E=[];
+const href=e=>e.slug==="al-hadith"?"al-hadith/":"editeur.html?e="+encodeURIComponent(e.slug);
+function card(e){return `<a class="ed" href="${href(e)}"><b>${esc(e.nom)}</b><span>${e.s==null?"…":e.s>0?e.s+" titres en stock · "+e.q+" exemplaires":"Aucun stock pour l'instant"}</span></a>`}
+function draw(){const q=norm(s.value.trim());
+ const a=E.filter(e=>norm(e.nom).includes(q)).sort((x,y)=>x.nom.localeCompare(y.nom,"fr")).sort((x,y)=>((y.q||0)>0)-((x.q||0)>0));
+ const l=a.filter(e=>(e.cat||"Livres")===C);g.innerHTML=`<div class="grid">${l.map(card).join("")}</div>`;u.textContent=l.length+" "+(C==="Livres"?"maisons d'édition":C==="Jeux"?"marques de jeux":"marques de parfums")}
+fetch("editeurs.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(d=>{E=d;draw();
+ d.forEach(e=>{if(!e.rempli){e.s=0;e.q=0;return}
+  fetch(e.slug+"/livres.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(L=>{e.s=L.filter(b=>(b.qte||0)>0).length;e.q=L.reduce((a,b)=>a+(b.qte||0),0);draw()})})});
+s.oninput=draw;
+</script>
+</body>
+</html>
