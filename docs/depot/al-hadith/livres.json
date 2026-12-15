@@ -3,7 +3,7 @@
   "n": 1,
   "titre": "Aïcha et Fatima",
   "qte": 35,
-  "cover": null
+  "cover": "covers/01.jpg"
  },
  {
   "n": 2,
@@ -15,7 +15,7 @@
   "n": 3,
   "titre": "Allah t'éprouve parce qu'il t'aime",
   "qte": 3,
-  "cover": null
+  "cover": "covers/03.jpg"
  },
  {
   "n": 4,
@@ -63,7 +63,7 @@
   "n": 11,
   "titre": "La description des prières du Prophète",
   "qte": 13,
-  "cover": null
+  "cover": "covers/11.jpg"
  },
  {
   "n": 12,
@@ -123,7 +123,7 @@
   "n": 21,
   "titre": "Les sept pièges du diable",
   "qte": 3,
-  "cover": null
+  "cover": "covers/21.jpg"
  },
  {
   "n": 22,
@@ -141,7 +141,7 @@
   "n": 24,
   "titre": "N'attends pas demain pour faire le bien",
   "qte": 9,
-  "cover": null
+  "cover": "covers/24.jpg"
  },
  {
   "n": 25,
@@ -177,7 +177,7 @@
   "n": 30,
   "titre": "Traitement et guérison de la sorcellerie",
   "qte": 8,
-  "cover": null
+  "cover": "covers/30.jpg"
  },
  {
   "n": 31,
