@@ -70,5 +70,83 @@
   "titre": "Le livre de la prière - Ibn Juzayy",
   "qte": 0,
   "cover": "covers/012.jpg"
+ },
+ {
+  "n": 13,
+  "titre": "Le livre de la langue et du coeur - Ibn Juzayy",
+  "qte": 0,
+  "cover": "covers/013.jpg"
+ },
+ {
+  "n": 14,
+  "titre": "Le livre des jugements du Coran - Tafsîr al-Qurtubî (Vol. 1 : Sourate al-Fâtiha)",
+  "qte": 0,
+  "cover": "covers/014.jpg"
+ },
+ {
+  "n": 15,
+  "titre": "Al-Adab al-Mufrad (L’éducation authentique) – Al-Bukhârî (Vol. 1)",
+  "qte": 0,
+  "cover": "covers/015.jpg"
+ },
+ {
+  "n": 16,
+  "titre": "Ibn Khaldûn – Sa vie, son œuvre, sa pensée - Muhammad Abdullah Enan",
+  "qte": 0,
+  "cover": "covers/016.jpg"
+ },
+ {
+  "n": 17,
+  "titre": "Ibn Hazm – Sa vie, son œuvre, sa pensée - Anwar G. Chejne",
+  "qte": 0,
+  "cover": "covers/017.jpg"
+ },
+ {
+  "n": 18,
+  "titre": "Une brève histoire du Maghreb islamique",
+  "qte": 0,
+  "cover": "covers/018.jpg"
+ },
+ {
+  "n": 19,
+  "titre": "Une brève histoire de la Syrie - Issa Meyer",
+  "qte": 0,
+  "cover": "covers/019.jpg"
+ },
+ {
+  "n": 20,
+  "titre": "Le livre de la guérison des âmes - Ibn Hazm",
+  "qte": 0,
+  "cover": "covers/020.jpg"
+ },
+ {
+  "n": 21,
+  "titre": "Le livre du monothéisme - Ibn Hazm",
+  "qte": 0,
+  "cover": "covers/021.jpg"
+ },
+ {
+  "n": 22,
+  "titre": "La Conquête Musulmane de l’Afrique du Nord | Agha Ibrahim Akram",
+  "qte": 0,
+  "cover": "covers/022.jpg"
+ },
+ {
+  "n": 23,
+  "titre": "La Chute de l'Empire Ottoman - S.E Zaimeche Al-Djazairi",
+  "qte": 0,
+  "cover": "covers/023.jpg"
+ },
+ {
+  "n": 24,
+  "titre": "Le livre du mariage et du divorce – Ibn Juzayy",
+  "qte": 0,
+  "cover": "covers/024.jpg"
+ },
+ {
+  "n": 25,
+  "titre": "Une brève histoire de l'Afrique de l'ouest islamique",
+  "qte": 0,
+  "cover": "covers/025.jpg"
  }
 ]

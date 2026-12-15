@@ -1,0 +1,50 @@
+[
+ {
+  "n": 1,
+  "titre": "De la décolonisation à la révolution culturelle - Ahmed Taleb-Ibrahimi",
+  "qte": 0,
+  "cover": "covers/001.jpg"
+ },
+ {
+  "n": 2,
+  "titre": "L'Algérie c'est d'abord l'Algérie - Louis Ferri",
+  "qte": 0,
+  "cover": "covers/002.jpg"
+ },
+ {
+  "n": 3,
+  "titre": "Une lecture de Malek Bennabi - Youssef Girard",
+  "qte": 0,
+  "cover": "covers/003.jpg"
+ },
+ {
+  "n": 4,
+  "titre": "Le jeune musulman - organe des jeunes de l'association des Oulamas musulmans d'Algérie",
+  "qte": 0,
+  "cover": "covers/004.jpg"
+ },
+ {
+  "n": 5,
+  "titre": "La philosophie de la Révolution - Nasser - annoté par Youssef Girard",
+  "qte": 0,
+  "cover": "covers/005.jpg"
+ },
+ {
+  "n": 6,
+  "titre": "Manifeste contre le racisme - Mohand Tazerout",
+  "qte": 0,
+  "cover": "covers/006.jpg"
+ },
+ {
+  "n": 7,
+  "titre": "Textes sur la lutte idéologique de Malek Bennabi traduit en arabe",
+  "qte": 0,
+  "cover": "covers/007.jpg"
+ },
+ {
+  "n": 8,
+  "titre": "Vie de Mahomet - Raymond Lerouge",
+  "qte": 0,
+  "cover": "covers/008.jpg"
+ }
+]

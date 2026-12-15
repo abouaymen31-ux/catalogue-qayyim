@@ -1,0 +1,50 @@
+[
+ {
+  "n": 1,
+  "titre": "J'aime abi parce que...",
+  "qte": 0,
+  "cover": "covers/001.jpg"
+ },
+ {
+  "n": 2,
+  "titre": "Mon journal intime - Aîcha G. et Camille J.",
+  "qte": 0,
+  "cover": "covers/002.jpg"
+ },
+ {
+  "n": 3,
+  "titre": "Afnân face à la maladie",
+  "qte": 0,
+  "cover": "covers/003.jpg"
+ },
+ {
+  "n": 4,
+  "titre": "Mon voile, ma couronne - Aicha G et Camille J",
+  "qte": 0,
+  "cover": "covers/004.jpg"
+ },
+ {
+  "n": 5,
+  "titre": "La découverte d'Amel",
+  "qte": 0,
+  "cover": "covers/005.jpg"
+ },
+ {
+  "n": 6,
+  "titre": "Un jour, une invocation",
+  "qte": 0,
+  "cover": "covers/006.jpg"
+ },
+ {
+  "n": 7,
+  "titre": "Mon journal intime - Idéal pour les jeunes musulmanes",
+  "qte": 0,
+  "cover": "covers/007.jpg"
+ },
+ {
+  "n": 8,
+  "titre": "Afnan et les merveilles du Paradis",
+  "qte": 0,
+  "cover": "covers/008.jpg"
+ }
+]

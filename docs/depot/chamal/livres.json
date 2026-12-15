@@ -1,0 +1,32 @@
+[
+ {
+  "n": 1,
+  "titre": "Abi, raconte moi un hadith - tome 1 - Alex Delagua",
+  "qte": 0,
+  "cover": "covers/001.jpg"
+ },
+ {
+  "n": 2,
+  "titre": "Abi, raconte moi un hadith - tome 2 - Alex Delagua",
+  "qte": 0,
+  "cover": "covers/002.jpg"
+ },
+ {
+  "n": 3,
+  "titre": "Rescapés - Alex Delagua",
+  "qte": 0,
+  "cover": "covers/003.jpg"
+ },
+ {
+  "n": 4,
+  "titre": "Abi, raconte moi toujours un hadith - Alex Delagua",
+  "qte": 0,
+  "cover": "covers/004.jpg"
+ },
+ {
+  "n": 5,
+  "titre": "Rescapés 2 - Alex Delagua",
+  "qte": 0,
+  "cover": "covers/005.jpg"
+ }
+]

@@ -1,0 +1,26 @@
+[
+ {
+  "n": 1,
+  "titre": "Manuel stratégique de l'Afrique - Tome 2 - Saïd Bouamama",
+  "qte": 0,
+  "cover": "covers/001.jpg"
+ },
+ {
+  "n": 2,
+  "titre": "La Colère des peuples ou la mondialisation du ras-le-bol - Adda Bekkouche et Robert Charvin",
+  "qte": 0,
+  "cover": "covers/002.jpg"
+ },
+ {
+  "n": 3,
+  "titre": "Manuel stratégique de l'Afrique - Tome 1 - Saïd Bouamama",
+  "qte": 0,
+  "cover": "covers/003.jpg"
+ },
+ {
+  "n": 4,
+  "titre": "Manuel sur l'immigration - Said Bouamama",
+  "qte": 0,
+  "cover": "covers/004.jpg"
+ }
+]

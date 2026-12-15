@@ -1,0 +1,38 @@
+[
+ {
+  "n": 1,
+  "titre": "Tadrib al-Qari - Initiation au tajwid",
+  "qte": 0,
+  "cover": "covers/001.jpg"
+ },
+ {
+  "n": 2,
+  "titre": "Méthode Al Iqraiyyah d'apprentissage de lecture arabe",
+  "qte": 0,
+  "cover": "covers/002.jpg"
+ },
+ {
+  "n": 3,
+  "titre": "L'essentiel détaillé selon l'introduction d'Al-Akhdari",
+  "qte": 0,
+  "cover": "covers/003.jpg"
+ },
+ {
+  "n": 4,
+  "titre": "Version Maghreb de méthode Al Iqraiyyah d'apprentissage de lecture arabe",
+  "qte": 0,
+  "cover": "covers/004.jpg"
+ },
+ {
+  "n": 5,
+  "titre": "Version Indo de méthode Al Iqraiyyah d'apprentissage de lecture arabe",
+  "qte": 0,
+  "cover": "covers/005.jpg"
+ },
+ {
+  "n": 6,
+  "titre": "Tadhkirat as-Sāmi` sur les règles de conduite du savant et de l’étudiant - Badr al-Dīn Ibn Jamā‘a",
+  "qte": 0,
+  "cover": "covers/006.jpg"
+ }
+]

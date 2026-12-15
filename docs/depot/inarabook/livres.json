@@ -1,0 +1,26 @@
+[
+ {
+  "n": 1,
+  "titre": "Les aventures d’Alia. À la rencontre de Maryam Al-‘Ijliyah",
+  "qte": 0,
+  "cover": "covers/001.jpg"
+ },
+ {
+  "n": 2,
+  "titre": "Les aventures d’Alia. À la rencontre d’Ibn Al Haytham",
+  "qte": 0,
+  "cover": "covers/002.jpg"
+ },
+ {
+  "n": 3,
+  "titre": "Les aventures d’Alia. À la rencontre de Fatima Al-Fihriya",
+  "qte": 0,
+  "cover": "covers/003.jpg"
+ },
+ {
+  "n": 4,
+  "titre": "Les aventures d’Alia. À la rencontre d’Al-Idrissi",
+  "qte": 0,
+  "cover": "covers/004.jpg"
+ }
+]

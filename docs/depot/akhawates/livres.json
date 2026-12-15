@@ -1,0 +1,44 @@
+[
+ {
+  "n": 1,
+  "titre": "J'aurais aimé que tu me dises",
+  "qte": 0,
+  "cover": "covers/001.jpg"
+ },
+ {
+  "n": 2,
+  "titre": "Épanchement du cœur",
+  "qte": 0,
+  "cover": "covers/002.jpg"
+ },
+ {
+  "n": 3,
+  "titre": "Carnet - Douceur intérieure - La beauté de l'âme révélée - Lilya B.",
+  "qte": 0,
+  "cover": "covers/003.jpg"
+ },
+ {
+  "n": 4,
+  "titre": "Carnet - Pensées intérieures - L'éclosion du cœur révélée",
+  "qte": 0,
+  "cover": "covers/004.jpg"
+ },
+ {
+  "n": 5,
+  "titre": "Apaise ton cœur et fleuris ton âme : tendresse et bienveillance",
+  "qte": 0,
+  "cover": "covers/005.jpg"
+ },
+ {
+  "n": 6,
+  "titre": "Que la douceur imprègne ton âme",
+  "qte": 0,
+  "cover": "covers/006.jpg"
+ },
+ {
+  "n": 7,
+  "titre": "Le petit voyageur",
+  "qte": 0,
+  "cover": "covers/007.jpg"
+ }
+]

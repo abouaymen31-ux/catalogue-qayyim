@@ -1,0 +1,26 @@
+[
+ {
+  "n": 1,
+  "titre": "La Patience",
+  "qte": 0,
+  "cover": "covers/001.jpg"
+ },
+ {
+  "n": 2,
+  "titre": "La Tolérance",
+  "qte": 0,
+  "cover": "covers/002.jpg"
+ },
+ {
+  "n": 3,
+  "titre": "Le mensonge",
+  "qte": 0,
+  "cover": "covers/003.jpg"
+ },
+ {
+  "n": 4,
+  "titre": "Ma petite histoire du soir : la fraternité",
+  "qte": 0,
+  "cover": "covers/004.jpg"
+ }
+]

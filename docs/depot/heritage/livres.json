@@ -1,0 +1,962 @@
+[
+ {
+  "n": 1,
+  "titre": "Vivre ensemble ou pas ? - Préface de François Burgat - Thomas Sibille",
+  "qte": 0,
+  "cover": "covers/001.jpg"
+ },
+ {
+  "n": 2,
+  "titre": "Initiation à l'islam - Muhammad Hamidullah",
+  "qte": 0,
+  "cover": "covers/002.jpg"
+ },
+ {
+  "n": 3,
+  "titre": "La place de l'Islam en France (version intégrale) - Thomas Sibille",
+  "qte": 0,
+  "cover": "covers/003.jpg"
+ },
+ {
+  "n": 4,
+  "titre": "Témoignage sur la Guerre de Libération - Malek Bennabi",
+  "qte": 0,
+  "cover": "covers/004.jpg"
+ },
+ {
+  "n": 5,
+  "titre": "L'Orient vu de l'Occident - Etienne Dinet et Sliman Ben Brahim",
+  "qte": 0,
+  "cover": "covers/005.jpg"
+ },
+ {
+  "n": 6,
+  "titre": "Autobiographie Ancelm Turmeda - De Majorque à Tunis, du christianisme à l'islam",
+  "qte": 0,
+  "cover": "covers/006.jpg"
+ },
+ {
+  "n": 7,
+  "titre": "Textes sur la Lutte Idéologique - Malek Bennabi",
+  "qte": 0,
+  "cover": "covers/007.jpg"
+ },
+ {
+  "n": 8,
+  "titre": "Islam et Démocratie - Malek Bennabi",
+  "qte": 0,
+  "cover": "covers/008.jpg"
+ },
+ {
+  "n": 9,
+  "titre": "Les principes de l'Etat et du gouvernement en islam - Muhammad Asad",
+  "qte": 0,
+  "cover": "covers/009.jpg"
+ },
+ {
+  "n": 10,
+  "titre": "Le roman réformiste musulman d'expression française en Algérie (1919-1939) - Nadhim Chaouche",
+  "qte": 0,
+  "cover": "covers/010.jpg"
+ },
+ {
+  "n": 11,
+  "titre": "Causeries sur l'islam - collectif",
+  "qte": 0,
+  "cover": "covers/011.jpg"
+ },
+ {
+  "n": 12,
+  "titre": "La crise de l'Orient - Ahmed Riza",
+  "qte": 0,
+  "cover": "covers/012.jpg"
+ },
+ {
+  "n": 13,
+  "titre": "Bougies pour éclairer le jour - Abd Allah Al Ajiri",
+  "qte": 0,
+  "cover": "covers/013.jpg"
+ },
+ {
+  "n": 14,
+  "titre": "La vie de Mohammed - Etienne Dinet",
+  "qte": 0,
+  "cover": "covers/014.jpg"
+ },
+ {
+  "n": 15,
+  "titre": "La crise du monde",
+  "qte": 0,
+  "cover": "covers/015.jpg"
+ },
+ {
+  "n": 16,
+  "titre": "Chemin vers La Mecque - Muhammad Asad",
+  "qte": 0,
+  "cover": "covers/016.jpg"
+ },
+ {
+  "n": 17,
+  "titre": "La perle précieuse - Traité d'eschatologie de l'imam Ghazali",
+  "qte": 0,
+  "cover": "covers/017.jpg"
+ },
+ {
+  "n": 18,
+  "titre": "Vivification des sciences de la foi (Ihya 'ulum ad-din) | Al-Ghazali",
+  "qte": 0,
+  "cover": "covers/018.jpg"
+ },
+ {
+  "n": 19,
+  "titre": "Le Phénomène coranique - Malek Bennabi",
+  "qte": 0,
+  "cover": "covers/019.jpg"
+ },
+ {
+  "n": 20,
+  "titre": "La Mudawwana d'Ibn al-Qasim - recension de Sahnun - Abrégé par G.H. Bousquet",
+  "qte": 0,
+  "cover": "covers/020.jpg"
+ },
+ {
+  "n": 21,
+  "titre": "L'Afro-Asiatisme : conclusions sur la conférence de Bandoeng - Malek Bennabi",
+  "qte": 0,
+  "cover": "covers/021.jpg"
+ },
+ {
+  "n": 22,
+  "titre": "Réflexions sur le racisme systémique et l'exception coloniale - Youssef Girard",
+  "qte": 0,
+  "cover": "covers/022.jpg"
+ },
+ {
+  "n": 23,
+  "titre": "Journal d'un musulman Allemand - Murad Wilfried Hofmann",
+  "qte": 0,
+  "cover": "covers/023.jpg"
+ },
+ {
+  "n": 24,
+  "titre": "La prédication de l'Islam - Sir Thomas W.Arnold",
+  "qte": 0,
+  "cover": "covers/024.jpg"
+ },
+ {
+  "n": 25,
+  "titre": "Mouhammad est-il un Prophète ? Rachid Maach",
+  "qte": 0,
+  "cover": "covers/025.jpg"
+ },
+ {
+  "n": 26,
+  "titre": "L'islam au secours de l'homme moderne : tome n°1 - Thomas Sibille",
+  "qte": 0,
+  "cover": "covers/026.jpg"
+ },
+ {
+  "n": 27,
+  "titre": "L’association des oulémas d’Algérie – Jacques Carret",
+  "qte": 0,
+  "cover": "covers/027.jpg"
+ },
+ {
+  "n": 28,
+  "titre": "Commentaire des hikam | Épitres d'Ibn Ata Allah As-Sakandari",
+  "qte": 0,
+  "cover": "covers/028.jpg"
+ },
+ {
+  "n": 29,
+  "titre": "Fables de Luqman Surnommé Le Sage",
+  "qte": 0,
+  "cover": "covers/029.jpg"
+ },
+ {
+  "n": 30,
+  "titre": "Les Mamelouks, les cavaliers de l'Islam",
+  "qte": 0,
+  "cover": "covers/030.jpg"
+ },
+ {
+  "n": 31,
+  "titre": "L'islam et l’ordre du monde - Amir Nour",
+  "qte": 0,
+  "cover": "covers/031.jpg"
+ },
+ {
+  "n": 32,
+  "titre": "Mémoire sur la séparation du culte et de l'Etat - Association des Oulamas d'Algérie",
+  "qte": 0,
+  "cover": "covers/032.jpg"
+ },
+ {
+  "n": 33,
+  "titre": "La mère des cités - Abdurrahman Al-Kawakibi",
+  "qte": 0,
+  "cover": "covers/033.jpg"
+ },
+ {
+  "n": 34,
+  "titre": "Lebbeik (Pèlerinage de pauvres) - Malek Bennabi",
+  "qte": 0,
+  "cover": "covers/034.jpg"
+ },
+ {
+  "n": 35,
+  "titre": "Documents sur la diplomatie musulmane - Muhammad Hamidullah",
+  "qte": 0,
+  "cover": "covers/035.jpg"
+ },
+ {
+  "n": 36,
+  "titre": "Textes choisis - Muhammad Asad",
+  "qte": 0,
+  "cover": "covers/036.jpg"
+ },
+ {
+  "n": 37,
+  "titre": "L'œuvre des orientalistes - Son influence sur la pensée islamique moderne - Malek Bennabi",
+  "qte": 0,
+  "cover": "covers/037.jpg"
+ },
+ {
+  "n": 38,
+  "titre": "Histoire d'un parjure - Michel Habart",
+  "qte": 0,
+  "cover": "covers/038.jpg"
+ },
+ {
+  "n": 39,
+  "titre": "Les racines historique du nationalisme - Dr Abd Al Aziz Al Duri",
+  "qte": 0,
+  "cover": "covers/039.jpg"
+ },
+ {
+  "n": 40,
+  "titre": "De la décolonisation à la révolution culturelle (1962-1972)",
+  "qte": 0,
+  "cover": "covers/040.jpg"
+ },
+ {
+  "n": 41,
+  "titre": "Idris : roman nord-africain - Ali El-Hammami",
+  "qte": 0,
+  "cover": "covers/041.jpg"
+ },
+ {
+  "n": 42,
+  "titre": "Premier colloque méditerranéen de Florence 3-6 octobre 1958",
+  "qte": 0,
+  "cover": "covers/042.jpg"
+ },
+ {
+  "n": 43,
+  "titre": "Les puissances coloniales et le califat durant la Première Guerre mondiale",
+  "qte": 0,
+  "cover": "covers/043.jpg"
+ },
+ {
+  "n": 44,
+  "titre": "Que sais-je de l'Islam - Malek Bennabi",
+  "qte": 0,
+  "cover": "covers/044.jpg"
+ },
+ {
+  "n": 45,
+  "titre": "L'anticolonialisme en France pendant la guerre d'Algérie",
+  "qte": 0,
+  "cover": "covers/045.jpg"
+ },
+ {
+  "n": 46,
+  "titre": "Réformes nécessaires aux États musulmans - Khayr al-Din Pacha",
+  "qte": 0,
+  "cover": "covers/046.jpg"
+ },
+ {
+  "n": 47,
+  "titre": "Grands esprits musulmans du 20e siècle",
+  "qte": 0,
+  "cover": "covers/047.jpg"
+ },
+ {
+  "n": 48,
+  "titre": "L'Islam entre Orient et Occident - Alija Izetbegovic",
+  "qte": 0,
+  "cover": "covers/048.jpg"
+ },
+ {
+  "n": 49,
+  "titre": "Mémoires d'Abd-el-Krim Khattabi",
+  "qte": 0,
+  "cover": "covers/049.jpg"
+ },
+ {
+  "n": 50,
+  "titre": "La tolérance de l'islam - El Hofy",
+  "qte": 0,
+  "cover": "covers/050.jpg"
+ },
+ {
+  "n": 51,
+  "titre": "Le miracle Arabe - Max Vintéjoux",
+  "qte": 0,
+  "cover": "covers/051.jpg"
+ },
+ {
+  "n": 52,
+  "titre": "Penser la libération et la renaissance civilisationnelle - Anouar Abdel Malek",
+  "qte": 0,
+  "cover": "covers/052.jpg"
+ },
+ {
+  "n": 53,
+  "titre": "La civilisation et l'unité arabes - Constantin Zureiq",
+  "qte": 0,
+  "cover": "covers/053.jpg"
+ },
+ {
+  "n": 54,
+  "titre": "Myriem dans les palmes - Mohammed Ould Cheikh",
+  "qte": 0,
+  "cover": "covers/054.jpg"
+ },
+ {
+  "n": 55,
+  "titre": "Le Coran : un guide pour penser et agir - Thomas Sibille",
+  "qte": 0,
+  "cover": "covers/055.jpg"
+ },
+ {
+  "n": 56,
+  "titre": "Réforme de l’homme musulman & renaissance islamique - Malek Bennabi",
+  "qte": 0,
+  "cover": "covers/056.jpg"
+ },
+ {
+  "n": 57,
+  "titre": "L'Orient et l'Occident à l'heure d'un nouveau Sykes-Picot - Amir Nour",
+  "qte": 0,
+  "cover": "covers/057.jpg"
+ },
+ {
+  "n": 58,
+  "titre": "Al-Tawhid : ses implications dans la pensée et la vie - al-Faruqi",
+  "qte": 0,
+  "cover": "covers/058.jpg"
+ },
+ {
+  "n": 59,
+  "titre": "Orient et Occident - René Guénon",
+  "qte": 0,
+  "cover": "covers/059.jpg"
+ },
+ {
+  "n": 60,
+  "titre": "Autorité spirituelle et pouvoir temporel - René Guénon",
+  "qte": 0,
+  "cover": "covers/060.jpg"
+ },
+ {
+  "n": 61,
+  "titre": "Activité de da‘wa islamiyya en France et les problèmes annexes - Muhammad Hamidullah",
+  "qte": 0,
+  "cover": "covers/061.jpg"
+ },
+ {
+  "n": 62,
+  "titre": "L'Islam et la \"laïcité\" coloniale - Thomas Ismayl Urbain",
+  "qte": 0,
+  "cover": "covers/062.jpg"
+ },
+ {
+  "n": 63,
+  "titre": "Le règne de la quantité et les signes des temps - René Guénon",
+  "qte": 0,
+  "cover": "covers/063.jpg"
+ },
+ {
+  "n": 64,
+  "titre": "Le Sullam - traité de logique - al Akhdari",
+  "qte": 0,
+  "cover": "covers/064.jpg"
+ },
+ {
+  "n": 65,
+  "titre": "Le musulman dans le monde de l'économie - Malek Bennabi",
+  "qte": 0,
+  "cover": "covers/065.jpg"
+ },
+ {
+  "n": 66,
+  "titre": "La lutte idéologique - Malek Bennabi",
+  "qte": 0,
+  "cover": "covers/066.jpg"
+ },
+ {
+  "n": 67,
+  "titre": "Propos sur l'édification nouvelle - Malek Bennabi",
+  "qte": 0,
+  "cover": "covers/067.jpg"
+ },
+ {
+  "n": 68,
+  "titre": "À la lumière du Coran & du Hadith - Ali Merad",
+  "qte": 0,
+  "cover": "covers/068.jpg"
+ },
+ {
+  "n": 69,
+  "titre": "Textes fondateurs de l'islam : authenticité du Coran & codification du hadith - Muhammad Hamidullah",
+  "qte": 0,
+  "cover": "covers/069.jpg"
+ },
+ {
+  "n": 70,
+  "titre": "La France et ses musulmans : un siècle de politique musulmane (1895 - 2005) - Sadek Sellam",
+  "qte": 0,
+  "cover": "covers/070.jpg"
+ },
+ {
+  "n": 71,
+  "titre": "Mémoires d'un algérien - Tome 1 : Rêves et épreuves (1932 - 1965) - Ahmed Taleb-Ibrahimi",
+  "qte": 0,
+  "cover": "covers/071.jpg"
+ },
+ {
+  "n": 72,
+  "titre": "Les grands thèmes - Malek Bennabi",
+  "qte": 0,
+  "cover": "covers/072.jpg"
+ },
+ {
+  "n": 73,
+  "titre": "Le pèlerinage à la maison sacrée d'Allah - Étienne Dinet & Sliman Ben Ibrahim",
+  "qte": 0,
+  "cover": "covers/073.jpg"
+ },
+ {
+  "n": 74,
+  "titre": "La Tunisie martyre - 'Abd al-'Aziz al-Tha'âlibî",
+  "qte": 0,
+  "cover": "covers/074.jpg"
+ },
+ {
+  "n": 75,
+  "titre": "Pour le changement - Malek Bennabi",
+  "qte": 0,
+  "cover": "covers/075.jpg"
+ },
+ {
+  "n": 76,
+  "titre": "Le Sens de l’Étape - Malek Bennabi",
+  "qte": 0,
+  "cover": "covers/076.jpg"
+ },
+ {
+  "n": 77,
+  "titre": "Lettres de prison (1957 - 1961) - Ahmed Taleb-Ibrahimi",
+  "qte": 0,
+  "cover": "covers/077.jpg"
+ },
+ {
+  "n": 78,
+  "titre": "La Constitution de Médine : un document fondamental de l'époque du Prophète - Muhammad Hamidullah",
+  "qte": 0,
+  "cover": "covers/078.jpg"
+ },
+ {
+  "n": 79,
+  "titre": "Florilège d’indications coraniques : plus de 1600 clés de lecture significatives - Cheikh as-Sa'di",
+  "qte": 0,
+  "cover": "covers/079.jpg"
+ },
+ {
+  "n": 80,
+  "titre": "'Abd Al-Hamîd Ibn Bâdîs (1889 - 1940) : idéologue du réformisme islamique",
+  "qte": 0,
+  "cover": "covers/080.jpg"
+ },
+ {
+  "n": 81,
+  "titre": "Les archives secretes du Vatican sur la conquête de l'Algérie - Laura Veccia Vaglieri",
+  "qte": 0,
+  "cover": "covers/081.jpg"
+ },
+ {
+  "n": 82,
+  "titre": "La civilisation arabo-musulmane : entre grandeur et héritage - Michel Issâ Petit",
+  "qte": 0,
+  "cover": "covers/082.jpg"
+ },
+ {
+  "n": 83,
+  "titre": "Le livre d'Abd-el-Kader : rappel à l'intelligent, avis à l'indifférent",
+  "qte": 0,
+  "cover": "covers/083.jpg"
+ },
+ {
+  "n": 84,
+  "titre": "Abd-el-Kader au château d’Amboise",
+  "qte": 0,
+  "cover": "covers/084.jpg"
+ },
+ {
+  "n": 85,
+  "titre": "Idée d'un Commonwealth islamique - Malek Bennabi",
+  "qte": 0,
+  "cover": "covers/085.jpg"
+ },
+ {
+  "n": 86,
+  "titre": "Le révolutionnaire heureux - Amar Ouzegane",
+  "qte": 0,
+  "cover": "covers/086.jpg"
+ },
+ {
+  "n": 87,
+  "titre": "Ibn Kathir : historien - Henri Laoust",
+  "qte": 0,
+  "cover": "covers/087.jpg"
+ },
+ {
+  "n": 88,
+  "titre": "Rayons de lumière islamique - Nasreddine Étienne Dinet",
+  "qte": 0,
+  "cover": "covers/088.jpg"
+ },
+ {
+  "n": 89,
+  "titre": "Le maraboutisme et les confréries religieuses musulmanes en Algérie - Jacques Carret",
+  "qte": 0,
+  "cover": "covers/089.jpg"
+ },
+ {
+  "n": 90,
+  "titre": "Éloges du Prophète - Lamartine, Azad et Victor Hugo",
+  "qte": 0,
+  "cover": "covers/090.jpg"
+ },
+ {
+  "n": 91,
+  "titre": "Histoire politique de l'Afrique du Nord - Mohand Tazerout",
+  "qte": 0,
+  "cover": "covers/091.jpg"
+ },
+ {
+  "n": 92,
+  "titre": "L'Islam présenté par les musulmans de France : pour une histoire intellectuelle de l'Islam en France",
+  "qte": 0,
+  "cover": "covers/092.jpg"
+ },
+ {
+  "n": 93,
+  "titre": "Mémoires d'un algérien - tome 2 : La passion de bâtir (1965-1978) - Ahmed Taleb-Ibrahimi",
+  "qte": 0,
+  "cover": "covers/093.jpg"
+ },
+ {
+  "n": 94,
+  "titre": "Ibn Battuta - Voyages",
+  "qte": 0,
+  "cover": "covers/094.jpg"
+ },
+ {
+  "n": 95,
+  "titre": "La colombe : messagère plus rapide que l'éclair et plus prompte que la nue",
+  "qte": 0,
+  "cover": "covers/095.jpg"
+ },
+ {
+  "n": 96,
+  "titre": "L'islam au secours de l'homme moderne : tome n°2 - Thomas Sibille",
+  "qte": 0,
+  "cover": "covers/096.jpg"
+ },
+ {
+  "n": 97,
+  "titre": "Colonisabilité - Malek Bennabi",
+  "qte": 0,
+  "cover": "covers/097.jpg"
+ },
+ {
+  "n": 98,
+  "titre": "Savoir et culture arabo-musulmane - Aicha Maherzi",
+  "qte": 0,
+  "cover": "covers/098.jpg"
+ },
+ {
+  "n": 99,
+  "titre": "Journal d'Abdurrahman Gabarti pendant l'occupation française en Égypte",
+  "qte": 0,
+  "cover": "covers/099.jpg"
+ },
+ {
+  "n": 100,
+  "titre": "Docteur Philippe Grenier : ancien député de Pontarlier - Robert Fernier",
+  "qte": 0,
+  "cover": "covers/100.jpg"
+ },
+ {
+  "n": 101,
+  "titre": "Mohammed Al Bachir Al Ibrahimi : une vie au service de l'Islam et de l'Algérie",
+  "qte": 0,
+  "cover": "covers/101.jpg"
+ },
+ {
+  "n": 102,
+  "titre": "Manifeste contre le racisme - Mohand Tazerout",
+  "qte": 0,
+  "cover": "covers/102.jpg"
+ },
+ {
+  "n": 103,
+  "titre": "Arabité civilisationnelle du Golfe à l'Océan - Mohammed Taleb",
+  "qte": 0,
+  "cover": "covers/103.jpg"
+ },
+ {
+  "n": 104,
+  "titre": "Shakîb Arslan : le prince du panislamisme - Issa Meyer",
+  "qte": 0,
+  "cover": "covers/104.jpg"
+ },
+ {
+  "n": 105,
+  "titre": "Le renégat - Joram van Klaveren : du christianisme à l’islam à une époque de terreur et de sécularisation",
+  "qte": 0,
+  "cover": "covers/105.jpg"
+ },
+ {
+  "n": 106,
+  "titre": "Moulay Isma'il et Jacques II",
+  "qte": 0,
+  "cover": "covers/106.jpg"
+ },
+ {
+  "n": 107,
+  "titre": "L'esclavage au point de vue musulman - Ahmed Chafik Bey",
+  "qte": 0,
+  "cover": "covers/107.jpg"
+ },
+ {
+  "n": 108,
+  "titre": "Mondialisme - Malek Bennabi",
+  "qte": 0,
+  "cover": "covers/108.jpg"
+ },
+ {
+  "n": 109,
+  "titre": "Notes diplomatiques : recueil d'articles et de discours - Ahmed Taleb Ibrahimi",
+  "qte": 0,
+  "cover": "covers/109.jpg"
+ },
+ {
+  "n": 110,
+  "titre": "Culte des saints et pèlerinages chez Ibn Taymiyya - Niels Henrik Olesen",
+  "qte": 0,
+  "cover": "covers/110.jpg"
+ },
+ {
+  "n": 111,
+  "titre": "Les batailles du Prophète : études historiques, géographiques et stratégiques - Muhammad Hamidullah",
+  "qte": 0,
+  "cover": "covers/111.jpg"
+ },
+ {
+  "n": 112,
+  "titre": "Le problème de la culture - Malek Bennabi",
+  "qte": 0,
+  "cover": "covers/112.jpg"
+ },
+ {
+  "n": 113,
+  "titre": "Risâlat al-tawhîd : exposé de la religion musulmane - Muhammad 'Abduh",
+  "qte": 0,
+  "cover": "covers/113.jpg"
+ },
+ {
+  "n": 114,
+  "titre": "Le problème des idées - Malek Bennabi",
+  "qte": 0,
+  "cover": "covers/114.jpg"
+ },
+ {
+  "n": 115,
+  "titre": "Donatus : le révolutionnaire numide qui a mis fin à la présence du catholicisme en Afrique",
+  "qte": 0,
+  "cover": "covers/115.jpg"
+ },
+ {
+  "n": 116,
+  "titre": "Chroniques de la Régence d'Alger - Muhammad Al-Tilimsânî",
+  "qte": 0,
+  "cover": "covers/116.jpg"
+ },
+ {
+  "n": 117,
+  "titre": "Introduction à la pensée politique arabe contemporaine - Youssef Girard",
+  "qte": 0,
+  "cover": "covers/117.jpg"
+ },
+ {
+  "n": 118,
+  "titre": "Ferhat Abbas (1899-1985) : du jeune algérien à la présidence du GPRA - Amar Naroun",
+  "qte": 0,
+  "cover": "covers/118.jpg"
+ },
+ {
+  "n": 119,
+  "titre": "Naissance d'une société : le réseau des relations sociales - Malek Bennabi",
+  "qte": 0,
+  "cover": "covers/119.jpg"
+ },
+ {
+  "n": 120,
+  "titre": "Mémoires d'un témoin du siècle : l'enfant (1905-1930) - Malek Bennabi",
+  "qte": 0,
+  "cover": "covers/120.jpg"
+ },
+ {
+  "n": 121,
+  "titre": "Mémoires d'un témoin du siècle : l'étudiant (1930-1939) - Malek Bennabi",
+  "qte": 0,
+  "cover": "covers/121.jpg"
+ },
+ {
+  "n": 122,
+  "titre": "Mémoires d'un témoin du siècle : les carnets (1958-1973) - Malek Bennabi",
+  "qte": 0,
+  "cover": "covers/122.jpg"
+ },
+ {
+  "n": 123,
+  "titre": "Mémoires d'un algérien - tome 3 - Ahmed Taleb-Ibrahimi",
+  "qte": 0,
+  "cover": "covers/123.jpg"
+ },
+ {
+  "n": 124,
+  "titre": "Les prolégomènes théologiques - Al-Sanûsî",
+  "qte": 0,
+  "cover": "covers/124.jpg"
+ },
+ {
+  "n": 125,
+  "titre": "La fraternité musulmane - Collectif",
+  "qte": 0,
+  "cover": "covers/125.jpg"
+ },
+ {
+  "n": 126,
+  "titre": "L'islam et l'orientalisme - Kamel Chekkat",
+  "qte": 0,
+  "cover": "covers/126.jpg"
+ },
+ {
+  "n": 127,
+  "titre": "La vie d'un aveugle - Mohamed Kazi Tani",
+  "qte": 0,
+  "cover": "covers/127.jpg"
+ },
+ {
+  "n": 128,
+  "titre": "Mémoires d'un algérien - Tome IV - Dr Ahmed Taleb-Ibrahimi",
+  "qte": 0,
+  "cover": "covers/128.jpg"
+ },
+ {
+  "n": 129,
+  "titre": "Méditations - Malek Bennabi",
+  "qte": 0,
+  "cover": "covers/129.jpg"
+ },
+ {
+  "n": 130,
+  "titre": "Raïs Hamidou",
+  "qte": 0,
+  "cover": "covers/130.jpg"
+ },
+ {
+  "n": 131,
+  "titre": "Introduction au Coran - Édouard Montet",
+  "qte": 0,
+  "cover": "covers/131.jpg"
+ },
+ {
+  "n": 132,
+  "titre": "Vie et pensée de Nâsir al-Dîn Dinet - Shaykh al-Azhar & Dr ‘Abd al-Halim Mahmud",
+  "qte": 0,
+  "cover": "covers/132.jpg"
+ },
+ {
+  "n": 133,
+  "titre": "Le Phoenix : revue de la renaissance orientale - 1925",
+  "qte": 0,
+  "cover": "covers/133.jpg"
+ },
+ {
+  "n": 134,
+  "titre": "Des devois mutuels de la philosophie et de la religion",
+  "qte": 0,
+  "cover": "covers/134.jpg"
+ },
+ {
+  "n": 135,
+  "titre": "Au congrès des civilisés - Mohand Tazerout",
+  "qte": 0,
+  "cover": "covers/135.jpg"
+ },
+ {
+  "n": 136,
+  "titre": "L'Émir Abdelkader et la résistance algérienne - Mehdi Benchabane",
+  "qte": 0,
+  "cover": "covers/136.jpg"
+ },
+ {
+  "n": 137,
+  "titre": "Traité de conflictualité politique en situation coloniale - Youssef Girard",
+  "qte": 0,
+  "cover": "covers/137.jpg"
+ },
+ {
+  "n": 138,
+  "titre": "Recueil d'articles du Dr Ahmed Taleb-Ibrahimi",
+  "qte": 0,
+  "cover": "covers/138.jpg"
+ },
+ {
+  "n": 139,
+  "titre": "Le miroir des royaumes - Seyyidi Ali Raïs",
+  "qte": 0,
+  "cover": "covers/139.jpg"
+ },
+ {
+  "n": 140,
+  "titre": "Les ponts entre la France et l'Islam - Alex Grandeau-Tzitronn",
+  "qte": 0,
+  "cover": "covers/140.jpg"
+ },
+ {
+  "n": 141,
+  "titre": "L'appel du sens - Thomas Sibille",
+  "qte": 0,
+  "cover": "covers/141.jpg"
+ },
+ {
+  "n": 142,
+  "titre": "Tempête sur le Maroc - Mouslim Barbari",
+  "qte": 0,
+  "cover": "covers/142.jpg"
+ },
+ {
+  "n": 143,
+  "titre": "L'organisation financière de l'empire marocain - Taleb Abdesselem",
+  "qte": 0,
+  "cover": "covers/143.jpg"
+ },
+ {
+  "n": 144,
+  "titre": "Regard sur l'Islam - Laura Veccia Vaglieri",
+  "qte": 0,
+  "cover": "covers/144.jpg"
+ },
+ {
+  "n": 145,
+  "titre": "Une lecture de Malek Bennabi - Youssef Girard",
+  "qte": 0,
+  "cover": "covers/145.jpg"
+ },
+ {
+  "n": 146,
+  "titre": "Voyage d'inauguration de la mosquée de Paris - Muhammad al-Râdî Gennoun",
+  "qte": 0,
+  "cover": "covers/146.jpg"
+ },
+ {
+  "n": 147,
+  "titre": "Le bagnard amoureux - Rachid Hamou",
+  "qte": 0,
+  "cover": "covers/147.jpg"
+ },
+ {
+  "n": 148,
+  "titre": "Tahar Gaïd : souvenirs et impressions d'une vie heureuse malgré les peines",
+  "qte": 0,
+  "cover": "covers/148.jpg"
+ },
+ {
+  "n": 149,
+  "titre": "Balagha : les maîtres oubliés de la rhétorique arabe - Gunther Levrard",
+  "qte": 0,
+  "cover": "covers/149.jpg"
+ },
+ {
+  "n": 150,
+  "titre": "Les masques tombent - Frantz Fanon, soigner pour libérer - Caroline Von HL",
+  "qte": 0,
+  "cover": "covers/150.jpg"
+ },
+ {
+  "n": 151,
+  "titre": "La Révolte fidèle : Ali Ben Khalifa et le refus de l’effacement - Caroline Von HL",
+  "qte": 0,
+  "cover": "covers/151.jpg"
+ },
+ {
+  "n": 152,
+  "titre": "Debout dans le désert : Omar al-Mokhtar face à l’Empire - Caroline Von HL",
+  "qte": 0,
+  "cover": "covers/152.jpg"
+ },
+ {
+  "n": 153,
+  "titre": "Malgré-nous : Albert Meyer, dire non en uniforme - Caroline Von HL",
+  "qte": 0,
+  "cover": "covers/153.jpg"
+ },
+ {
+  "n": 154,
+  "titre": "Au cœur du Djurdjura - Lalla Fadhma N'Soumer, une voix de liberté - Caroline Von HL",
+  "qte": 0,
+  "cover": "covers/154.jpg"
+ },
+ {
+  "n": 155,
+  "titre": "Parcours d'un militant pour la patrie - Recueil d'articles et de discours du Dr Ahmed Taleb-Ibrahimi",
+  "qte": 0,
+  "cover": "covers/155.jpg"
+ },
+ {
+  "n": 156,
+  "titre": "Lamine Lamoudi : Une vie pour l’Algérie",
+  "qte": 0,
+  "cover": "covers/156.jpg"
+ },
+ {
+  "n": 157,
+  "titre": "Al-Muhasibi : un mystique musulman religieux et moraliste",
+  "qte": 0,
+  "cover": "covers/157.jpg"
+ },
+ {
+  "n": 158,
+  "titre": "Ibn Fadlan - Voyage fascinant aux confins du monde",
+  "qte": 0,
+  "cover": "covers/158.jpg"
+ },
+ {
+  "n": 159,
+  "titre": "La biographie d'Ibn Taymiyya d'après Ibn Kathir - Henri Laoust",
+  "qte": 0,
+  "cover": "covers/159.jpg"
+ },
+ {
+  "n": 160,
+  "titre": "La Régence d'Alger : histoire politique d'un État nord-africain (1516 - 1871) - Ali Amri Pacha",
+  "qte": 0,
+  "cover": "covers/160.jpg"
+ }
+]

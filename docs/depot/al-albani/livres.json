@@ -1,0 +1,26 @@
+[
+ {
+  "n": 1,
+  "titre": "Les derniers moments de la vie de Shaykh Al Albanî",
+  "qte": 0,
+  "cover": "covers/001.jpg"
+ },
+ {
+  "n": 2,
+  "titre": "La biographie de muhammad ibn sâlih al-uthaymîn",
+  "qte": 0,
+  "cover": "covers/002.jpg"
+ },
+ {
+  "n": 3,
+  "titre": "La biographie de 'abdu al-'aziz ibn bâz",
+  "qte": 0,
+  "cover": "covers/003.jpg"
+ },
+ {
+  "n": 4,
+  "titre": "La bienfaisance envers les parents",
+  "qte": 0,
+  "cover": "covers/004.jpg"
+ }
+]
