@@ -61,7 +61,7 @@ footer{max-width:1100px;margin:0 auto;padding:0 16px 30px;color:var(--muted);fon
 const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const norm=s=>s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
 let L=[];
-fetch("livres.json").then(r=>r.json()).then(d=>{L=d;
+fetch("livres.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(d=>{L=d;
  nt.textContent=L.length;nq.textContent=L.reduce((a,b)=>a+(b.qte||0),0);draw()});
 function draw(){
  const q=norm(s.value.trim());let a=L.filter(b=>norm(b.titre).includes(q));
