@@ -33,13 +33,15 @@
   "n": 6,
   "titre": "Le Tajwid expliqué aux enfants - tome 1 - Farid Ouyalize",
   "qte": 0,
-  "cover": "covers/006.jpg"
+  "cover": "covers/006.jpg",
+  "pub": "J"
  },
  {
   "n": 7,
   "titre": "Cahier d'activités",
   "qte": 0,
-  "cover": "covers/007.jpg"
+  "cover": "covers/007.jpg",
+  "pub": "J"
  },
  {
   "n": 8,
@@ -135,7 +137,8 @@
   "n": 23,
   "titre": "La Clef du Paradis - Je découvre la Foi et le Tawhid en 13 étapes",
   "qte": 0,
-  "cover": "covers/023.jpg"
+  "cover": "covers/023.jpg",
+  "pub": "J"
  },
  {
   "n": 24,
@@ -309,7 +312,8 @@
   "n": 52,
   "titre": "Le Tajwid expliqué aux enfants - tome 2 - Farid Ouyalize",
   "qte": 0,
-  "cover": "covers/052.jpg"
+  "cover": "covers/052.jpg",
+  "pub": "J"
  },
  {
   "n": 53,
@@ -357,7 +361,8 @@
   "n": 60,
   "titre": "Mes activités du Hajj et de la Oumra (pour les petits 4 ans et +)",
   "qte": 0,
-  "cover": "covers/060.jpg"
+  "cover": "covers/060.jpg",
+  "pub": "J"
  },
  {
   "n": 61,
@@ -435,7 +440,8 @@
   "n": 73,
   "titre": "Cahier d'activités for Muslima",
   "qte": 0,
-  "cover": "covers/073.jpg"
+  "cover": "covers/073.jpg",
+  "pub": "J"
  },
  {
   "n": 74,

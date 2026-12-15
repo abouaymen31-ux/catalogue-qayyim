@@ -27,19 +27,22 @@
   "n": 5,
   "titre": "Les Histoires des Prophètes racontées aux enfants - Souple",
   "qte": 0,
-  "cover": "covers/005.jpg"
+  "cover": "covers/005.jpg",
+  "pub": "J"
  },
  {
   "n": 6,
   "titre": "Les histoires des prophètes racontées aux enfants - Rigide",
   "qte": 0,
-  "cover": "covers/006.jpg"
+  "cover": "covers/006.jpg",
+  "pub": "J"
  },
  {
   "n": 7,
   "titre": "Histoires des Compagnons pour les enfants - Les Califes bien guidés",
   "qte": 0,
-  "cover": "covers/007.jpg"
+  "cover": "covers/007.jpg",
+  "pub": "J"
  },
  {
   "n": 8,
@@ -57,7 +60,8 @@
   "n": 10,
   "titre": "Mon premier Coran - Livre d'histoires - Saniyasnain Khan",
   "qte": 0,
-  "cover": "covers/010.jpg"
+  "cover": "covers/010.jpg",
+  "pub": "J"
  },
  {
   "n": 11,
@@ -75,7 +79,8 @@
   "n": 13,
   "titre": "Mon Grand Imagier - Bilingue : Arabe - Français",
   "qte": 0,
-  "cover": "covers/013.jpg"
+  "cover": "covers/013.jpg",
+  "pub": "J"
  },
  {
   "n": 14,
@@ -111,19 +116,22 @@
   "n": 19,
   "titre": "Mon premier livre d'Histoires des Prophètes - Amina Rekad",
   "qte": 0,
-  "cover": "covers/019.jpg"
+  "cover": "covers/019.jpg",
+  "pub": "J"
  },
  {
   "n": 20,
   "titre": "Le livre de mon bébé musulman (Rose pour filles)",
   "qte": 0,
-  "cover": "covers/020.jpg"
+  "cover": "covers/020.jpg",
+  "pub": "J"
  },
  {
   "n": 21,
   "titre": "Le livre de mon bébé musulman (Bleu pour garçons)",
   "qte": 0,
-  "cover": "covers/021.jpg"
+  "cover": "covers/021.jpg",
+  "pub": "J"
  },
  {
   "n": 22,
@@ -135,7 +143,8 @@
   "n": 23,
   "titre": "Le Premier Coran de Mon Bébé (2-4 ans) - Saniyasnain Khan",
   "qte": 0,
-  "cover": "covers/023.jpg"
+  "cover": "covers/023.jpg",
+  "pub": "J"
  },
  {
   "n": 24,
@@ -165,7 +174,8 @@
   "n": 28,
   "titre": "Premières histoires de la Sîra du Prophète Mouhammad racontées à mon Bébé (Livre avec pages cartonnées)",
   "qte": 0,
-  "cover": "covers/028.jpg"
+  "cover": "covers/028.jpg",
+  "pub": "J"
  },
  {
   "n": 29,
@@ -201,7 +211,8 @@
   "n": 34,
   "titre": "Ramadan Moubarak (Livre avec Pages Cartonnées) - Histoires Coraniques pour les Enfants - Edition Goodword",
   "qte": 0,
-  "cover": "covers/034.jpg"
+  "cover": "covers/034.jpg",
+  "pub": "J"
  },
  {
   "n": 35,
@@ -399,7 +410,8 @@
   "n": 67,
   "titre": "Cahier d'écriture arabe (J'apprends à lire et à écrire l'arabe) - Version de luxe avec feutre effaçable",
   "qte": 0,
-  "cover": "covers/067.jpg"
+  "cover": "covers/067.jpg",
+  "pub": "J"
  },
  {
   "n": 68,
@@ -411,7 +423,8 @@
   "n": 69,
   "titre": "Le grand livre du bon comportement du petit Musulman (Collection \"J'apprends mon hadith\")",
   "qte": 0,
-  "cover": "covers/069.jpg"
+  "cover": "covers/069.jpg",
+  "pub": "J"
  },
  {
   "n": 70,
@@ -423,37 +436,43 @@
   "n": 71,
   "titre": "Les histoires des Prophètes pour bébés (Livre rembourré aux pages cartonnées)",
   "qte": 0,
-  "cover": "covers/071.jpg"
+  "cover": "covers/071.jpg",
+  "pub": "J"
  },
  {
   "n": 72,
   "titre": "Yoûssoûf & Ya‘qoûb - Histoires des Prophètes pour les petits",
   "qte": 0,
-  "cover": "covers/072.jpg"
+  "cover": "covers/072.jpg",
+  "pub": "J"
  },
  {
   "n": 73,
   "titre": "Ayyoûb & ‘Uzayr - Histoires des Prophètes pour les Petits",
   "qte": 0,
-  "cover": "covers/073.jpg"
+  "cover": "covers/073.jpg",
+  "pub": "J"
  },
  {
   "n": 74,
   "titre": "Le prophète 'Issâ fils de Maryam - Histoires des Prophètes pour les Petits",
   "qte": 0,
-  "cover": "covers/074.jpg"
+  "cover": "covers/074.jpg",
+  "pub": "J"
  },
  {
   "n": 75,
   "titre": "Le prophète Mouhammad ﷺ - Les Histoires des Prophètes pour les petits",
   "qte": 0,
-  "cover": "covers/075.jpg"
+  "cover": "covers/075.jpg",
+  "pub": "J"
  },
  {
   "n": 76,
   "titre": "Le prophète Adam - Histoires des Prophètes pour les petits",
   "qte": 0,
-  "cover": "covers/076.jpg"
+  "cover": "covers/076.jpg",
+  "pub": "J"
  },
  {
   "n": 77,
@@ -471,13 +490,15 @@
   "n": 79,
   "titre": "Ibrâhîm & Ismâ'îl - Histoires des prophètes pour les petits",
   "qte": 0,
-  "cover": "covers/079.jpg"
+  "cover": "covers/079.jpg",
+  "pub": "J"
  },
  {
   "n": 80,
   "titre": "Ibrâhîm et les idoles - Histoires des Prophètes pour les petits",
   "qte": 0,
-  "cover": "covers/080.jpg"
+  "cover": "covers/080.jpg",
+  "pub": "J"
  },
  {
   "n": 81,
@@ -489,13 +510,15 @@
   "n": 82,
   "titre": "Moûssâ et son peuple - Histoires des Prophètes pour les petits",
   "qte": 0,
-  "cover": "covers/082.jpg"
+  "cover": "covers/082.jpg",
+  "pub": "J"
  },
  {
   "n": 83,
   "titre": "Le Prophète Noûh - Histoires des Prophètes pour les petits",
   "qte": 0,
-  "cover": "covers/083.jpg"
+  "cover": "covers/083.jpg",
+  "pub": "J"
  },
  {
   "n": 84,
@@ -507,25 +530,29 @@
   "n": 85,
   "titre": "Moûssâ et son frère Hâroûn - Histoires des Prophètes pour les petits",
   "qte": 0,
-  "cover": "covers/085.jpg"
+  "cover": "covers/085.jpg",
+  "pub": "J"
  },
  {
   "n": 86,
   "titre": "Moûssâ chez Pharaon - Histoires des Prophètes pour les petits",
   "qte": 0,
-  "cover": "covers/086.jpg"
+  "cover": "covers/086.jpg",
+  "pub": "J"
  },
  {
   "n": 87,
   "titre": "Le prophète Yoûnus - Histoires des Prophètes pour les petits",
   "qte": 0,
-  "cover": "covers/087.jpg"
+  "cover": "covers/087.jpg",
+  "pub": "J"
  },
  {
   "n": 88,
   "titre": "Le Prophète Soulaymân - Histoires des Prophètes pour les petits",
   "qte": 0,
-  "cover": "covers/088.jpg"
+  "cover": "covers/088.jpg",
+  "pub": "J"
  },
  {
   "n": 89,
@@ -543,7 +570,8 @@
   "n": 91,
   "titre": "Mes premières sourates illustrées",
   "qte": 0,
-  "cover": "covers/091.jpg"
+  "cover": "covers/091.jpg",
+  "pub": "J"
  },
  {
   "n": 92,
@@ -567,7 +595,8 @@
   "n": 95,
   "titre": "L'Islam expliqué aux enfants",
   "qte": 0,
-  "cover": "covers/095.jpg"
+  "cover": "covers/095.jpg",
+  "pub": "J"
  },
  {
   "n": 96,
@@ -591,13 +620,15 @@
   "n": 99,
   "titre": "Mon grand imagier trilingue arabe - français - anglais (Dictionnaire enfant)",
   "qte": 0,
-  "cover": "covers/099.jpg"
+  "cover": "covers/099.jpg",
+  "pub": "J"
  },
  {
   "n": 100,
   "titre": "Le grand livre de Jouha – Histoires & sagesse orientale pour enfants",
   "qte": 0,
-  "cover": "covers/100.jpg"
+  "cover": "covers/100.jpg",
+  "pub": "J"
  },
  {
   "n": 101,
@@ -615,19 +646,22 @@
   "n": 103,
   "titre": "Les récits coraniques pour enfants - un trésor inestimable (7-12 ans)",
   "qte": 0,
-  "cover": "covers/103.jpg"
+  "cover": "covers/103.jpg",
+  "pub": "J"
  },
  {
   "n": 104,
   "titre": "Les Histoires du Coran pour enfants : Atlas illustré des Prophètes et des récits coraniques",
   "qte": 0,
-  "cover": "covers/104.jpg"
+  "cover": "covers/104.jpg",
+  "pub": "J"
  },
  {
   "n": 105,
   "titre": "Contes Arabes : les hautes valeurs morales (bilingue français / arabe)",
   "qte": 0,
-  "cover": "covers/105.jpg"
+  "cover": "covers/105.jpg",
+  "pub": "J"
  },
  {
   "n": 106,
@@ -639,7 +673,8 @@
   "n": 107,
   "titre": "Contes éducatifs pour enfants sages : 12 histoires inspirantes bilingues (français-arabe)",
   "qte": 0,
-  "cover": "covers/107.jpg"
+  "cover": "covers/107.jpg",
+  "pub": "J"
  },
  {
   "n": 108,
@@ -657,7 +692,8 @@
   "n": 110,
   "titre": "Mon premier coran illustré - Chapitre 'Amma expliqué aux enfants",
   "qte": 0,
-  "cover": "covers/110.jpg"
+  "cover": "covers/110.jpg",
+  "pub": "J"
  },
  {
   "n": 111,
@@ -669,7 +705,8 @@
   "n": 112,
   "titre": "L'Islam en chiffres - J'apprends les chiffres et ma belle religion - 4 à 6 ans",
   "qte": 0,
-  "cover": "covers/112.jpg"
+  "cover": "covers/112.jpg",
+  "pub": "J"
  },
  {
   "n": 113,
@@ -717,7 +754,8 @@
   "n": 120,
   "titre": "Coloriage Princesses - Bilingue français & arabe",
   "qte": 0,
-  "cover": "covers/120.jpg"
+  "cover": "covers/120.jpg",
+  "pub": "J"
  },
  {
   "n": 121,
@@ -747,7 +785,8 @@
   "n": 125,
   "titre": "Les récits du Coran pour enfants - Saniyasnain Khan",
   "qte": 0,
-  "cover": "covers/125.jpg"
+  "cover": "covers/125.jpg",
+  "pub": "J"
  },
  {
   "n": 126,

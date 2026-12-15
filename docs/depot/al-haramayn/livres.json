@@ -9,13 +9,15 @@
   "n": 2,
   "titre": "Dis, c'est qui Allah ? Questions d'enfants et leurs réponses (5/8 ans)",
   "qte": 0,
-  "cover": "covers/002.jpg"
+  "cover": "covers/002.jpg",
+  "pub": "J"
  },
  {
   "n": 3,
   "titre": "Dis, c'est qui Allah ? Questions d'enfants et leurs réponses (9/15 ans)",
   "qte": 0,
-  "cover": "covers/003.jpg"
+  "cover": "covers/003.jpg",
+  "pub": "J"
  },
  {
   "n": 4,
@@ -33,7 +35,8 @@
   "n": 6,
   "titre": "Apprendre l’Unicité aux enfants",
   "qte": 0,
-  "cover": "covers/006.jpg"
+  "cover": "covers/006.jpg",
+  "pub": "J"
  },
  {
   "n": 7,

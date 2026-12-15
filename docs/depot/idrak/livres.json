@@ -3,12 +3,14 @@
   "n": 1,
   "titre": "Moyenne Section - Al-Fi'atu Al-Moutawassitah - Tout le Programme - 4/5 ans - Bilingue français/arabe",
   "qte": 0,
-  "cover": "covers/001.jpg"
+  "cover": "covers/001.jpg",
+  "pub": "J"
  },
  {
   "n": 2,
   "titre": "La Petite Section - Al-Fi'atu As-Soughra - Tout le Programme - 3/4 ans - Bilingue français/arabe",
   "qte": 0,
-  "cover": "covers/002.jpg"
+  "cover": "covers/002.jpg",
+  "pub": "J"
  }
 ]

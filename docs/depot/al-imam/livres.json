@@ -76,7 +76,8 @@
   "n": 13,
   "titre": "Mon bébé parti trop tôt",
   "qte": 0,
-  "cover": "covers/013.jpg"
+  "cover": "covers/013.jpg",
+  "pub": "J"
  },
  {
   "n": 14,
@@ -146,42 +147,48 @@
   "titre": "Mon premier mot : Bismillah - garçons",
   "qte": 0,
   "cover": "covers/024.jpg",
-  "serie": "Mon premier mot"
+  "serie": "Mon premier mot",
+  "pub": "J"
  },
  {
   "n": 25,
   "titre": "Mon premier mot : Bismillah - filles",
   "qte": 0,
   "cover": "covers/025.jpg",
-  "serie": "Mon premier mot"
+  "serie": "Mon premier mot",
+  "pub": "J"
  },
  {
   "n": 26,
   "titre": "Mon premier mot : Al Hamdulillah - garçons",
   "qte": 0,
   "cover": "covers/026.jpg",
-  "serie": "Mon premier mot"
+  "serie": "Mon premier mot",
+  "pub": "J"
  },
  {
   "n": 27,
   "titre": "Mon premier mot : Al Hamdulillah - filles",
   "qte": 0,
   "cover": "covers/027.jpg",
-  "serie": "Mon premier mot"
+  "serie": "Mon premier mot",
+  "pub": "J"
  },
  {
   "n": 28,
   "titre": "Mon premier mot : Allah - garçons",
   "qte": 0,
   "cover": "covers/028.jpg",
-  "serie": "Mon premier mot"
+  "serie": "Mon premier mot",
+  "pub": "J"
  },
  {
   "n": 29,
   "titre": "Mon premier mot : Allah - filles",
   "qte": 0,
   "cover": "covers/029.jpg",
-  "serie": "Mon premier mot"
+  "serie": "Mon premier mot",
+  "pub": "J"
  },
  {
   "n": 30,
@@ -275,34 +282,39 @@
   "titre": "Découvre le Maroc - livre de coloriage",
   "qte": 0,
   "cover": "covers/043.jpg",
-  "serie": "Livres de coloriage"
+  "serie": "Livres de coloriage",
+  "pub": "J"
  },
  {
   "n": 44,
   "titre": "Découvre le Sénégal - livre de coloriage",
   "qte": 0,
   "cover": "covers/044.jpg",
-  "serie": "Livres de coloriage"
+  "serie": "Livres de coloriage",
+  "pub": "J"
  },
  {
   "n": 45,
   "titre": "Découvre l'Arabie Saoudite - livre de coloriage",
   "qte": 0,
   "cover": "covers/045.jpg",
-  "serie": "Livres de coloriage"
+  "serie": "Livres de coloriage",
+  "pub": "J"
  },
  {
   "n": 46,
   "titre": "Découvre la Turquie - livre de coloriage",
   "qte": 0,
   "cover": "covers/046.jpg",
-  "serie": "Livres de coloriage"
+  "serie": "Livres de coloriage",
+  "pub": "J"
  },
  {
   "n": 47,
   "titre": "Découvre l'Algérie - livre de coloriage",
   "qte": 0,
   "cover": "covers/047.jpg",
-  "serie": "Livres de coloriage"
+  "serie": "Livres de coloriage",
+  "pub": "J"
  }
 ]

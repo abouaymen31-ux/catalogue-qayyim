@@ -21,13 +21,15 @@
   "n": 4,
   "titre": "Comment faire la prière (version fille)",
   "qte": 0,
-  "cover": "covers/004.jpg"
+  "cover": "covers/004.jpg",
+  "pub": "J"
  },
  {
   "n": 5,
   "titre": "Comment faire la prière (version garçon)",
   "qte": 0,
-  "cover": "covers/005.jpg"
+  "cover": "covers/005.jpg",
+  "pub": "J"
  },
  {
   "n": 6,
@@ -57,6 +59,7 @@
   "n": 10,
   "titre": "Comment faire les ablutions (version garçon)",
   "qte": 0,
-  "cover": "covers/010.jpg"
+  "cover": "covers/010.jpg",
+  "pub": "J"
  }
 ]

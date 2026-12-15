@@ -304,39 +304,45 @@
   "n": 49,
   "titre": "40 hadiths d'al-Nawawî (enfants)",
   "qte": 0,
-  "cover": "covers/049.jpg"
+  "cover": "covers/049.jpg",
+  "pub": "J"
  },
  {
   "n": 50,
   "titre": "Apprendre la croyance (enfants)",
   "qte": 2,
-  "cover": "covers/050.jpg"
+  "cover": "covers/050.jpg",
+  "pub": "J"
  },
  {
   "n": 51,
   "titre": "La vie du Prophète (enfants)",
   "qte": 5,
-  "cover": "covers/051.jpg"
+  "cover": "covers/051.jpg",
+  "pub": "J"
  },
  {
   "n": 52,
   "titre": "Les trois fondements (enfants)",
   "qte": 13,
-  "cover": "covers/052.jpg"
+  "cover": "covers/052.jpg",
+  "pub": "J"
  },
  {
   "n": 53,
   "titre": "Invocations authentiques – fille (enfants)",
   "qte": 84,
   "cover": "covers/053.jpg",
-  "serie": "Invocations authentiques"
+  "serie": "Invocations authentiques",
+  "pub": "J"
  },
  {
   "n": 54,
   "titre": "Invocations authentiques – garçon (enfants)",
   "qte": 36,
   "cover": "covers/054.jpg",
-  "serie": "Invocations authentiques"
+  "serie": "Invocations authentiques",
+  "pub": "J"
  },
  {
   "n": 55,
@@ -708,7 +714,8 @@
   "n": 121,
   "titre": "20 recommandations des parents aux enfants - Shakir",
   "qte": 0,
-  "cover": "covers/121.jpg"
+  "cover": "covers/121.jpg",
+  "pub": "J"
  },
  {
   "n": 124,

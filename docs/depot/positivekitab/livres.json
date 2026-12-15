@@ -9,12 +9,14 @@
   "n": 2,
   "titre": "Mon premier livre de coloriage des petits mouslims",
   "qte": 0,
-  "cover": "covers/002.jpg"
+  "cover": "covers/002.jpg",
+  "pub": "J"
  },
  {
   "n": 3,
   "titre": "Le livre de coloriage des petits mouslims (dès 2 ans / islam pour enfants)",
   "qte": 0,
-  "cover": "covers/003.jpg"
+  "cover": "covers/003.jpg",
+  "pub": "J"
  }
 ]

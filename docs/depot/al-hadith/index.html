@@ -44,6 +44,7 @@ main{padding:0 16px 40px}
 .lb p{margin:0;color:#fff;text-align:center;font-weight:600;max-width:520px}
 .lb small{display:block;font-weight:500;opacity:.8;margin-top:4px}
 footer{max-width:1100px;margin:0 auto;padding:0 16px 30px;color:var(--muted);font-size:13px}
+.sec{grid-column:1/-1;margin:18px 0 0;font-size:1.15rem;border-bottom:1px solid var(--line);padding-bottom:6px}.sec small{color:var(--muted);font-weight:400;font-size:.8em}
 </style>
 </head>
 <body>
@@ -82,15 +83,18 @@ function draw(){
  const key=b=>b.serie||b.titre;const st={};a.forEach(b=>{if((b.qte||0)>0)st[key(b)]=1});
  if(k==="n")a.sort((x,y)=>(st[key(x)]?0:1)-(st[key(y)]?0:1)||key(x).localeCompare(key(y),"fr")||x.n-y.n);
  else a.sort((x,y)=>((x.qte||0)===0)-((y.qte||0)===0));
- VIS=a;g.innerHTML=a.map(b=>{
+ const card=b=>{
   const ph=`<div class="ph">${esc(b.titre)}</div>`;
   const img=!b.cover?ph:`<img loading="lazy" referrerpolicy="no-referrer" src="${b.cover}" alt="Couverture : ${esc(b.titre)}" onerror="this.parentNode.innerHTML=this.dataset.ph" data-ph="${esc(ph)}">`;
-  return `<article class="card"><div class="cv">${img}</div><div class="info"><div class="t">${esc(b.titre)}</div>${b.qte==null?`<div class="q unk">Quantité à confirmer</div>`:b.qte===0?`<div class="q zero">0 en stock</div>`:`<div class="q${b.qte<=5?" low":""}">${b.qte} en stock</div>`}</div></article>`}).join("");
+  return `<article class="card"><div class="cv">${img}</div><div class="info"><div class="t">${esc(b.titre)}</div>${b.qte==null?`<div class="q unk">Quantité à confirmer</div>`:b.qte===0?`<div class="q zero">0 en stock</div>`:`<div class="q${b.qte<=5?" low":""}">${b.qte} en stock</div>`}</div></article>`};
+ const hasJ=a.some(b=>b.pub==='J'),hasA=a.some(b=>b.pub!=='J'),split=L.some(b=>b.pub==='J')&&L.some(b=>b.pub!=='J');
+ const G=split?[['Adulte',a.filter(b=>b.pub!=='J')],['Jeunesse',a.filter(b=>b.pub==='J')]].filter(x=>x[1].length):[['',a]];
+ VIS=[].concat(...G.map(x=>x[1]));g.innerHTML=G.map(([h,l])=>(h?`<h2 class="sec">${h} <small>${l.length}</small></h2>`:'')+l.map(card).join('')).join('');
  e.hidden=a.length>0}
 s.oninput=draw;o.onchange=draw;
 const lb=document.getElementById("lb");
 g.addEventListener("click",ev=>{const c=ev.target.closest(".card");if(!c)return;
- const i=[...g.children].indexOf(c),b=VIS[i];if(!b)return;
+ const i=[...g.querySelectorAll('.card')].indexOf(c),b=VIS[i];if(!b)return;
  const q=b.qte==null?"Quantité à confirmer":b.qte===0?"0 en stock":b.qte+" en stock";
  lb.innerHTML=(b.cover?`<img referrerpolicy="no-referrer" src="${esc(b.cover)}" alt="">`:`<div class="ph">${esc(b.titre)}</div>`)+`<p>${esc(b.titre)}<small>${q}</small></p>`;
  lb.classList.add("on")});

@@ -3,48 +3,56 @@
   "n": 1,
   "titre": "Mon Cahier d'écriture - Les lettres de l'alphabet arabe",
   "qte": 0,
-  "cover": "covers/001.jpg"
+  "cover": "covers/001.jpg",
+  "pub": "J"
  },
  {
   "n": 2,
   "titre": "DOU’A POCKET - 50 jolies cartes d’invocations (Arabe, Français & Phonétique)",
   "qte": 0,
-  "cover": "covers/002.jpg"
+  "cover": "covers/002.jpg",
+  "pub": "J"
  },
  {
   "n": 3,
   "titre": "MON PREMIER IMAGIER",
   "qte": 0,
-  "cover": "covers/003.jpg"
+  "cover": "covers/003.jpg",
+  "pub": "J"
  },
  {
   "n": 4,
   "titre": "MES ALPHABETS ARABE ET FRANCAIS",
   "qte": 0,
-  "cover": "covers/004.jpg"
+  "cover": "covers/004.jpg",
+  "pub": "J"
  },
  {
   "n": 5,
   "titre": "ALIF MEMO",
   "qte": 0,
-  "cover": "covers/005.jpg"
+  "cover": "covers/005.jpg",
+  "pub": "J"
  },
  {
   "n": 6,
   "titre": "J’APPRENDS L’ALPHABET ARABE",
   "qte": 0,
-  "cover": "covers/006.jpg"
+  "cover": "covers/006.jpg",
+  "pub": "J"
  },
  {
   "n": 7,
   "titre": "Mes premières Invocations - 7 cartes à accrocher",
   "qte": 0,
-  "cover": "covers/007.jpg"
+  "cover": "covers/007.jpg",
+  "pub": "J"
  },
  {
   "n": 8,
   "titre": "VOYAGE AU COEUR DE LA CREATION",
   "qte": 0,
-  "cover": "covers/008.jpg"
+  "cover": "covers/008.jpg",
+  "pub": "J"
  }
 ]

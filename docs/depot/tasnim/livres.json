@@ -135,7 +135,8 @@
   "n": 23,
   "titre": "Le Livre des ablutions et de la purification pour les jeunes - Al Ghazali",
   "qte": 0,
-  "cover": "covers/023.jpg"
+  "cover": "covers/023.jpg",
+  "pub": "J"
  },
  {
   "n": 24,
@@ -213,7 +214,8 @@
   "n": 36,
   "titre": "Le Livre de la foi pour les jeunes - Al Ghazali",
   "qte": 0,
-  "cover": "covers/036.jpg"
+  "cover": "covers/036.jpg",
+  "pub": "J"
  },
  {
   "n": 37,

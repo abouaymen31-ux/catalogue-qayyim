@@ -39,7 +39,8 @@
   "n": 7,
   "titre": "Petit cache-cache de l'alphabet arabe",
   "qte": 0,
-  "cover": "covers/007.jpg"
+  "cover": "covers/007.jpg",
+  "pub": "J"
  },
  {
   "n": 8,
@@ -87,7 +88,8 @@
   "n": 15,
   "titre": "J'écris mes premières lettres arabes",
   "qte": 0,
-  "cover": "covers/015.jpg"
+  "cover": "covers/015.jpg",
+  "pub": "J"
  },
  {
   "n": 16,
@@ -99,13 +101,15 @@
   "n": 17,
   "titre": "Raconte-moi... Le Prophète Youssouf",
   "qte": 0,
-  "cover": "covers/017.jpg"
+  "cover": "covers/017.jpg",
+  "pub": "J"
  },
  {
   "n": 18,
   "titre": "Raconte-Moi... Le Prophète Ibrahim",
   "qte": 0,
-  "cover": "covers/018.jpg"
+  "cover": "covers/018.jpg",
+  "pub": "J"
  },
  {
   "n": 19,
@@ -147,13 +151,15 @@
   "n": 25,
   "titre": "Le Coran expliqué aux enfants - Juz 'Amma",
   "qte": 0,
-  "cover": "covers/025.jpg"
+  "cover": "covers/025.jpg",
+  "pub": "J"
  },
  {
   "n": 26,
   "titre": "Les compagnons racontés aux enfants",
   "qte": 0,
-  "cover": "covers/026.jpg"
+  "cover": "covers/026.jpg",
+  "pub": "J"
  },
  {
   "n": 27,
@@ -171,7 +177,8 @@
   "n": 29,
   "titre": "Le Prophète raconté aux enfants",
   "qte": 0,
-  "cover": "covers/029.jpg"
+  "cover": "covers/029.jpg",
+  "pub": "J"
  },
  {
   "n": 30,
@@ -249,7 +256,8 @@
   "n": 42,
   "titre": "Les Prophètes Racontés aux Enfants (Adam, Noûh, Sâlih, Ibrahîm, etc...) - Siham Andalouci",
   "qte": 0,
-  "cover": "covers/042.jpg"
+  "cover": "covers/042.jpg",
+  "pub": "J"
  },
  {
   "n": 43,
@@ -309,13 +317,15 @@
   "n": 52,
   "titre": "Mon coloriage des lettres arabes",
   "qte": 0,
-  "cover": "covers/052.jpg"
+  "cover": "covers/052.jpg",
+  "pub": "J"
  },
  {
   "n": 53,
   "titre": "Mon imagier de l’alphabet arabe",
   "qte": 0,
-  "cover": "covers/053.jpg"
+  "cover": "covers/053.jpg",
+  "pub": "J"
  },
  {
   "n": 54,
@@ -465,49 +475,57 @@
   "n": 78,
   "titre": "Mes petites prières à Allah - Collection j'apprends ma religion (10)",
   "qte": 0,
-  "cover": "covers/078.jpg"
+  "cover": "covers/078.jpg",
+  "pub": "J"
  },
  {
   "n": 79,
   "titre": "Collection j'apprends ma religion 09 Merci Allah",
   "qte": 0,
-  "cover": "covers/079.jpg"
+  "cover": "covers/079.jpg",
+  "pub": "J"
  },
  {
   "n": 80,
   "titre": "Mon premier ramadan - Collection j'apprends ma religion (8)",
   "qte": 0,
-  "cover": "covers/080.jpg"
+  "cover": "covers/080.jpg",
+  "pub": "J"
  },
  {
   "n": 81,
   "titre": "J'aime faire la prière - Collection j'apprends ma religion (7)",
   "qte": 0,
-  "cover": "covers/081.jpg"
+  "cover": "covers/081.jpg",
+  "pub": "J"
  },
  {
   "n": 82,
   "titre": "Le paradis qu'Allah m'a réservé - Collection j'apprends ma religion (5)",
   "qte": 0,
-  "cover": "covers/082.jpg"
+  "cover": "covers/082.jpg",
+  "pub": "J"
  },
  {
   "n": 83,
   "titre": "Les anges sont avec moi - Collection j'apprends ma religion (4)",
   "qte": 0,
-  "cover": "covers/083.jpg"
+  "cover": "covers/083.jpg",
+  "pub": "J"
  },
  {
   "n": 84,
   "titre": "Mon livre le Coran - Collection j'apprends ma religion (3)",
   "qte": 0,
-  "cover": "covers/084.jpg"
+  "cover": "covers/084.jpg",
+  "pub": "J"
  },
  {
   "n": 85,
   "titre": "Je veux ressembler au Prophète - Collection j'apprends ma religion (2)",
   "qte": 0,
-  "cover": "covers/085.jpg"
+  "cover": "covers/085.jpg",
+  "pub": "J"
  },
  {
   "n": 86,
@@ -717,7 +735,8 @@
   "n": 120,
   "titre": "J’apprends et je colorie l’alphabet arabe - Muhammad Al-Qassimi",
   "qte": 0,
-  "cover": "covers/120.jpg"
+  "cover": "covers/120.jpg",
+  "pub": "J"
  },
  {
   "n": 121,
@@ -855,13 +874,15 @@
   "n": 143,
   "titre": "Les plus beaux noms d'Allah - Collection j'apprends ma religion (6)",
   "qte": 0,
-  "cover": "covers/143.jpg"
+  "cover": "covers/143.jpg",
+  "pub": "J"
  },
  {
   "n": 144,
   "titre": "Allah est mon créateur - Collection j'apprends ma religion (1)",
   "qte": 0,
-  "cover": "covers/144.jpg"
+  "cover": "covers/144.jpg",
+  "pub": "J"
  },
  {
   "n": 145,

@@ -3,60 +3,70 @@
   "n": 1,
   "titre": "L'île des piliers de l'Islam - tome 5 - Le Hajj",
   "qte": 0,
-  "cover": "covers/001.jpg"
+  "cover": "covers/001.jpg",
+  "pub": "J"
  },
  {
   "n": 2,
   "titre": "L'île des piliers de l'Islam - tome 4 : le Ramadan",
   "qte": 0,
-  "cover": "covers/002.jpg"
+  "cover": "covers/002.jpg",
+  "pub": "J"
  },
  {
   "n": 3,
   "titre": "L'île des piliers de l'Islam - tome 3 : la Zakat",
   "qte": 0,
-  "cover": "covers/003.jpg"
+  "cover": "covers/003.jpg",
+  "pub": "J"
  },
  {
   "n": 4,
   "titre": "L'île des piliers de l'Islam - tome 2 - La Salat",
   "qte": 0,
-  "cover": "covers/004.jpg"
+  "cover": "covers/004.jpg",
+  "pub": "J"
  },
  {
   "n": 5,
   "titre": "L'île des piliers de l'Islam - tome 1 - La Chahada",
   "qte": 0,
-  "cover": "covers/005.jpg"
+  "cover": "covers/005.jpg",
+  "pub": "J"
  },
  {
   "n": 6,
   "titre": "Les 3 questions (1)",
   "qte": 0,
-  "cover": "covers/006.jpg"
+  "cover": "covers/006.jpg",
+  "pub": "J"
  },
  {
   "n": 7,
   "titre": "Les 3 questions (2)",
   "qte": 0,
-  "cover": "covers/007.jpg"
+  "cover": "covers/007.jpg",
+  "pub": "J"
  },
  {
   "n": 8,
   "titre": "Les 3 questions (3)",
   "qte": 0,
-  "cover": "covers/008.jpg"
+  "cover": "covers/008.jpg",
+  "pub": "J"
  },
  {
   "n": 9,
   "titre": "Les aventures de Ali et Aisha : les clés pour un coeur sincère",
   "qte": 0,
-  "cover": "covers/009.jpg"
+  "cover": "covers/009.jpg",
+  "pub": "J"
  },
  {
   "n": 10,
   "titre": "Les aventures de Ali et Aisha : le voyage qui guérit les cœurs",
   "qte": 0,
-  "cover": "covers/010.jpg"
+  "cover": "covers/010.jpg",
+  "pub": "J"
  }
 ]

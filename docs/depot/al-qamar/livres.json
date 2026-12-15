@@ -3,13 +3,15 @@
   "n": 1,
   "titre": "Quizz Le Hajj",
   "qte": 0,
-  "cover": "covers/001.jpg"
+  "cover": "covers/001.jpg",
+  "pub": "J"
  },
  {
   "n": 2,
   "titre": "Mon cahier de maternelle - niveau 2",
   "qte": 0,
-  "cover": "covers/002.jpg"
+  "cover": "covers/002.jpg",
+  "pub": "J"
  },
  {
   "n": 3,
@@ -27,19 +29,22 @@
   "n": 5,
   "titre": "Quiz Spécial Ramadan - 50 Questions & Réponses",
   "qte": 0,
-  "cover": "covers/005.jpg"
+  "cover": "covers/005.jpg",
+  "pub": "J"
  },
  {
   "n": 6,
   "titre": "Quiz Apprends-moi le Tawhid - 50 Questions & Réponses",
   "qte": 0,
-  "cover": "covers/006.jpg"
+  "cover": "covers/006.jpg",
+  "pub": "J"
  },
  {
   "n": 7,
   "titre": "Mon guide d'écriture en arabe pour les petits (100% Effaçable) - Chadhouli Said",
   "qte": 0,
-  "cover": "covers/007.jpg"
+  "cover": "covers/007.jpg",
+  "pub": "J"
  },
  {
   "n": 8,
@@ -75,19 +80,22 @@
   "n": 13,
   "titre": "Apprends-moi le Tawhid : Croire aux Anges pour enfants - Said Chadhouli",
   "qte": 0,
-  "cover": "covers/013.jpg"
+  "cover": "covers/013.jpg",
+  "pub": "J"
  },
  {
   "n": 14,
   "titre": "Ma journée avec Allah : invocations pour enfants",
   "qte": 0,
-  "cover": "covers/014.jpg"
+  "cover": "covers/014.jpg",
+  "pub": "J"
  },
  {
   "n": 15,
   "titre": "Mon cahier de maternelle pour apprendre l'alphabet arabe",
   "qte": 0,
-  "cover": "covers/015.jpg"
+  "cover": "covers/015.jpg",
+  "pub": "J"
  },
  {
   "n": 16,
@@ -99,7 +107,8 @@
   "n": 17,
   "titre": "Mon cahier d'activités sur le Ramadan en 5 thèmes - Al",
   "qte": 0,
-  "cover": "covers/017.jpg"
+  "cover": "covers/017.jpg",
+  "pub": "J"
  },
  {
   "n": 18,
@@ -111,7 +120,8 @@
   "n": 19,
   "titre": "Cahier D'activité Ramadan Dans Le Monde",
   "qte": 0,
-  "cover": "covers/019.jpg"
+  "cover": "covers/019.jpg",
+  "pub": "J"
  },
  {
   "n": 20,

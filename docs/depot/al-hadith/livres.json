@@ -424,14 +424,16 @@
   "titre": "J'apprends ma langue – les lettres arabes",
   "qte": 0,
   "cover": "covers/067.jpg",
-  "serie": "J'apprends ma langue"
+  "serie": "J'apprends ma langue",
+  "pub": "J"
  },
  {
   "n": 68,
   "titre": "J'apprends ma langue – Ataalamu lughati – 1re primaire",
   "qte": 0,
   "cover": "covers/068.jpg",
-  "serie": "J'apprends ma langue"
+  "serie": "J'apprends ma langue",
+  "pub": "J"
  },
  {
   "n": 69,
@@ -581,7 +583,8 @@
   "n": 93,
   "titre": "Abécédaire à la lumière du Coran",
   "qte": 0,
-  "cover": "covers/093.jpg"
+  "cover": "covers/093.jpg",
+  "pub": "J"
  },
  {
   "n": 94,
@@ -1285,7 +1288,8 @@
   "n": 207,
   "titre": "Mon cahier d'écriture arabe",
   "qte": 0,
-  "cover": "covers/207.jpg"
+  "cover": "covers/207.jpg",
+  "pub": "J"
  },
  {
   "n": 208,
@@ -1454,7 +1458,8 @@
   "n": 235,
   "titre": "L'amour du Prophète pour les enfants : comment s'en inspirer dans l'éducation",
   "qte": 0,
-  "cover": "covers/235.jpg"
+  "cover": "covers/235.jpg",
+  "pub": "J"
  },
  {
   "n": 236,
@@ -1520,7 +1525,8 @@
   "n": 246,
   "titre": "J'apprends l'alphabet arabe avec les grands personnages de l'islam",
   "qte": 0,
-  "cover": "covers/246.jpg"
+  "cover": "covers/246.jpg",
+  "pub": "J"
  },
  {
   "n": 247,

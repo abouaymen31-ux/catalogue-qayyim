@@ -3,102 +3,119 @@
   "n": 1,
   "titre": "Que dire quand...",
   "qte": 0,
-  "cover": "covers/001.jpg"
+  "cover": "covers/001.jpg",
+  "pub": "J"
  },
  {
   "n": 2,
   "titre": "Le chemin du paradis",
   "qte": 0,
-  "cover": "covers/002.jpg"
+  "cover": "covers/002.jpg",
+  "pub": "J"
  },
  {
   "n": 3,
   "titre": "Mon Cahier de Ramadan - Les Maternelles (4+)",
   "qte": 0,
-  "cover": "covers/003.jpg"
+  "cover": "covers/003.jpg",
+  "pub": "J"
  },
  {
   "n": 4,
   "titre": "Mon Cahier de Ramadan - Les Grands (7+)",
   "qte": 0,
-  "cover": "covers/004.jpg"
+  "cover": "covers/004.jpg",
+  "pub": "J"
  },
  {
   "n": 5,
   "titre": "Petites histoires de sahaba",
   "qte": 0,
-  "cover": "covers/005.jpg"
+  "cover": "covers/005.jpg",
+  "pub": "J"
  },
  {
   "n": 6,
   "titre": "L'épopée des sahaba : la vie des compagnons",
   "qte": 0,
-  "cover": "covers/006.jpg"
+  "cover": "covers/006.jpg",
+  "pub": "J"
  },
  {
   "n": 7,
   "titre": "L'aventure des Sahaba",
   "qte": 0,
-  "cover": "covers/007.jpg"
+  "cover": "covers/007.jpg",
+  "pub": "J"
  },
  {
   "n": 8,
   "titre": "Décris-moi le Prophète ﷺ",
   "qte": 0,
-  "cover": "covers/008.jpg"
+  "cover": "covers/008.jpg",
+  "pub": "J"
  },
  {
   "n": 9,
   "titre": "Allah mon Seigneur me comble de bonheur",
   "qte": 0,
-  "cover": "covers/009.jpg"
+  "cover": "covers/009.jpg",
+  "pub": "J"
  },
  {
   "n": 10,
   "titre": "Allah sait tout de moi",
   "qte": 0,
-  "cover": "covers/010.jpg"
+  "cover": "covers/010.jpg",
+  "pub": "J"
  },
  {
   "n": 11,
   "titre": "L'ABC des noms d'Allah",
   "qte": 0,
-  "cover": "covers/011.jpg"
+  "cover": "covers/011.jpg",
+  "pub": "J"
  },
  {
   "n": 12,
   "titre": "Jouz Amma - Manuel interactif de mémorisation coranique",
   "qte": 0,
-  "cover": "covers/012.jpg"
+  "cover": "covers/012.jpg",
+  "pub": "J"
  },
  {
   "n": 13,
   "titre": "Iqra - Méthode ludique de lecture coranique",
   "qte": 0,
-  "cover": "covers/013.jpg"
+  "cover": "covers/013.jpg",
+  "pub": "J"
  },
  {
   "n": 14,
   "titre": "L'histoire des musulmans racontée aux enfants",
   "qte": 0,
-  "cover": "covers/014.jpg"
+  "cover": "covers/014.jpg",
+  "pub": "J"
  },
  {
   "n": 15,
   "titre": "Mon livre de prière",
   "qte": 0,
-  "cover": "covers/015.jpg"
+  "cover": "covers/015.jpg",
+  "pub": "J"
  },
  {
   "n": 16,
   "titre": "Sur les traces du Prophète ﷺ",
   "qte": 0,
-  "cover": "covers/016.jpg"
+  "cover": "covers/016.jpg",
+  "pub": "J"
  },
  {
   "n": 17,
   "titre": "La prière pas à pas",
   "qte": 0,
-  "cover": "covers/017.jpg"
+  "cover": "covers/017.jpg",
+  "pub": "J"
  }
 ]
