@@ -27,7 +27,7 @@
   "n": 5,
   "titre": "Comment se consoler face à l'épreuve ?",
   "qte": 30,
-  "cover": null
+  "cover": "covers/05.jpg"
  },
  {
   "n": 6,
@@ -39,19 +39,19 @@
   "n": 7,
   "titre": "Ces femmes musulmanes qui ont marqué l'histoire",
   "qte": 12,
-  "cover": null
+  "cover": "covers/07.jpg"
  },
  {
   "n": 8,
   "titre": "Cinquante conseils pour un mariage épanoui",
   "qte": 10,
-  "cover": null
+  "cover": "covers/08.jpg"
  },
  {
   "n": 9,
   "titre": "Dix règles d'or pour purifier son âme",
   "qte": 3,
-  "cover": null
+  "cover": "covers/09.jpg"
  },
  {
   "n": 10,
@@ -81,37 +81,37 @@
   "n": 14,
   "titre": "Le paradis et ses délices",
   "qte": 14,
-  "cover": null
+  "cover": "covers/14.jpg"
  },
  {
   "n": 15,
   "titre": "Le tawhid, tout savoir sur le dogme du monothéisme",
   "qte": 10,
-  "cover": null
+  "cover": "covers/15.jpg"
  },
  {
   "n": 16,
   "titre": "L'amour en islam",
   "qte": 14,
-  "cover": null
+  "cover": "covers/16.jpg"
  },
  {
   "n": 17,
   "titre": "L'enfer et ses supplices",
   "qte": 16,
-  "cover": null
+  "cover": "covers/17.jpg"
  },
  {
   "n": 18,
   "titre": "Les clés du paradis",
   "qte": 6,
-  "cover": null
+  "cover": "covers/18.jpg"
  },
  {
   "n": 19,
   "titre": "Les grands signes de l'heure",
   "qte": 15,
-  "cover": null
+  "cover": "covers/19.jpg"
  },
  {
   "n": 20,
@@ -153,13 +153,13 @@
   "n": 26,
   "titre": "Pour toi sœur musulmane",
   "qte": 16,
-  "cover": null
+  "cover": "covers/26.jpg"
  },
  {
   "n": 27,
   "titre": "Qu'est-ce que l'islam ? Le point de vue d'un converti",
   "qte": 2,
-  "cover": null
+  "cover": "covers/27.jpg"
  },
  {
   "n": 28,
@@ -171,12 +171,18 @@
   "n": 29,
   "titre": "Les signes de la fin des temps",
   "qte": 20,
-  "cover": null
+  "cover": "covers/29.jpg"
  },
  {
   "n": 30,
   "titre": "Traitement et guérison de la sorcellerie",
   "qte": 8,
   "cover": null
+ },
+ {
+  "n": 31,
+  "titre": "À la découverte de l'islam",
+  "qte": null,
+  "cover": "covers/31.jpg"
  }
 ]
