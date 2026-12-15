@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Éditions Al Hadith – Stock dépôt de Colomiers</title>
+<style>
+:root{--paper:#fffcf5;--card:#fff;--ink:#141414;--muted:#6b6457;--line:#ebe1cb;--gold:#b08d57;--warn:#9b3a2a;--warn-soft:#fbeae5;--ok:#3d6b3a;--ok-soft:#e9f2e7}
+@media (prefers-color-scheme:dark){:root{--paper:#121110;--card:#1c1a17;--ink:#f5efe2;--muted:#a79e8c;--line:#37322a;--gold:#e3c996;--warn:#e8806c;--warn-soft:#33201b;--ok:#9cc797;--ok-soft:#1e2a1c}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{border-bottom:3px solid var(--gold);padding:22px 16px 16px}
+.w{max-width:1100px;margin:0 auto}
+.eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--gold)}
+h1{margin:4px 0 0;font-size:clamp(24px,4vw,34px);line-height:1.1}
+.sub{color:var(--muted);margin:6px 0 0}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 14px}
+.stat b{display:block;font-size:22px;font-variant-numeric:tabular-nums}
+.stat span{font-size:12px;color:var(--muted)}
+.bar{display:flex;gap:10px;flex-wrap:wrap;padding:14px 16px}
+input,select{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px}
+input{flex:1;min-width:200px}
+main{padding:0 16px 40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.cv{aspect-ratio:3/4;background:var(--line);display:flex;align-items:center;justify-content:center}
+.cv img{width:100%;height:100%;object-fit:contain;background:#fff}
+.ph{width:100%;height:100%;display:flex;align-items:center;justify-content:center;text-align:center;padding:14px;font-weight:700;font-size:15px;line-height:1.25;color:var(--ink);background:linear-gradient(160deg,var(--card),var(--line));border-bottom:4px solid var(--gold)}
+.info{padding:10px 12px 12px;display:flex;flex-direction:column;gap:8px;flex:1;justify-content:space-between}
+.t{font-weight:600;font-size:14px;line-height:1.3}
+.q{align-self:flex-start;border-radius:999px;padding:3px 10px;font-weight:700;font-size:13px;background:var(--ok-soft);color:var(--ok)}
+.q.low{background:var(--warn-soft);color:var(--warn)}
+.none{color:var(--muted);padding:30px 0;text-align:center}
+footer{max-width:1100px;margin:0 auto;padding:0 16px 30px;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<header><div class="w">
+<div class="eyebrow">Dépôt de Colomiers</div>
+<h1>Éditions Al Hadith</h1>
+<p class="sub">Livres disponibles et quantités en stock.</p>
+<div class="stats">
+<div class="stat"><b id="nt">–</b><span>titres</span></div>
+<div class="stat"><b id="nq">–</b><span>exemplaires en stock</span></div>
+</div></div></header>
+<div class="w bar">
+<input id="s" type="search" placeholder="Rechercher un titre…" aria-label="Rechercher un titre">
+<select id="o" aria-label="Trier">
+<option value="n">Ordre de la liste</option>
+<option value="a">Titre A → Z</option>
+<option value="qd">Quantité ↓</option>
+<option value="qa">Quantité ↑</option>
+</select>
+</div>
+<main class="w"><div class="grid" id="g"></div><div class="none" id="e" hidden>Aucun livre trouvé.</div></main>
+<footer>Stock du dépôt de Colomiers au 15/12/2026.</footer>
+<script>
+const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const norm=s=>s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
+let L=[];
+fetch("livres.json").then(r=>r.json()).then(d=>{L=d;
+ nt.textContent=L.length;nq.textContent=L.reduce((a,b)=>a+b.qte,0);draw()});
+function draw(){
+ const q=norm(s.value.trim());let a=L.filter(b=>norm(b.titre).includes(q));
+ const k=o.value;
+ if(k==="a")a.sort((x,y)=>x.titre.localeCompare(y.titre,"fr"));
+ if(k==="qd")a.sort((x,y)=>y.qte-x.qte);
+ if(k==="qa")a.sort((x,y)=>x.qte-y.qte);
+ g.innerHTML=a.map(b=>{
+  const ph=`<div class="ph">${esc(b.titre)}</div>`;
+  const img=`<img loading="lazy" src="covers/${String(b.n).padStart(2,"0")}.jpg" alt="Couverture : ${esc(b.titre)}" onerror="this.parentNode.innerHTML=this.dataset.ph" data-ph="${esc(ph)}">`;
+  return `<article class="card"><div class="cv">${img}</div><div class="info"><div class="t">${esc(b.titre)}</div><div class="q${b.qte<=5?" low":""}">${b.qte} en stock</div></div></article>`}).join("");
+ e.hidden=a.length>0}
+s.oninput=draw;o.onchange=draw;
+</script>
+</body>
+</html>
