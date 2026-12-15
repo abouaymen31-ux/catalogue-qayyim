@@ -35,11 +35,20 @@ main{padding:0 16px 40px}
 .q.unk{background:var(--line);color:var(--muted)}
 .q.low{background:var(--warn-soft);color:var(--warn)}
 .none{color:var(--muted);padding:30px 0;text-align:center}
+.back{display:inline-block;margin-bottom:10px;color:var(--gold);text-decoration:none;font-weight:600;font-size:14px}
+.cv{cursor:zoom-in}
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.82);display:none;align-items:center;justify-content:center;flex-direction:column;gap:12px;padding:20px;z-index:9;cursor:zoom-out}
+.lb.on{display:flex}
+.lb img{max-width:min(92vw,520px);max-height:74vh;border-radius:10px;background:#fff;box-shadow:0 12px 40px rgba(0,0,0,.5)}
+.lb .ph{width:min(80vw,320px);aspect-ratio:3/4;border-radius:10px}
+.lb p{margin:0;color:#fff;text-align:center;font-weight:600;max-width:520px}
+.lb small{display:block;font-weight:500;opacity:.8;margin-top:4px}
 footer{max-width:1100px;margin:0 auto;padding:0 16px 30px;color:var(--muted);font-size:13px}
 </style>
 </head>
 <body>
 <header><div class="w">
+<a class="back" href="../">← Toutes les maisons d'édition</a>
 <div class="eyebrow">Dépôt de Colomiers</div>
 <h1>Éditions Al Hadith</h1>
 <p class="sub">Livres disponibles et quantités en stock.</p>
@@ -58,11 +67,12 @@ footer{max-width:1100px;margin:0 auto;padding:0 16px 30px;color:var(--muted);fon
 </select>
 </div>
 <main class="w"><div class="grid" id="g"></div><div class="none" id="e" hidden>Aucun livre trouvé.</div></main>
+<div class="lb" id="lb" role="dialog" aria-label="Couverture"></div>
 <footer>Stock du dépôt de Colomiers au 15/12/2026.</footer>
 <script>
 const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const norm=s=>s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
-let L=[];
+let L=[],VIS=[];
 fetch("livres.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(d=>{L=d;
  nt.textContent=L.length;ns.textContent=L.filter(b=>(b.qte||0)>0).length;nq.textContent=L.reduce((a,b)=>a+(b.qte||0),0);draw()});
 function draw(){
@@ -72,12 +82,20 @@ function draw(){
  if(k==="qd")a.sort((x,y)=>(y.qte||0)-(x.qte||0));
  if(k==="qa")a.sort((x,y)=>(x.qte||0)-(y.qte||0));
  a.sort((x,y)=>((x.qte||0)===0)-((y.qte||0)===0));
- g.innerHTML=a.map(b=>{
+ VIS=a;g.innerHTML=a.map(b=>{
   const ph=`<div class="ph">${esc(b.titre)}</div>`;
   const img=!b.cover?ph:`<img loading="lazy" referrerpolicy="no-referrer" src="${b.cover}" alt="Couverture : ${esc(b.titre)}" onerror="this.parentNode.innerHTML=this.dataset.ph" data-ph="${esc(ph)}">`;
   return `<article class="card"><div class="cv">${img}</div><div class="info"><div class="t">${esc(b.titre)}</div>${b.qte==null?`<div class="q unk">Quantité à confirmer</div>`:b.qte===0?`<div class="q zero">0 en stock</div>`:`<div class="q${b.qte<=5?" low":""}">${b.qte} en stock</div>`}</div></article>`}).join("");
  e.hidden=a.length>0}
 s.oninput=draw;o.onchange=draw;
+const lb=document.getElementById("lb");
+g.addEventListener("click",ev=>{const c=ev.target.closest(".card");if(!c)return;
+ const i=[...g.children].indexOf(c),b=VIS[i];if(!b)return;
+ const q=b.qte==null?"Quantité à confirmer":b.qte===0?"0 en stock":b.qte+" en stock";
+ lb.innerHTML=(b.cover?`<img referrerpolicy="no-referrer" src="${esc(b.cover)}" alt="">`:`<div class="ph">${esc(b.titre)}</div>`)+`<p>${esc(b.titre)}<small>${q}</small></p>`;
+ lb.classList.add("on")});
+lb.onclick=()=>lb.classList.remove("on");
+document.addEventListener("keydown",e=>{if(e.key==="Escape")lb.classList.remove("on")});
 </script>
 </body>
 </html>
