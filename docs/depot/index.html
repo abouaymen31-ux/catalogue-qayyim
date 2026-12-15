@@ -39,7 +39,7 @@ function draw(){const q=norm(s.value.trim());
  const a=E.filter(e=>norm(e.nom).includes(q)).sort((x,y)=>x.nom.localeCompare(y.nom,"fr")).sort((x,y)=>((y.q||0)>0)-((x.q||0)>0));
  g.innerHTML=a.map(e=>`<a class="ed" href="${href(e)}"><b>${esc(e.nom)}</b><span>${e.s==null?"…":e.s>0?e.s+" titres en stock · "+e.q+" exemplaires":"Aucun stock pour l'instant"}</span></a>`).join("")}
 fetch("editeurs.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(d=>{E=d;draw();
- d.forEach(e=>{if(e.slug!=="al-hadith"){e.s=0;e.q=0;return}
+ d.forEach(e=>{if(!e.rempli){e.s=0;e.q=0;return}
   fetch(e.slug+"/livres.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(L=>{e.s=L.filter(b=>(b.qte||0)>0).length;e.q=L.reduce((a,b)=>a+(b.qte||0),0);draw()})})});
 s.oninput=draw;
 </script>

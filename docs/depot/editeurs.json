@@ -1,7 +1,8 @@
 [
  {
   "slug": "al-hadith",
-  "nom": "Al Hadith"
+  "nom": "Al Hadith",
+  "rempli": true
  },
  {
   "slug": "al-bayyinah",
@@ -17,7 +18,8 @@
  },
  {
   "slug": "ibn-badis",
-  "nom": "Ibn Badis"
+  "nom": "Ibn Badis",
+  "rempli": true
  },
  {
   "slug": "athariya-kids-jeunesse",
