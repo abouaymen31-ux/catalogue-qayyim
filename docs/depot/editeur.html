@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Stock dépôt de Colomiers</title>
+<style>
+:root{--paper:#fffcf5;--card:#fff;--ink:#141414;--muted:#6b6457;--line:#ebe1cb;--gold:#b08d57;--warn:#9b3a2a;--warn-soft:#fbeae5;--ok:#3d6b3a;--ok-soft:#e9f2e7}
+@media (prefers-color-scheme:dark){:root{--paper:#121110;--card:#1c1a17;--ink:#f5efe2;--muted:#a79e8c;--line:#37322a;--gold:#e3c996;--warn:#e8806c;--warn-soft:#33201b;--ok:#9cc797;--ok-soft:#1e2a1c}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{border-bottom:3px solid var(--gold);padding:22px 16px 16px}
+.w{max-width:1100px;margin:0 auto}
+.eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--gold)}
+h1{margin:4px 0 0;font-size:clamp(24px,4vw,34px);line-height:1.1}
+.sub{color:var(--muted);margin:6px 0 0}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 14px}
+.stat b{display:block;font-size:22px;font-variant-numeric:tabular-nums}
+.stat span{font-size:12px;color:var(--muted)}
+.bar{display:flex;gap:10px;flex-wrap:wrap;padding:14px 16px}
+input,select{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px}
+input{flex:1;min-width:200px}
+main{padding:0 16px 40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.cv{aspect-ratio:3/4;background:var(--line);display:flex;align-items:center;justify-content:center}
+.cv img{width:100%;height:100%;object-fit:contain;background:#fff}
+.ph{width:100%;height:100%;display:flex;align-items:center;justify-content:center;text-align:center;padding:14px;font-weight:700;font-size:15px;line-height:1.25;color:var(--ink);background:linear-gradient(160deg,var(--card),var(--line));border-bottom:4px solid var(--gold)}
+.info{padding:10px 12px 12px;display:flex;flex-direction:column;gap:8px;flex:1;justify-content:space-between}
+.t{font-weight:600;font-size:14px;line-height:1.3}
+.q{align-self:flex-start;border-radius:999px;padding:3px 10px;font-weight:700;font-size:13px;background:var(--ok-soft);color:var(--ok)}
+.q.zero{background:var(--line);color:var(--muted);font-weight:600}
+.q.unk{background:var(--line);color:var(--muted)}
+.q.low{background:var(--warn-soft);color:var(--warn)}
+.none{color:var(--muted);padding:30px 0;text-align:center}
+.back{display:inline-block;margin-bottom:10px;color:var(--gold);text-decoration:none;font-weight:600;font-size:14px}
+.cv{cursor:zoom-in}
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.82);display:none;align-items:center;justify-content:center;flex-direction:column;gap:12px;padding:20px;z-index:9;cursor:zoom-out}
+.lb.on{display:flex}
+.lb img{max-width:min(92vw,520px);max-height:74vh;border-radius:10px;background:#fff;box-shadow:0 12px 40px rgba(0,0,0,.5)}
+.lb .ph{width:min(80vw,320px);aspect-ratio:3/4;border-radius:10px}
+.lb p{margin:0;color:#fff;text-align:center;font-weight:600;max-width:520px}
+.lb small{display:block;font-weight:500;opacity:.8;margin-top:4px}
+footer{max-width:1100px;margin:0 auto;padding:0 16px 30px;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<header><div class="w">
+<a class="back" href="./">← Toutes les maisons d'édition</a>
+<div class="eyebrow">Dépôt de Colomiers</div>
+<h1 id="nom">…</h1>
+<p class="sub">Livres disponibles et quantités en stock.</p>
+<div class="stats">
+<div class="stat"><b id="nt">–</b><span>titres au catalogue</span></div>
+<div class="stat"><b id="ns">–</b><span>titres en stock</span></div>
+<div class="stat"><b id="nq">–</b><span>exemplaires en stock</span></div>
+</div></div></header>
+<div class="w bar">
+<input id="s" type="search" placeholder="Rechercher un titre…" aria-label="Rechercher un titre">
+<select id="o" aria-label="Trier">
+<option value="n">Ordre de la liste</option>
+<option value="a">Titre A → Z</option>
+<option value="qd">Quantité ↓</option>
+<option value="qa">Quantité ↑</option>
+</select>
+</div>
+<main class="w"><div class="grid" id="g"></div><div class="none" id="e" hidden>Aucun livre pour l'instant.</div></main>
+<div class="lb" id="lb" role="dialog" aria-label="Couverture"></div>
+<footer>Stock du dépôt de Colomiers.</footer>
+<script>
+const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const norm=s=>s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
+let L=[],VIS=[];
+const SL=new URLSearchParams(location.search).get("e")||"",B=encodeURIComponent(SL)+"/";
+fetch("editeurs.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(E=>{const x=E.find(e=>e.slug===SL);nom.textContent=x?x.nom:"Maison d'édition";document.title=nom.textContent+" – Stock dépôt de Colomiers"});
+fetch(B+"livres.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():[]).catch(()=>[]).then(d=>{L=d.map(b=>b.cover&&!/^https?:/.test(b.cover)?{...b,cover:B+b.cover}:b);
+ nt.textContent=L.length;ns.textContent=L.filter(b=>(b.qte||0)>0).length;nq.textContent=L.reduce((a,b)=>a+(b.qte||0),0);draw()});
+function draw(){
+ const q=norm(s.value.trim());let a=L.filter(b=>norm(b.titre).includes(q));
+ const k=o.value;
+ if(k==="a")a.sort((x,y)=>x.titre.localeCompare(y.titre,"fr"));
+ if(k==="qd")a.sort((x,y)=>(y.qte||0)-(x.qte||0));
+ if(k==="qa")a.sort((x,y)=>(x.qte||0)-(y.qte||0));
+ a.sort((x,y)=>((x.qte||0)===0)-((y.qte||0)===0));
+ VIS=a;g.innerHTML=a.map(b=>{
+  const ph=`<div class="ph">${esc(b.titre)}</div>`;
+  const img=!b.cover?ph:`<img loading="lazy" referrerpolicy="no-referrer" src="${b.cover}" alt="Couverture : ${esc(b.titre)}" onerror="this.parentNode.innerHTML=this.dataset.ph" data-ph="${esc(ph)}">`;
+  return `<article class="card"><div class="cv">${img}</div><div class="info"><div class="t">${esc(b.titre)}</div>${b.qte==null?`<div class="q unk">Quantité à confirmer</div>`:b.qte===0?`<div class="q zero">0 en stock</div>`:`<div class="q${b.qte<=5?" low":""}">${b.qte} en stock</div>`}</div></article>`}).join("");
+ e.hidden=a.length>0}
+s.oninput=draw;o.onchange=draw;
+const lb=document.getElementById("lb");
+g.addEventListener("click",ev=>{const c=ev.target.closest(".card");if(!c)return;
+ const i=[...g.children].indexOf(c),b=VIS[i];if(!b)return;
+ const q=b.qte==null?"Quantité à confirmer":b.qte===0?"0 en stock":b.qte+" en stock";
+ lb.innerHTML=(b.cover?`<img referrerpolicy="no-referrer" src="${esc(b.cover)}" alt="">`:`<div class="ph">${esc(b.titre)}</div>`)+`<p>${esc(b.titre)}<small>${q}</small></p>`;
+ lb.classList.add("on")});
+lb.onclick=()=>lb.classList.remove("on");
+document.addEventListener("keydown",e=>{if(e.key==="Escape")lb.classList.remove("on")});
+</script>
+</body>
+</html>
