@@ -1,81 +1,81 @@
 [
  {
   "n": 1,
-  "titre": "Les leçons importantes - Tome 1 (Al-Fawzân)",
+  "titre": "Les leçons importantes - Tome 1 : 40 hadiths d'An-Nawawi (Al-Fawzân)",
   "qte": 5,
   "cover": "covers/001.jpg"
  },
  {
   "n": 2,
-  "titre": "Les leçons importantes - Tome 2 (Al-Fawzân)",
+  "titre": "Les leçons importantes - Tome 2 : Poème Al-Hâ'iyah (Al-Fawzân)",
   "qte": 7,
-  "cover": null
+  "cover": "covers/002.jpg"
  },
  {
   "n": 3,
-  "titre": "Les leçons importantes - Tome 3 (Al-Fawzân)",
+  "titre": "Les leçons importantes - Tome 3 : Les fondements de la foi (Al-Fawzân)",
   "qte": 5,
-  "cover": null
+  "cover": "covers/003.jpg"
  },
  {
   "n": 4,
-  "titre": "Les leçons importantes - Tome 4 (Al-Fawzân)",
+  "titre": "Les leçons importantes - Tome 4 : La profession de foi Al-Wasitiyya (Al-Fawzân)",
   "qte": 2,
-  "cover": null
+  "cover": "covers/004.jpg"
  },
  {
   "n": 5,
-  "titre": "Les leçons importantes - Tome 5 (Al-Fawzân)",
+  "titre": "Les leçons importantes - Tome 5 : La croyance d'At-Tahawi (Tahawiyya) (Al-Fawzân)",
   "qte": 0,
-  "cover": null
+  "cover": "covers/005.jpg"
  },
  {
   "n": 6,
-  "titre": "Les leçons importantes - Tome 6 (Al-Fawzân)",
+  "titre": "Les leçons importantes - Tome 6 : La vertu de l'islam (Al-Fawzân)",
   "qte": 7,
-  "cover": null
+  "cover": "covers/006.jpg"
  },
  {
   "n": 7,
-  "titre": "Les leçons importantes - Tome 7 (Al-Fawzân)",
+  "titre": "Les leçons importantes - Tome 7 : La dissipation des ambiguïtés (Al-Fawzân)",
   "qte": 0,
-  "cover": null
+  "cover": "covers/007.jpg"
  },
  {
   "n": 8,
-  "titre": "Les leçons importantes - Tome 8 (Al-Fawzân)",
+  "titre": "Les leçons importantes - Tome 8 : Aspects de l'époque de l'ignorance (Al-Fawzân)",
   "qte": 4,
-  "cover": null
+  "cover": "covers/008.jpg"
  },
  {
   "n": 9,
-  "titre": "Les leçons importantes - Tome 9 (Al-Fawzân)",
+  "titre": "Les leçons importantes - Tome 9 : Les annulatifs de l'islam (Al-Fawzân)",
   "qte": 1,
-  "cover": null
+  "cover": "covers/009.jpg"
  },
  {
   "n": 10,
-  "titre": "Les leçons importantes - Tome 10 (Al-Fawzân)",
+  "titre": "Les leçons importantes - Tome 10 : Le livre de la foi d'Al-Bukhari (Al-Fawzân)",
   "qte": 0,
-  "cover": null
+  "cover": "covers/010.jpg"
  },
  {
   "n": 11,
-  "titre": "Les leçons importantes - Tome 11 (Al-Fawzân)",
+  "titre": "Les leçons importantes - Tome 11 : La croyance d'Ibn Zayd Al-Qayrawani (Al-Fawzân)",
   "qte": 3,
-  "cover": null
+  "cover": "covers/011.jpg"
  },
  {
   "n": 12,
-  "titre": "Les leçons importantes - Tome 12 (Al-Fawzân)",
+  "titre": "Les leçons importantes - Tome 12 : Al-Fatwâ Al-Hamawiyyah (Al-Fawzân)",
   "qte": 3,
-  "cover": null
+  "cover": "covers/012.jpg"
  },
  {
   "n": 13,
-  "titre": "Les leçons importantes - Tome 13 (Al-Fawzân)",
+  "titre": "Les leçons importantes - Tome 13 : L'épître de la servitude (Al-Fawzân)",
   "qte": 3,
-  "cover": null
+  "cover": "covers/013.jpg"
  },
  {
   "n": 14,
@@ -438,18 +438,6 @@
   "cover": "covers/073.jpg"
  },
  {
-  "n": 74,
-  "titre": "Commentaire du poème Al-Ha'iyah - As-Sijistani",
-  "qte": 0,
-  "cover": "covers/074.jpg"
- },
- {
-  "n": 75,
-  "titre": "Commentaire du livre 40 hadiths An-Nawawi - Al-Fawzân",
-  "qte": 0,
-  "cover": "covers/075.jpg"
- },
- {
   "n": 76,
   "titre": "Le rôle de la femme dans l'éducation de la famille",
   "qte": 0,
@@ -618,24 +606,6 @@
   "cover": "covers/103.jpg"
  },
  {
-  "n": 104,
-  "titre": "Commentaire du livre les fondements de la foi - Ibn Abd Al-Wahhâb",
-  "qte": 0,
-  "cover": "covers/104.jpg"
- },
- {
-  "n": 105,
-  "titre": "Commentaire du livre la profession de foi Al-Wassitiyya - Al-Fawzân",
-  "qte": 0,
-  "cover": "covers/105.jpg"
- },
- {
-  "n": 106,
-  "titre": "Commentaires résumés sur la croyance de l'imam At-Tahawi - Al-Fawzân",
-  "qte": 0,
-  "cover": "covers/106.jpg"
- },
- {
   "n": 107,
   "titre": "Tafsir Juz Amma (marron) - As-Sa'di",
   "qte": 0,
@@ -726,18 +696,6 @@
   "cover": "covers/121.jpg"
  },
  {
-  "n": 122,
-  "titre": "Commentaire de l'épître la dissipation des ambiguïtés - Ibn Abd Al-Wahhâb",
-  "qte": 0,
-  "cover": "covers/122.jpg"
- },
- {
-  "n": 123,
-  "titre": "Leçons dans l'explication de l'épître des annulatifs de l'islam",
-  "qte": 0,
-  "cover": "covers/123.jpg"
- },
- {
   "n": 124,
   "titre": "Parmi les trésors du noble Qur'an - Al-Abbad",
   "qte": 0,
@@ -750,34 +708,10 @@
   "cover": "covers/125.jpg"
  },
  {
-  "n": 126,
-  "titre": "Aspects de l'époque de l'ignorance : Masa'il Al-Jahiliyyah",
-  "qte": 0,
-  "cover": "covers/126.jpg"
- },
- {
   "n": 127,
   "titre": "Juz Amma - arabe-français-phonétique",
   "qte": 0,
   "cover": "covers/127.jpg"
- },
- {
-  "n": 128,
-  "titre": "Explication de l'épître de la servitude - Ibn Taymiyya",
-  "qte": 0,
-  "cover": "covers/128.jpg"
- },
- {
-  "n": 129,
-  "titre": "Commentaires sur l'introduction de Al-Fatwâ Al-Hamawiyyah - Al-Fawzân",
-  "qte": 0,
-  "cover": "covers/129.jpg"
- },
- {
-  "n": 130,
-  "titre": "Explication de la croyance d'Ibn Zayd Al-Qayrawani - Al-Fawzân",
-  "qte": 0,
-  "cover": "covers/130.jpg"
  },
  {
   "n": 131,
@@ -874,11 +808,5 @@
   "titre": "La parole juste sur la concrétisation du Tawhid - As-Sa'di",
   "qte": 0,
   "cover": "covers/146.jpg"
- },
- {
-  "n": 147,
-  "titre": "Explication du livre de la foi de l'authentique d'Al-Bukhari - Al-Fawzân",
-  "qte": 0,
-  "cover": "covers/147.jpg"
  }
 ]
