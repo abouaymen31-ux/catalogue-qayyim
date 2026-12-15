@@ -247,7 +247,8 @@
  },
  {
   "slug": "al-imam",
-  "nom": "Al Imam"
+  "nom": "Al Imam",
+  "rempli": true
  },
  {
   "slug": "heritage",
