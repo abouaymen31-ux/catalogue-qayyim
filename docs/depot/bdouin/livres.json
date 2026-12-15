@@ -55,21 +55,15 @@
  },
  {
   "n": 10,
-  "titre": "La Famille Foulane - Tome 10",
-  "qte": 0,
+  "titre": "La Famille Foulane - Tome 10 : En 'Omra, partie 1 (Madinah)",
+  "qte": 2,
   "cover": "covers/010.jpg"
  },
  {
   "n": 11,
-  "titre": "La Famille Foulane - Tome 11",
+  "titre": "La Famille Foulane - Tome 11 : En 'Omra, partie 2 (Makkah)",
   "qte": 2,
   "cover": "covers/011.jpg"
- },
- {
-  "n": 12,
-  "titre": "La Famille Foulane - Tome 12",
-  "qte": 2,
-  "cover": null
  },
  {
   "n": 13,
