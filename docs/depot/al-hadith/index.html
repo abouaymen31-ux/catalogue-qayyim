@@ -74,7 +74,7 @@ function draw(){
  a.sort((x,y)=>((x.qte||0)===0)-((y.qte||0)===0));
  g.innerHTML=a.map(b=>{
   const ph=`<div class="ph">${esc(b.titre)}</div>`;
-  const img=!b.cover?ph:`<img loading="lazy" src="${b.cover}" alt="Couverture : ${esc(b.titre)}" onerror="this.parentNode.innerHTML=this.dataset.ph" data-ph="${esc(ph)}">`;
+  const img=!b.cover?ph:`<img loading="lazy" referrerpolicy="no-referrer" src="${b.cover}" alt="Couverture : ${esc(b.titre)}" onerror="this.parentNode.innerHTML=this.dataset.ph" data-ph="${esc(ph)}">`;
   return `<article class="card"><div class="cv">${img}</div><div class="info"><div class="t">${esc(b.titre)}</div>${b.qte==null?`<div class="q unk">Quantité à confirmer</div>`:b.qte===0?`<div class="q zero">0 en stock</div>`:`<div class="q${b.qte<=5?" low":""}">${b.qte} en stock</div>`}</div></article>`}).join("");
  e.hidden=a.length>0}
 s.oninput=draw;o.onchange=draw;
