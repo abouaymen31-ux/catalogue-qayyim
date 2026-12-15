@@ -107,12 +107,6 @@
   "cover": "covers/017.jpg"
  },
  {
-  "n": 18,
-  "titre": "Qur'an Challenge - Le monde du Coran en une seule boîte",
-  "qte": 0,
-  "cover": "covers/018.jpg"
- },
- {
   "n": 19,
   "titre": "Mon premier livre d'Histoires des Prophètes - Amina Rekad",
   "qte": 0,
@@ -160,7 +154,7 @@
  },
  {
   "n": 26,
-  "titre": "Apprendre Les Règles Du Tajwîd Du Noble Coran | Selon La Lecture De Hafs D'après 'Assim",
+  "titre": "Apprendre Les Règles Du Tajwîd Du Noble Coran",
   "qte": 0,
   "cover": "covers/026.jpg"
  },
@@ -341,12 +335,6 @@
   "cover": "covers/055.jpg"
  },
  {
-  "n": 56,
-  "titre": "Muslim Challenge : Le jeûne de Ramadân",
-  "qte": 0,
-  "cover": "covers/056.jpg"
- },
- {
   "n": 57,
   "titre": "Les deux jardins - Saniyasnain Khan",
   "qte": 0,
@@ -372,7 +360,7 @@
  },
  {
   "n": 61,
-  "titre": "Le Prophète Younous | Livre de Saniyasnain Khan",
+  "titre": "Le Prophète Younous",
   "qte": 0,
   "cover": "covers/061.jpg"
  },
