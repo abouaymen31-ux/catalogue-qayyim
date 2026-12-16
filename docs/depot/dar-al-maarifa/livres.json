@@ -3,19 +3,19 @@
   "n": 1,
   "titre": "Coran Al Tajwid - Juz Amma : arabe français phonétique",
   "qte": 0,
-  "cover": "covers/001.jpg"
+  "cover": "covers/u03.jpg"
  },
  {
   "n": 2,
   "titre": "Juz Amma",
   "qte": 0,
-  "cover": "covers/002.jpg"
+  "cover": "covers/u01.jpg"
  },
  {
   "n": 3,
   "titre": "Juz Tabarak",
   "qte": 0,
-  "cover": "covers/003.jpg"
+  "cover": "covers/u04.jpg"
  },
  {
   "n": 4,
@@ -39,13 +39,13 @@
   "n": 7,
   "titre": "Coran Al-Tajwid : Chapitre 'Amma en arabe et son sens rapproché en français",
   "qte": 0,
-  "cover": "covers/007.jpg"
+  "cover": "covers/u10.jpg"
  },
  {
   "n": 8,
   "titre": "Coran tajwid - roubou Yassin - Hafs",
   "qte": 0,
-  "cover": "covers/008.jpg"
+  "cover": "covers/u06.jpg"
  },
  {
   "n": 9,
@@ -141,12 +141,48 @@
   "n": 24,
   "titre": "Juz Amma – Hafs",
   "qte": 0,
-  "cover": null
+  "cover": "covers/u01.jpg"
  },
  {
   "n": 25,
   "titre": "Juz Amma – Warch",
   "qte": 0,
   "cover": null
+ },
+ {
+  "n": 26,
+  "titre": "Coran tajwid - roubou Yassin - arabe français avec transversion",
+  "qte": 0,
+  "cover": "covers/u02.jpg"
+ },
+ {
+  "n": 27,
+  "titre": "Coran tajwid - Juz Qad Sami' - Hafs",
+  "qte": 0,
+  "cover": "covers/u05.jpg"
+ },
+ {
+  "n": 28,
+  "titre": "Sourate Al Baqara avec Tajwid - grosse écriture (Al-Mousse')",
+  "qte": 0,
+  "cover": "covers/u07.jpg"
+ },
+ {
+  "n": 29,
+  "titre": "Sourate Al Baqara avec Tajwid - écriture simple (Al-Wadih)",
+  "qte": 0,
+  "cover": "covers/u08.jpg"
+ },
+ {
+  "n": 30,
+  "titre": "Coran Al-Tajwid : Chapitre Tabarak en arabe et son sens rapproché en français",
+  "qte": 0,
+  "cover": "covers/u09.jpg"
+ },
+ {
+  "n": 31,
+  "titre": "Juz Amma simple sans tajwid - grosse écriture",
+  "qte": 0,
+  "cover": "covers/u11.jpg"
  }
 ]
