@@ -145,5 +145,46 @@
   "qte": 0,
   "cover": "covers/ceasy19.jpg",
   "pub": "J"
+ },
+ {
+  "n": 22,
+  "titre": "Adam et aicha au zoo - tome 1",
+  "qte": 0,
+  "cover": "covers/s702120.jpg"
+ },
+ {
+  "n": 23,
+  "titre": "J'aime ma oummi - tome 2",
+  "qte": 0,
+  "cover": "covers/s702121.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 24,
+  "titre": "J'aime mon abi - tome 6",
+  "qte": 0,
+  "cover": "covers/s702124.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 25,
+  "titre": "La course aux hassanates - tome 7",
+  "qte": 0,
+  "cover": "covers/s702126.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 26,
+  "titre": "Qui est mon Prophète ? - tome 4",
+  "qte": 0,
+  "cover": "covers/s702122.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 27,
+  "titre": "Qui est mon seigneur ? - tome 3",
+  "qte": 0,
+  "cover": "covers/s702129.jpg",
+  "pub": "J"
  }
 ]

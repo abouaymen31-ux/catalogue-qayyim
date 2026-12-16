@@ -171,7 +171,8 @@
   "n": 28,
   "titre": "Les Animaux du Coran racontés au Enfants",
   "qte": 0,
-  "cover": "covers/028.jpg"
+  "cover": "covers/028.jpg",
+  "pub": "J"
  },
  {
   "n": 29,
@@ -287,13 +288,15 @@
   "n": 47,
   "titre": "Allah sait quand j’ai peur",
   "qte": 0,
-  "cover": "covers/047.jpg"
+  "cover": "covers/047.jpg",
+  "pub": "J"
  },
  {
   "n": 48,
   "titre": "Allah sait quand je suis jaloux",
   "qte": 0,
-  "cover": "covers/048.jpg"
+  "cover": "covers/048.jpg",
+  "pub": "J"
  },
  {
   "n": 49,
@@ -305,7 +308,8 @@
   "n": 50,
   "titre": "Découvre les cinq piliers de l’islam",
   "qte": 0,
-  "cover": "covers/050.jpg"
+  "cover": "covers/050.jpg",
+  "pub": "J"
  },
  {
   "n": 51,
@@ -531,7 +535,8 @@
   "n": 86,
   "titre": "Allah Aide-moi à…",
   "qte": 0,
-  "cover": "covers/086.jpg"
+  "cover": "covers/086.jpg",
+  "pub": "J"
  },
  {
   "n": 87,
@@ -729,7 +734,8 @@
   "n": 119,
   "titre": "Titou apprend les lettres arabes",
   "qte": 0,
-  "cover": "covers/119.jpg"
+  "cover": "covers/119.jpg",
+  "pub": "J"
  },
  {
   "n": 120,
@@ -778,7 +784,8 @@
   "n": 127,
   "titre": "Mes petits versets du coran",
   "qte": 0,
-  "cover": "covers/127.jpg"
+  "cover": "covers/127.jpg",
+  "pub": "J"
  },
  {
   "n": 128,
@@ -838,7 +845,8 @@
   "n": 137,
   "titre": "Sami apprend à dire Bismillah",
   "qte": 0,
-  "cover": "covers/137.jpg"
+  "cover": "covers/137.jpg",
+  "pub": "J"
  },
  {
   "n": 138,
@@ -931,5 +939,588 @@
   "titre": "Elever son enfant de 1 ans à 6 ans - La marche vers l'autonomie (tome 2)",
   "qte": 0,
   "cover": "covers/152.jpg"
+ },
+ {
+  "n": 153,
+  "titre": "101 questions sur l'Islam",
+  "qte": 0,
+  "cover": "covers/s669645.jpg"
+ },
+ {
+  "n": 154,
+  "titre": "30 histoires de la tradition musulmane (sans illustration)",
+  "qte": 0,
+  "cover": "covers/s689124.jpg"
+ },
+ {
+  "n": 155,
+  "titre": "40 Hadiths nawawi",
+  "qte": 0,
+  "cover": "covers/s699201.jpg"
+ },
+ {
+  "n": 156,
+  "titre": "Al Isti'adha La protection contre Satan",
+  "qte": 0,
+  "cover": "covers/s666249.jpg"
+ },
+ {
+  "n": 158,
+  "titre": "Al-Ma'thurât : Evocations et invocations traditionneles francais-arabe",
+  "qte": 0,
+  "cover": "covers/s663282.jpg"
+ },
+ {
+  "n": 159,
+  "titre": "Allah est celui qui sait tout",
+  "qte": 0,
+  "cover": "covers/s681642.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 160,
+  "titre": "Allons à la de découverte de notre religion:l'ilslam",
+  "qte": 0,
+  "cover": "covers/s666314.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 161,
+  "titre": "Apport des musulmans à la civilisation",
+  "qte": 0,
+  "cover": "covers/s659393.jpg"
+ },
+ {
+  "n": 162,
+  "titre": "Apprendre l'islam en s'amusant avec la famille adam",
+  "qte": 0,
+  "cover": "covers/s699195.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 163,
+  "titre": "Apprends et chante l'alphabet arabe (+ cd)",
+  "qte": 0,
+  "cover": "covers/s681291.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 164,
+  "titre": "Aïsha épouse du prophète - Ou l'islam au féminin",
+  "qte": 0,
+  "cover": "covers/s659284.jpg"
+ },
+ {
+  "n": 165,
+  "titre": "Ces héros de l'Islam, 30 histoires de la tradition musulmane",
+  "qte": 0,
+  "cover": "covers/s683927.jpg"
+ },
+ {
+  "n": 166,
+  "titre": "Chapitre 'Amma, avec les règles du Tajwîd simplifiées (Grand Format)",
+  "qte": 0,
+  "cover": "covers/s689118.jpg"
+ },
+ {
+  "n": 167,
+  "titre": "Comment choisir un prenom en islam",
+  "qte": 0,
+  "cover": "covers/s700937.jpg"
+ },
+ {
+  "n": 169,
+  "titre": "Comment faire la prière - 0 - pour enfants (garçons)",
+  "qte": 0,
+  "cover": "covers/s704441.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 170,
+  "titre": "Comment faire la prière - Pour enfants (filles)",
+  "qte": 0,
+  "cover": "covers/s689141.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 171,
+  "titre": "Comment jeûner - Questions-réponses",
+  "qte": 0,
+  "cover": "covers/s668821.jpg"
+ },
+ {
+  "n": 172,
+  "titre": "Commentaire de la Sourate Al-Fatiha",
+  "qte": 0,
+  "cover": "covers/s661013.jpg"
+ },
+ {
+  "n": 173,
+  "titre": "copie : LE SAINT CORAN - CHAPITRE 'AMMA (Blanc cassé)",
+  "qte": 0,
+  "cover": null
+ },
+ {
+  "n": 174,
+  "titre": "Coran poche cuir à zip (format petit) - marron",
+  "qte": 0,
+  "cover": "covers/s705822.jpg"
+ },
+ {
+  "n": 175,
+  "titre": "Coran poche cuir à zip - marron foncé",
+  "qte": 0,
+  "cover": null
+ },
+ {
+  "n": 176,
+  "titre": "Coran poche cuir à zip - vert",
+  "qte": 0,
+  "cover": null
+ },
+ {
+  "n": 177,
+  "titre": "Dar ash-shahada occident espace de temoignage",
+  "qte": 0,
+  "cover": "covers/s663173.jpg"
+ },
+ {
+  "n": 178,
+  "titre": "Djinns & Démons Selon le Coran et la Sunna",
+  "qte": 0,
+  "cover": "covers/s659301.jpg"
+ },
+ {
+  "n": 181,
+  "titre": "Enseignements de l'islam",
+  "qte": 0,
+  "cover": "covers/s670020.jpg"
+ },
+ {
+  "n": 182,
+  "titre": "Entre l'homme et son coeur",
+  "qte": 0,
+  "cover": "covers/s689263.jpg"
+ },
+ {
+  "n": 183,
+  "titre": "Faut-il declarer mecreants ceux qui ne jugent pas",
+  "qte": 0,
+  "cover": "covers/s666248.jpg"
+ },
+ {
+  "n": 184,
+  "titre": "Hassan al-banna",
+  "qte": 0,
+  "cover": "covers/s666281.jpg"
+ },
+ {
+  "n": 187,
+  "titre": "Invocations et ruqya - Recueillies du coran et de la sunna (marron)",
+  "qte": 0,
+  "cover": "covers/s707961.jpg"
+ },
+ {
+  "n": 188,
+  "titre": "Islam, Le Face à Face des Civilisations (Ré-édition)",
+  "qte": 0,
+  "cover": "covers/s659300.jpg"
+ },
+ {
+  "n": 189,
+  "titre": "J'apprend que Allah est celui qui donne",
+  "qte": 0,
+  "cover": "covers/s681643.jpg"
+ },
+ {
+  "n": 190,
+  "titre": "J'apprends et je colorie l'alphabet arabe",
+  "qte": 0,
+  "cover": "covers/s686060.jpg"
+ },
+ {
+  "n": 191,
+  "titre": "J'apprends ma religion - T1 - Allah est mon créateur - (3-5 ans)",
+  "qte": 0,
+  "cover": "covers/s681633.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 192,
+  "titre": "J'apprends ma religion - T2 - Je veux ressembler au prophete (bsl)",
+  "qte": 0,
+  "cover": "covers/s681632.jpg"
+ },
+ {
+  "n": 193,
+  "titre": "J'apprends ma religion - T6 - Les plus beaux noms d'Allah - (3-5 ans)",
+  "qte": 0,
+  "cover": "covers/s681629.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 194,
+  "titre": "J'apprends ma religion - T9 - Merci Allah !",
+  "qte": 0,
+  "cover": "covers/s681638.jpg"
+ },
+ {
+  "n": 195,
+  "titre": "J'apprends que Allah est celui qui donne la paix avec Sinan le saumon",
+  "qte": 0,
+  "cover": "covers/s681641.jpg"
+ },
+ {
+  "n": 196,
+  "titre": "J'apprends que Allah est celui qui guerit avec Dijik l'hippocampe - T9 - J'apprends les noms de Dieu : Ash-Shâfî - (3-5 ans)",
+  "qte": 0,
+  "cover": "covers/s681646.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 197,
+  "titre": "J'apprends que Allah est celui qui peut tout avec sekou le castor",
+  "qte": 0,
+  "cover": "covers/s681644.jpg"
+ },
+ {
+  "n": 198,
+  "titre": "J'apprends à écrire l'Alphabet 3",
+  "qte": 0,
+  "cover": "covers/s699203.jpg"
+ },
+ {
+  "n": 199,
+  "titre": "jihad, violence, guerre et paix en islam",
+  "qte": 0,
+  "cover": "covers/s659419.jpg"
+ },
+ {
+  "n": 202,
+  "titre": "L'Islam et le nationalisme",
+  "qte": 0,
+  "cover": "covers/s675490.jpg"
+ },
+ {
+  "n": 203,
+  "titre": "La citadelle du musulman - bordeaux (rigide)",
+  "qte": 0,
+  "cover": "covers/s705671.jpg"
+ },
+ {
+  "n": 204,
+  "titre": "La citadelle du musulman - Edition bilingue français-arabe",
+  "qte": 0,
+  "cover": "covers/s659281.jpg"
+ },
+ {
+  "n": 205,
+  "titre": "La citadelle du musulman - Marron (rigide)",
+  "qte": 0,
+  "cover": "covers/s705670.jpg"
+ },
+ {
+  "n": 206,
+  "titre": "La citadelle du musulman - violet (rigide)",
+  "qte": 0,
+  "cover": "covers/s681760.jpg"
+ },
+ {
+  "n": 208,
+  "titre": "La Fatwa",
+  "qte": 0,
+  "cover": "covers/s699194.jpg"
+ },
+ {
+  "n": 209,
+  "titre": "la foi, la voie et la resistance",
+  "qte": 0,
+  "cover": "covers/s663490.jpg"
+ },
+ {
+  "n": 213,
+  "titre": "La Vie familiale",
+  "qte": 0,
+  "cover": "covers/s666252.jpg"
+ },
+ {
+  "n": 218,
+  "titre": "Le Coran - nouvelle traduction française du sens de ses versets (bleu foncé)",
+  "qte": 0,
+  "cover": "covers/s705692.jpg"
+ },
+ {
+  "n": 220,
+  "titre": "Le dictionnaire des prenoms arabes (4700) - guide pratique des parents musulmans",
+  "qte": 0,
+  "cover": "covers/s659306.jpg"
+ },
+ {
+  "n": 224,
+  "titre": "Le long voyage, la marche du repentir",
+  "qte": 0,
+  "cover": "covers/s681288.jpg"
+ },
+ {
+  "n": 226,
+  "titre": "Le noble Coran (luxe) - marron foncé",
+  "qte": 0,
+  "cover": "covers/s705730.jpg"
+ },
+ {
+  "n": 227,
+  "titre": "Le noble Coran (marron) - format moyen",
+  "qte": 0,
+  "cover": "covers/s705727.jpg"
+ },
+ {
+  "n": 228,
+  "titre": "Le noble Coran (rigide) - rose",
+  "qte": 0,
+  "cover": "covers/s705744.jpg"
+ },
+ {
+  "n": 229,
+  "titre": "Le Noble Coran - 0 - et la traduction en langue française de ses sens",
+  "qte": 0,
+  "cover": "covers/s707728.jpg"
+ },
+ {
+  "n": 230,
+  "titre": "le Noble Coran - Cuir Souple - bleu - Bilingue Petit Format avec QR code - Edition Tawhid",
+  "qte": 0,
+  "cover": null
+ },
+ {
+  "n": 232,
+  "titre": "Le noble coran - Nouvelle traduction française du sens de ses versets (version bilingue) BEIGE",
+  "qte": 0,
+  "cover": "covers/s663493.jpg"
+ },
+ {
+  "n": 233,
+  "titre": "Le Noble Coran luxe Doré",
+  "qte": 0,
+  "cover": "covers/s666267.jpg"
+ },
+ {
+  "n": 234,
+  "titre": "Le paradis - Qu'Allah m'a réservé",
+  "qte": 0,
+  "cover": "covers/s681631.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 236,
+  "titre": "Le prophète Mohammad (SWS) et les animaux (1) : La femme et le chat, L'oiseau et ses petits",
+  "qte": 0,
+  "cover": "covers/s681289.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 237,
+  "titre": "Le prophète Mohammad (SWS) et les animaux (2): Les petites fourmis, Le chameau qui pleurait, Le chien assoiffé",
+  "qte": 0,
+  "cover": null
+ },
+ {
+  "n": 238,
+  "titre": "Le Prophète Soulayman",
+  "qte": 0,
+  "cover": "covers/s666311.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 239,
+  "titre": "Le Saint Coran - Chapitre 'Amma (Bleu)",
+  "qte": 0,
+  "cover": "covers/s704447.jpg"
+ },
+ {
+  "n": 240,
+  "titre": "Le saint Coran - chapitre 'amma (vert foncé)",
+  "qte": 0,
+  "cover": "covers/s707769.jpg"
+ },
+ {
+  "n": 241,
+  "titre": "Le tajwid",
+  "qte": 0,
+  "cover": "covers/s663178.jpg"
+ },
+ {
+  "n": 242,
+  "titre": "les 77 branches de la foi",
+  "qte": 0,
+  "cover": "covers/s666285.jpg"
+ },
+ {
+  "n": 244,
+  "titre": "Les histoires de mon alphabet",
+  "qte": 0,
+  "cover": "covers/s699197.jpg"
+ },
+ {
+  "n": 246,
+  "titre": "Les jardins des vertueux - D'aprés l'authentification des habiths du sheikh al-Albani",
+  "qte": 0,
+  "cover": "covers/s666284.jpg"
+ },
+ {
+  "n": 247,
+  "titre": "Les merites de la science et des savants",
+  "qte": 0,
+  "cover": "covers/s666291.jpg"
+ },
+ {
+  "n": 248,
+  "titre": "Les noms divins",
+  "qte": 0,
+  "cover": "covers/s702802.jpg"
+ },
+ {
+  "n": 249,
+  "titre": "Les Parents du Prophète",
+  "qte": 0,
+  "cover": "covers/s666305.jpg"
+ },
+ {
+  "n": 253,
+  "titre": "Merci ! (Choukran)",
+  "qte": 0,
+  "cover": "covers/s689098.jpg"
+ },
+ {
+  "n": 255,
+  "titre": "Moussa",
+  "qte": 0,
+  "cover": "covers/s666289.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 258,
+  "titre": "Musulmans d'occident",
+  "qte": 0,
+  "cover": "covers/s663491.jpg"
+ },
+ {
+  "n": 259,
+  "titre": "Noble Coran hamidullah",
+  "qte": 0,
+  "cover": "covers/s700443.jpg"
+ },
+ {
+  "n": 260,
+  "titre": "Noble corar QR-code (Audio) 13x17",
+  "qte": 0,
+  "cover": "covers/s701664.jpg"
+ },
+ {
+  "n": 261,
+  "titre": "Origine et début du Tabligh",
+  "qte": 0,
+  "cover": "covers/s683411.jpg"
+ },
+ {
+  "n": 262,
+  "titre": "Petits mots de l'islam (2) Mâ châ Allâh ! Astaghfiroullâh !",
+  "qte": 0,
+  "cover": null,
+  "pub": "J"
+ },
+ {
+  "n": 263,
+  "titre": "Petits mots de l'islam (3) Allâhou akbar ! Soubhânallâh !",
+  "qte": 0,
+  "cover": null,
+  "pub": "J"
+ },
+ {
+  "n": 264,
+  "titre": "Petits mots de l'islam (4) Al-hamdoulillâh ! Bismillah !",
+  "qte": 0,
+  "cover": "covers/s689094.jpg"
+ },
+ {
+  "n": 265,
+  "titre": "Petits mots de l'islam (5) A'oûdhou bi-llâh ! Hasbiya-llâh !",
+  "qte": 0,
+  "cover": null,
+  "pub": "J"
+ },
+ {
+  "n": 266,
+  "titre": "Petits mots de l'Islam - tome 1",
+  "qte": 0,
+  "cover": null,
+  "pub": "J"
+ },
+ {
+  "n": 267,
+  "titre": "Pourquoi donner",
+  "qte": 0,
+  "cover": "covers/s701666.jpg"
+ },
+ {
+  "n": 268,
+  "titre": "Pourquoi jeuner",
+  "qte": 0,
+  "cover": "covers/s701667.jpg"
+ },
+ {
+  "n": 270,
+  "titre": "quarante hadith nawaai",
+  "qte": 0,
+  "cover": "covers/s663468.jpg"
+ },
+ {
+  "n": 271,
+  "titre": "Quelques lettres du coeur",
+  "qte": 0,
+  "cover": "covers/s663337.jpg"
+ },
+ {
+  "n": 274,
+  "titre": "Receuil de hadiths sur la foi",
+  "qte": 0,
+  "cover": "covers/s659304.jpg"
+ },
+ {
+  "n": 275,
+  "titre": "Recommandations d'un père à ses enfants",
+  "qte": 0,
+  "cover": "covers/s666315.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 276,
+  "titre": "Recueil de hadiths sur la prière",
+  "qte": 0,
+  "cover": "covers/s663440.jpg"
+ },
+ {
+  "n": 278,
+  "titre": "Sagesse les épîtres et les apartés",
+  "qte": 0,
+  "cover": "covers/s666253.jpg"
+ },
+ {
+  "n": 279,
+  "titre": "Sagesses musulmanes le livre des predispositions au jour dernier",
+  "qte": 0,
+  "cover": "covers/s663075.jpg"
+ },
+ {
+  "n": 280,
+  "titre": "Soubhan Allah",
+  "qte": 0,
+  "cover": null,
+  "pub": "J"
+ },
+ {
+  "n": 281,
+  "titre": "Traduction et commentaires Juz' Amma",
+  "qte": 0,
+  "cover": "covers/s666246.jpg"
  }
 ]

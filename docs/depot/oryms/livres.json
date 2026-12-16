@@ -105,7 +105,8 @@
   "n": 18,
   "titre": "Quand je serai grand inchaAllah - Lyess Chacal",
   "qte": 0,
-  "cover": "covers/018.jpg"
+  "cover": "covers/018.jpg",
+  "pub": "J"
  },
  {
   "n": 19,
@@ -123,7 +124,8 @@
   "n": 21,
   "titre": "Tu ne devrais pas faire cela !",
   "qte": 0,
-  "cover": "covers/021.jpg"
+  "cover": "covers/021.jpg",
+  "pub": "J"
  },
  {
   "n": 22,
@@ -214,5 +216,130 @@
   "titre": "Ibn Battuta",
   "qte": 0,
   "cover": "covers/036.jpg"
+ },
+ {
+  "n": 37,
+  "titre": "Coffret 4 livres - Les maladies du cœur en islam (Beige)",
+  "qte": 0,
+  "cover": "covers/s707462.jpg"
+ },
+ {
+  "n": 38,
+  "titre": "Eduquer et transmettre dans les pas de Muhammad (bsl)",
+  "qte": 0,
+  "cover": "covers/s688805.jpg"
+ },
+ {
+  "n": 39,
+  "titre": "Illusion et tromperie en Islam - une études des vices de l'âme dans la pensée islamique médiévale",
+  "qte": 0,
+  "cover": "covers/s690066.jpg"
+ },
+ {
+  "n": 40,
+  "titre": "L'orgeuil et l'admiration de soi - selon al ghazâlî",
+  "qte": 0,
+  "cover": "covers/s698884.jpg"
+ },
+ {
+  "n": 41,
+  "titre": "L'orgueil et l'admiration de soi",
+  "qte": 0,
+  "cover": "covers/s690932.jpg"
+ },
+ {
+  "n": 42,
+  "titre": "L'ostentation - selon al ghazâlî",
+  "qte": 0,
+  "cover": "covers/s698885.jpg"
+ },
+ {
+  "n": 43,
+  "titre": "L'éclat de lumière dans l'errance",
+  "qte": 0,
+  "cover": "covers/s699907.jpg"
+ },
+ {
+  "n": 44,
+  "titre": "L'éducation spirituelle à l'ère du numérique",
+  "qte": 0,
+  "cover": "covers/s699182.jpg"
+ },
+ {
+  "n": 45,
+  "titre": "Le nacre des cœurs tome 1 - D'Istambol au Cham en passant par Masaï",
+  "qte": 0,
+  "cover": "covers/s701260.jpg"
+ },
+ {
+  "n": 46,
+  "titre": "Les duperies du diable et de l'ici-bas",
+  "qte": 0,
+  "cover": "covers/s707447.jpg"
+ },
+ {
+  "n": 47,
+  "titre": "Les separatistes",
+  "qte": 0,
+  "cover": "covers/s698887.jpg"
+ },
+ {
+  "n": 48,
+  "titre": "Les éprouvés",
+  "qte": 0,
+  "cover": "covers/s700148.jpg"
+ },
+ {
+  "n": 49,
+  "titre": "Nour et saladin - t4 - les labyrinthes du temps",
+  "qte": 0,
+  "cover": "covers/s706001.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 50,
+  "titre": "Nour et Saladin - T5 - Les voyages olfactifs",
+  "qte": 0,
+  "cover": "covers/s700343.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 51,
+  "titre": "Plaire aux autres plutôt qu'a dieu",
+  "qte": 0,
+  "cover": "covers/s707444.jpg"
+ },
+ {
+  "n": 52,
+  "titre": "Saladin - T6 - Les clés de l'avenir",
+  "qte": 0,
+  "cover": "covers/s701259.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 53,
+  "titre": "Saladin - T7",
+  "qte": 0,
+  "cover": "covers/s706003.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 54,
+  "titre": "Saladin remonte le temps à la rencontre de l'histoire - T2",
+  "qte": 0,
+  "cover": "covers/s699083.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 55,
+  "titre": "Vices de l'âme 2 : l'ostentation",
+  "qte": 0,
+  "cover": "covers/s690933.jpg"
+ },
+ {
+  "n": 56,
+  "titre": "Vices de l'âme 4 : Se laisser duper par l'ici-bas et par le Diable",
+  "qte": 0,
+  "cover": "covers/s690935.jpg"
  }
 ]

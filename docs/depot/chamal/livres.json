@@ -3,13 +3,15 @@
   "n": 1,
   "titre": "Abi, raconte moi un hadith - tome 1 - Alex Delagua",
   "qte": 0,
-  "cover": "covers/001.jpg"
+  "cover": "covers/001.jpg",
+  "pub": "J"
  },
  {
   "n": 2,
   "titre": "Abi, raconte moi un hadith - tome 2 - Alex Delagua",
   "qte": 0,
-  "cover": "covers/002.jpg"
+  "cover": "covers/002.jpg",
+  "pub": "J"
  },
  {
   "n": 3,
@@ -21,12 +23,73 @@
   "n": 4,
   "titre": "Abi, raconte moi toujours un hadith - Alex Delagua",
   "qte": 0,
-  "cover": "covers/004.jpg"
+  "cover": "covers/004.jpg",
+  "pub": "J"
  },
  {
   "n": 5,
   "titre": "Rescapés 2 - Alex Delagua",
   "qte": 0,
   "cover": "covers/005.jpg"
+ },
+ {
+  "n": 7,
+  "titre": "Jésus, fils de Marie (as)",
+  "qte": 0,
+  "cover": "covers/s659730.jpg"
+ },
+ {
+  "n": 8,
+  "titre": "L' Islam, Je veux connaître",
+  "qte": 0,
+  "cover": "covers/s662851.jpg"
+ },
+ {
+  "n": 9,
+  "titre": "La Lettre des enseignements Les principes fondateurs du mouvement des frères musulmans",
+  "qte": 0,
+  "cover": "covers/s659736.jpg"
+ },
+ {
+  "n": 10,
+  "titre": "le coran ! l'ame de la communauté musulman",
+  "qte": 0,
+  "cover": "covers/s663492.jpg"
+ },
+ {
+  "n": 11,
+  "titre": "lE CORAN: sa nature et ses attributs",
+  "qte": 0,
+  "cover": "covers/s674298.jpg"
+ },
+ {
+  "n": 12,
+  "titre": "Le groupe sauvé - sa voie",
+  "qte": 0,
+  "cover": "covers/s659731.jpg"
+ },
+ {
+  "n": 13,
+  "titre": "Le Jeune compagnon Abdallaâh Ibn az-Zoubayr",
+  "qte": 0,
+  "cover": "covers/s659737.jpg"
+ },
+ {
+  "n": 14,
+  "titre": "Le Jour de la réurrection dévoilé,",
+  "qte": 0,
+  "cover": "covers/s659729.jpg"
+ },
+ {
+  "n": 15,
+  "titre": "Les Conditions à satisfaire pour tirer profit du Coran",
+  "qte": 0,
+  "cover": "covers/s659738.jpg"
+ },
+ {
+  "n": 16,
+  "titre": "Rescapés - T1",
+  "qte": 0,
+  "cover": "covers/s707928.jpg"
  }
 ]

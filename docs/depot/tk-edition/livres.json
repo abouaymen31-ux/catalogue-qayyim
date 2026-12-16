@@ -52,5 +52,36 @@
   "titre": "L'élu des sables - tome 2 - Thami Kamil",
   "qte": 0,
   "cover": "covers/009.jpg"
+ },
+ {
+  "n": 10,
+  "titre": "Face au néant",
+  "qte": 0,
+  "cover": null
+ },
+ {
+  "n": 11,
+  "titre": "Ilyas - t1 - un destin renversant",
+  "qte": 0,
+  "cover": "covers/s700839.jpg"
+ },
+ {
+  "n": 12,
+  "titre": "Ilyas - t2 - le retour",
+  "qte": 0,
+  "cover": "covers/s701816.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 14,
+  "titre": "L'élu des sables - t1",
+  "qte": 0,
+  "cover": null
+ },
+ {
+  "n": 15,
+  "titre": "Route initiatique - recueil de nouvelles",
+  "qte": 0,
+  "cover": null
  }
 ]

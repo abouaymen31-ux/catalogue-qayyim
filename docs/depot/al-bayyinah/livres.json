@@ -389,13 +389,15 @@
   "n": 65,
   "titre": "Les Omeyyades",
   "qte": 0,
-  "cover": "covers/065.jpg"
+  "cover": "covers/065.jpg",
+  "pub": "J"
  },
  {
   "n": 66,
   "titre": "Les Abbassides",
   "qte": 0,
-  "cover": "covers/066.jpg"
+  "cover": "covers/066.jpg",
+  "pub": "J"
  },
  {
   "n": 67,
@@ -533,7 +535,8 @@
   "n": 89,
   "titre": "Chapeau de paille au Maroc - Fanny L.",
   "qte": 0,
-  "cover": "covers/089.jpg"
+  "cover": "covers/089.jpg",
+  "pub": "J"
  },
  {
   "n": 90,
@@ -834,5 +837,365 @@
   "titre": "Les histoires des prophètes - As-Sa'dî",
   "qte": 0,
   "cover": "covers/139.jpg"
+ },
+ {
+  "n": 140,
+  "titre": "3 livres dans la croyance",
+  "qte": 0,
+  "cover": "covers/s690620.jpg"
+ },
+ {
+  "n": 141,
+  "titre": "50 questions & réponses concernant la croyance",
+  "qte": 0,
+  "cover": "covers/s690655.jpg"
+ },
+ {
+  "n": 142,
+  "titre": "Ahl as-sounnah - le juste milieu entre les khawârij et les mourji'ah",
+  "qte": 0,
+  "cover": "covers/s690621.jpg"
+ },
+ {
+  "n": 143,
+  "titre": "Al Muhasibi : un mystique musulman religieux et moraliste",
+  "qte": 0,
+  "cover": "covers/s700825.jpg"
+ },
+ {
+  "n": 145,
+  "titre": "At-tibyan - exposé des bonnes manières pour les lecteurs du Coran",
+  "qte": 0,
+  "cover": "covers/s700723.jpg"
+ },
+ {
+  "n": 148,
+  "titre": "Ceci est ma croyance",
+  "qte": 0,
+  "cover": "covers/s690660.jpg"
+ },
+ {
+  "n": 149,
+  "titre": "Coffret - héritage scientifique du professeur muhammad hamidullah",
+  "qte": 0,
+  "cover": "covers/s701797.jpg"
+ },
+ {
+  "n": 151,
+  "titre": "Coran bilingue 12x17 hafs bayyinah",
+  "qte": 0,
+  "cover": "covers/s700265.jpg"
+ },
+ {
+  "n": 152,
+  "titre": "Coran hafs - blanc - dorure 12x17",
+  "qte": 0,
+  "cover": "covers/s700929.jpg"
+ },
+ {
+  "n": 153,
+  "titre": "Coran hafs - bleu clair - dorure 12x17",
+  "qte": 0,
+  "cover": "covers/s700932.jpg"
+ },
+ {
+  "n": 154,
+  "titre": "Coran hafs - dorrure 12x17 - bleu foncé",
+  "qte": 0,
+  "cover": "covers/s700931.jpg"
+ },
+ {
+  "n": 155,
+  "titre": "Coran hafs - dorrure 12x17 - rose",
+  "qte": 0,
+  "cover": "covers/s700930.jpg"
+ },
+ {
+  "n": 156,
+  "titre": "De la critique de l'orientalisme à la critique de la modernité",
+  "qte": 0,
+  "cover": "covers/s704070.jpg"
+ },
+ {
+  "n": 158,
+  "titre": "Ensemble d'épîtres sur le tawhîd (majmou' at-tawhîd)",
+  "qte": 0,
+  "cover": "covers/s690635.jpg"
+ },
+ {
+  "n": 162,
+  "titre": "Explication des fondements de la sounnah",
+  "qte": 0,
+  "cover": "covers/s690666.jpg"
+ },
+ {
+  "n": 163,
+  "titre": "Explication des quatre règles (al-qawâ'id al-arba'a)",
+  "qte": 0,
+  "cover": "covers/s690636.jpg"
+ },
+ {
+  "n": 164,
+  "titre": "Explication des Trois Fondements (Hâshiyatou Thalâthah Al-Ousûl)",
+  "qte": 0,
+  "cover": "covers/s690641.jpg"
+ },
+ {
+  "n": 170,
+  "titre": "Islam et sciences humaines",
+  "qte": 0,
+  "cover": "covers/s704071.jpg"
+ },
+ {
+  "n": 171,
+  "titre": "L'art de méditer sur le Coran",
+  "qte": 0,
+  "cover": "covers/s704068.jpg"
+ },
+ {
+  "n": 174,
+  "titre": "L'heureux mariage",
+  "qte": 0,
+  "cover": "covers/s690633.jpg"
+ },
+ {
+  "n": 175,
+  "titre": "L'histoire des maisons volées - un voyage inoubliable en palestine",
+  "qte": 0,
+  "cover": "covers/s705165.jpg"
+ },
+ {
+  "n": 176,
+  "titre": "L'Islam et le savoir",
+  "qte": 0,
+  "cover": "covers/s704069.jpg"
+ },
+ {
+  "n": 177,
+  "titre": "L'Islam et le savoir - panorama de la pensée islamique contemporaine",
+  "qte": 0,
+  "cover": "covers/s701824.jpg"
+ },
+ {
+  "n": 178,
+  "titre": "L'islam, l'art de lire un livre et de penser avec méthode",
+  "qte": 0,
+  "cover": "covers/s699899.jpg"
+ },
+ {
+  "n": 182,
+  "titre": "La guérison par le Coran:sourate al baqarah est une rouqyah",
+  "qte": 0,
+  "cover": "covers/s690501.jpg"
+ },
+ {
+  "n": 184,
+  "titre": "La méthode la plus simple pour mémoriser le Coran",
+  "qte": 0,
+  "cover": "covers/s690634.jpg"
+ },
+ {
+  "n": 185,
+  "titre": "La place de l'Islam en France - Tome 2 - Entre Fantasmes et Réalités",
+  "qte": 0,
+  "cover": "covers/s697848.jpg"
+ },
+ {
+  "n": 186,
+  "titre": "La promise de jakarta - face à un leader de parti tout-puissant fâtima fait entendre sa voix",
+  "qte": 0,
+  "cover": null
+ },
+ {
+  "n": 189,
+  "titre": "La sahifa",
+  "qte": 0,
+  "cover": "covers/s700861.jpg"
+ },
+ {
+  "n": 190,
+  "titre": "La servitude",
+  "qte": 0,
+  "cover": "covers/s697851.jpg"
+ },
+ {
+  "n": 191,
+  "titre": "La signification de La ilaha illa Allah",
+  "qte": 0,
+  "cover": "covers/s690653.jpg"
+ },
+ {
+  "n": 192,
+  "titre": "La vie du Prophète - (mokhtassar)",
+  "qte": 0,
+  "cover": "covers/s690622.jpg"
+ },
+ {
+  "n": 193,
+  "titre": "Le Coran - blanc dore (traduction du sens de ses versets d'après les exégèses de référence selon la narration de hafs d'après 'âsim)",
+  "qte": 0,
+  "cover": "covers/s701946.jpg"
+ },
+ {
+  "n": 194,
+  "titre": "Le Coran et les relations internationales",
+  "qte": 0,
+  "cover": "covers/s705181.jpg"
+ },
+ {
+  "n": 195,
+  "titre": "Le célibat",
+  "qte": 0,
+  "cover": null
+ },
+ {
+  "n": 197,
+  "titre": "Le Guide de la Croyance Authentique (Al-Irshâd) - souple",
+  "qte": 0,
+  "cover": "covers/s690649.jpg"
+ },
+ {
+  "n": 200,
+  "titre": "Le manuscrit de sukayna - crépuscule d'un royaume al-andalus (1481-1502)",
+  "qte": 0,
+  "cover": null
+ },
+ {
+  "n": 202,
+  "titre": "Le phénomène coranique",
+  "qte": 0,
+  "cover": "covers/s699123.jpg"
+ },
+ {
+  "n": 203,
+  "titre": "Le polytheisme dans l'obeissance",
+  "qte": 0,
+  "cover": "covers/s690626.jpg"
+ },
+ {
+  "n": 204,
+  "titre": "Le polythéisme majeur",
+  "qte": 0,
+  "cover": "covers/s690625.jpg"
+ },
+ {
+  "n": 205,
+  "titre": "Le précepte de marrakech",
+  "qte": 0,
+  "cover": "covers/s690507.jpg"
+ },
+ {
+  "n": 209,
+  "titre": "Les concepts du Coran - tafsir thématique du Coran pour éclairer le monde actuel",
+  "qte": 0,
+  "cover": "covers/s700900.jpg"
+ },
+ {
+  "n": 211,
+  "titre": "Les invocations du matin et du soir",
+  "qte": 0,
+  "cover": "covers/s690643.jpg"
+ },
+ {
+  "n": 212,
+  "titre": "Les messages du Coran ! es-tu prêt à les recevoir ?",
+  "qte": 0,
+  "cover": "covers/s698388.jpg"
+ },
+ {
+  "n": 213,
+  "titre": "Les mérites et les conditions de la parole de l'unicité",
+  "qte": 0,
+  "cover": "covers/s690667.jpg"
+ },
+ {
+  "n": 214,
+  "titre": "Les qualités de l'épouse vertueuse",
+  "qte": 0,
+  "cover": "covers/s700127.jpg"
+ },
+ {
+  "n": 215,
+  "titre": "Les règles de fiqh et ses fondements",
+  "qte": 0,
+  "cover": "covers/s690503.jpg"
+ },
+ {
+  "n": 216,
+  "titre": "Les règles du commerce de l'héritage du jugement et des témoignages selon le rite hanbalite",
+  "qte": 0,
+  "cover": "covers/s690508.jpg"
+ },
+ {
+  "n": 218,
+  "titre": "Les sahâbiyyât un exemple à suivre",
+  "qte": 0,
+  "cover": "covers/s690498.jpg"
+ },
+ {
+  "n": 219,
+  "titre": "Les signes de l'heure",
+  "qte": 0,
+  "cover": "covers/s690651.jpg"
+ },
+ {
+  "n": 222,
+  "titre": "Mohamed al bachir al ibrahimi",
+  "qte": 0,
+  "cover": null
+ },
+ {
+  "n": 223,
+  "titre": "Mon cœur a pleuré vos absences",
+  "qte": 0,
+  "cover": "covers/s701657.jpg"
+ },
+ {
+  "n": 225,
+  "titre": "Oumdat Al Fiqh- La jurisprudence des adorations selon le rite hanbalite - Ibn Qudamah al-Maqdisî",
+  "qte": 0,
+  "cover": "covers/s690668.jpg"
+ },
+ {
+  "n": 226,
+  "titre": "Paroles de prophete",
+  "qte": 0,
+  "cover": "covers/s700673.jpg"
+ },
+ {
+  "n": 227,
+  "titre": "POURQUOI DIEU NOUS ENJOINT-IL DE L'ADORER - réponse à l'objection athée qui évacue toute sagesse derrière le Premier commandement divin à la base du monothéisme",
+  "qte": 0,
+  "cover": "covers/s700179.jpg"
+ },
+ {
+  "n": 228,
+  "titre": "Recueil d'épitres bénéfiques sur la croyance authentique volume 1",
+  "qte": 0,
+  "cover": "covers/s690638.jpg"
+ },
+ {
+  "n": 230,
+  "titre": "Riyad al-salihin - les jardins des vertueux les jardins des vertueux - les jardins des vertueux",
+  "qte": 0,
+  "cover": "covers/s700264.jpg"
+ },
+ {
+  "n": 233,
+  "titre": "Saint Coran arabe français couverture aléatoire et dorure ( hafs)",
+  "qte": 0,
+  "cover": "covers/s699558.jpg"
+ },
+ {
+  "n": 234,
+  "titre": "Sharh kitâb at-tawhid - résumé de l'explication du livre du monothéisme",
+  "qte": 0,
+  "cover": "covers/s689137.jpg"
+ },
+ {
+  "n": 235,
+  "titre": "Une autre histoire de l'alliance abrahamique - quand la anisssance de jésus signe la fin des prophètes de la lignée d'israël et annonce muhammad",
+  "qte": 0,
+  "cover": null
  }
 ]

@@ -3,7 +3,8 @@
   "n": 1,
   "titre": "Abi, raconte-moi ton histoire",
   "qte": 0,
-  "cover": "covers/001.jpg"
+  "cover": "covers/001.jpg",
+  "pub": "J"
  },
  {
   "n": 2,
@@ -23,13 +24,15 @@
   "n": 4,
   "titre": "Jeddah, raconte-moi ton histoire",
   "qte": 0,
-  "cover": "covers/004.jpg"
+  "cover": "covers/004.jpg",
+  "pub": "J"
  },
  {
   "n": 5,
   "titre": "Jeddi, raconte-moi ton histoire",
   "qte": 0,
-  "cover": "covers/005.jpg"
+  "cover": "covers/005.jpg",
+  "pub": "J"
  },
  {
   "n": 6,
@@ -56,7 +59,8 @@
   "n": 9,
   "titre": "Oumi, raconte-moi ton histoire",
   "qte": 0,
-  "cover": "covers/009.jpg"
+  "cover": "covers/009.jpg",
+  "pub": "J"
  },
  {
   "n": 10,

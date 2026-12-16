@@ -58,5 +58,89 @@
   "titre": "Le coeur éprouvé (Ibn Abî Ad-Dunyâ)",
   "qte": 0,
   "cover": "covers/010.jpg"
+ },
+ {
+  "n": 11,
+  "titre": "Al-wasiyyah - la recommandation d'ibn qudama",
+  "qte": 0,
+  "cover": "covers/s706264.jpg"
+ },
+ {
+  "n": 14,
+  "titre": "Dham at-ta'wil - condamnation de l'interprétation spéculative",
+  "qte": 0,
+  "cover": "covers/s706263.jpg"
+ },
+ {
+  "n": 16,
+  "titre": "L'ascétisme - renouer au bas-monde",
+  "qte": 0,
+  "cover": "covers/s706249.jpg"
+ },
+ {
+  "n": 17,
+  "titre": "L'interdiction d'étudier les livres de théologie spéculative",
+  "qte": 0,
+  "cover": "covers/s706252.jpg"
+ },
+ {
+  "n": 18,
+  "titre": "Le succès des successeurs se trouve dans la croyance des prédécesseurs",
+  "qte": 0,
+  "cover": "covers/s706262.jpg"
+ },
+ {
+  "n": 19,
+  "titre": "Le tawassul et l'istighatha selon les hanbalis",
+  "qte": 0,
+  "cover": "covers/s706260.jpg"
+ },
+ {
+  "n": 20,
+  "titre": "Les conseils et les exhortations d'abd al-qadir al-jilani",
+  "qte": 0,
+  "cover": "covers/s706257.jpg"
+ },
+ {
+  "n": 21,
+  "titre": "Les croyances des partisans de l'orthodoxie de l'Islam",
+  "qte": 0,
+  "cover": "covers/s706250.jpg"
+ },
+ {
+  "n": 22,
+  "titre": "Les foudres divines - en réfutation du wahhabisme",
+  "qte": 0,
+  "cover": "covers/s706251.jpg"
+ },
+ {
+  "n": 23,
+  "titre": "Les hanbalis & les attributs d'Allah",
+  "qte": 0,
+  "cover": "covers/s706265.jpg"
+ },
+ {
+  "n": 24,
+  "titre": "Les massacres et les déviances théologiques du wahhabisme - a la lumière des paroles des historiens et savants wahhabis",
+  "qte": 0,
+  "cover": "covers/s706259.jpg"
+ },
+ {
+  "n": 25,
+  "titre": "Les sermons d'ibn al-jawzi - des paroles qui éveillent les cœurs et éclairent les esprits",
+  "qte": 0,
+  "cover": "covers/s706255.jpg"
+ },
+ {
+  "n": 26,
+  "titre": "Mukhtasar al-ifadat - t1 - chapitre croyance",
+  "qte": 0,
+  "cover": "covers/s706266.jpg"
+ },
+ {
+  "n": 27,
+  "titre": "Mukhtasar al-ifadat - t2 - chapitre les bonnes manieres",
+  "qte": 0,
+  "cover": "covers/s706267.jpg"
  }
 ]

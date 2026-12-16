@@ -15,13 +15,15 @@
   "n": 3,
   "titre": "Al 3arabiya fi al rawda ( l'arabe à la Maternelle, Cahier d'activité niveau 1 - 3 ans)",
   "qte": 0,
-  "cover": "covers/003.jpg"
+  "cover": "covers/003.jpg",
+  "pub": "J"
  },
  {
   "n": 4,
   "titre": "Al 3arabiya fi al rawda ( l'arabe à la Maternelle, Livre niveau 1 - 3 ans)",
   "qte": 0,
-  "cover": "covers/004.jpg"
+  "cover": "covers/004.jpg",
+  "pub": "J"
  },
  {
   "n": 5,
@@ -51,7 +53,8 @@
   "n": 9,
   "titre": "Al arabiya fi alrawda 5 -6 ans / maternelle - grande section \"cahier d'écriture et du g...",
   "qte": 0,
-  "cover": "covers/009.jpg"
+  "cover": "covers/009.jpg",
+  "pub": "J"
  },
  {
   "n": 10,
@@ -63,7 +66,8 @@
   "n": 11,
   "titre": "Al arabiyya fil rawda niv 3 (5-6 ans) cahier d'exercices",
   "qte": 0,
-  "cover": "covers/011.jpg"
+  "cover": "covers/011.jpg",
+  "pub": "J"
  },
  {
   "n": 12,
@@ -87,13 +91,15 @@
   "n": 15,
   "titre": "Ata3alam al 3arabiya ( J'apprends l'arabe niveau 1 - 6 ans)",
   "qte": 0,
-  "cover": "covers/015.jpg"
+  "cover": "covers/015.jpg",
+  "pub": "J"
  },
  {
   "n": 16,
   "titre": "Ata3alam al 3arabiya ( J'apprends l'arabe niveau 3 - 8 ans) Livre",
   "qte": 0,
-  "cover": "covers/016.jpg"
+  "cover": "covers/016.jpg",
+  "pub": "J"
  },
  {
   "n": 17,

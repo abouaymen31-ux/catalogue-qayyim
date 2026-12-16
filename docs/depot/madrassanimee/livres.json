@@ -39,7 +39,8 @@
   "n": 7,
   "titre": "La famille du Prophète - tome 5 - les enfants du Prophète",
   "qte": 0,
-  "cover": "covers/007.jpg"
+  "cover": "covers/007.jpg",
+  "pub": "J"
  },
  {
   "n": 8,
@@ -59,5 +60,71 @@
   "titre": "Il était une fois les Noms d’Allah - manuel d'activités",
   "qte": 0,
   "cover": "covers/010.jpg"
+ },
+ {
+  "n": 11,
+  "titre": "Il était une fois... - les noms d'Allah",
+  "qte": 0,
+  "cover": "covers/s702315.jpg"
+ },
+ {
+  "n": 12,
+  "titre": "Il était une fois... - les pilliers de la foi",
+  "qte": 0,
+  "cover": "covers/s702313.jpg"
+ },
+ {
+  "n": 14,
+  "titre": "Le jeu des 7 familles - le jeûne",
+  "qte": 0,
+  "cover": "covers/s702325.jpg"
+ },
+ {
+  "n": 15,
+  "titre": "Le jeu des 7 familles - les compagnons du Prophète ﷺ",
+  "qte": 0,
+  "cover": "covers/s702328.jpg"
+ },
+ {
+  "n": 16,
+  "titre": "Le jeu des 7 familles : la prière",
+  "qte": 0,
+  "cover": "covers/s702324.jpg"
+ },
+ {
+  "n": 17,
+  "titre": "Le jeu des 7 familles : la zakât l'aumône légale",
+  "qte": 0,
+  "cover": "covers/s705355.jpg"
+ },
+ {
+  "n": 18,
+  "titre": "Les 'Abdullah (4) - Héros de l'Islam - Les compagnons du prophète",
+  "qte": 0,
+  "cover": "covers/s702309.jpg"
+ },
+ {
+  "n": 19,
+  "titre": "Les Aws - Héros de l'Islam - Les compagnons du prophète",
+  "qte": 0,
+  "cover": "covers/s702311.jpg"
+ },
+ {
+  "n": 20,
+  "titre": "Les esclaves affranchis - Héros de l'Islam - Les compagnons du prophète",
+  "qte": 0,
+  "cover": "covers/s702310.jpg"
+ },
+ {
+  "n": 21,
+  "titre": "Les grands Mouhajirouns (3) - Héros de l'Islam - Les compagnons du prophète",
+  "qte": 0,
+  "cover": "covers/s702308.jpg"
+ },
+ {
+  "n": 22,
+  "titre": "Les promis au Paradis (2) - Héros de l'Islam - Les compagnons du prophète",
+  "qte": 0,
+  "cover": "covers/s702307.jpg"
  }
 ]

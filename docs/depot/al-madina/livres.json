@@ -123,7 +123,8 @@
   "n": 21,
   "titre": "Ô Mon enfant sache que l'envoyé de Dieu T'aime ! - 'Abd Allah Al-Bûsa'îdî",
   "qte": 0,
-  "cover": "covers/021.jpg"
+  "cover": "covers/021.jpg",
+  "pub": "J"
  },
  {
   "n": 22,
@@ -135,7 +136,8 @@
   "n": 23,
   "titre": "Maîtriser sa colère et celle de son enfant - Adil Athi AbdAllah",
   "qte": 0,
-  "cover": "covers/023.jpg"
+  "cover": "covers/023.jpg",
+  "pub": "J"
  },
  {
   "n": 24,
@@ -195,7 +197,8 @@
   "n": 33,
   "titre": "Questions Embarrassantes de nos Enfants - Réponses et Solutions - 'AbdAllah 'Abd Al-Mu'ti",
   "qte": 0,
-  "cover": "covers/033.jpg"
+  "cover": "covers/033.jpg",
+  "pub": "J"
  },
  {
   "n": 34,
@@ -231,7 +234,8 @@
   "n": 39,
   "titre": "Protégeons nos enfants de l'envie et du mauvais œil - Dr AbdAllah Abd Al-mu'ti",
   "qte": 0,
-  "cover": "covers/039.jpg"
+  "cover": "covers/039.jpg",
+  "pub": "J"
  },
  {
   "n": 40,
@@ -485,5 +489,144 @@
   "titre": "Recommandations du Prophète à ceux qui aspirent au bonheur - Usama Nuayn Mustapha",
   "qte": 0,
   "cover": "covers/081.jpg"
+ },
+ {
+  "n": 82,
+  "titre": "'Aisha La Bien-Aimée de Notre Prophète",
+  "qte": 0,
+  "cover": "covers/s706897.jpg"
+ },
+ {
+  "n": 84,
+  "titre": "Adam père de l'humanité - l'histoire detaillée de l'homme",
+  "qte": 0,
+  "cover": "covers/s705714.jpg"
+ },
+ {
+  "n": 85,
+  "titre": "Attarghib wattarhib - hadiths inspirant sur le désir du paradis et la crainte de l'enfer",
+  "qte": 0,
+  "cover": "covers/s705706.jpg"
+ },
+ {
+  "n": 86,
+  "titre": "Aux Cœurs Brisés",
+  "qte": 0,
+  "cover": "covers/s706882.jpg"
+ },
+ {
+  "n": 89,
+  "titre": "Commentaire",
+  "qte": 0,
+  "cover": "covers/s702281.jpg"
+ },
+ {
+  "n": 90,
+  "titre": "Commentaires sur l'authentique de la médecine prophétique",
+  "qte": 0,
+  "cover": "covers/s705819.jpg"
+ },
+ {
+  "n": 91,
+  "titre": "Commentaires sur les grands Peches",
+  "qte": 0,
+  "cover": "covers/s672986.jpg"
+ },
+ {
+  "n": 93,
+  "titre": "Dialogue",
+  "qte": 0,
+  "cover": "covers/s702282.jpg"
+ },
+ {
+  "n": 95,
+  "titre": "Explication du livre : Les Jardins des Vertueux Tome 1",
+  "qte": 0,
+  "cover": "covers/s674985.jpg"
+ },
+ {
+  "n": 98,
+  "titre": "Histoires merveilleuses et inédites - Récits des pieux prédécesseurs et des contemporains: remplacée par 9789954948521",
+  "qte": 0,
+  "cover": "covers/s704058.jpg"
+ },
+ {
+  "n": 101,
+  "titre": "J'aime mon épouse",
+  "qte": 0,
+  "cover": "covers/s665249.jpg"
+ },
+ {
+  "n": 106,
+  "titre": "La baraka - la bénédiction, comment l'avoir dans son temps, dans ses biens, et dans toutes des affaires ?",
+  "qte": 0,
+  "cover": "covers/s705715.jpg"
+ },
+ {
+  "n": 108,
+  "titre": "La prière d'alfajr - ses mérites et comment y etre assidu ?",
+  "qte": 0,
+  "cover": "covers/s705807.jpg"
+ },
+ {
+  "n": 109,
+  "titre": "La prière d'istikhara - la prière de consultation",
+  "qte": 0,
+  "cover": "covers/s705814.jpg"
+ },
+ {
+  "n": 112,
+  "titre": "Le bonheur dans la pratique de la sourate al-furquan",
+  "qte": 0,
+  "cover": "covers/s705712.jpg"
+ },
+ {
+  "n": 115,
+  "titre": "Les adorations du coeur - et leur effet sur le quotidien du croyant",
+  "qte": 0,
+  "cover": "covers/s705705.jpg"
+ },
+ {
+  "n": 116,
+  "titre": "Les astuces de satan pour corrompre les coeur",
+  "qte": 0,
+  "cover": "covers/s673596.jpg"
+ },
+ {
+  "n": 117,
+  "titre": "Les jardins des vertueux expliqué à nos jeunes",
+  "qte": 0,
+  "cover": "covers/s705710.jpg"
+ },
+ {
+  "n": 119,
+  "titre": "Les mérites du dhikr d'Allah - Cent enseignement tirés du dhikr",
+  "qte": 0,
+  "cover": "covers/s706918.jpg"
+ },
+ {
+  "n": 120,
+  "titre": "Maladies faussement attribuées aux djinns et au mauvais oeil",
+  "qte": 0,
+  "cover": "covers/s703996.jpg"
+ },
+ {
+  "n": 122,
+  "titre": "Omment me repentir tels les pieux ?",
+  "qte": 0,
+  "cover": "covers/s705806.jpg"
+ },
+ {
+  "n": 123,
+  "titre": "Polygamie - ou ton mari a toi seule ?",
+  "qte": 0,
+  "cover": "covers/s705809.jpg"
+ },
+ {
+  "n": 125,
+  "titre": "Questions embarassantes de nos enfants - réponses et solutions",
+  "qte": 0,
+  "cover": "covers/s703809.jpg",
+  "pub": "J"
  }
 ]

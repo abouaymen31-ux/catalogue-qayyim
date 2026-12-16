@@ -10,5 +10,42 @@
   "titre": "Savoir lire le Coran : le comprendre et entrer dans son univers - Vincent Souleymane",
   "qte": 0,
   "cover": "covers/002.jpg"
+ },
+ {
+  "n": 5,
+  "titre": "Ensorcelée",
+  "qte": 0,
+  "cover": "covers/s701454.jpg"
+ },
+ {
+  "n": 6,
+  "titre": "Les aventures de Nouramys - Tome 1",
+  "qte": 0,
+  "cover": "covers/s701970.jpg"
+ },
+ {
+  "n": 7,
+  "titre": "Ma sœur, ta vie ton épreuve",
+  "qte": 0,
+  "cover": "covers/s701453.jpg"
+ },
+ {
+  "n": 8,
+  "titre": "Mes douces pensées - pour une paix intérieure",
+  "qte": 0,
+  "cover": "covers/s701965.jpg"
+ },
+ {
+  "n": 9,
+  "titre": "Papa",
+  "qte": 0,
+  "cover": "covers/s701455.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 10,
+  "titre": "Quand les mots crient en silence",
+  "qte": 0,
+  "cover": "covers/s705837.jpg"
  }
 ]

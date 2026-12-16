@@ -461,5 +461,235 @@
   "titre": "Épreuves & délivrance : récits authentiques de la vie des prophètes et des pieux prédécesseurs",
   "qte": 0,
   "cover": "covers/077.jpg"
+ },
+ {
+  "n": 81,
+  "titre": "Ce que tout musulman et musulmane doivent imperativement savoir",
+  "qte": 0,
+  "cover": "covers/s706651.jpg"
+ },
+ {
+  "n": 83,
+  "titre": "Commentaire du livre \"Les Leçons importantes à l'ensemble de la communauté\" - Texte bilingue vocalisé",
+  "qte": 0,
+  "cover": "covers/s690604.jpg"
+ },
+ {
+  "n": 84,
+  "titre": "Commentaire du livre: al 'aqida al wasitiyya - la profession de foi d'ibn tawmiyya",
+  "qte": 0,
+  "cover": "covers/s704520.jpg"
+ },
+ {
+  "n": 85,
+  "titre": "Conseils aux femmes musulmanes - Suivi de questions-réponses",
+  "qte": 0,
+  "cover": "covers/s700906.jpg"
+ },
+ {
+  "n": 86,
+  "titre": "Conseils pour la femme musulmane",
+  "qte": 0,
+  "cover": "covers/s706659.jpg"
+ },
+ {
+  "n": 88,
+  "titre": "Explication des noms d'Allah (Cheikh 'Abd Al-Razzaq Al-Badr)",
+  "qte": 0,
+  "cover": "covers/s704518.jpg"
+ },
+ {
+  "n": 89,
+  "titre": "Fatwas a l'usage des convertis et de ceux qui debutent en Islam",
+  "qte": 0,
+  "cover": "covers/s706642.jpg"
+ },
+ {
+  "n": 90,
+  "titre": "Histoire de la croyance islamique",
+  "qte": 0,
+  "cover": "covers/s706653.jpg"
+ },
+ {
+  "n": 91,
+  "titre": "J'éduque mon enfant",
+  "qte": 0,
+  "cover": "covers/s703797.jpg"
+ },
+ {
+  "n": 92,
+  "titre": "L'abandon de la prière - Musulman ou mécréant ?",
+  "qte": 0,
+  "cover": "covers/s702563.jpg"
+ },
+ {
+  "n": 94,
+  "titre": "L'authentique des histoires des prophètes",
+  "qte": 0,
+  "cover": "covers/s702385.jpg"
+ },
+ {
+  "n": 95,
+  "titre": "L'enfer et ses supplices d'après ibn kathir",
+  "qte": 0,
+  "cover": "covers/s701846.jpg"
+ },
+ {
+  "n": 96,
+  "titre": "L'essentiel des erreurs relatives à la prière",
+  "qte": 0,
+  "cover": "covers/s706374.jpg"
+ },
+ {
+  "n": 99,
+  "titre": "La prière du voyageur",
+  "qte": 0,
+  "cover": "covers/s704519.jpg"
+ },
+ {
+  "n": 100,
+  "titre": "La Pureté du Cœur",
+  "qte": 0,
+  "cover": "covers/s706615.jpg"
+ },
+ {
+  "n": 101,
+  "titre": "La révélation du saint Coran - les hadiths authentiques expliquant leurs circonstances",
+  "qte": 0,
+  "cover": "covers/s704544.jpg"
+ },
+ {
+  "n": 102,
+  "titre": "La science les savants - et la conduite que doivent adopter les etudiants",
+  "qte": 0,
+  "cover": "covers/s706644.jpg"
+ },
+ {
+  "n": 103,
+  "titre": "La vie du prophète Muhammad - Sa vie en quelques lignes",
+  "qte": 0,
+  "cover": "covers/s702339.jpg"
+ },
+ {
+  "n": 104,
+  "titre": "Le chant et la musique - À la lumière du coran, de la sunnah et des citations des compagnons",
+  "qte": 0,
+  "cover": "covers/s706376.jpg"
+ },
+ {
+  "n": 105,
+  "titre": "Le commentaire des 3 principes fondamentaux de cheikh Sâlih El-Fawzân",
+  "qte": 0,
+  "cover": "covers/s698591.jpg"
+ },
+ {
+  "n": 107,
+  "titre": "Le divorce - ses causes et ses remèdes",
+  "qte": 0,
+  "cover": "covers/s706628.jpg"
+ },
+ {
+  "n": 108,
+  "titre": "Le faux messie et le retour de issa fils de marie",
+  "qte": 0,
+  "cover": null
+ },
+ {
+  "n": 112,
+  "titre": "Le Repentir",
+  "qte": 0,
+  "cover": "covers/s706617.jpg"
+ },
+ {
+  "n": 113,
+  "titre": "Le voile de la femme musulmane",
+  "qte": 0,
+  "cover": "covers/s669781.jpg"
+ },
+ {
+  "n": 114,
+  "titre": "Le voile de la femme musulmane - dans le coran et la sunna",
+  "qte": 0,
+  "cover": "covers/s705016.jpg"
+ },
+ {
+  "n": 115,
+  "titre": "Le voyage nocture et l'ascencion du Prophète",
+  "qte": 0,
+  "cover": "covers/s704521.jpg"
+ },
+ {
+  "n": 117,
+  "titre": "Les 4 califes",
+  "qte": 0,
+  "cover": "covers/s689949.jpg"
+ },
+ {
+  "n": 118,
+  "titre": "Les djinns",
+  "qte": 0,
+  "cover": "covers/s704985.jpg"
+ },
+ {
+  "n": 119,
+  "titre": "Les lumières de la Prière (Kanadîl A-Salât)",
+  "qte": 0,
+  "cover": "covers/s698162.jpg"
+ },
+ {
+  "n": 121,
+  "titre": "Les quatre imams - à l'origine des quatre écoles de jurisprudence",
+  "qte": 0,
+  "cover": "covers/s698329.jpg"
+ },
+ {
+  "n": 122,
+  "titre": "Les repentis (kitâb at-tawwâbîn)",
+  "qte": 0,
+  "cover": "covers/a122.jpg"
+ },
+ {
+  "n": 123,
+  "titre": "Les ruses de satan cartonné - 0",
+  "qte": 0,
+  "cover": "covers/s702283.jpg"
+ },
+ {
+  "n": 127,
+  "titre": "Pourquoi tu fume ?",
+  "qte": 0,
+  "cover": "covers/s706652.jpg"
+ },
+ {
+  "n": 129,
+  "titre": "Sourate al-falaq - français",
+  "qte": 0,
+  "cover": "covers/s702759.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 130,
+  "titre": "Sourate al-ikhlass - français",
+  "qte": 0,
+  "cover": "covers/s702758.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 131,
+  "titre": "Surah al -falaq - anglais",
+  "qte": 0,
+  "cover": "covers/s702762.jpg"
+ },
+ {
+  "n": 132,
+  "titre": "Surah al-ikhlass - anglais",
+  "qte": 0,
+  "cover": "covers/s702761.jpg"
+ },
+ {
+  "n": 133,
+  "titre": "Zâd Al-Ma'âd - Se préparer pour l'au-delà en adoptant la conduite du prophète",
+  "qte": 0,
+  "cover": "covers/s706566.jpg"
  }
 ]

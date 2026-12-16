@@ -3,7 +3,8 @@
   "n": 1,
   "titre": "Les Prophètes, Le jeu - 400 questions et Défis ! (Dès 7 ans)",
   "qte": 0,
-  "cover": "covers/001.jpg"
+  "cover": "covers/001.jpg",
+  "pub": "J"
  },
  {
   "n": 2,
@@ -57,6 +58,77 @@
   "n": 10,
   "titre": "Ma première histoire du Prophète Muhammad",
   "qte": 0,
-  "cover": "covers/010.jpg"
+  "cover": "covers/010.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 11,
+  "titre": "Al masjid - Jeu de société",
+  "qte": 0,
+  "cover": "covers/s691289.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 12,
+  "titre": "Deen challenge",
+  "qte": 0,
+  "cover": "covers/s701884.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 13,
+  "titre": "Jawâb Speed - Attrapez vite, répondez juste !",
+  "qte": 0,
+  "cover": "covers/s702133.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 14,
+  "titre": "Je donne des couleurs à mes invocations",
+  "qte": 0,
+  "cover": "covers/s715062.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 15,
+  "titre": "Jeu les 7 familles dans le Coran",
+  "qte": 0,
+  "cover": "covers/s705082.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 16,
+  "titre": "La maison en arabe - puzzle duo (boîte métallique)",
+  "qte": 0,
+  "cover": "covers/s705094.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 17,
+  "titre": "Les fruits et légumes en arabe - puzzle duo (boîte métallique)",
+  "qte": 0,
+  "cover": "covers/s705085.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 18,
+  "titre": "Les Prophètes - Le jeu",
+  "qte": 0,
+  "cover": "covers/s702136.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 19,
+  "titre": "Master deen junior - 2 à 10 joueurs, à partir de 7 ans",
+  "qte": 0,
+  "cover": "covers/s702134.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 20,
+  "titre": "Puzzle Les lettres arabes - Puzzle de 2 pièces : 7 jeux évolutifs",
+  "qte": 0,
+  "cover": "covers/s702131.jpg",
+  "pub": "J"
  }
 ]

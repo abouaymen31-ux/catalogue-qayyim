@@ -58,5 +58,49 @@
   "titre": "Al Ifadah ar-Rachida : Les 40 Hadiths de Nawawi commentés (Français-Arabe)",
   "qte": 0,
   "cover": "covers/010.jpg"
+ },
+ {
+  "n": 11,
+  "titre": "Al ifadah ar-rachida",
+  "qte": 0,
+  "cover": "covers/s705759.jpg"
+ },
+ {
+  "n": 12,
+  "titre": "Grammaire simplifiée (ar)",
+  "qte": 0,
+  "cover": "covers/s701612.jpg"
+ },
+ {
+  "n": 13,
+  "titre": "J'apprends l'arabe (niveau 1) de la madrassah",
+  "qte": 0,
+  "cover": "covers/s701610.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 14,
+  "titre": "J'apprends l'arabe (niveau 2)",
+  "qte": 0,
+  "cover": "covers/s701611.jpg"
+ },
+ {
+  "n": 15,
+  "titre": "Khatim an nabiyine",
+  "qte": 0,
+  "cover": "covers/s701609.jpg"
+ },
+ {
+  "n": 16,
+  "titre": "La science de la lecture tilawa",
+  "qte": 0,
+  "cover": "covers/s705749.jpg"
+ },
+ {
+  "n": 17,
+  "titre": "Qissassou n'nabiyine",
+  "qte": 0,
+  "cover": "covers/s705359.jpg",
+  "pub": "J"
  }
 ]

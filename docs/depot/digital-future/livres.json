@@ -30,7 +30,8 @@
   "n": 5,
   "titre": "Apprendre l'orthographe arabe aux enfants - Niveau 4 : Hamza médiane, règles d'écriture & exercices - Arabe - تعليم الإملاء للصغار - المستوى الرابع",
   "qte": 0,
-  "cover": "covers/005.jpg"
+  "cover": "covers/005.jpg",
+  "pub": "J"
  },
  {
   "n": 6,
@@ -287,7 +288,8 @@
   "n": 43,
   "titre": "Cahiers d'exercices - Exercices de calligraphie (6-7 ans) - Arabe - كراسي للتمارين : تمارين الخط - عربي",
   "qte": 0,
-  "cover": "covers/043.jpg"
+  "cover": "covers/043.jpg",
+  "pub": "J"
  },
  {
   "n": 44,
@@ -1242,13 +1244,15 @@
   "n": 187,
   "titre": "Mes premiers livres - Coffret éducatif bilingue (Arabe / Français)",
   "qte": 0,
-  "cover": "covers/187.jpg"
+  "cover": "covers/187.jpg",
+  "pub": "J"
  },
  {
   "n": 188,
   "titre": "Mes premiers pas - Exercices « Trace et colle » - 2 à 3 ans (Arabe)",
   "qte": 0,
-  "cover": "covers/188.jpg"
+  "cover": "covers/188.jpg",
+  "pub": "J"
  },
  {
   "n": 189,
@@ -1336,19 +1340,22 @@
   "n": 201,
   "titre": "Mon premier livre - Les nombres (ouvrage en arabe)",
   "qte": 0,
-  "cover": null
+  "cover": null,
+  "pub": "J"
  },
  {
   "n": 202,
   "titre": "Mon premier livre : Formes (français/arabe)",
   "qte": 0,
-  "cover": "covers/202.jpg"
+  "cover": "covers/202.jpg",
+  "pub": "J"
  },
  {
   "n": 203,
   "titre": "Mon premier livre : Les opposés (français/arabe)",
   "qte": 0,
-  "cover": "covers/203.jpg"
+  "cover": "covers/203.jpg",
+  "pub": "J"
  },
  {
   "n": 204,

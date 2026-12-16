@@ -645,7 +645,8 @@
   "titre": "Arc-en-ciel – Manuel d'enseignement des bases de l'islam – volume 1",
   "qte": 0,
   "cover": "covers/103.jpg",
-  "serie": "Arc-en-ciel"
+  "serie": "Arc-en-ciel",
+  "pub": "J"
  },
  {
   "n": 104,
@@ -863,7 +864,8 @@
   "n": 137,
   "titre": "Mon enfant a besoin d'aide ! Solutions aux 10 problèmes les plus courants",
   "qte": 0,
-  "cover": "covers/137.jpg"
+  "cover": "covers/137.jpg",
+  "pub": "J"
  },
  {
   "n": 138,
@@ -1246,14 +1248,16 @@
   "titre": "L'histoire du compagnon : Othman ibn Affân",
   "qte": 0,
   "cover": "covers/200.jpg",
-  "serie": "L'histoire du compagnon"
+  "serie": "L'histoire du compagnon",
+  "pub": "J"
  },
  {
   "n": 201,
   "titre": "L'histoire du compagnon : Ali ibn Abi Tâlib",
   "qte": 0,
   "cover": "covers/201.jpg",
-  "serie": "L'histoire du compagnon"
+  "serie": "L'histoire du compagnon",
+  "pub": "J"
  },
  {
   "n": 202,
@@ -1302,7 +1306,8 @@
   "n": 209,
   "titre": "Nos enfants et les réseaux sociaux : sensibiliser sans culpabiliser",
   "qte": 0,
-  "cover": "covers/209.jpg"
+  "cover": "covers/209.jpg",
+  "pub": "J"
  },
  {
   "n": 210,
@@ -1558,5 +1563,530 @@
   "titre": "Le mariage tardif : problèmes et solutions",
   "qte": 0,
   "cover": "covers/251.jpg"
+ },
+ {
+  "n": 252,
+  "titre": "10 regles dans la droiture",
+  "qte": 0,
+  "cover": "covers/s698791.jpg"
+ },
+ {
+  "n": 253,
+  "titre": "120 invocations protectrices (beige) - contre la sorcellerie, le mauvais œil et les djinns -français arabe phonétique",
+  "qte": 0,
+  "cover": "covers/s702831.jpg"
+ },
+ {
+  "n": 254,
+  "titre": "40 hadiths d'al nawawi - rose",
+  "qte": 0,
+  "cover": "covers/s704304.jpg"
+ },
+ {
+  "n": 255,
+  "titre": "40 hadiths d'al nawawi blanc",
+  "qte": 0,
+  "cover": "covers/s704305.jpg"
+ },
+ {
+  "n": 256,
+  "titre": "40 hadiths nawawi - gris clair",
+  "qte": 0,
+  "cover": "covers/s704306.jpg"
+ },
+ {
+  "n": 257,
+  "titre": "50 conseils pour un mariage épanoui",
+  "qte": 0,
+  "cover": "covers/s704182.jpg"
+ },
+ {
+  "n": 259,
+  "titre": "99 noms d'Allah - mieux le conaître pour mieux l'adorer",
+  "qte": 0,
+  "cover": "covers/s700086.jpg"
+ },
+ {
+  "n": 260,
+  "titre": "99 noms d'Allah - mieux le connaître pour mieux l'adorer - calendrier chevalet beige",
+  "qte": 0,
+  "cover": "covers/s700085.jpg"
+ },
+ {
+  "n": 261,
+  "titre": "99 noms d'Allah - rose clair remplacee par 9782875452689",
+  "qte": 0,
+  "cover": "covers/s702444.jpg"
+ },
+ {
+  "n": 262,
+  "titre": "99 noms d'Allah - rose lilas",
+  "qte": 0,
+  "cover": "covers/s702440.jpg"
+ },
+ {
+  "n": 263,
+  "titre": "Abou Bakr As-siddiq",
+  "qte": 0,
+  "cover": "covers/s701359.jpg"
+ },
+ {
+  "n": 267,
+  "titre": "Arc-en-ciel 2 remplacée par 9782875452511",
+  "qte": 0,
+  "cover": "covers/s698233.jpg"
+ },
+ {
+  "n": 268,
+  "titre": "Arc-en-ciel 6",
+  "qte": 0,
+  "cover": "covers/s701524.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 269,
+  "titre": "Arc-En-Ciel Volume 6: Manuel d'Enseignement Pédagogique des Bases de l'Islam remplacé par 9782875453082",
+  "qte": 0,
+  "cover": "covers/s689805.jpg"
+ },
+ {
+  "n": 271,
+  "titre": "Cahier d'écriture 21x29,7cm avec la marge à droite pour écrire en arabe (64 pages)",
+  "qte": 0,
+  "cover": "covers/s700073.jpg"
+ },
+ {
+  "n": 272,
+  "titre": "Cahier de brouillon orange a5 - daftari - 64 pages",
+  "qte": 0,
+  "cover": "covers/s701523.jpg"
+ },
+ {
+  "n": 273,
+  "titre": "Cheminer vers Allah",
+  "qte": 0,
+  "cover": "covers/s705146.jpg"
+ },
+ {
+  "n": 277,
+  "titre": "Comment vaincre le Waswâs - Les insufflations du diable",
+  "qte": 0,
+  "cover": "covers/s702821.jpg"
+ },
+ {
+  "n": 278,
+  "titre": "Comprendre les noms d'Allah remplacer par 9782875452696",
+  "qte": 0,
+  "cover": "covers/s683621.jpg"
+ },
+ {
+  "n": 279,
+  "titre": "Devenir un meilleur musulman",
+  "qte": 0,
+  "cover": "covers/s698776.jpg"
+ },
+ {
+  "n": 280,
+  "titre": "Dialogue constructif entre sunnites et chiites",
+  "qte": 0,
+  "cover": "covers/s698735.jpg"
+ },
+ {
+  "n": 281,
+  "titre": "Découvrir le Prophète muhammad",
+  "qte": 0,
+  "cover": "covers/s704234.jpg"
+ },
+ {
+  "n": 283,
+  "titre": "J'aime l'arabe - Niveau 1 - Français / Arabe - أحب العربية - المستوى 1 - الفرنسية / العربية",
+  "qte": 0,
+  "cover": "covers/s710160.jpg"
+ },
+ {
+  "n": 284,
+  "titre": "J'apprends a prier comme le Prophète ﷺ - fille",
+  "qte": 0,
+  "cover": "covers/s701355.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 285,
+  "titre": "J'apprends ma langue (1er niveau)",
+  "qte": 0,
+  "cover": "covers/s701527.jpg"
+ },
+ {
+  "n": 286,
+  "titre": "J'apprends ma langue - 2e Maternelle - Arabe - سلسلة أتعلم لغتي - الحضانة الثانية - العربية",
+  "qte": 0,
+  "cover": "covers/s698783.jpg"
+ },
+ {
+  "n": 287,
+  "titre": "Juz Amma - Avec la sourate al fatiha et le verset du trône - Beige - Grand format",
+  "qte": 0,
+  "cover": "covers/s710155.jpg"
+ },
+ {
+  "n": 288,
+  "titre": "Juz amma - blanc - avec la sourate al-fatiha et le verset du trône",
+  "qte": 0,
+  "cover": "covers/s704301.jpg"
+ },
+ {
+  "n": 290,
+  "titre": "L'amour du bas monde",
+  "qte": 0,
+  "cover": "covers/s698828.jpg"
+ },
+ {
+  "n": 291,
+  "titre": "L'amour du pouvoir",
+  "qte": 0,
+  "cover": "covers/s702395.jpg"
+ },
+ {
+  "n": 293,
+  "titre": "L'astronomie dans le coran",
+  "qte": 0,
+  "cover": "covers/s698733.jpg"
+ },
+ {
+  "n": 294,
+  "titre": "L'educaion par les noms d'Allah - 0",
+  "qte": 0,
+  "cover": "covers/s705517.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 295,
+  "titre": "L'esperance",
+  "qte": 0,
+  "cover": "covers/s683684.jpg"
+ },
+ {
+  "n": 296,
+  "titre": "L'extremisme",
+  "qte": 0,
+  "cover": "covers/s700043.jpg"
+ },
+ {
+  "n": 297,
+  "titre": "L'hypocrisie",
+  "qte": 0,
+  "cover": "covers/s698761.jpg"
+ },
+ {
+  "n": 298,
+  "titre": "L'importance de la langue arabe",
+  "qte": 0,
+  "cover": "covers/s698825.jpg"
+ },
+ {
+  "n": 300,
+  "titre": "L'insouciance",
+  "qte": 0,
+  "cover": "covers/s698762.jpg"
+ },
+ {
+  "n": 303,
+  "titre": "L'orgueil",
+  "qte": 0,
+  "cover": "covers/s698765.jpg"
+ },
+ {
+  "n": 304,
+  "titre": "La citadelle du msusulman - marron clair",
+  "qte": 0,
+  "cover": "covers/s702082.jpg"
+ },
+ {
+  "n": 305,
+  "titre": "La citadelle du musulman - beige",
+  "qte": 0,
+  "cover": "covers/s704308.jpg"
+ },
+ {
+  "n": 306,
+  "titre": "La citadelle du musulman - blanc",
+  "qte": 0,
+  "cover": "covers/w306.jpg"
+ },
+ {
+  "n": 307,
+  "titre": "La citadelle du musulman - bleu tres clair",
+  "qte": 0,
+  "cover": "covers/s704307.jpg"
+ },
+ {
+  "n": 308,
+  "titre": "La citadelle du musulman - gris",
+  "qte": 0,
+  "cover": "covers/s698812.jpg"
+ },
+ {
+  "n": 309,
+  "titre": "LA CITADELLE DU MUSULMAN - NOIR remplacé par 9782875452665",
+  "qte": 0,
+  "cover": "covers/s704309.jpg"
+ },
+ {
+  "n": 310,
+  "titre": "La citadelle du musulman - rose saumon",
+  "qte": 0,
+  "cover": null
+ },
+ {
+  "n": 311,
+  "titre": "La citadelle du musulman : Remplacée par 1000012720995 - Bleu",
+  "qte": 0,
+  "cover": "covers/s705521.jpg"
+ },
+ {
+  "n": 312,
+  "titre": "La crainte",
+  "qte": 0,
+  "cover": "covers/s683683.jpg"
+ },
+ {
+  "n": 313,
+  "titre": "La croyance des salaf - 0",
+  "qte": 0,
+  "cover": null
+ },
+ {
+  "n": 319,
+  "titre": "La gratitude",
+  "qte": 0,
+  "cover": "covers/s683687.jpg"
+ },
+ {
+  "n": 322,
+  "titre": "La méditation",
+  "qte": 0,
+  "cover": "covers/s683689.jpg"
+ },
+ {
+  "n": 323,
+  "titre": "La piete",
+  "qte": 0,
+  "cover": "covers/s683685.jpg"
+ },
+ {
+  "n": 324,
+  "titre": "La polemique",
+  "qte": 0,
+  "cover": "covers/s698764.jpg"
+ },
+ {
+  "n": 325,
+  "titre": "La priere nocturne remplacé par 9782875453969",
+  "qte": 0,
+  "cover": "covers/s698720.jpg"
+ },
+ {
+  "n": 326,
+  "titre": "LA PRIERE SUREROGATOIRE est remplacé par 9782875453235",
+  "qte": 0,
+  "cover": "covers/s698722.jpg"
+ },
+ {
+  "n": 328,
+  "titre": "La remise en question",
+  "qte": 0,
+  "cover": "covers/s683690.jpg"
+ },
+ {
+  "n": 330,
+  "titre": "La salafiyya du mythe ˆ la rŽalitŽ",
+  "qte": 0,
+  "cover": "covers/s700249.jpg"
+ },
+ {
+  "n": 331,
+  "titre": "La satisfaction",
+  "qte": 0,
+  "cover": "covers/s683686.jpg"
+ },
+ {
+  "n": 332,
+  "titre": "La sincérité",
+  "qte": 0,
+  "cover": "covers/s683681.jpg"
+ },
+ {
+  "n": 333,
+  "titre": "La sorcellerie",
+  "qte": 0,
+  "cover": "covers/s698813.jpg"
+ },
+ {
+  "n": 337,
+  "titre": "Le dhikr du matin & du soir - noir",
+  "qte": 0,
+  "cover": "covers/s702447.jpg"
+ },
+ {
+  "n": 338,
+  "titre": "Le Dhikr du matin et du soir tiré du Coran et de la Sunna - Français - Arabe - Phonétique - (BEIGE)",
+  "qte": 0,
+  "cover": "covers/s702833.jpg"
+ },
+ {
+  "n": 340,
+  "titre": "Le luxe",
+  "qte": 0,
+  "cover": "covers/s698760.jpg"
+ },
+ {
+  "n": 342,
+  "titre": "Le portable",
+  "qte": 0,
+  "cover": "covers/s698821.jpg"
+ },
+ {
+  "n": 343,
+  "titre": "Le preche, obligation religieuse et devoir citoyen",
+  "qte": 0,
+  "cover": "covers/s698822.jpg"
+ },
+ {
+  "n": 344,
+  "titre": "Le resumé de la priere du Prophète - 0",
+  "qte": 0,
+  "cover": "covers/s705512.jpg"
+ },
+ {
+  "n": 345,
+  "titre": "Le takfirisme",
+  "qte": 0,
+  "cover": "covers/s672467.jpg"
+ },
+ {
+  "n": 346,
+  "titre": "Les 40 hadiths nawawi - noir",
+  "qte": 0,
+  "cover": "covers/s705687.jpg"
+ },
+ {
+  "n": 347,
+  "titre": "Les 7 pièges du diable - Et comment s'en protéger",
+  "qte": 0,
+  "cover": "covers/s710145.jpg"
+ },
+ {
+  "n": 348,
+  "titre": "Les causes du retard des musulmans",
+  "qte": 0,
+  "cover": "covers/s698767.jpg"
+ },
+ {
+  "n": 349,
+  "titre": "Les coranistes",
+  "qte": 0,
+  "cover": "covers/s698785.jpg"
+ },
+ {
+  "n": 351,
+  "titre": "Les femmes au Paradis : remplacée par 9782875453020",
+  "qte": 0,
+  "cover": "covers/s698802.jpg"
+ },
+ {
+  "n": 354,
+  "titre": "Les fondements de la réforme",
+  "qte": 0,
+  "cover": "covers/s698736.jpg"
+ },
+ {
+  "n": 356,
+  "titre": "Les Hadiths Faibles Et Inventés Petit Format - Edition Al Hadith",
+  "qte": 0,
+  "cover": "covers/s698814.jpg"
+ },
+ {
+  "n": 357,
+  "titre": "Les invocations après la prière revues par cheikh ibn bâz - français - arabe - phonétique - beige",
+  "qte": 0,
+  "cover": "covers/s702834.jpg"
+ },
+ {
+  "n": 358,
+  "titre": "Les invocations pures - bordeaux",
+  "qte": 0,
+  "cover": "covers/s703803.jpg"
+ },
+ {
+  "n": 359,
+  "titre": "Les mérites du Coran",
+  "qte": 0,
+  "cover": "covers/s698756.jpg"
+ },
+ {
+  "n": 360,
+  "titre": "Les passions",
+  "qte": 0,
+  "cover": "covers/s698763.jpg"
+ },
+ {
+  "n": 364,
+  "titre": "Les russes de satan : les connaître pour s'en proteger - tome 1 &tome 2",
+  "qte": 0,
+  "cover": "covers/s702202.jpg"
+ },
+ {
+  "n": 367,
+  "titre": "Les signes de la fin des temps remplacé par 9782875453587 - 0",
+  "qte": 0,
+  "cover": "covers/s704726.jpg"
+ },
+ {
+  "n": 369,
+  "titre": "MON CAHIER D'ECRITURE ARABE remplacé par 9782875453129",
+  "qte": 0,
+  "cover": "covers/s700044.jpg"
+ },
+ {
+  "n": 370,
+  "titre": "Mon journal de classe",
+  "qte": 0,
+  "cover": "covers/s701529.jpg"
+ },
+ {
+  "n": 372,
+  "titre": "Muhammad est le Prophète de dieu, 100 preuves irréfutables",
+  "qte": 0,
+  "cover": "covers/s704249.jpg"
+ },
+ {
+  "n": 374,
+  "titre": "Nouveau départ avec mon mari remplace par 9782875452740",
+  "qte": 0,
+  "cover": "covers/s700076.jpg"
+ },
+ {
+  "n": 377,
+  "titre": "Regard musulman sur le christianisme",
+  "qte": 0,
+  "cover": "covers/s704251.jpg"
+ },
+ {
+  "n": 378,
+  "titre": "Sahih Muslim - Receuil de Hadiths - Version intégrale (6 volumes)",
+  "qte": 0,
+  "cover": "covers/s667535.jpg"
+ },
+ {
+  "n": 379,
+  "titre": "SAHIH MUSLIM Édition francophone intégrale - Tome 1 & 2",
+  "qte": 0,
+  "cover": "covers/s708315.jpg"
+ },
+ {
+  "n": 381,
+  "titre": "Tomes de médine 3",
+  "qte": 0,
+  "cover": "covers/s669341.jpg"
  }
 ]

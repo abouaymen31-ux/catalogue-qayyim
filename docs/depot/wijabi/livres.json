@@ -44,19 +44,22 @@
   "n": 7,
   "titre": "Mon livret de dhikr, pour bien commencer et finir la journée - version fille",
   "qte": 0,
-  "cover": "covers/007.jpg"
+  "cover": "covers/007.jpg",
+  "pub": "J"
  },
  {
   "n": 8,
   "titre": "Mon livret de dhikr, pour bien commencer et finir la journée - version garçon",
   "qte": 0,
-  "cover": "covers/008.jpg"
+  "cover": "covers/008.jpg",
+  "pub": "J"
  },
  {
   "n": 9,
   "titre": "Tableau de routine du petit muslim - routine matin et soir des petits enfants muslim",
   "qte": 0,
-  "cover": "covers/009.jpg"
+  "cover": "covers/009.jpg",
+  "pub": "J"
  },
  {
   "n": 10,

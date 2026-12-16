@@ -262,5 +262,77 @@
   "titre": "Le Jugement Dernier - Ibn Kathir",
   "qte": 0,
   "cover": "covers/044.jpg"
+ },
+ {
+  "n": 45,
+  "titre": "100 Trésors de l'Islam - Principes du Coran et de la Sunna pour une vie meilleure",
+  "qte": 0,
+  "cover": "covers/s697955.jpg"
+ },
+ {
+  "n": 50,
+  "titre": "Coran - Arabe/français (broché)",
+  "qte": 0,
+  "cover": "covers/s706776.jpg"
+ },
+ {
+  "n": 51,
+  "titre": "Djinns et Humains - Récits, règles et réalités",
+  "qte": 0,
+  "cover": "covers/s708947.jpg"
+ },
+ {
+  "n": 52,
+  "titre": "L'amour fou",
+  "qte": 0,
+  "cover": "covers/s708348.jpg"
+ },
+ {
+  "n": 54,
+  "titre": "L'enfer",
+  "qte": 0,
+  "cover": "covers/s704066.jpg"
+ },
+ {
+  "n": 59,
+  "titre": "La patience",
+  "qte": 0,
+  "cover": "covers/s706313.jpg"
+ },
+ {
+  "n": 61,
+  "titre": "La reconnaissance envers Allah",
+  "qte": 0,
+  "cover": "covers/s708202.jpg"
+ },
+ {
+  "n": 62,
+  "titre": "La résurrection",
+  "qte": 0,
+  "cover": "covers/s704148.jpg"
+ },
+ {
+  "n": 63,
+  "titre": "La Vie d'Ici-Bas - Ses Bienfaits et Ses Dangers",
+  "qte": 0,
+  "cover": "covers/s698353.jpg"
+ },
+ {
+  "n": 75,
+  "titre": "Le paradis",
+  "qte": 0,
+  "cover": "covers/s704065.jpg"
+ },
+ {
+  "n": 76,
+  "titre": "Le Réveil des Coeurs",
+  "qte": 0,
+  "cover": "covers/s697959.jpg"
+ },
+ {
+  "n": 79,
+  "titre": "Les Bienfaits de L'Épreuve",
+  "qte": 0,
+  "cover": "covers/s700921.jpg"
  }
 ]

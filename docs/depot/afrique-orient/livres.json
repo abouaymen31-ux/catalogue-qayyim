@@ -274,7 +274,8 @@
   "n": 46,
   "titre": "Grossesses de la honte : etude sur les filles-mères et leurs enfants au maroc",
   "qte": 0,
-  "cover": "covers/046.jpg"
+  "cover": "covers/046.jpg",
+  "pub": "J"
  },
  {
   "n": 47,
@@ -352,7 +353,8 @@
   "n": 59,
   "titre": "L'Enfant violenté,",
   "qte": 0,
-  "cover": "covers/059.jpg"
+  "cover": "covers/059.jpg",
+  "pub": "J"
  },
  {
   "n": 60,
@@ -727,13 +729,15 @@
   "n": 121,
   "titre": "Les enfants du bled",
   "qte": 0,
-  "cover": "covers/121.jpg"
+  "cover": "covers/121.jpg",
+  "pub": "J"
  },
  {
   "n": 122,
   "titre": "Les Enfants du salon vert",
   "qte": 0,
-  "cover": "covers/122.jpg"
+  "cover": "covers/122.jpg",
+  "pub": "J"
  },
  {
   "n": 123,
@@ -890,7 +894,8 @@
   "n": 148,
   "titre": "Nos enfants piégés",
   "qte": 0,
-  "cover": "covers/148.jpg"
+  "cover": "covers/148.jpg",
+  "pub": "J"
  },
  {
   "n": 149,
@@ -1162,7 +1167,8 @@
   "n": 193,
   "titre": "Un honorable enfant de putain",
   "qte": 0,
-  "cover": "covers/193.jpg"
+  "cover": "covers/193.jpg",
+  "pub": "J"
  },
  {
   "n": 194,

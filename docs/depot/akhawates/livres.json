@@ -39,6 +39,45 @@
   "n": 7,
   "titre": "Le petit voyageur",
   "qte": 0,
-  "cover": "covers/007.jpg"
+  "cover": "covers/007.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 8,
+  "titre": "Apaise ton coeur et fleuris ton âme (tome 2) - surmonter la chute",
+  "qte": 0,
+  "cover": "covers/s703896.jpg"
+ },
+ {
+  "n": 10,
+  "titre": "La petite aventurière",
+  "qte": 0,
+  "cover": "covers/s708200.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 11,
+  "titre": "La petite aventurière - Mon livre de coloriage",
+  "qte": 0,
+  "cover": "covers/s708201.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 13,
+  "titre": "Que l'espoir illumine ton cœur",
+  "qte": 0,
+  "cover": "covers/s704260.jpg"
+ },
+ {
+  "n": 14,
+  "titre": "À chaque jour suffit sa peine",
+  "qte": 0,
+  "cover": "covers/s705911.jpg"
+ },
+ {
+  "n": 15,
+  "titre": "Épanchement du coeur - Gratitude Journal",
+  "qte": 0,
+  "cover": "covers/s701765.jpg"
  }
 ]

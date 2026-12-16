@@ -10,13 +10,15 @@
   "n": 2,
   "titre": "5-6 sanawat (Arabe) (Les p'tits incollables, maternelle grande section, 5-6 ans : 300 questions-réponses en images)",
   "qte": 0,
-  "cover": "covers/002.jpg"
+  "cover": "covers/002.jpg",
+  "pub": "J"
  },
  {
   "n": 3,
   "titre": "7-8 sanawat (Arabe) (Les incollables CE1 7-8 ans : 800 questions-réponses)",
   "qte": 0,
-  "cover": "covers/003.jpg"
+  "cover": "covers/003.jpg",
+  "pub": "J"
  },
  {
   "n": 4,
@@ -275,7 +277,8 @@
   "n": 43,
   "titre": "Color Me - Happiness - Joli coloriage- Le bonheur Joli coloriage- Le bonheur - Joli coloriage- Le bonheur",
   "qte": 0,
-  "cover": "covers/043.jpg"
+  "cover": "covers/043.jpg",
+  "pub": "J"
  },
  {
   "n": 44,
@@ -476,7 +479,8 @@
   "n": 73,
   "titre": "Haqibati al thalisah, 5-6 sanawat (Arabe) (Mon cartable de maternelle : Tout le programme de grande section, 5-6 ans)",
   "qte": 0,
-  "cover": "covers/073.jpg"
+  "cover": "covers/073.jpg",
+  "pub": "J"
  },
  {
   "n": 74,
@@ -1396,13 +1400,15 @@
   "n": 217,
   "titre": "Ya Hala! Cahier Mes Premiers Pas Niveau 4 Primaire (ouvrage en arabe) - يا هلا! خطواتي الأولى دفتر مستوى 4 ابتدائية",
   "qte": 0,
-  "cover": "covers/217.jpg"
+  "cover": "covers/217.jpg",
+  "pub": "J"
  },
  {
   "n": 218,
   "titre": "Ya Hala! Livre Mes Premiers Pas Niveau 4 Primaire (ouvrage en arabe) - يا هلا! خطواتي الأولى كتاب مستوى 4 ابتدائية",
   "qte": 0,
-  "cover": "covers/218.jpg"
+  "cover": "covers/218.jpg",
+  "pub": "J"
  },
  {
   "n": 219,

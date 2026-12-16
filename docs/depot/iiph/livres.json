@@ -27,7 +27,8 @@
   "n": 5,
   "titre": "Nourrir l'imân de l'enfant - Dr Aisha Utz",
   "qte": 0,
-  "cover": "covers/005.jpg"
+  "cover": "covers/005.jpg",
+  "pub": "J"
  },
  {
   "n": 6,
@@ -202,5 +203,84 @@
   "titre": "Ali Ibn Abî Tâlib - Sa personnalité et son époque (2 Volumes) - Les Califes Bien Guidés - Dr. Ali M. Sallabi",
   "qte": 0,
   "cover": "covers/034.jpg"
+ },
+ {
+  "n": 36,
+  "titre": "Al-hasan ibn 'ali - sa personnalité et son époque",
+  "qte": 0,
+  "cover": "covers/s706048.jpg"
+ },
+ {
+  "n": 37,
+  "titre": "Amina",
+  "qte": 0,
+  "cover": "covers/s684707.jpg"
+ },
+ {
+  "n": 39,
+  "titre": "Comment me rapprocher d'Allah ? - ce que toute musulmane doit savoir sur les menstrues et les lochies",
+  "qte": 0,
+  "cover": "covers/s705077.jpg"
+ },
+ {
+  "n": 42,
+  "titre": "La foi en Allah",
+  "qte": 0,
+  "cover": "covers/s691321.jpg"
+ },
+ {
+  "n": 43,
+  "titre": "La foi islamique - 4/8 à la lumière du Coran et de la sunna - les messagers et les messages divins",
+  "qte": 0,
+  "cover": "covers/s705998.jpg"
+ },
+ {
+  "n": 44,
+  "titre": "La personalité du musulman",
+  "qte": 0,
+  "cover": "covers/s673471.jpg"
+ },
+ {
+  "n": 50,
+  "titre": "Les femmes dans le récit coranique",
+  "qte": 0,
+  "cover": "covers/s706951.jpg"
+ },
+ {
+  "n": 51,
+  "titre": "Les fondements du tawhid - Monothéisme islamique",
+  "qte": 0,
+  "cover": "covers/s700940.jpg"
+ },
+ {
+  "n": 52,
+  "titre": "Lettre aux mariés - Opinions légales sur le mariage et sur la vie conjugale",
+  "qte": 0,
+  "cover": "covers/s706949.jpg"
+ },
+ {
+  "n": 54,
+  "titre": "Nourir l'iman de l'enfant",
+  "qte": 0,
+  "cover": "covers/s684455.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 55,
+  "titre": "PACK 8 LIVRES - Série consacrée aux califes bien-guidés",
+  "qte": 0,
+  "cover": "covers/s696557.jpg"
+ },
+ {
+  "n": 57,
+  "titre": "Réussir dans le monde actuel - gude de survie du musulman d'aujourd'hui",
+  "qte": 0,
+  "cover": "covers/s689878.jpg"
+ },
+ {
+  "n": 59,
+  "titre": "Umar ibn 'abdul 'aziz - le cinquième calide bien-guidée",
+  "qte": 0,
+  "cover": "covers/s698174.jpg"
  }
 ]

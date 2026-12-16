@@ -3,7 +3,8 @@
   "n": 1,
   "titre": "Khalil et la tristesse",
   "qte": 0,
-  "cover": "covers/001.jpg"
+  "cover": "covers/001.jpg",
+  "pub": "J"
  },
  {
   "n": 2,
@@ -15,7 +16,8 @@
   "n": 3,
   "titre": "Khalil et la joie",
   "qte": 0,
-  "cover": "covers/003.jpg"
+  "cover": "covers/003.jpg",
+  "pub": "J"
  },
  {
   "n": 4,
@@ -35,5 +37,12 @@
   "titre": "Un jour, la lune s'est fendue",
   "qte": 0,
   "cover": "covers/006.jpg"
+ },
+ {
+  "n": 8,
+  "titre": "Khalil et la peur",
+  "qte": 0,
+  "cover": null,
+  "pub": "J"
  }
 ]

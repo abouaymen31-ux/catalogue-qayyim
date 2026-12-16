@@ -589,7 +589,8 @@
   "n": 98,
   "titre": "La vieille sorcière et l'enfant",
   "qte": 0,
-  "cover": "covers/098.jpg"
+  "cover": "covers/098.jpg",
+  "pub": "J"
  },
  {
   "n": 99,
@@ -968,7 +969,8 @@
   "n": 160,
   "titre": "Lieu de soi, (tome 1) l'enfant assiégé",
   "qte": 0,
-  "cover": "covers/160.jpg"
+  "cover": "covers/160.jpg",
+  "pub": "J"
  },
  {
   "n": 161,

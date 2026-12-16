@@ -27,7 +27,8 @@
   "n": 5,
   "titre": "Lettre à ceux qui ont perdu un enfant ou un être cher - Sa'id Al-Qahtâni",
   "qte": 0,
-  "cover": "covers/005.jpg"
+  "cover": "covers/005.jpg",
+  "pub": "J"
  },
  {
   "n": 6,
@@ -88,5 +89,17 @@
   "titre": "La Citadelle du Malade + 70 Invocations authentifiées par Shaykh Al Albâny",
   "qte": 0,
   "cover": "covers/015.jpg"
+ },
+ {
+  "n": 17,
+  "titre": "Comment obtenir le pardon d'Allah",
+  "qte": 0,
+  "cover": "covers/s702727.jpg"
+ },
+ {
+  "n": 19,
+  "titre": "Les avis des grands savants sur le terrorisme et les attentats - suite aux évènements survenus en algérie de 1990 à 2000",
+  "qte": 0,
+  "cover": "covers/s702293.jpg"
  }
 ]

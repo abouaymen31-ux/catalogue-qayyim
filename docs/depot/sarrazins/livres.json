@@ -33,7 +33,8 @@
   "n": 6,
   "titre": "La petite histoire de l'Islam",
   "qte": 0,
-  "cover": "covers/006.jpg"
+  "cover": "covers/006.jpg",
+  "pub": "J"
  },
  {
   "n": 7,
@@ -51,7 +52,8 @@
   "n": 9,
   "titre": "Khalid Ibn Al-Walid",
   "qte": 0,
-  "cover": "covers/009.jpg"
+  "cover": "covers/009.jpg",
+  "pub": "J"
  },
  {
   "n": 10,
@@ -63,7 +65,8 @@
   "n": 11,
   "titre": "La petite histoire de la Palestine",
   "qte": 0,
-  "cover": "covers/011.jpg"
+  "cover": "covers/011.jpg",
+  "pub": "J"
  },
  {
   "n": 12,
@@ -119,5 +122,23 @@
   "qte": 0,
   "cover": "covers/020.jpg",
   "pub": "J"
+ },
+ {
+  "n": 21,
+  "titre": "Fatima bint muhammad",
+  "qte": 0,
+  "cover": "covers/s700864.jpg"
+ },
+ {
+  "n": 22,
+  "titre": "Récits de vie du Prophète Muhammad (Saw)",
+  "qte": 0,
+  "cover": "covers/s702025.jpg"
+ },
+ {
+  "n": 24,
+  "titre": "Sarrazins numéro 9 - printemps/été 1443h",
+  "qte": 0,
+  "cover": "covers/s700356.jpg"
  }
 ]

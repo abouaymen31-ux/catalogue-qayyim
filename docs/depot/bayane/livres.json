@@ -57,7 +57,8 @@
   "n": 10,
   "titre": "Les problèmes rencontrés par les enfants",
   "qte": 0,
-  "cover": "covers/010.jpg"
+  "cover": "covers/010.jpg",
+  "pub": "J"
  },
  {
   "n": 11,
@@ -76,5 +77,60 @@
   "titre": "Les 19 thèmes sur la sexualité des musulmans - Nader Alami",
   "qte": 0,
   "cover": "covers/013.jpg"
+ },
+ {
+  "n": 14,
+  "titre": "Cheminer vers l'Islam",
+  "qte": 0,
+  "cover": "covers/s683320.jpg"
+ },
+ {
+  "n": 15,
+  "titre": "Ethique prophetique des relations intercommunautaires",
+  "qte": 0,
+  "cover": "covers/s671249.jpg"
+ },
+ {
+  "n": 16,
+  "titre": "La chahada série pilier de l'Islam",
+  "qte": 0,
+  "cover": "covers/s705173.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 17,
+  "titre": "La zakat",
+  "qte": 0,
+  "cover": "covers/s705171.jpg"
+ },
+ {
+  "n": 18,
+  "titre": "Mon petit pélerinage",
+  "qte": 0,
+  "cover": "covers/s705172.jpg"
+ },
+ {
+  "n": 19,
+  "titre": "Omra moubaraka - Guide complet d'invocations",
+  "qte": 0,
+  "cover": "covers/s707528.jpg"
+ },
+ {
+  "n": 20,
+  "titre": "Récits prophétiques - nouvelles approches de la vie du Prophète mohammed (volume 1)",
+  "qte": 0,
+  "cover": "covers/s683318.jpg"
+ },
+ {
+  "n": 21,
+  "titre": "Une fête pour ma prière - fille",
+  "qte": 0,
+  "cover": "covers/s705170.jpg"
+ },
+ {
+  "n": 22,
+  "titre": "Une fête pour ma prière - garçon",
+  "qte": 0,
+  "cover": "covers/s705169.jpg"
  }
 ]

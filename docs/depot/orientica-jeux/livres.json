@@ -69,37 +69,43 @@
   "n": 12,
   "titre": "Mes Premiers Mots : Le Monde des animaux (59 cartes)",
   "qte": 0,
-  "cover": "covers/012.jpg"
+  "cover": "covers/012.jpg",
+  "pub": "J"
  },
  {
   "n": 13,
   "titre": "Mes Premiers Mots : Nourriture - Saisons - Actions (58 cartes bilingues français/arabe)",
   "qte": 0,
-  "cover": "covers/013.jpg"
+  "cover": "covers/013.jpg",
+  "pub": "J"
  },
  {
   "n": 14,
   "titre": "Mes Premiers Mots : Nombres - Formes - Couleurs - Contraires (58 cartes)",
   "qte": 0,
-  "cover": "covers/014.jpg"
+  "cover": "covers/014.jpg",
+  "pub": "J"
  },
  {
   "n": 15,
   "titre": "Mes Premiers Mots : Mon Corps - Ma Maison (67 cartes bilingues français/arabe)",
   "qte": 0,
-  "cover": "covers/015.jpg"
+  "cover": "covers/015.jpg",
+  "pub": "J"
  },
  {
   "n": 16,
   "titre": "Mes Premiers Mots : Métiers - Moyens de Transport - Sports (65 cartes)",
   "qte": 0,
-  "cover": "covers/016.jpg"
+  "cover": "covers/016.jpg",
+  "pub": "J"
  },
  {
   "n": 17,
   "titre": "Mes premiers mots : Les lieux du quotidien (66 cartes bilingues français/arabe)",
   "qte": 0,
-  "cover": "covers/017.jpg"
+  "cover": "covers/017.jpg",
+  "pub": "J"
  },
  {
   "n": 18,

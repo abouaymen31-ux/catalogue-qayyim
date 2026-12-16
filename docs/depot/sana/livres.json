@@ -591,7 +591,7 @@
   "n": 93,
   "titre": "Pack Le Tajwid expliqué aux enfants - tomes 1 & 2 - Farid Ouyalize",
   "qte": 0,
-  "cover": null,
+  "cover": "covers/a93.jpg",
   "pub": "J"
  },
  {
@@ -616,9 +616,409 @@
   "pub": "J"
  },
  {
-  "n": 97,
-  "titre": "Classification des points notables d'Al-Bidâya wa An-Nihâya (Le commencement et la fin) - Ibn Kathîr",
+  "n": 98,
+  "titre": "365 jours avec le Prophète",
+  "qte": 0,
+  "cover": "covers/s706557.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 99,
+  "titre": "Adam et meryem, héros de l'Islam - comment se protéger contre le mal...",
+  "qte": 0,
+  "cover": "covers/s698589.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 100,
+  "titre": "Aimer lire en arabe , Tome 3 (Niveau 2, Volume 1)",
+  "qte": 0,
+  "cover": "covers/s707730.jpg"
+ },
+ {
+  "n": 101,
+  "titre": "Al-jazariyah: Méthode apprentissage du Tajwid",
+  "qte": 0,
+  "cover": "covers/s684454.jpg"
+ },
+ {
+  "n": 102,
+  "titre": "Allah est le protecteur",
+  "qte": 0,
+  "cover": "covers/s707780.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 103,
+  "titre": "Argiles et Pierres, soin naturel pour une peau neuve",
+  "qte": 0,
+  "cover": "covers/s684369.jpg"
+ },
+ {
+  "n": 104,
+  "titre": "At-tajwid al-moussawar",
+  "qte": 0,
+  "cover": "covers/s675129.jpg"
+ },
+ {
+  "n": 105,
+  "titre": "At-tajwid al-moussawar (version français -arabe) en 2 volumes + cd-rom arabe",
+  "qte": 0,
+  "cover": "covers/s686557.jpg"
+ },
+ {
+  "n": 107,
+  "titre": "Atlas du coran - Personnages, peuples et récits du texte sacré",
+  "qte": 0,
+  "cover": "covers/s669347.jpg"
+ },
+ {
+  "n": 110,
+  "titre": "Chapitre 'amma en arabe - et son sens rapproché en français",
+  "qte": 0,
+  "cover": "covers/s700795.jpg"
+ },
+ {
+  "n": 113,
+  "titre": "Histoire des prophètes racontées par Le Coran - T4 - Youssouf",
+  "qte": 0,
+  "cover": "covers/s698361.jpg"
+ },
+ {
+  "n": 114,
+  "titre": "Histoires Des Prophètes Racontées Par Le Coran - T9 - Muhammad - Le bien-aimé d'Allah",
+  "qte": 0,
+  "cover": "covers/s698025.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 115,
+  "titre": "Huiles et plantes médicinales - Minéreaux - Eaux - Essences - Savons",
+  "qte": 0,
+  "cover": "covers/s691259.jpg"
+ },
+ {
+  "n": 116,
+  "titre": "Il etait une fois...MUHAMMAD",
+  "qte": 0,
+  "cover": "covers/s699079.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 117,
+  "titre": "Il était une fois...Adam",
+  "qte": 0,
+  "cover": "covers/s706543.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 118,
+  "titre": "Invocations choisies",
+  "qte": 0,
+  "cover": "covers/s672514.jpg"
+ },
+ {
+  "n": 119,
+  "titre": "J'apprend l'arabe à mon enfant - Savoir lire et écrire",
+  "qte": 0,
+  "cover": "covers/s705787.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 120,
+  "titre": "J'apprends l'alphabet arabe (avec cd)",
+  "qte": 0,
+  "cover": "covers/s681441.jpg"
+ },
+ {
+  "n": 121,
+  "titre": "J'apprends à faire ma prière (Pour fille)",
+  "qte": 0,
+  "cover": "covers/s684466.jpg"
+ },
+ {
+  "n": 122,
+  "titre": "Jurisprudence simplifiee selon le coran et la sunna authentique",
+  "qte": 0,
+  "cover": "covers/s672925.jpg"
+ },
+ {
+  "n": 123,
+  "titre": "L'aigle et le chatiment douloureux",
+  "qte": 0,
+  "cover": "covers/s689076.jpg"
+ },
+ {
+  "n": 125,
+  "titre": "L'Argan, la reine des huiles naturelles pour le corps et les cheveux",
+  "qte": 0,
+  "cover": "covers/s681230.jpg"
+ },
+ {
+  "n": 126,
+  "titre": "L'aube de l'islam",
+  "qte": 0,
+  "cover": "covers/s673307.jpg"
+ },
+ {
+  "n": 127,
+  "titre": "L'Authentique de l'Exégèse d'Ibn Kathîr - 5 Volumes",
+  "qte": 0,
+  "cover": "covers/s698338.jpg"
+ },
+ {
+  "n": 128,
+  "titre": "La citadelle du musulman - beige",
+  "qte": 0,
+  "cover": "covers/s705586.jpg"
+ },
+ {
+  "n": 129,
+  "titre": "La citadelle du musulman - bleu foncé",
+  "qte": 0,
+  "cover": "covers/s705588.jpg"
+ },
+ {
+  "n": 130,
+  "titre": "La citadelle du musulman - Poche luxe",
+  "qte": 0,
+  "cover": "covers/s701919.jpg"
+ },
+ {
+  "n": 131,
+  "titre": "La citadelle du musulman - rose",
+  "qte": 0,
+  "cover": "covers/s705635.jpg"
+ },
+ {
+  "n": 132,
+  "titre": "La clef du paradis",
+  "qte": 0,
+  "cover": "covers/s687520.jpg"
+ },
+ {
+  "n": 133,
+  "titre": "La graine de nigelle - Les vertus médicinales",
+  "qte": 0,
+  "cover": "covers/s683289.jpg"
+ },
+ {
+  "n": 134,
+  "titre": "La Grande Course vers le Paradis",
+  "qte": 0,
+  "cover": "covers/s691119.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 135,
+  "titre": "La prière de nuit pendant le mois de ramadan",
+  "qte": 0,
+  "cover": "covers/s705547.jpg"
+ },
+ {
+  "n": 136,
+  "titre": "LA VIE DU PETIT MUSULMAN - FAMILLE MUSULMANE - rappels religieux-coloriages-jeux",
+  "qte": 0,
+  "cover": "covers/s706544.jpg"
+ },
+ {
+  "n": 137,
+  "titre": "Le bon comportement - L'histoire du petit hicham et de son ami le perroquet",
+  "qte": 0,
+  "cover": "covers/s706887.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 138,
+  "titre": "Le cahier de jeux du petit musulman",
+  "qte": 0,
+  "cover": "covers/s705074.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 139,
+  "titre": "Le Coran",
+  "qte": 0,
+  "cover": "covers/s706650.jpg"
+ },
+ {
+  "n": 141,
+  "titre": "Le Coran - Traduit et annoté par Abdallah Penot - COUVERTURE DAIM CARTONNÉE - BORD DORÉE - COLORIE GRIS CLAIRE",
+  "qte": 0,
+  "cover": "covers/s706710.jpg"
+ },
+ {
+  "n": 142,
+  "titre": "Le Coran - Traduit et annoté par Abdallah Penot - Couverture en carton suédé - Tranche argentée - ROSE",
+  "qte": 0,
+  "cover": "covers/s706709.jpg"
+ },
+ {
+  "n": 143,
+  "titre": "Le Coran - Traduit et annoté par Abdallah Penot - Gris - Français / Arabe",
+  "qte": 0,
+  "cover": "covers/s710116.jpg"
+ },
+ {
+  "n": 144,
+  "titre": "Le guide des oeuvres pieuses",
+  "qte": 0,
+  "cover": "covers/s689067.jpg"
+ },
+ {
+  "n": 145,
+  "titre": "Le guide du savoir",
+  "qte": 0,
+  "cover": "covers/s689074.jpg"
+ },
+ {
+  "n": 146,
+  "titre": "Le Henné, la solution naturelle pour le soin et la beauté des cheveux",
+  "qte": 0,
+  "cover": "covers/s683424.jpg"
+ },
+ {
+  "n": 148,
+  "titre": "Le Saint Coran - Chapitre ‘Amma - Beige",
+  "qte": 0,
+  "cover": "covers/s705584.jpg"
+ },
+ {
+  "n": 149,
+  "titre": "Le Saint Coran Chapitre Amma - Français- Arabe- Phonétique/ Format poche (vert)",
+  "qte": 0,
+  "cover": "covers/s674567.jpg"
+ },
+ {
+  "n": 150,
+  "titre": "Le Savon d'Alep, l'ami naturel de la peau",
+  "qte": 0,
+  "cover": "covers/s683478.jpg"
+ },
+ {
+  "n": 151,
+  "titre": "Le Siwak, solution naturelle pour une hygiène bucco-dentaire",
+  "qte": 0,
+  "cover": "covers/s683651.jpg"
+ },
+ {
+  "n": 152,
+  "titre": "Le Tajwid - T1 - Expliqué aux enfants",
+  "qte": 0,
+  "cover": "covers/s686063.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 154,
+  "titre": "Les 5 piliers de l'Islam - livre de puzzle magnétique",
+  "qte": 0,
+  "cover": "covers/s704619.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 155,
+  "titre": "Les 7 défis Capitaux",
+  "qte": 0,
+  "cover": "covers/s687299.jpg"
+ },
+ {
+  "n": 156,
+  "titre": "Les bonnes manieres du petit musulman (tome 2) - l'histoire du petit hicham et de son ami le perroquet",
+  "qte": 0,
+  "cover": "covers/s681391.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 157,
+  "titre": "les bonnes paroles du petit musulman - Tome 3",
+  "qte": 0,
+  "cover": "covers/s681390.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 158,
+  "titre": "Les imams bien guidés",
+  "qte": 0,
+  "cover": "covers/s672378.jpg"
+ },
+ {
+  "n": 159,
+  "titre": "Les invocations du petit musulman - t1 - l'histoire du petit hicham et de son ami le perroquet",
+  "qte": 0,
+  "cover": "covers/s681392.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 161,
+  "titre": "Les quarante hadiths",
+  "qte": 0,
+  "cover": "covers/s699171.jpg"
+ },
+ {
+  "n": 162,
+  "titre": "Les régles du Tajwid simplifiées - Niveau 1 : manuel d'apprentissage destiné aux élèves des écoles coraniques",
+  "qte": 0,
+  "cover": "covers/s698400.jpg"
+ },
+ {
+  "n": 163,
+  "titre": "Les sciences du Coran simplifiées",
   "qte": 0,
   "cover": null
+ },
+ {
+  "n": 164,
+  "titre": "Les secret de la disposition des sourates du Coran",
+  "qte": 0,
+  "cover": "covers/s687528.jpg"
+ },
+ {
+  "n": 165,
+  "titre": "Les secrets de la prière",
+  "qte": 0,
+  "cover": "covers/s680894.jpg"
+ },
+ {
+  "n": 166,
+  "titre": "Les secrets scientifiques du coran",
+  "qte": 0,
+  "cover": "covers/s706558.jpg"
+ },
+ {
+  "n": 167,
+  "titre": "Mes mots arabes",
+  "qte": 0,
+  "cover": "covers/s662178.jpg"
+ },
+ {
+  "n": 169,
+  "titre": "Sanjûb et la noisette et d'autres histoires",
+  "qte": 0,
+  "cover": "covers/s686320.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 170,
+  "titre": "Sourate al kahf du noble Coran rose/ violet (poche)",
+  "qte": 0,
+  "cover": "covers/s705155.jpg"
+ },
+ {
+  "n": 171,
+  "titre": "Tajwid simplifié - Cahier d'exercices - Lecture Hafs",
+  "qte": 0,
+  "cover": "covers/s686064.jpg"
+ },
+ {
+  "n": 172,
+  "titre": "Talbis iblis - Les rueses de satan",
+  "qte": 0,
+  "cover": "covers/s686335.jpg"
+ },
+ {
+  "n": 173,
+  "titre": "Voyage en compagnie des 114 sourates du coran - Présentation générale, spécificités, thèmes principaux et résumé de chaque sourate",
+  "qte": 0,
+  "cover": "covers/s706556.jpg"
  }
 ]

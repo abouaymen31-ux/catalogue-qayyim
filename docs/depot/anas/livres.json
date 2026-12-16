@@ -63,7 +63,8 @@
   "n": 11,
   "titre": "La jeunesse : problèmes et solutions - Utheymin",
   "qte": 0,
-  "cover": "covers/011.jpg"
+  "cover": "covers/011.jpg",
+  "pub": "J"
  },
  {
   "n": 12,
@@ -112,5 +113,11 @@
   "titre": "Pictionnaire arabe français anglais",
   "qte": 0,
   "cover": "covers/019.jpg"
+ },
+ {
+  "n": 26,
+  "titre": "Le repentir sincère à la lumière du Coran et des hadiths authentiques",
+  "qte": 0,
+  "cover": "covers/s683335.jpg"
  }
 ]

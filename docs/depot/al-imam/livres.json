@@ -70,7 +70,8 @@
   "titre": "Mon Coran à tracer",
   "qte": 0,
   "cover": "covers/012.jpg",
-  "serie": "Mon Coran à tracer"
+  "serie": "Mon Coran à tracer",
+  "pub": "J"
  },
  {
   "n": 13,
@@ -316,5 +317,114 @@
   "cover": "covers/047.jpg",
   "serie": "Livres de coloriage",
   "pub": "J"
+ },
+ {
+  "n": 48,
+  "titre": "40 hadiths nawawi expliqués et illustrés arabe français editions al imam (beige)",
+  "qte": 0,
+  "cover": "covers/s704334.jpg"
+ },
+ {
+  "n": 50,
+  "titre": "99 noms d'allah - D'après cheikh as sa'di expliqués illustrés en arabe français et phonétique édition al imam (beige)",
+  "qte": 0,
+  "cover": "covers/s704330.jpg"
+ },
+ {
+  "n": 51,
+  "titre": "Aisha la mère des croyants",
+  "qte": 0,
+  "cover": "covers/s698576.jpg"
+ },
+ {
+  "n": 52,
+  "titre": "Aisha la veridique - pour enfant",
+  "qte": 0,
+  "cover": "covers/s700322.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 58,
+  "titre": "Hafsa la mère des croyants",
+  "qte": 0,
+  "cover": "covers/s700320.jpg"
+ },
+ {
+  "n": 59,
+  "titre": "JUZ AMMA (Blanc) - Le saint coran - arabe, français et phonètique",
+  "qte": 0,
+  "cover": "covers/s709776.jpg"
+ },
+ {
+  "n": 60,
+  "titre": "Juz amma - le saint Coran - arabe français et phonétique édition al imam (bleu)",
+  "qte": 0,
+  "cover": "covers/s704335.jpg"
+ },
+ {
+  "n": 61,
+  "titre": "JUZ AMMA BEIGE - Arabe, Français et phonétique",
+  "qte": 0,
+  "cover": "covers/s706542.jpg"
+ },
+ {
+  "n": 62,
+  "titre": "Khadija la mère des croyants",
+  "qte": 0,
+  "cover": "covers/s698529.jpg"
+ },
+ {
+  "n": 63,
+  "titre": "Les femmes savantes du hadith - al mohaddithat",
+  "qte": 0,
+  "cover": "covers/s700124.jpg"
+ },
+ {
+  "n": 65,
+  "titre": "Les miracles des prophètes - d'après ibn kathir",
+  "qte": 0,
+  "cover": "covers/s698525.jpg"
+ },
+ {
+  "n": 66,
+  "titre": "Ma citadelle - beige",
+  "qte": 0,
+  "cover": "covers/s699002.jpg"
+ },
+ {
+  "n": 67,
+  "titre": "Ma citadelle - rose écriture or - arabe, français, et phonétique",
+  "qte": 0,
+  "cover": "covers/s704188.jpg"
+ },
+ {
+  "n": 68,
+  "titre": "Ma citadelle BLANC - Arabe, Français, et Phonétique",
+  "qte": 0,
+  "cover": "covers/s704189.jpg"
+ },
+ {
+  "n": 69,
+  "titre": "Mon coeur apaisé",
+  "qte": 0,
+  "cover": "covers/s715244.jpg"
+ },
+ {
+  "n": 73,
+  "titre": "Mon planner ramadan (rose)",
+  "qte": 0,
+  "cover": null
+ },
+ {
+  "n": 74,
+  "titre": "Mon planner religieux (beige)",
+  "qte": 0,
+  "cover": "covers/s700681.jpg"
+ },
+ {
+  "n": 77,
+  "titre": "Pour un amour eternel - ici bas et dans l'au-delà",
+  "qte": 0,
+  "cover": "covers/s699381.jpg"
  }
 ]

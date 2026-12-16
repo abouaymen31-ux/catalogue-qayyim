@@ -34,13 +34,15 @@
   "n": 6,
   "titre": "Mon cahier d'activités Edition Paris 3-6 ans",
   "qte": 0,
-  "cover": "covers/006.jpg"
+  "cover": "covers/006.jpg",
+  "pub": "J"
  },
  {
   "n": 7,
   "titre": "Mon cahier d'activités Edition Paris 7-11 ans",
   "qte": 0,
-  "cover": "covers/007.jpg"
+  "cover": "covers/007.jpg",
+  "pub": "J"
  },
  {
   "n": 8,

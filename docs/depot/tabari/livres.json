@@ -323,13 +323,15 @@
   "n": 54,
   "titre": "C'est quoi la foi en Allah ? Tome 1",
   "qte": 0,
-  "cover": "covers/054.jpg"
+  "cover": "covers/054.jpg",
+  "pub": "J"
  },
  {
   "n": 55,
   "titre": "On va où après la mort",
   "qte": 0,
-  "cover": "covers/055.jpg"
+  "cover": "covers/055.jpg",
+  "pub": "J"
  },
  {
   "n": 56,
@@ -384,5 +386,209 @@
   "titre": "Paroles en or des pieux prédécesseurs - rose - Cheikh abd al-Razzaq al-Badr",
   "qte": 0,
   "cover": "covers/064.jpg"
+ },
+ {
+  "n": 68,
+  "titre": "365 rappels & sagesses du Coran - Blanc - J'apprends 1 verset & 1 sagesse par jour",
+  "qte": 0,
+  "cover": "covers/s707762.jpg"
+ },
+ {
+  "n": 69,
+  "titre": "40 Allahumma - Blanc",
+  "qte": 0,
+  "cover": "covers/s703828.jpg"
+ },
+ {
+  "n": 70,
+  "titre": "40 Allahumma - Noir",
+  "qte": 0,
+  "cover": "covers/s701669.jpg"
+ },
+ {
+  "n": 71,
+  "titre": "40 Allahumma - Rose",
+  "qte": 0,
+  "cover": "covers/s703827.jpg"
+ },
+ {
+  "n": 72,
+  "titre": "40 allâhumma - orange",
+  "qte": 0,
+  "cover": "covers/s705678.jpg"
+ },
+ {
+  "n": 73,
+  "titre": "40 hadiths sur la grandeur d'Allah - blanc",
+  "qte": 0,
+  "cover": "covers/s705685.jpg"
+ },
+ {
+  "n": 74,
+  "titre": "40 rabbanâ (beige) - sublimes invocations du saint Coran - arabe, français, phonétique",
+  "qte": 0,
+  "cover": "covers/s704752.jpg"
+ },
+ {
+  "n": 76,
+  "titre": "al-Adhkâr - Tiré par des paroles du meilleur des hommes",
+  "qte": 0,
+  "cover": "covers/s702335.jpg"
+ },
+ {
+  "n": 78,
+  "titre": "copie : copie : LA CITADELLE DU MUSULMAN TIRÉ DU CORAN ET DE LA SUNNA - bleu foncé - (Arabe, français, phonétique)",
+  "qte": 0,
+  "cover": null
+ },
+ {
+  "n": 80,
+  "titre": "Invocations avant de dormir tiré du Coran et de la sunna (beige) - arabe, français, phonétique",
+  "qte": 0,
+  "cover": "covers/s703820.jpg"
+ },
+ {
+  "n": 81,
+  "titre": "L'honnêteté, L'éthique du musulman",
+  "qte": 0,
+  "cover": "covers/s702182.jpg"
+ },
+ {
+  "n": 82,
+  "titre": "L'indulgence",
+  "qte": 0,
+  "cover": "covers/s702186.jpg"
+ },
+ {
+  "n": 83,
+  "titre": "L'invocation exaucée - tiré du Coran et de la sunna (bleu nuit)",
+  "qte": 0,
+  "cover": "covers/s705676.jpg"
+ },
+ {
+  "n": 84,
+  "titre": "L'invocation exaucée - tiré du Coran et de la sunna (orange)",
+  "qte": 0,
+  "cover": "covers/s701673.jpg"
+ },
+ {
+  "n": 85,
+  "titre": "La bienfaisance",
+  "qte": 0,
+  "cover": "covers/s702183.jpg"
+ },
+ {
+  "n": 87,
+  "titre": "La citadelle du musulman",
+  "qte": 0,
+  "cover": "covers/s703833.jpg"
+ },
+ {
+  "n": 88,
+  "titre": "La Citadelle du Musulman - Tiré du Coran et de la Suna - Noir - (Arabe, français, phonétique)",
+  "qte": 0,
+  "cover": "covers/s701381.jpg"
+ },
+ {
+  "n": 89,
+  "titre": "La fraternité, l'éthique du musulman",
+  "qte": 0,
+  "cover": "covers/s702184.jpg"
+ },
+ {
+  "n": 90,
+  "titre": "La guérison par le Coran & la sunna (noir) - arabe, français, phonétique",
+  "qte": 0,
+  "cover": "covers/s701670.jpg"
+ },
+ {
+  "n": 91,
+  "titre": "La maitrise de soi",
+  "qte": 0,
+  "cover": "covers/s702185.jpg"
+ },
+ {
+  "n": 92,
+  "titre": "La miséricorde, L'éthique du musulman",
+  "qte": 0,
+  "cover": "covers/s702180.jpg"
+ },
+ {
+  "n": 93,
+  "titre": "La noblesse",
+  "qte": 0,
+  "cover": "covers/s702177.jpg"
+ },
+ {
+  "n": 94,
+  "titre": "La pudeur",
+  "qte": 0,
+  "cover": "covers/s702179.jpg"
+ },
+ {
+  "n": 98,
+  "titre": "La voie des itinérants",
+  "qte": 0,
+  "cover": "covers/s702338.jpg"
+ },
+ {
+  "n": 99,
+  "titre": "Le bon voisinnage",
+  "qte": 0,
+  "cover": "covers/s702181.jpg"
+ },
+ {
+  "n": 101,
+  "titre": "Le dhikr du matin et du soir tiré du Coran et de la sunna (beige) - arabe, français, phonétique",
+  "qte": 0,
+  "cover": "covers/s703836.jpg"
+ },
+ {
+  "n": 102,
+  "titre": "Le dhikr du matin et du soir tiré du Coran et de la sunna (rose foncé)",
+  "qte": 0,
+  "cover": "covers/s703838.jpg"
+ },
+ {
+  "n": 104,
+  "titre": "Le Paradis",
+  "qte": 0,
+  "cover": "covers/s702337.jpg"
+ },
+ {
+  "n": 107,
+  "titre": "Les invocations divines: pour invoquer Allah par ses noms (bleu nuit) - arabe, français, phonétique",
+  "qte": 0,
+  "cover": "covers/s703811.jpg"
+ },
+ {
+  "n": 108,
+  "titre": "Les maladies du coeurs et leurs remèdes",
+  "qte": 0,
+  "cover": "covers/s702197.jpg"
+ },
+ {
+  "n": 110,
+  "titre": "Les sublimes 99 noms d'Allah expliqués tirés du Coran et de la sunna - beige",
+  "qte": 0,
+  "cover": "covers/s703817.jpg"
+ },
+ {
+  "n": 111,
+  "titre": "Paroles en or des pieux prédécésseurs",
+  "qte": 0,
+  "cover": "covers/s702827.jpg"
+ },
+ {
+  "n": 112,
+  "titre": "Paroles en or des pieux prédécésseurs - blanc et argent",
+  "qte": 0,
+  "cover": "covers/s702824.jpg"
+ },
+ {
+  "n": 113,
+  "titre": "Paroles en or des pieux prédécésseurs - rose pastel et or",
+  "qte": 0,
+  "cover": "covers/s702828.jpg"
  }
 ]

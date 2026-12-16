@@ -446,5 +446,65 @@
   "qte": 0,
   "cover": "covers/cmk29.jpg",
   "pub": "J"
+ },
+ {
+  "n": 74,
+  "titre": "Apprends-moi: Qui est mon Seigneur ? / Qui est mon Prophète ? / Quelle est ma Religion ?",
+  "qte": 0,
+  "cover": "covers/s705388.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 75,
+  "titre": "L'histoire du Prophète Mohammed - Tiré du livre Les histoires des Prophètes d'Ibn Kathir (dès 6ans)",
+  "qte": 0,
+  "cover": "covers/s701648.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 76,
+  "titre": "La bonté envers les parents",
+  "qte": 0,
+  "cover": "covers/s704093.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 77,
+  "titre": "Le flamant rose - 48 pièces de puzzle - muslimkid",
+  "qte": 0,
+  "cover": "covers/s704562.jpg"
+ },
+ {
+  "n": 78,
+  "titre": "Les miracles des prophètes",
+  "qte": 0,
+  "cover": "covers/s708151.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 79,
+  "titre": "Les trois lieux saints",
+  "qte": 0,
+  "cover": "covers/s708152.jpg"
+ },
+ {
+  "n": 81,
+  "titre": "Muslimkid puzzle - l'ours",
+  "qte": 0,
+  "cover": "covers/s704107.jpg"
+ },
+ {
+  "n": 82,
+  "titre": "Muslimkid puzzle - la girafe",
+  "qte": 0,
+  "cover": "covers/s704108.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 83,
+  "titre": "Muslimkid puzzle - le zèbre",
+  "qte": 0,
+  "cover": "covers/s704105.jpg",
+  "pub": "J"
  }
 ]

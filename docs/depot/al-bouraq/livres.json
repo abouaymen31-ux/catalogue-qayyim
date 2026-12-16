@@ -309,7 +309,8 @@
   "n": 52,
   "titre": "Découvre les 99 plus beaux noms de Dieu - Zouiten Chadia",
   "qte": 0,
-  "cover": "covers/052.jpg"
+  "cover": "covers/052.jpg",
+  "pub": "J"
  },
  {
   "n": 53,
@@ -441,13 +442,15 @@
   "n": 74,
   "titre": "C'est qui Abu Bakr ? Meilleur ami du Prophète",
   "qte": 0,
-  "cover": "covers/074.jpg"
+  "cover": "covers/074.jpg",
+  "pub": "J"
  },
  {
   "n": 75,
   "titre": "C'est qui Omar ibn al-Khattab ? Grand compagnon du Prophète",
   "qte": 0,
-  "cover": "covers/075.jpg"
+  "cover": "covers/075.jpg",
+  "pub": "J"
  },
  {
   "n": 76,
@@ -1228,7 +1231,8 @@
   "n": 205,
   "titre": "C'est qui Aicha ? L'épouse du Prophète",
   "qte": 0,
-  "cover": "covers/205.jpg"
+  "cover": "covers/205.jpg",
+  "pub": "J"
  },
  {
   "n": 206,
@@ -1415,5 +1419,4427 @@
   "titre": "Le mois de Dhu-l-hijjah - Les rites des mois en islam",
   "qte": 0,
   "cover": "covers/236.jpg"
+ },
+ {
+  "n": 237,
+  "titre": "100 questions - réponses pour comprendre le Coran",
+  "qte": 0,
+  "cover": "covers/s690380.jpg"
+ },
+ {
+  "n": 238,
+  "titre": "30 histoires du Ramadan",
+  "qte": 0,
+  "cover": "covers/s663669.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 239,
+  "titre": "30 jours avec le Coran - trente versets choisis. trois femmes - trente versets choisis",
+  "qte": 0,
+  "cover": "covers/s700686.jpg"
+ },
+ {
+  "n": 240,
+  "titre": "30 jours de méditation pour le Ramadan - Blanc",
+  "qte": 0,
+  "cover": "covers/s701483.jpg"
+ },
+ {
+  "n": 241,
+  "titre": "365 jours avec la palestine",
+  "qte": 0,
+  "cover": "covers/s704345.jpg"
+ },
+ {
+  "n": 242,
+  "titre": "365 jours avec le Coran - sagesses et méditations - (Blanc)",
+  "qte": 0,
+  "cover": "covers/s702256.jpg"
+ },
+ {
+  "n": 243,
+  "titre": "365 jours avec les hadiths - (Blanc) - BLANC",
+  "qte": 0,
+  "cover": "covers/s705894.jpg"
+ },
+ {
+  "n": 244,
+  "titre": "365 jours avec les hadiths - (Noir) - NOIR",
+  "qte": 0,
+  "cover": "covers/s705891.jpg"
+ },
+ {
+  "n": 245,
+  "titre": "365 jours avec les hadiths - (Rose) - ROSE",
+  "qte": 0,
+  "cover": "covers/s705893.jpg"
+ },
+ {
+  "n": 246,
+  "titre": "365 jours avec les hadiths - (Vert) - VERT",
+  "qte": 0,
+  "cover": "covers/s705892.jpg"
+ },
+ {
+  "n": 247,
+  "titre": "40 hadiths (9x13 cm) - Blanc",
+  "qte": 0,
+  "cover": "covers/s698688.jpg"
+ },
+ {
+  "n": 248,
+  "titre": "40 hadiths (9x13 cm) - Noir",
+  "qte": 0,
+  "cover": "covers/s698695.jpg"
+ },
+ {
+  "n": 249,
+  "titre": "40 hadiths - (ar-fr-ph) - Poche (9x13 cm) - Argent - Dorure",
+  "qte": 0,
+  "cover": "covers/s700883.jpg"
+ },
+ {
+  "n": 250,
+  "titre": "40 hadiths - (ar-fr-ph) - Poche (9x13 cm) - Bleu ciel",
+  "qte": 0,
+  "cover": "covers/s698689.jpg"
+ },
+ {
+  "n": 251,
+  "titre": "5 piliers de l'islam (Enfants)",
+  "qte": 0,
+  "cover": "covers/s663345.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 252,
+  "titre": "55 recommandations du Messager (bsl) - bilingue (ar-fr) - Poche (9x13 cm) - Blanc",
+  "qte": 0,
+  "cover": "covers/s700630.jpg"
+ },
+ {
+  "n": 253,
+  "titre": "89 appels aux croyants",
+  "qte": 0,
+  "cover": "covers/s659165.jpg"
+ },
+ {
+  "n": 254,
+  "titre": "A la lumiére du Coran - Juz tabaraka - - à la lumière du Coran",
+  "qte": 0,
+  "cover": "covers/s703878.jpg"
+ },
+ {
+  "n": 255,
+  "titre": "A la lumiére du Coran - sourate la Vache",
+  "qte": 0,
+  "cover": "covers/s700688.jpg"
+ },
+ {
+  "n": 256,
+  "titre": "Abd el-kader : un spirituel dans la modernité",
+  "qte": 0,
+  "cover": "covers/s665135.jpg"
+ },
+ {
+  "n": 257,
+  "titre": "Abd el-Kader, fragments d'un portrait",
+  "qte": 0,
+  "cover": "covers/s699136.jpg"
+ },
+ {
+  "n": 258,
+  "titre": "Accéder au paradis et se préserver du feu de l'enfer",
+  "qte": 0,
+  "cover": "covers/s659109.jpg"
+ },
+ {
+  "n": 259,
+  "titre": "Afghanistan, l'aigle en cage",
+  "qte": 0,
+  "cover": "covers/s659104.jpg"
+ },
+ {
+  "n": 260,
+  "titre": "Against extremisms",
+  "qte": 0,
+  "cover": "covers/s666082.jpg"
+ },
+ {
+  "n": 261,
+  "titre": "Ahl-ul-bayt, héritage et responsabilité",
+  "qte": 0,
+  "cover": "covers/s665807.jpg"
+ },
+ {
+  "n": 262,
+  "titre": "Al hamdoulillah - Les bienfaits invisibles",
+  "qte": 0,
+  "cover": "covers/s709339.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 263,
+  "titre": "Al hamdoulillah - Mes cinq sens",
+  "qte": 0,
+  "cover": "covers/s709335.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 264,
+  "titre": "Al nahu alwadeh Tome 1",
+  "qte": 0,
+  "cover": "covers/s701415.jpg"
+ },
+ {
+  "n": 265,
+  "titre": "al-burda (bilingue ar-fr)",
+  "qte": 0,
+  "cover": "covers/s666034.jpg"
+ },
+ {
+  "n": 267,
+  "titre": "Al-fâtiha - voie de la guidance",
+  "qte": 0,
+  "cover": "covers/s705887.jpg"
+ },
+ {
+  "n": 269,
+  "titre": "Al-hurr : l'homme libre",
+  "qte": 0,
+  "cover": "covers/s664239.jpg"
+ },
+ {
+  "n": 270,
+  "titre": "Al-mutazila - raison, foi et liberté en islam",
+  "qte": 0,
+  "cover": "covers/s704841.jpg"
+ },
+ {
+  "n": 271,
+  "titre": "Al-muwatta : synthèse pratique de l'enseignement islamique",
+  "qte": 0,
+  "cover": "covers/s659198.jpg"
+ },
+ {
+  "n": 273,
+  "titre": "Albert camus - l'écrivain désengagé",
+  "qte": 0,
+  "cover": "covers/s706195.jpg"
+ },
+ {
+  "n": 274,
+  "titre": "Allah est mon Seigneur - الله ربي",
+  "qte": 0,
+  "cover": "covers/s706200.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 275,
+  "titre": "Allah le Nom de Dieu en islam : ce qui nous relie à dieu l'unique",
+  "qte": 0,
+  "cover": "covers/s687477.jpg"
+ },
+ {
+  "n": 276,
+  "titre": "Alphabet : ar-fr-phonétique",
+  "qte": 0,
+  "cover": "covers/s659016.jpg"
+ },
+ {
+  "n": 277,
+  "titre": "Aperçus sur l'initiation (1946)",
+  "qte": 0,
+  "cover": "covers/s698987.jpg"
+ },
+ {
+  "n": 278,
+  "titre": "Aperçus sur l'ésotérisme chrétien (1954)",
+  "qte": 0,
+  "cover": "covers/s698986.jpg"
+ },
+ {
+  "n": 279,
+  "titre": "Aperçus sur l'ésotérisme islamique et le taoïsme",
+  "qte": 0,
+  "cover": "covers/s702260.jpg"
+ },
+ {
+  "n": 280,
+  "titre": "Aperçus sur la doctrine akbarienne des jinns",
+  "qte": 0,
+  "cover": "covers/s659223.jpg"
+ },
+ {
+  "n": 281,
+  "titre": "Aperçus sur la spiritualité en islam",
+  "qte": 0,
+  "cover": "covers/s704830.jpg"
+ },
+ {
+  "n": 282,
+  "titre": "Arabe Coranique Tome 1 - niveau débutant A1 - méthode d'arabe basée sur le Coran",
+  "qte": 0,
+  "cover": "covers/s697672.jpg"
+ },
+ {
+  "n": 283,
+  "titre": "Arabe Coranique Tome 3 - méthode d'arabe basée sur le Coran",
+  "qte": 0,
+  "cover": "covers/s702006.jpg"
+ },
+ {
+  "n": 284,
+  "titre": "Au-delà de nos étoiles - correspondance Massignon - Monteil (1938 - 1962)",
+  "qte": 0,
+  "cover": "covers/s705890.jpg"
+ },
+ {
+  "n": 285,
+  "titre": "Auditions spirituelles et extase -Kitâb âdâb al-samâ‘ wa al-wajd",
+  "qte": 0,
+  "cover": "covers/s675525.jpg"
+ },
+ {
+  "n": 286,
+  "titre": "Autorté spirituelle et pouvoir temporelle",
+  "qte": 0,
+  "cover": "covers/s699098.jpg"
+ },
+ {
+  "n": 287,
+  "titre": "Bilal, le premier muezzin de l'islam",
+  "qte": 0,
+  "cover": "covers/s659038.jpg"
+ },
+ {
+  "n": 288,
+  "titre": "Bouddha vu par un musulman",
+  "qte": 0,
+  "cover": "covers/s697909.jpg"
+ },
+ {
+  "n": 290,
+  "titre": "C'est qui Amina et Halima ? - La mère et la nourrice du Prophète (saw)",
+  "qte": 0,
+  "cover": "covers/s698637.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 291,
+  "titre": "C'est qui Asma ? - Fille de Abu Bakr",
+  "qte": 0,
+  "cover": "covers/s700341.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 294,
+  "titre": "C'est qui Khadija? - Epouse du Prophète (saw)",
+  "qte": 0,
+  "cover": "covers/s699004.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 295,
+  "titre": "C'est qui Othman ibn Affan ? - le compagnon aux deux lumières",
+  "qte": 0,
+  "cover": "covers/s700768.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 296,
+  "titre": "C'est quoi al-Quds ?",
+  "qte": 0,
+  "cover": "covers/s701771.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 297,
+  "titre": "C'est quoi l'aid al-fitr ?",
+  "qte": 0,
+  "cover": "covers/s686421.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 300,
+  "titre": "C'est quoi la Mecque ?",
+  "qte": 0,
+  "cover": "covers/s700870.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 303,
+  "titre": "C'est quoi le hajj ?",
+  "qte": 0,
+  "cover": "covers/s684564.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 304,
+  "titre": "C'est quoi le paradis?",
+  "qte": 0,
+  "cover": "covers/s699003.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 305,
+  "titre": "c'est quoi mes premières invocations ?",
+  "qte": 0,
+  "cover": "covers/s704348.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 306,
+  "titre": "C'est quoi Médine ?",
+  "qte": 0,
+  "cover": "covers/s700871.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 308,
+  "titre": "Calendrier fleuri du Ramadan - 30 jours de bonnes actions",
+  "qte": 0,
+  "cover": "covers/s704853.jpg"
+ },
+ {
+  "n": 309,
+  "titre": "Carnet de note - collection Je veux comprendre (GRATUIT) - Les ailes de l'esprit",
+  "qte": 0,
+  "cover": "covers/s706442.jpg"
+ },
+ {
+  "n": 310,
+  "titre": "Chapitre Amma - Arc-en-ciel : arabe-phonétique-soninké-français-anglais",
+  "qte": 0,
+  "cover": "covers/s691319.jpg"
+ },
+ {
+  "n": 311,
+  "titre": "Cheikh Ahmad al-'Alâwî - vivificateur de la voie soufie",
+  "qte": 0,
+  "cover": "covers/s698639.jpg"
+ },
+ {
+  "n": 312,
+  "titre": "Cheikh Ahmadou al-Khadîm le serviteur du Prophète et le leadership spirituel",
+  "qte": 0,
+  "cover": "covers/s697919.jpg"
+ },
+ {
+  "n": 313,
+  "titre": "Cheikh Anta Diop vu par un musulman et autres textes",
+  "qte": 0,
+  "cover": "covers/s699903.jpg"
+ },
+ {
+  "n": 314,
+  "titre": "Chemin abrupt vers un déclic Tome 1 : le soufisme, Stephen Jourdain et Michel Henry - Le soufisme, Stephen Jourdain et Michel Henry",
+  "qte": 0,
+  "cover": "covers/s701793.jpg"
+ },
+ {
+  "n": 315,
+  "titre": "Cheminement spirituel et introspection",
+  "qte": 0,
+  "cover": "covers/s705888.jpg"
+ },
+ {
+  "n": 316,
+  "titre": "Cherbonneau : dictionnaire arabe-français / Poche",
+  "qte": 0,
+  "cover": "covers/s659219.jpg"
+ },
+ {
+  "n": 317,
+  "titre": "Citadelle du musulman (9x13 cm) - Bleu - par le Coran et la Sunna",
+  "qte": 0,
+  "cover": "covers/s700338.jpg"
+ },
+ {
+  "n": 318,
+  "titre": "Citadelle du musulman - (ar-fr-ph) - Format moyen (14x20 cm) - Blanc",
+  "qte": 0,
+  "cover": "covers/s700612.jpg"
+ },
+ {
+  "n": 319,
+  "titre": "Citadelle du musulman - (ar-fr-ph) - Poche (9x13 cm) - Blanc - Dorure",
+  "qte": 0,
+  "cover": "covers/s700339.jpg"
+ },
+ {
+  "n": 320,
+  "titre": "Clés du paradis firdaws par les grâces de hizbu-s sayfiyyi présentation et traduction de hizbu-s sayfiyyi l'invocation de l'unicité de dieu",
+  "qte": 0,
+  "cover": "covers/s689197.jpg"
+ },
+ {
+  "n": 321,
+  "titre": "Comment me comporter face à l'autre et à la différence ?",
+  "qte": 0,
+  "cover": "covers/s704832.jpg"
+ },
+ {
+  "n": 322,
+  "titre": "Comment vivre ma foi dans la laïcité ?",
+  "qte": 0,
+  "cover": "covers/s706188.jpg"
+ },
+ {
+  "n": 323,
+  "titre": "Commentaire ésotérique de la formule inaugurale du Coran",
+  "qte": 0,
+  "cover": "covers/s659135.jpg"
+ },
+ {
+  "n": 324,
+  "titre": "Comportements et traits de caractère du Prophète ( sws ) - Kitâb al-ma‘îsha wa akhlâq al-nubuwwa",
+  "qte": 0,
+  "cover": "covers/s666904.jpg"
+ },
+ {
+  "n": 325,
+  "titre": "Comportements et traits de caractère du Prophète (sws) - poche",
+  "qte": 0,
+  "cover": "covers/s700880.jpg"
+ },
+ {
+  "n": 326,
+  "titre": "Concevoir le monde : la vision de l'islam",
+  "qte": 0,
+  "cover": "covers/s663608.jpg"
+ },
+ {
+  "n": 327,
+  "titre": "Confessions d'un étranger",
+  "qte": 0,
+  "cover": "covers/s664062.jpg"
+ },
+ {
+  "n": 328,
+  "titre": "Connaissance de l'amour : un chrétien parle d'islam",
+  "qte": 0,
+  "cover": "covers/s688207.jpg"
+ },
+ {
+  "n": 329,
+  "titre": "Connaitre l'islam par la méthode",
+  "qte": 0,
+  "cover": "covers/s664280.jpg"
+ },
+ {
+  "n": 330,
+  "titre": "Conseils et recommandations pour un Sénégal de paix",
+  "qte": 0,
+  "cover": "covers/s688313.jpg"
+ },
+ {
+  "n": 331,
+  "titre": "Correspondances - les reponses chiites aux questions sunites",
+  "qte": 0,
+  "cover": "covers/s663249.jpg"
+ },
+ {
+  "n": 332,
+  "titre": "Couple liberté nécessité Tome VIII : trois révolutionnaires prajnanpad - sadra - heidegger (viii)",
+  "qte": 0,
+  "cover": "covers/s666153.jpg"
+ },
+ {
+  "n": 333,
+  "titre": "Dala'il al khayrat - les voies du bonheur livre arabe",
+  "qte": 0,
+  "cover": "covers/s701137.jpg"
+ },
+ {
+  "n": 334,
+  "titre": "De l'homme à dieu - Voyage au coeur de la philosophie et de la littérature",
+  "qte": 0,
+  "cover": "covers/s681920.jpg"
+ },
+ {
+  "n": 335,
+  "titre": "De l'indigence et du renoncement - Kitâb al-faqr wa az-zuhd",
+  "qte": 0,
+  "cover": "covers/s666620.jpg"
+ },
+ {
+  "n": 336,
+  "titre": "De la condamnation de la vanité",
+  "qte": 0,
+  "cover": "covers/s664237.jpg"
+ },
+ {
+  "n": 337,
+  "titre": "De la douceur de vivre à Séville à la douleur de l'exil à Aghmat",
+  "qte": 0,
+  "cover": "covers/s663201.jpg"
+ },
+ {
+  "n": 338,
+  "titre": "De la foi en dieu",
+  "qte": 0,
+  "cover": "covers/s667322.jpg"
+ },
+ {
+  "n": 339,
+  "titre": "De la libération de la femme",
+  "qte": 0,
+  "cover": "covers/s700689.jpg"
+ },
+ {
+  "n": 340,
+  "titre": "De la mort à la résurrection",
+  "qte": 0,
+  "cover": "covers/s663575.jpg"
+ },
+ {
+  "n": 341,
+  "titre": "De la mémoire et du dire dans le Coran",
+  "qte": 0,
+  "cover": "covers/s701794.jpg"
+ },
+ {
+  "n": 344,
+  "titre": "De la repentance en islam",
+  "qte": 0,
+  "cover": "covers/s690337.jpg"
+ },
+ {
+  "n": 345,
+  "titre": "De la sagesse des imams",
+  "qte": 0,
+  "cover": "covers/s664288.jpg"
+ },
+ {
+  "n": 346,
+  "titre": "Degrés des itinérants - Madarij al-salikin (3 volume)",
+  "qte": 0,
+  "cover": "covers/s701278.jpg"
+ },
+ {
+  "n": 347,
+  "titre": "Des contes en langue arabe pour tous anthologie bilingue",
+  "qte": 0,
+  "cover": "covers/s664299.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 349,
+  "titre": "Dialecte libanais Tome 2 bilingue (sans cd)",
+  "qte": 0,
+  "cover": "covers/s658418.jpg"
+ },
+ {
+  "n": 350,
+  "titre": "Dieu en guise d'homme dans le druzisme",
+  "qte": 0,
+  "cover": "covers/s659254.jpg"
+ },
+ {
+  "n": 351,
+  "titre": "Diwan - Tome 3 : exhortations et prêches",
+  "qte": 0,
+  "cover": "covers/s684616.jpg"
+ },
+ {
+  "n": 352,
+  "titre": "Dix jours en Ouzbékistan",
+  "qte": 0,
+  "cover": "covers/s659210.jpg"
+ },
+ {
+  "n": 353,
+  "titre": "Droit musulman - école ahl-ul-bayt",
+  "qte": 0,
+  "cover": "covers/s665471.jpg"
+ },
+ {
+  "n": 354,
+  "titre": "Du faubourg d'al Baycine au palais de l'Alhambra",
+  "qte": 0,
+  "cover": "covers/s659237.jpg"
+ },
+ {
+  "n": 355,
+  "titre": "Du soufisme, l'indicible lumière : 20 années avec cheikh el mehdi à la tariqâ alawiya",
+  "qte": 0,
+  "cover": "covers/s687483.jpg"
+ },
+ {
+  "n": 356,
+  "titre": "Défaire les ombres - islam, république et l'exigence de vérité - Islam, République et ...",
+  "qte": 0,
+  "cover": "covers/s705533.jpg"
+ },
+ {
+  "n": 357,
+  "titre": "Délices du Maroc",
+  "qte": 0,
+  "cover": "covers/s666533.jpg"
+ },
+ {
+  "n": 358,
+  "titre": "Emigration du Prophète Muhammad (bd)",
+  "qte": 0,
+  "cover": "covers/s659232.jpg"
+ },
+ {
+  "n": 359,
+  "titre": "Enfants du Prophète - oeuvre anglaise - l'intégrale",
+  "qte": 0,
+  "cover": "covers/s659043.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 360,
+  "titre": "Enigme de Khidr en islam",
+  "qte": 0,
+  "cover": "covers/s686119.jpg"
+ },
+ {
+  "n": 361,
+  "titre": "Enseignements soufis (nouvelle édition) - l'illumination céleste et les effluves de la miséricorde divine",
+  "qte": 0,
+  "cover": "covers/s702276.jpg"
+ },
+ {
+  "n": 362,
+  "titre": "Epître sur la quintessence de la connaissance de l'être",
+  "qte": 0,
+  "cover": "covers/s686652.jpg"
+ },
+ {
+  "n": 363,
+  "titre": "Epître sur le sens de l'analogie",
+  "qte": 0,
+  "cover": "covers/s659013.jpg"
+ },
+ {
+  "n": 364,
+  "titre": "Et si Ramadan m'était conté",
+  "qte": 0,
+  "cover": "covers/s659226.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 365,
+  "titre": "Etudes taymiyennes - taymiyen studies (français - anglais)",
+  "qte": 0,
+  "cover": "covers/s697200.jpg"
+ },
+ {
+  "n": 366,
+  "titre": "Eveil du coeur : les secrets dévoilés des perles et des joyaux",
+  "qte": 0,
+  "cover": "covers/s690382.jpg"
+ },
+ {
+  "n": 367,
+  "titre": "Eveil et méditations - sayid al-Khatir",
+  "qte": 0,
+  "cover": "covers/s705535.jpg"
+ },
+ {
+  "n": 368,
+  "titre": "Explorer le Coran à la lumière de la Fatiha Tome 1 - étude de 21 passages",
+  "qte": 0,
+  "cover": "covers/s699116.jpg"
+ },
+ {
+  "n": 369,
+  "titre": "Exposé de la différence entre la poitrine, le coeur, le tréfonds et la pulpe",
+  "qte": 0,
+  "cover": "covers/s659161.jpg"
+ },
+ {
+  "n": 371,
+  "titre": "Exégèse de la partie Sabbih",
+  "qte": 0,
+  "cover": "covers/s666908.jpg"
+ },
+ {
+  "n": 372,
+  "titre": "Exégèse de la sourate al-Kahf (les gens de la caverne)",
+  "qte": 0,
+  "cover": "covers/s666027.jpg"
+ },
+ {
+  "n": 373,
+  "titre": "Exégèse de la sourate Maryam (marie)",
+  "qte": 0,
+  "cover": "covers/s666025.jpg"
+ },
+ {
+  "n": 374,
+  "titre": "Exégèse de la sourate Ya Sin, (afp) - pf",
+  "qte": 0,
+  "cover": "covers/s663677.jpg"
+ },
+ {
+  "n": 375,
+  "titre": "Exégèse de la sourate Yusuf (Joseph)",
+  "qte": 0,
+  "cover": "covers/s666026.jpg"
+ },
+ {
+  "n": 376,
+  "titre": "Exégèse du Coran - tafhîm al-qur'ân - juz' amma",
+  "qte": 0,
+  "cover": "covers/s690383.jpg"
+ },
+ {
+  "n": 377,
+  "titre": "Exégèse du Coran sublime - tafsir al-quran al-karim",
+  "qte": 0,
+  "cover": "covers/s704350.jpg"
+ },
+ {
+  "n": 379,
+  "titre": "Fawz al azim / invocation de la victoire immense",
+  "qte": 0,
+  "cover": "covers/s688316.jpg"
+ },
+ {
+  "n": 380,
+  "titre": "Frustrations arabes",
+  "qte": 0,
+  "cover": "covers/s659032.jpg"
+ },
+ {
+  "n": 381,
+  "titre": "Fusul al-lugha - - niveau préparatoire 1 - Livre de cours",
+  "qte": 0,
+  "cover": "covers/s697764.jpg"
+ },
+ {
+  "n": 382,
+  "titre": "Fusul Al-Lugha - Cahier d'exercices - صول اللغة - كراس التمارين - niveau 3",
+  "qte": 0,
+  "cover": "covers/s697774.jpg"
+ },
+ {
+  "n": 383,
+  "titre": "Fusul al-lugha - niveau 1 - cahier d'écriture",
+  "qte": 0,
+  "cover": "covers/s690515.jpg"
+ },
+ {
+  "n": 384,
+  "titre": "Fusul al-lugha - niveau 2 - Livre de cours",
+  "qte": 0,
+  "cover": "covers/s697770.jpg"
+ },
+ {
+  "n": 385,
+  "titre": "Fusul al-lugha - niveau préparatoire 1 - Cahier d'exercices",
+  "qte": 0,
+  "cover": "covers/s697765.jpg"
+ },
+ {
+  "n": 386,
+  "titre": "Fès, la cité des héritiers spirituels du Prophète Muhammad (saw) - La cité des héritiers spirituels du Prophète Muhammad (saw)",
+  "qte": 0,
+  "cover": "covers/s703875.jpg"
+ },
+ {
+  "n": 387,
+  "titre": "Graines de lumière",
+  "qte": 0,
+  "cover": "covers/s665134.jpg"
+ },
+ {
+  "n": 388,
+  "titre": "Hadith qudsi - (9x13 cm) - Blanc",
+  "qte": 0,
+  "cover": "covers/s702269.jpg"
+ },
+ {
+  "n": 389,
+  "titre": "Hadith qudsi - (9x13 cm) - Bordeau",
+  "qte": 0,
+  "cover": "covers/s702271.jpg"
+ },
+ {
+  "n": 390,
+  "titre": "Hadith qudsi - (9x13 cm) - Vert",
+  "qte": 0,
+  "cover": "covers/s702272.jpg"
+ },
+ {
+  "n": 391,
+  "titre": "HAJJ - Chemin d'éveil",
+  "qte": 0,
+  "cover": "covers/s704836.jpg"
+ },
+ {
+  "n": 392,
+  "titre": "Hawwa magazine n° 3 - mariage en Islam",
+  "qte": 0,
+  "cover": "covers/s659140.jpg"
+ },
+ {
+  "n": 394,
+  "titre": "Hezbollah",
+  "qte": 0,
+  "cover": "covers/s663429.jpg"
+ },
+ {
+  "n": 396,
+  "titre": "Histoires des Prophètes (qisas al-anbiya) Ibn Kathir - Poche (12x17 cm) - Blanc - Arc-en-ciel",
+  "qte": 0,
+  "cover": "covers/s700420.jpg"
+ },
+ {
+  "n": 397,
+  "titre": "Histoires des Prophètes (qisas al-anbiya) Ibn Kathir - Poche (12x17 cm) - Rose - Dorure",
+  "qte": 0,
+  "cover": "covers/s700425.jpg"
+ },
+ {
+  "n": 398,
+  "titre": "Hédi et les secrets de la prière bilingue",
+  "qte": 0,
+  "cover": "covers/s701083.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 399,
+  "titre": "Iblis, le diable dans le Coran et le hadith",
+  "qte": 0,
+  "cover": "covers/s679852.jpg"
+ },
+ {
+  "n": 401,
+  "titre": "Ibn khafâdja : l'amant de la nature",
+  "qte": 0,
+  "cover": "covers/s666550.jpg"
+ },
+ {
+  "n": 402,
+  "titre": "Ibn Rochd-Averroès le philosophe de l'humanité",
+  "qte": 0,
+  "cover": "covers/s697763.jpg"
+ },
+ {
+  "n": 403,
+  "titre": "Ibn Sina - le prince des savants",
+  "qte": 0,
+  "cover": "covers/s686114.jpg"
+ },
+ {
+  "n": 404,
+  "titre": "Ibrahim (as)",
+  "qte": 0,
+  "cover": "covers/s710326.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 405,
+  "titre": "Ibrahim (as) - Abraham",
+  "qte": 0,
+  "cover": "covers/s681921.jpg"
+ },
+ {
+  "n": 406,
+  "titre": "Ijtihad collectif - l'évolution du droit musulman",
+  "qte": 0,
+  "cover": "covers/s703885.jpg"
+ },
+ {
+  "n": 407,
+  "titre": "Ikwan al Safa - revolutions et les cycles",
+  "qte": 0,
+  "cover": "covers/s672340.jpg"
+ },
+ {
+  "n": 408,
+  "titre": "Il était une fois…la révolution algérienne",
+  "qte": 0,
+  "cover": "covers/s706187.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 409,
+  "titre": "Immersion au coeur du soufisme",
+  "qte": 0,
+  "cover": "covers/s686637.jpg"
+ },
+ {
+  "n": 410,
+  "titre": "Initiation au culte de l'islam : ce que tout musulman doit savoir",
+  "qte": 0,
+  "cover": "covers/s682135.jpg"
+ },
+ {
+  "n": 411,
+  "titre": "Initiation et réalisation spirituelle",
+  "qte": 0,
+  "cover": "covers/s698991.jpg"
+ },
+ {
+  "n": 413,
+  "titre": "Initiation à l'islam - guide de l'étudiant",
+  "qte": 0,
+  "cover": "covers/s704031.jpg"
+ },
+ {
+  "n": 414,
+  "titre": "Initiation à la foi - Bidayatu-l-Hidaya",
+  "qte": 0,
+  "cover": "covers/s659008.jpg"
+ },
+ {
+  "n": 415,
+  "titre": "Initiation à la foi musulmane - poche",
+  "qte": 0,
+  "cover": "covers/s665605.jpg"
+ },
+ {
+  "n": 416,
+  "titre": "Initiation à la musique arabo-musulmane",
+  "qte": 0,
+  "cover": "covers/s659036.jpg"
+ },
+ {
+  "n": 417,
+  "titre": "Instruments de musique - الآلات الموسيقية - bilingue",
+  "qte": 0,
+  "cover": "covers/s701487.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 418,
+  "titre": "Intention, pureté et sincérité - kitâb an-niyya wa al-ikhlâs wa as-sidq",
+  "qte": 0,
+  "cover": "covers/s666018.jpg"
+ },
+ {
+  "n": 420,
+  "titre": "Introduction aux fondements de l'islam - Épître de Jérusalem - Al-Risâla al-Qudsiyya",
+  "qte": 0,
+  "cover": "covers/s687113.jpg"
+ },
+ {
+  "n": 421,
+  "titre": "Introduction aux questions de jurisprudence selon le rite malikite - arabe",
+  "qte": 0,
+  "cover": "covers/s701331.jpg"
+ },
+ {
+  "n": 422,
+  "titre": "Introduction générale à l'étude des doctrines hindoues",
+  "qte": 0,
+  "cover": "covers/s700766.jpg"
+ },
+ {
+  "n": 423,
+  "titre": "Introduction historique au droit musulman : de la révélation Coranique à la formalisation juridique",
+  "qte": 0,
+  "cover": "covers/s666959.jpg"
+ },
+ {
+  "n": 424,
+  "titre": "Introduction à la civilisation musulmane",
+  "qte": 0,
+  "cover": "covers/s659231.jpg"
+ },
+ {
+  "n": 425,
+  "titre": "Introduction à la connaissance de l'islam",
+  "qte": 0,
+  "cover": "covers/s664287.jpg"
+ },
+ {
+  "n": 426,
+  "titre": "Introduction à la tarîqâ tijânîya : voie spirituelle du cheikh Ahmad Tijânî",
+  "qte": 0,
+  "cover": "covers/s691177.jpg"
+ },
+ {
+  "n": 427,
+  "titre": "Intégrité de l'islam : recommandations pour une pratique religieuse parfaite",
+  "qte": 0,
+  "cover": "covers/s665641.jpg"
+ },
+ {
+  "n": 428,
+  "titre": "Intégrité islamique",
+  "qte": 0,
+  "cover": "covers/s659209.jpg"
+ },
+ {
+  "n": 429,
+  "titre": "Invocations pour mes parents",
+  "qte": 0,
+  "cover": "covers/s709333.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 430,
+  "titre": "Invocations pour nos enfants",
+  "qte": 0,
+  "cover": "covers/s709331.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 431,
+  "titre": "Islam - fondements valeurs et pratiques",
+  "qte": 0,
+  "cover": "covers/s702250.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 432,
+  "titre": "Islam - fondements, valeurs et pratiques -manuel eleve t 1 - fondements, valeurs et pratiques",
+  "qte": 0,
+  "cover": "covers/s701479.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 433,
+  "titre": "Islam : liberté-égalité-fraternité",
+  "qte": 0,
+  "cover": "covers/s667264.jpg"
+ },
+ {
+  "n": 434,
+  "titre": "Islam de France n°5 : Les imams de France",
+  "qte": 0,
+  "cover": "covers/s659079.jpg"
+ },
+ {
+  "n": 435,
+  "titre": "Islam de France n°6 : Tariq abdulwahad",
+  "qte": 0,
+  "cover": "covers/s659085.jpg"
+ },
+ {
+  "n": 436,
+  "titre": "Islam de France n°7 : Organisation de l'islam en France",
+  "qte": 0,
+  "cover": "covers/s659117.jpg"
+ },
+ {
+  "n": 437,
+  "titre": "Islam et pouvoir - Sortir de la crise constitutionnelle ?",
+  "qte": 0,
+  "cover": "covers/s703886.jpg"
+ },
+ {
+  "n": 438,
+  "titre": "Islam intérieur : passion et désenchantement",
+  "qte": 0,
+  "cover": "covers/s659122.jpg"
+ },
+ {
+  "n": 439,
+  "titre": "Islam, dogme et législation",
+  "qte": 0,
+  "cover": "covers/s658993.jpg"
+ },
+ {
+  "n": 440,
+  "titre": "Islamophobie - résister avec foi et intelligence",
+  "qte": 0,
+  "cover": "covers/s699130.jpg"
+ },
+ {
+  "n": 441,
+  "titre": "Issa (as)",
+  "qte": 0,
+  "cover": "covers/s679849.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 442,
+  "titre": "J'apprends le Coran par l'écriture - juzz amma (accompagné d'un stylo magique)",
+  "qte": 0,
+  "cover": "covers/s701480.jpg"
+ },
+ {
+  "n": 443,
+  "titre": "J'apprens à lire et écrire l'arabe - avec méthode syllabique",
+  "qte": 0,
+  "cover": "covers/s681242.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 444,
+  "titre": "Jaillissements - les commentaires du Coran par le cheikh Ahmad al-'Alâwî",
+  "qte": 0,
+  "cover": "covers/s702735.jpg"
+ },
+ {
+  "n": 445,
+  "titre": "Jardin des saints - riyad as-sâlihine",
+  "qte": 0,
+  "cover": "covers/s679272.jpg"
+ },
+ {
+  "n": 446,
+  "titre": "Jardin des Vertueux - ryad salihine - bilingue - Grand Format (17x24 cm) - Blanc - Grd format (17x24)",
+  "qte": 0,
+  "cover": "covers/s699126.jpg"
+ },
+ {
+  "n": 447,
+  "titre": "Jardins d'Allah",
+  "qte": 0,
+  "cover": "covers/s659168.jpg"
+ },
+ {
+  "n": 448,
+  "titre": "Je colorie avec bibi : mon alphabet arabe - animaux",
+  "qte": 0,
+  "cover": "covers/s679549.jpg"
+ },
+ {
+  "n": 449,
+  "titre": "Je veux apprendre l'islam - T1 - L'essentiel à retenir",
+  "qte": 0,
+  "cover": "covers/s703882.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 450,
+  "titre": "Je veux comprendre : Al-andalus - nouvelle édition",
+  "qte": 0,
+  "cover": "covers/s701084.jpg"
+ },
+ {
+  "n": 451,
+  "titre": "Je veux comprendre les 99 noms d'Allah",
+  "qte": 0,
+  "cover": "covers/s662942.jpg"
+ },
+ {
+  "n": 453,
+  "titre": "Je veux connaitre - Nana Asma'u - un idéal féminin",
+  "qte": 0,
+  "cover": "covers/s698420.jpg"
+ },
+ {
+  "n": 454,
+  "titre": "Je veux connaître - Abdelkrim al Khattabi (1882-1963) et la guerre du rif",
+  "qte": 0,
+  "cover": "covers/s684441.jpg"
+ },
+ {
+  "n": 455,
+  "titre": "Je veux connaître - Abu Hamid al-Ghazali, sur les traces d'un penseur hors du commun",
+  "qte": 0,
+  "cover": "covers/s689186.jpg"
+ },
+ {
+  "n": 456,
+  "titre": "Je veux connaître - Abû Madyan",
+  "qte": 0,
+  "cover": "covers/s686418.jpg"
+ },
+ {
+  "n": 458,
+  "titre": "Je veux connaître - Cheikh Ahmadou Bamba, joyau de la sainteté",
+  "qte": 0,
+  "cover": "covers/s689193.jpg"
+ },
+ {
+  "n": 459,
+  "titre": "Je veux connaître - Hassan al-Basrî - la voie des premiers maîtres",
+  "qte": 0,
+  "cover": "covers/s691174.jpg"
+ },
+ {
+  "n": 460,
+  "titre": "Je veux connaître - Ibn Ajîba, connaissance et sainteté",
+  "qte": 0,
+  "cover": "covers/s690969.jpg"
+ },
+ {
+  "n": 461,
+  "titre": "Je veux connaître - Ibn Arabi, shaykh al-akbar, le plus grand des maîtres",
+  "qte": 0,
+  "cover": "covers/s696574.jpg"
+ },
+ {
+  "n": 462,
+  "titre": "Je veux connaître - Ibn Badis : réFormateur et résistant",
+  "qte": 0,
+  "cover": "covers/s697203.jpg"
+ },
+ {
+  "n": 463,
+  "titre": "Je veux connaître - Ibn Rochd",
+  "qte": 0,
+  "cover": "covers/s699902.jpg"
+ },
+ {
+  "n": 464,
+  "titre": "Je veux connaître - Jalal-ud-din Rûmi : l'alchimiste de l'amour",
+  "qte": 0,
+  "cover": "covers/s690124.jpg"
+ },
+ {
+  "n": 465,
+  "titre": "Je veux connaître - Khadija, la première musulmane",
+  "qte": 0,
+  "cover": "covers/s699904.jpg"
+ },
+ {
+  "n": 466,
+  "titre": "Je veux connaître - l'imam an-Nawawî - Le revivificateur de la religion",
+  "qte": 0,
+  "cover": "covers/s691175.jpg"
+ },
+ {
+  "n": 467,
+  "titre": "Je veux connaître - L'émir Abd el-Kader - figure de l'universel",
+  "qte": 0,
+  "cover": "covers/s702730.jpg"
+ },
+ {
+  "n": 468,
+  "titre": "Je veux connaître - Malcolm x : de l'exclusivisme Noir à la spiritualité universelle",
+  "qte": 0,
+  "cover": "covers/s686638.jpg"
+ },
+ {
+  "n": 469,
+  "titre": "Je veux connaître - Malek Bennabi : une vie au service d'une pensée",
+  "qte": 0,
+  "cover": "covers/s685718.jpg"
+ },
+ {
+  "n": 470,
+  "titre": "Je veux connaître - Rabi'a al 'Adawiyya - mystique et liberté",
+  "qte": 0,
+  "cover": "covers/s699905.jpg"
+ },
+ {
+  "n": 471,
+  "titre": "Je veux connaître - René guénon Tome 2 : l'oeuvre le sens de la primordialité - L'oeuvre Le sens de la primordialité",
+  "qte": 0,
+  "cover": "covers/s687264.jpg"
+ },
+ {
+  "n": 472,
+  "titre": "Je veux connaître - René guénon Tome 3 : les suites ou la mise en oeuvre le passeur - Les suites ou la mise en oeuvre Le passeur",
+  "qte": 0,
+  "cover": "covers/s698074.jpg"
+ },
+ {
+  "n": 473,
+  "titre": "Je veux connaître : Aïcha (ra) - Mère des croyants",
+  "qte": 0,
+  "cover": "covers/s704346.jpg"
+ },
+ {
+  "n": 474,
+  "titre": "Journal et planner du Ramadan",
+  "qte": 0,
+  "cover": "covers/s699128.jpg"
+ },
+ {
+  "n": 475,
+  "titre": "Journal-Planner de Ramadan - 30 jours de méditation",
+  "qte": 0,
+  "cover": "covers/s706789.jpg"
+ },
+ {
+  "n": 476,
+  "titre": "Joyaux du Coran et ses perles",
+  "qte": 0,
+  "cover": "covers/s667138.jpg"
+ },
+ {
+  "n": 477,
+  "titre": "Juzz Amma - Orange",
+  "qte": 0,
+  "cover": "covers/s701329.jpg"
+ },
+ {
+  "n": 478,
+  "titre": "Jésus fils de Marie dans le qur'ân et selon l'enseignement d'ibn 'Arabî",
+  "qte": 0,
+  "cover": "covers/s659238.jpg"
+ },
+ {
+  "n": 480,
+  "titre": "Khadija, Fatima, Assia et Maryam - L'excellence au féminin",
+  "qte": 0,
+  "cover": "covers/s701486.jpg"
+ },
+ {
+  "n": 481,
+  "titre": "Khidr et la science infuse de la part de dieu",
+  "qte": 0,
+  "cover": "covers/s697205.jpg"
+ },
+ {
+  "n": 482,
+  "titre": "L'Ablution, l'adhan et les prières dans leur dimension spirituelle",
+  "qte": 0,
+  "cover": "covers/s688317.jpg"
+ },
+ {
+  "n": 483,
+  "titre": "l'Accès au mystère",
+  "qte": 0,
+  "cover": "covers/s664014.jpg"
+ },
+ {
+  "n": 485,
+  "titre": "L'Algérie - un survol historique entre mythes et réalités - Un survol historique entre mythes et réalités",
+  "qte": 0,
+  "cover": "covers/s702731.jpg"
+ },
+ {
+  "n": 486,
+  "titre": "L'Algérophobie - fossé des intolérances - Fossé des intolérances",
+  "qte": 0,
+  "cover": "covers/s706196.jpg"
+ },
+ {
+  "n": 487,
+  "titre": "L'Ame en islam : lumière sur nos dimensions spirituelles",
+  "qte": 0,
+  "cover": "covers/s690927.jpg"
+ },
+ {
+  "n": 488,
+  "titre": "L'Amour universel : un cheminement soufi",
+  "qte": 0,
+  "cover": "covers/s666961.jpg"
+ },
+ {
+  "n": 489,
+  "titre": "L'Apaisement du coeur",
+  "qte": 0,
+  "cover": "covers/s664015.jpg"
+ },
+ {
+  "n": 490,
+  "titre": "L'Apocalypse de l'armagedôn,",
+  "qte": 0,
+  "cover": "covers/s660314.jpg"
+ },
+ {
+  "n": 491,
+  "titre": "L'Arabe ka‘baéen, origine commune des systèmes d'écriture",
+  "qte": 0,
+  "cover": "covers/s663572.jpg"
+ },
+ {
+  "n": 492,
+  "titre": "L'Arabe moderne par les textes littéraires Volume II - corrigé des exercices",
+  "qte": 0,
+  "cover": "covers/s660318.jpg"
+ },
+ {
+  "n": 493,
+  "titre": "l'arabe moderne par les textes littéraires, - manuel vol i",
+  "qte": 0,
+  "cover": "covers/s660317.jpg"
+ },
+ {
+  "n": 494,
+  "titre": "L'Arabie saoudite : la société dévoilée",
+  "qte": 0,
+  "cover": "covers/s664240.jpg"
+ },
+ {
+  "n": 495,
+  "titre": "L'Arbre aux Secrets - Ou de la Signification de la Prière sur le Prophète",
+  "qte": 0,
+  "cover": "covers/s659182.jpg"
+ },
+ {
+  "n": 497,
+  "titre": "L'Ascension du regard vers les réalités du soufisme",
+  "qte": 0,
+  "cover": "covers/s665285.jpg"
+ },
+ {
+  "n": 498,
+  "titre": "L'Aspiration suprême - Commentaire du Souhait de l'aspirant - Bughyat al-mustafîd li-sharh Munyat al-murîd",
+  "qte": 0,
+  "cover": "covers/s699908.jpg"
+ },
+ {
+  "n": 499,
+  "titre": "L'attention aux différences, aux divergences et aux variations chez Fakhr ad-Dîn ar-Râzî ( 1149 - 12098 )",
+  "qte": 0,
+  "cover": "covers/s702262.jpg"
+ },
+ {
+  "n": 500,
+  "titre": "L'Attestation de foi : la shahada",
+  "qte": 0,
+  "cover": "covers/s685724.jpg"
+ },
+ {
+  "n": 501,
+  "titre": "L'Authentique parmi les paroles magnifiques",
+  "qte": 0,
+  "cover": "covers/s659004.jpg"
+ },
+ {
+  "n": 502,
+  "titre": "L'Ecologie ou l'harmonie universelle",
+  "qte": 0,
+  "cover": "covers/s687670.jpg"
+ },
+ {
+  "n": 503,
+  "titre": "L'Emancipation de la femme musulmane",
+  "qte": 0,
+  "cover": "covers/s659098.jpg"
+ },
+ {
+  "n": 504,
+  "titre": "L'Embryogenese",
+  "qte": 0,
+  "cover": "covers/s662956.jpg"
+ },
+ {
+  "n": 505,
+  "titre": "L'enfance de notre bien-aimé Muhammad (saw)",
+  "qte": 0,
+  "cover": "covers/s698638.jpg"
+ },
+ {
+  "n": 506,
+  "titre": "L'Enfant des vagues hautes",
+  "qte": 0,
+  "cover": "covers/s659193.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 507,
+  "titre": "L'Epreuve ou la transFormation par le feu dans l'amour",
+  "qte": 0,
+  "cover": "covers/s696567.jpg"
+ },
+ {
+  "n": 508,
+  "titre": "L'Epître des sept degrés : poème sur la généalogie des imâms suivis de la qasida sulayymâniyya",
+  "qte": 0,
+  "cover": "covers/s659100.jpg"
+ },
+ {
+  "n": 509,
+  "titre": "L'Esclavage en islam",
+  "qte": 0,
+  "cover": "covers/s659134.jpg"
+ },
+ {
+  "n": 510,
+  "titre": "L'Esotérisme de Dante",
+  "qte": 0,
+  "cover": "covers/s698988.jpg"
+ },
+ {
+  "n": 512,
+  "titre": "L'essentiel sur l'islam - Histoire et Fondements",
+  "qte": 0,
+  "cover": "covers/s699906.jpg"
+ },
+ {
+  "n": 513,
+  "titre": "L'Ethique oubliée du Coran",
+  "qte": 0,
+  "cover": "covers/s706790.jpg"
+ },
+ {
+  "n": 514,
+  "titre": "L'Exil",
+  "qte": 0,
+  "cover": "covers/s659194.jpg"
+ },
+ {
+  "n": 515,
+  "titre": "L'Histoire des wahabis et la naissance du royaume saoudien",
+  "qte": 0,
+  "cover": "covers/s679553.jpg"
+ },
+ {
+  "n": 516,
+  "titre": "L'Homme et l'Univers",
+  "qte": 0,
+  "cover": "covers/s659243.jpg"
+ },
+ {
+  "n": 517,
+  "titre": "L'Homme et son devenir selon la vêdânta",
+  "qte": 0,
+  "cover": "covers/s698990.jpg"
+ },
+ {
+  "n": 518,
+  "titre": "L'Héritage en islam - les règles du droit successoral - Les règles du droit successoral",
+  "qte": 0,
+  "cover": "covers/s699001.jpg"
+ },
+ {
+  "n": 519,
+  "titre": "L'Iinvocation tirée du Coran et de la sunna - Vert - Poche (9x13 cm) - Poche (9x13)",
+  "qte": 0,
+  "cover": "covers/s663671.jpg"
+ },
+ {
+  "n": 520,
+  "titre": "L'Imam al-khomeyni : parcours de la révolution et de la lutte",
+  "qte": 0,
+  "cover": "covers/s665796.jpg"
+ },
+ {
+  "n": 521,
+  "titre": "L'Imam al-mahdi",
+  "qte": 0,
+  "cover": "covers/s679386.jpg"
+ },
+ {
+  "n": 522,
+  "titre": "L'Imam al-Mahdi : le guide juste de l'humanité",
+  "qte": 0,
+  "cover": "covers/s666152.jpg"
+ },
+ {
+  "n": 524,
+  "titre": "L'Inspiration du bien-aimé : les sublimes sagesses du cheikh Ahmadou Bamba Mbacké",
+  "qte": 0,
+  "cover": "covers/s698421.jpg"
+ },
+ {
+  "n": 525,
+  "titre": "L'invocation - tirée du Coran et de la Sunna",
+  "qte": 0,
+  "cover": "covers/s700979.jpg"
+ },
+ {
+  "n": 526,
+  "titre": "L'Invocation de la grande protection - du'a al-jawsan al-kabir",
+  "qte": 0,
+  "cover": "covers/s699129.jpg"
+ },
+ {
+  "n": 527,
+  "titre": "L'Invocation par le Coran et la sunna - (ar-fr-ph)",
+  "qte": 0,
+  "cover": "covers/s659154.jpg"
+ },
+ {
+  "n": 528,
+  "titre": "L'Invocation par le Coran et la sunna - (ar-fr-ph) - Format moyen (14x20 cm) - bleu",
+  "qte": 0,
+  "cover": "covers/s700977.jpg"
+ },
+ {
+  "n": 529,
+  "titre": "L'Invocation par le Coran et la sunna - (ar-fr-ph) - Poche (9x13 cm) - bleu",
+  "qte": 0,
+  "cover": "covers/s700968.jpg"
+ },
+ {
+  "n": 530,
+  "titre": "L'Invocation tirée du Coran et de la sunna - Blanc - Poche (9x13)",
+  "qte": 0,
+  "cover": "covers/s700967.jpg"
+ },
+ {
+  "n": 531,
+  "titre": "L'Islam dans le discours médiatique",
+  "qte": 0,
+  "cover": "covers/s659024.jpg"
+ },
+ {
+  "n": 532,
+  "titre": "L'Islam est ma religion",
+  "qte": 0,
+  "cover": "covers/s706202.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 533,
+  "titre": "L'Islam et esprit français III : la pratique Muhamadienne",
+  "qte": 0,
+  "cover": "covers/s687116.jpg"
+ },
+ {
+  "n": 534,
+  "titre": "L'Islam et l'autre",
+  "qte": 0,
+  "cover": "covers/s663317.jpg"
+ },
+ {
+  "n": 535,
+  "titre": "L'Islam et la france : de Napoléon à René Guénon",
+  "qte": 0,
+  "cover": "covers/s681311.jpg"
+ },
+ {
+  "n": 536,
+  "titre": "L'Islam et les défis du monde contemporrain",
+  "qte": 0,
+  "cover": "covers/s658984.jpg"
+ },
+ {
+  "n": 537,
+  "titre": "L'Islam fondateur de la science - la renaissance et les lumières / les siècles de plagiat,",
+  "qte": 0,
+  "cover": "covers/s659248.jpg"
+ },
+ {
+  "n": 538,
+  "titre": "L'Islam, religion de la vie",
+  "qte": 0,
+  "cover": "covers/s659205.jpg"
+ },
+ {
+  "n": 539,
+  "titre": "L'Océan - في المحيط - bilingue",
+  "qte": 0,
+  "cover": "covers/s701489.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 541,
+  "titre": "L'Oumma et l'imamat",
+  "qte": 0,
+  "cover": "covers/s663259.jpg"
+ },
+ {
+  "n": 542,
+  "titre": "L'Ouverture divine dans ce qui est utile pour le disciple tijânî",
+  "qte": 0,
+  "cover": "covers/s691178.jpg"
+ },
+ {
+  "n": 543,
+  "titre": "L'Ultime extinction - essai sur l'agonie d'une planète",
+  "qte": 0,
+  "cover": "covers/s663264.jpg"
+ },
+ {
+  "n": 544,
+  "titre": "L'Unicité de l'être",
+  "qte": 0,
+  "cover": "covers/s697667.jpg"
+ },
+ {
+  "n": 545,
+  "titre": "L'éducation de l'âme - poche",
+  "qte": 0,
+  "cover": "covers/s700879.jpg"
+ },
+ {
+  "n": 546,
+  "titre": "L'épître de l'oiseau- Risâlat at-Tayr - رسالة الطير - bilingue",
+  "qte": 0,
+  "cover": "covers/s696566.jpg"
+ },
+ {
+  "n": 547,
+  "titre": "La Bataille de poitiers -732 - n'a jamais eu lieu",
+  "qte": 0,
+  "cover": "covers/s659249.jpg"
+ },
+ {
+  "n": 548,
+  "titre": "La Charte de paris - fidélité religieuse et citoyenneté - Fidélité religieuse et citoyenneté",
+  "qte": 0,
+  "cover": "covers/s706190.jpg"
+ },
+ {
+  "n": 549,
+  "titre": "La Citadelle du musulman - arabe - (12x17 cm)",
+  "qte": 0,
+  "cover": "covers/s701143.jpg"
+ },
+ {
+  "n": 550,
+  "titre": "La Citadelle du musulman - arabe - Format moyen",
+  "qte": 0,
+  "cover": "covers/s701134.jpg"
+ },
+ {
+  "n": 551,
+  "titre": "La Clef de la prophétie ou le sceau du grand roi",
+  "qte": 0,
+  "cover": "covers/s665808.jpg"
+ },
+ {
+  "n": 552,
+  "titre": "La Clef de la réalisation spirituelle et l'illumination des âmes",
+  "qte": 0,
+  "cover": "covers/s666956.jpg"
+ },
+ {
+  "n": 553,
+  "titre": "La Clef du paradis",
+  "qte": 0,
+  "cover": "covers/s663196.jpg"
+ },
+ {
+  "n": 554,
+  "titre": "La condamnation de l'orgueil et de l'infatuation - kitâb dhamm al-kibrvwa-l-'ajab",
+  "qte": 0,
+  "cover": "covers/s666905.jpg"
+ },
+ {
+  "n": 555,
+  "titre": "La condamnation de la colère, de la haine et de l'envie - Kitâb dhamm al-ghadab wa-l-hiqd wa-l-hasad",
+  "qte": 0,
+  "cover": "covers/s666958.jpg"
+ },
+ {
+  "n": 556,
+  "titre": "La Conquête de l'andalousie",
+  "qte": 0,
+  "cover": "covers/s667221.jpg"
+ },
+ {
+  "n": 557,
+  "titre": "La doctrine islamique des états multiples de l'être - dans les Haltes spirituelles de l'Émir ‘Abd al-Qâdir",
+  "qte": 0,
+  "cover": "covers/s684619.jpg"
+ },
+ {
+  "n": 558,
+  "titre": "La Dualité masculin-féminin vers une universalisation de l'être humain",
+  "qte": 0,
+  "cover": "covers/s689181.jpg"
+ },
+ {
+  "n": 559,
+  "titre": "La Délivrance de l'erreur (Poche) - texte bilingue",
+  "qte": 0,
+  "cover": "covers/s700874.jpg"
+ },
+ {
+  "n": 560,
+  "titre": "La Délivrance de l'erreur - al-munqidh min ad-dalâl ( 5ème édition ) - Al-Munqidh min ad-dalâl ( 5ème édition )",
+  "qte": 0,
+  "cover": "covers/s667137.jpg"
+ },
+ {
+  "n": 561,
+  "titre": "La Fatiha - la clé de la miséricorde divine et l'ouverture du Coran - La clé de la Miséricorde divine et l'ouverture du Coran",
+  "qte": 0,
+  "cover": "covers/s701786.jpg"
+ },
+ {
+  "n": 562,
+  "titre": "La Femme : droits, liberté et hijab",
+  "qte": 0,
+  "cover": "covers/s679387.jpg"
+ },
+ {
+  "n": 563,
+  "titre": "La Femme : instruction, travail et lutte (jihad)",
+  "qte": 0,
+  "cover": "covers/s679637.jpg"
+ },
+ {
+  "n": 564,
+  "titre": "La Fin tragique d'un aventurier",
+  "qte": 0,
+  "cover": "covers/s663573.jpg"
+ },
+ {
+  "n": 565,
+  "titre": "La Foi ou le dépôt confié et son actualisation",
+  "qte": 0,
+  "cover": "covers/s685722.jpg"
+ },
+ {
+  "n": 566,
+  "titre": "La Genèse de la sagesse soufie",
+  "qte": 0,
+  "cover": "covers/s679851.jpg"
+ },
+ {
+  "n": 567,
+  "titre": "La Grande triade",
+  "qte": 0,
+  "cover": "covers/s704347.jpg"
+ },
+ {
+  "n": 568,
+  "titre": "La Guérison de l'âme : l'art de cheminer vers Allâh",
+  "qte": 0,
+  "cover": "covers/s698257.jpg"
+ },
+ {
+  "n": 569,
+  "titre": "La Jungle - في الغابة - bilingue",
+  "qte": 0,
+  "cover": "covers/s701488.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 570,
+  "titre": "La Justice divine",
+  "qte": 0,
+  "cover": "covers/s663260.jpg"
+ },
+ {
+  "n": 571,
+  "titre": "La lapidation, précepte abrogé du droit musulman",
+  "qte": 0,
+  "cover": "covers/s659217.jpg"
+ },
+ {
+  "n": 572,
+  "titre": "La Laïcité - retour aux sources, loin des discours creux - Retour aux sources, loin des discours creux",
+  "qte": 0,
+  "cover": "covers/s706189.jpg"
+ },
+ {
+  "n": 573,
+  "titre": "La maîtrise des deux désirs - kitâb kasr al-shahwatayn",
+  "qte": 0,
+  "cover": "covers/s666038.jpg"
+ },
+ {
+  "n": 574,
+  "titre": "La Mdecine du Prophète Muhammad",
+  "qte": 0,
+  "cover": "covers/s658983.jpg"
+ },
+ {
+  "n": 575,
+  "titre": "La Mystique Baye Fall ou la voie de l'amour - ou la voie de l'amour",
+  "qte": 0,
+  "cover": "covers/s697762.jpg"
+ },
+ {
+  "n": 576,
+  "titre": "La Métaphisyque orientale",
+  "qte": 0,
+  "cover": null
+ },
+ {
+  "n": 577,
+  "titre": "La Naissance de l'islam Tome I : la djâhilia, période des ténébres",
+  "qte": 0,
+  "cover": "covers/s679268.jpg"
+ },
+ {
+  "n": 578,
+  "titre": "La Naissance de l'islam Tome II : Muhammad, la période des lumières",
+  "qte": 0,
+  "cover": "covers/s681693.jpg"
+ },
+ {
+  "n": 579,
+  "titre": "La nature dans le saint Coran et les nobles hadiths - النباتات في القرآن الكريم وفي الحديث الشريف - bilingue",
+  "qte": 0,
+  "cover": "covers/s706199.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 582,
+  "titre": "La Nécessité de la norme révélée et les dérives contemporaines",
+  "qte": 0,
+  "cover": "covers/s704349.jpg"
+ },
+ {
+  "n": 583,
+  "titre": "La Oumma et les mois lunaires - suffit-il de savoir calculer ou faut-il voir ? - Suffit-il de savoir calculer ou faut-il voir ?",
+  "qte": 0,
+  "cover": "covers/s704028.jpg"
+ },
+ {
+  "n": 584,
+  "titre": "La Patience, vers plus de transparence",
+  "qte": 0,
+  "cover": "covers/s699117.jpg"
+ },
+ {
+  "n": 585,
+  "titre": "La Perle Blanche - épitre sur l'intellect - épitre sur l'intellect",
+  "qte": 0,
+  "cover": "covers/s703877.jpg"
+ },
+ {
+  "n": 586,
+  "titre": "La perle précieuse - ad-Durra al-Fâkhira",
+  "qte": 0,
+  "cover": "covers/s676977.jpg"
+ },
+ {
+  "n": 587,
+  "titre": "La Prière du vendredi, nvlle éd. augmentée",
+  "qte": 0,
+  "cover": "covers/s659023.jpg"
+ },
+ {
+  "n": 588,
+  "titre": "La Prophétie, la sainteté et leurs fruits",
+  "qte": 0,
+  "cover": "covers/s659087.jpg"
+ },
+ {
+  "n": 590,
+  "titre": "La Relationalité de l'islam - une métaphysique du lien - une métaphysique du lien",
+  "qte": 0,
+  "cover": "covers/s704026.jpg"
+ },
+ {
+  "n": 591,
+  "titre": "La Responsabilité de la femme",
+  "qte": 0,
+  "cover": "covers/s664281.jpg"
+ },
+ {
+  "n": 592,
+  "titre": "La Richesse du jeûne : al ghinâ fi sawm",
+  "qte": 0,
+  "cover": "covers/s685626.jpg"
+ },
+ {
+  "n": 593,
+  "titre": "La Roi du monde",
+  "qte": 0,
+  "cover": null
+ },
+ {
+  "n": 594,
+  "titre": "La Réception du plus pur : les sublimes enseignements du cheikh Ahmadou Bamba Mbacké",
+  "qte": 0,
+  "cover": "covers/s698422.jpg"
+ },
+ {
+  "n": 595,
+  "titre": "La Réforme en islam : quelques clés de lecture",
+  "qte": 0,
+  "cover": "covers/s687263.jpg"
+ },
+ {
+  "n": 596,
+  "titre": "La réprobation de l'avarice et de l'amour de l'argent - Kitāb dhamm al-bukhl wa hubb al-māl",
+  "qte": 0,
+  "cover": "covers/s667318.jpg"
+ },
+ {
+  "n": 597,
+  "titre": "La Révolution tunisienne : s'emparer de l'histoire...",
+  "qte": 0,
+  "cover": "covers/s665640.jpg"
+ },
+ {
+  "n": 598,
+  "titre": "La science de la gnose",
+  "qte": 0,
+  "cover": "covers/s666039.jpg"
+ },
+ {
+  "n": 599,
+  "titre": "La Shâdhiliyya - une voie soufie dans le monde - Une voie soufie dans le monde",
+  "qte": 0,
+  "cover": "covers/s702736.jpg"
+ },
+ {
+  "n": 600,
+  "titre": "La Sicile musulmnane - histoire essentielle de la siqilîa - Histoire essentielle de la Siqilîa",
+  "qte": 0,
+  "cover": "covers/s704839.jpg"
+ },
+ {
+  "n": 601,
+  "titre": "La Tombe et ses supplices",
+  "qte": 0,
+  "cover": "covers/s658991.jpg"
+ },
+ {
+  "n": 602,
+  "titre": "La vie après la mort en Islam - poche",
+  "qte": 0,
+  "cover": "covers/s663675.jpg"
+ },
+ {
+  "n": 603,
+  "titre": "La Vie de mon Prophète bien-aimé",
+  "qte": 0,
+  "cover": "covers/s709352.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 604,
+  "titre": "La Vie de notre noble Prophète Muhammad",
+  "qte": 0,
+  "cover": "covers/s709350.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 605,
+  "titre": "La vie du Prophète - Livre sonore",
+  "qte": 0,
+  "cover": "covers/s709463.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 606,
+  "titre": "La Vie et ses mystères dévoilés par les contes de tradition berbère",
+  "qte": 0,
+  "cover": "covers/s685468.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 607,
+  "titre": "La Voie des pieux prédécesseurs - Écarter les gens du commun de la théologie - Iljâm al-‘awâm ‘an ‘ilm al-kalâm",
+  "qte": 0,
+  "cover": "covers/s700765.jpg"
+ },
+ {
+  "n": 608,
+  "titre": "La Voie du Taçawwuf - Minḥâj at-taçawwuf - Épître sur la voie soufie",
+  "qte": 0,
+  "cover": "covers/s659241.jpg"
+ },
+ {
+  "n": 609,
+  "titre": "La voie vers le paradis - extrait de Hadi al arwah ila bilad al-afrah",
+  "qte": 0,
+  "cover": "covers/s700687.jpg"
+ },
+ {
+  "n": 610,
+  "titre": "La Vérité et l'erreur : discours de l'ayatollah Ali Khamenei",
+  "qte": 0,
+  "cover": "covers/s664241.jpg"
+ },
+ {
+  "n": 611,
+  "titre": "Lala et les grandes oreilles : courage face à l'injustice",
+  "qte": 0,
+  "cover": "covers/s683522.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 612,
+  "titre": "Le 17 du mois de Ramadan : histoire de l'assassinat de l'imâm `Alî",
+  "qte": 0,
+  "cover": "covers/s667141.jpg"
+ },
+ {
+  "n": 613,
+  "titre": "Le Calcul astronomique en question : déterminer le début et la fin du Ramadan, les fêtes et les horaires de prière",
+  "qte": 0,
+  "cover": "covers/s682138.jpg"
+ },
+ {
+  "n": 614,
+  "titre": "Le Chant du cœur - Messages d'amour et de paix",
+  "qte": 0,
+  "cover": "covers/s707205.jpg"
+ },
+ {
+  "n": 616,
+  "titre": "Le Chiisme en islam",
+  "qte": 0,
+  "cover": "covers/s663604.jpg"
+ },
+ {
+  "n": 618,
+  "titre": "Le Commentaire de la rissala - jurisprudence malikite - arabe",
+  "qte": 0,
+  "cover": "covers/s701327.jpg"
+ },
+ {
+  "n": 619,
+  "titre": "Le Concis en matière de Croyance - al-Iqtiṣād fī-l-i‘tiqād",
+  "qte": 0,
+  "cover": "covers/s700694.jpg"
+ },
+ {
+  "n": 620,
+  "titre": "Le Consumérisme selon l'islam",
+  "qte": 0,
+  "cover": "covers/s685998.jpg"
+ },
+ {
+  "n": 621,
+  "titre": "Le Coran - le message à l'origine - LE MESSAGE à L'ORIGINE",
+  "qte": 0,
+  "cover": "covers/s704896.jpg"
+ },
+ {
+  "n": 622,
+  "titre": "Le Coran est mon livre - القرآن كتابي",
+  "qte": 0,
+  "cover": "covers/s706201.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 623,
+  "titre": "Le Coran et notre temps",
+  "qte": 0,
+  "cover": "covers/s666041.jpg"
+ },
+ {
+  "n": 624,
+  "titre": "Le Coran parole de dieu",
+  "qte": 0,
+  "cover": "covers/s660316.jpg"
+ },
+ {
+  "n": 625,
+  "titre": "Le Coran vivant - une lecture phénoménologique",
+  "qte": 0,
+  "cover": "covers/s703873.jpg"
+ },
+ {
+  "n": 626,
+  "titre": "Le Couple commencement-début tome I : trois révolutionnaires Prajnanpad - Sadra - Heidegger",
+  "qte": 0,
+  "cover": "covers/s665143.jpg"
+ },
+ {
+  "n": 627,
+  "titre": "Le Couple désir-peur Tome VI : trois révolutionnaires Prajnanpad - Sadra - Heidegger",
+  "qte": 0,
+  "cover": "covers/s665637.jpg"
+ },
+ {
+  "n": 628,
+  "titre": "Le Couple soi existant-moi subsistant Tome II : Prajnanpad - Sadra - Heidegger",
+  "qte": 0,
+  "cover": "covers/s665144.jpg"
+ },
+ {
+  "n": 629,
+  "titre": "Le Couple émotion sentiment Tome VII : Prajnanpad - Sadra - Heidegger",
+  "qte": 0,
+  "cover": "covers/s666154.jpg"
+ },
+ {
+  "n": 630,
+  "titre": "Le Couple être et temps Tome V : Prajnanpad - Sadra - Heidegger",
+  "qte": 0,
+  "cover": "covers/s665636.jpg"
+ },
+ {
+  "n": 631,
+  "titre": "Le Couple être-paraître, caché-manifesté, intérieur-extérieur Tome IV: Prajnanpad - Sadra - Heidegger",
+  "qte": 0,
+  "cover": "covers/s665635.jpg"
+ },
+ {
+  "n": 632,
+  "titre": "Le Croyant face aux épreuves : le secret de la vie",
+  "qte": 0,
+  "cover": "covers/s690970.jpg"
+ },
+ {
+  "n": 633,
+  "titre": "Le Dhikr du matin et du soir - Blanc (9x13 cm)",
+  "qte": 0,
+  "cover": "covers/s701997.jpg"
+ },
+ {
+  "n": 634,
+  "titre": "Le Dieu, l'idole, la matière - une clé pour comprendre les dérives du monde contemporain - Une clé pour comprendre les dérives du monde contemporain",
+  "qte": 0,
+  "cover": "covers/s703881.jpg"
+ },
+ {
+  "n": 635,
+  "titre": "Le Droit musulman - des réformateurs médiévaux au réformisme contemporain",
+  "qte": 0,
+  "cover": "covers/s686116.jpg"
+ },
+ {
+  "n": 636,
+  "titre": "Le Défi du sens - pour une nouvelle poétique de l'homme - Pour une nouvelle poétique de l'Homme",
+  "qte": 0,
+  "cover": "covers/s681919.jpg"
+ },
+ {
+  "n": 637,
+  "titre": "Le Environnement et l'islam",
+  "qte": 0,
+  "cover": "covers/s687668.jpg"
+ },
+ {
+  "n": 638,
+  "titre": "Le Forgeron des coeurs, biographie de l'mâm al-haddâd",
+  "qte": 0,
+  "cover": "covers/s659115.jpg"
+ },
+ {
+  "n": 639,
+  "titre": "Le Grand djihâd ou lutter contre soi-même",
+  "qte": 0,
+  "cover": "covers/s679389.jpg"
+ },
+ {
+  "n": 640,
+  "titre": "Le Grand livre des prénoms arabes - version augmentée",
+  "qte": 0,
+  "cover": "covers/s663664.jpg"
+ },
+ {
+  "n": 643,
+  "titre": "Le Jardin des aspirants et le soutien des itinérants - Rawḍat at-ṭâlibîn wa ‘umdat as-sâlikîn",
+  "qte": 0,
+  "cover": "covers/s701274.jpg"
+ },
+ {
+  "n": 644,
+  "titre": "Le Jardin du Prophète (the garden of the prophet)",
+  "qte": 0,
+  "cover": "covers/s659051.jpg"
+ },
+ {
+  "n": 645,
+  "titre": "Le Jeûne du Ramadan",
+  "qte": 0,
+  "cover": "covers/s659190.jpg"
+ },
+ {
+  "n": 646,
+  "titre": "Le Jjihâd, antithèse du terrorisme",
+  "qte": 0,
+  "cover": "covers/s685997.jpg"
+ },
+ {
+  "n": 647,
+  "titre": "Le Le Saint Coran - Blanc",
+  "qte": 0,
+  "cover": "covers/s702332.jpg"
+ },
+ {
+  "n": 648,
+  "titre": "Le Le Saint Coran - Marron",
+  "qte": 0,
+  "cover": "covers/s702333.jpg"
+ },
+ {
+  "n": 649,
+  "titre": "Le Le Saint Coran - Orange",
+  "qte": 0,
+  "cover": "covers/s702331.jpg"
+ },
+ {
+  "n": 650,
+  "titre": "Le Le Saint Coran - Vert",
+  "qte": 0,
+  "cover": "covers/s703845.jpg"
+ },
+ {
+  "n": 651,
+  "titre": "Le liban un pays hors sujets",
+  "qte": 0,
+  "cover": "covers/s663430.jpg"
+ },
+ {
+  "n": 652,
+  "titre": "Le Livre complet des prières de l'imam as-Sajjad (as) - (ar-fr-ph)",
+  "qte": 0,
+  "cover": "covers/s683898.jpg"
+ },
+ {
+  "n": 653,
+  "titre": "Le Livre de l'aide",
+  "qte": 0,
+  "cover": "covers/s659112.jpg"
+ },
+ {
+  "n": 655,
+  "titre": "Le Livre de l'ascension",
+  "qte": 0,
+  "cover": "covers/s696577.jpg"
+ },
+ {
+  "n": 657,
+  "titre": "Le livre de la méditation - Kitâb al-Tafakkur",
+  "qte": 0,
+  "cover": "covers/s666623.jpg"
+ },
+ {
+  "n": 658,
+  "titre": "Le Livre de la purification",
+  "qte": 0,
+  "cover": "covers/s684618.jpg"
+ },
+ {
+  "n": 659,
+  "titre": "Le livre de la réprobation des honneurs et de l'ostentation - Kitâb dhamm al-jâh wa-l-riyâ'",
+  "qte": 0,
+  "cover": "covers/s679552.jpg"
+ },
+ {
+  "n": 660,
+  "titre": "Le livre de la vie retirée - Kitâb adâb al-‘Uzla",
+  "qte": 0,
+  "cover": "covers/s679847.jpg"
+ },
+ {
+  "n": 661,
+  "titre": "Le livre des bons rapports sociaux -Kitâb âdâb al-ulfa wa-l-ukhuwwa wa-l-suhba wa-l-mu‘âshara ma‘a asnâf al-khalq",
+  "qte": 0,
+  "cover": "covers/s667139.jpg"
+ },
+ {
+  "n": 662,
+  "titre": "Le Livre des convenances du disciple - Le livre des convenances pour le cheminement du disciple spirituel",
+  "qte": 0,
+  "cover": "covers/s659201.jpg"
+ },
+ {
+  "n": 664,
+  "titre": "Le Livre des Haltes - Tome III - de 67 à 99 - Kitâb al-Mawâqif",
+  "qte": 0,
+  "cover": "covers/s681309.jpg"
+ },
+ {
+  "n": 665,
+  "titre": "Le Livre des Haltes - Tome IX - De 277 à 293",
+  "qte": 0,
+  "cover": "covers/s702734.jpg"
+ },
+ {
+  "n": 666,
+  "titre": "Le Livre des Haltes - Tome VI - de 195 à 247",
+  "qte": 0,
+  "cover": "covers/s698259.jpg"
+ },
+ {
+  "n": 667,
+  "titre": "Le Livre des Haltes - Tome VIII - de 249 à 276",
+  "qte": 0,
+  "cover": "covers/s698641.jpg"
+ },
+ {
+  "n": 668,
+  "titre": "Le Livre des prénoms arabes",
+  "qte": 0,
+  "cover": "covers/s659091.jpg"
+ },
+ {
+  "n": 669,
+  "titre": "Le livre du licite et de l'illicite - Kitâb al-halâl wa-l-harâm",
+  "qte": 0,
+  "cover": "covers/s659037.jpg"
+ },
+ {
+  "n": 670,
+  "titre": "Le Livre du mîm, du wâw et du nûn",
+  "qte": 0,
+  "cover": "covers/s659142.jpg"
+ },
+ {
+  "n": 672,
+  "titre": "Le Livre du Savoir et de la Sagesse",
+  "qte": 0,
+  "cover": "covers/s659163.jpg"
+ },
+ {
+  "n": 673,
+  "titre": "Le Livre oublié",
+  "qte": 0,
+  "cover": "covers/s709330.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 674,
+  "titre": "Le Livre « tâwasîn » de Hallâj",
+  "qte": 0,
+  "cover": "covers/s662940.jpg"
+ },
+ {
+  "n": 675,
+  "titre": "Le Mahdi",
+  "qte": 0,
+  "cover": "covers/s664290.jpg"
+ },
+ {
+  "n": 676,
+  "titre": "Le Mamelouk errant",
+  "qte": 0,
+  "cover": "covers/s699150.jpg"
+ },
+ {
+  "n": 677,
+  "titre": "Le Mangeur de chagrin",
+  "qte": 0,
+  "cover": "covers/s683519.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 678,
+  "titre": "Le Manuscrit maudit Tome 1 : la quête",
+  "qte": 0,
+  "cover": "covers/s685719.jpg"
+ },
+ {
+  "n": 679,
+  "titre": "Le Mariage forcé en islam - des origines coutumières et ancestrales",
+  "qte": 0,
+  "cover": "covers/s659252.jpg"
+ },
+ {
+  "n": 680,
+  "titre": "Le miroir du prince et le conseil aux rois - Kitâb at-tibr al-masbûk fî nasîhat al-mulûk",
+  "qte": 0,
+  "cover": "covers/s667214.jpg"
+ },
+ {
+  "n": 682,
+  "titre": "Le Monde de l'invisible - une réalité supérieure - une réalité supérieure",
+  "qte": 0,
+  "cover": "covers/s705534.jpg"
+ },
+ {
+  "n": 683,
+  "titre": "Le Nectar cacheté : Biographie du Prophète Muhammad (bsl) - Blanc - Souple",
+  "qte": 0,
+  "cover": "covers/s700607.jpg"
+ },
+ {
+  "n": 684,
+  "titre": "Le Nectar cacheté : Biographie du Prophète Muhammad (bsl) - Format moyen (14x19 cm) - Argent - Arc-en-ciel",
+  "qte": 0,
+  "cover": "covers/s699567.jpg"
+ },
+ {
+  "n": 685,
+  "titre": "Le Nectar cacheté : Biographie du Prophète Muhammad (bsl) - Poche (12x17 cm) - Argent",
+  "qte": 0,
+  "cover": "covers/s697595.jpg"
+ },
+ {
+  "n": 686,
+  "titre": "Le Nubien",
+  "qte": 0,
+  "cover": "covers/s659257.jpg"
+ },
+ {
+  "n": 687,
+  "titre": "le Poète vizir ibn khafadja - l'amateur des jardins de l'andalousie,",
+  "qte": 0,
+  "cover": "covers/s659130.jpg"
+ },
+ {
+  "n": 688,
+  "titre": "Le Principe du juste milieu",
+  "qte": 0,
+  "cover": "covers/s667217.jpg"
+ },
+ {
+  "n": 689,
+  "titre": "Le Prophète - Bilingue (AR-FR)",
+  "qte": 0,
+  "cover": "covers/s700163.jpg"
+ },
+ {
+  "n": 691,
+  "titre": "Le Prophète de l'islam et les femmes de sa vie",
+  "qte": 0,
+  "cover": "covers/s696967.jpg"
+ },
+ {
+  "n": 692,
+  "titre": "Le Prophète et notre temps",
+  "qte": 0,
+  "cover": "covers/s666040.jpg"
+ },
+ {
+  "n": 693,
+  "titre": "Le Précis des sciences Coraniques - 2 Tomes - al-itqân fî ‘ulûm al-qur'ân - Al-Itqân fî ‘ulûm al-Qur'ân",
+  "qte": 0,
+  "cover": "covers/s704837.jpg"
+ },
+ {
+  "n": 694,
+  "titre": "Le Ramadan & les vertus du jeûne - أسرار الصوم في الإسلام - Bilingue",
+  "qte": 0,
+  "cover": "covers/s663676.jpg"
+ },
+ {
+  "n": 695,
+  "titre": "Le Ramadan et les vertus du jeûne - Blanc - Format moyen - (13 x 19 cm) - - 13 x 19 cm",
+  "qte": 0,
+  "cover": "covers/s700158.jpg"
+ },
+ {
+  "n": 696,
+  "titre": "Le Ramadan et les vertus du jeûne - Bleu nuit- Poche - (9x13 cm)",
+  "qte": 0,
+  "cover": "covers/s700623.jpg"
+ },
+ {
+  "n": 697,
+  "titre": "Le Ramadan et les Vertus du jeûne - Format moyen (13x19 cm) - Bleu nuit",
+  "qte": 0,
+  "cover": "covers/s700157.jpg"
+ },
+ {
+  "n": 698,
+  "titre": "Le Ramadan et les Vertus du jeûne - Noir",
+  "qte": 0,
+  "cover": "covers/s700624.jpg"
+ },
+ {
+  "n": 699,
+  "titre": "Le repentir - Comment se prémunir des péchés ?",
+  "qte": 0,
+  "cover": "covers/s705889.jpg"
+ },
+ {
+  "n": 700,
+  "titre": "Le Règne de la quantité et les signes des temps",
+  "qte": 0,
+  "cover": "covers/s699099.jpg"
+ },
+ {
+  "n": 701,
+  "titre": "Le Rôle de la femme musulmane dans la société",
+  "qte": 0,
+  "cover": "covers/s701787.jpg"
+ },
+ {
+  "n": 702,
+  "titre": "Le Saint Coran (14 x 19 cm) - bilingue (ar-fr) - couverture daim Noir",
+  "qte": 0,
+  "cover": "covers/s698475.jpg"
+ },
+ {
+  "n": 703,
+  "titre": "Le Saint Coran - (AR-FR-PH)",
+  "qte": 0,
+  "cover": "covers/s699629.jpg"
+ },
+ {
+  "n": 704,
+  "titre": "Le Saint Coran - (ar-fr-ph) - Broché - coin arrondi (12x17 cm) - bordeaux",
+  "qte": 0,
+  "cover": "covers/s702021.jpg"
+ },
+ {
+  "n": 705,
+  "titre": "Le Saint Coran - (ar-fr-ph) - Cartonné - Grand Format (17x24 cm) - Blanc",
+  "qte": 0,
+  "cover": "covers/s698677.jpg"
+ },
+ {
+  "n": 706,
+  "titre": "Le Saint Coran - (ar-fr-ph) - Cartonné - Grand Format (17x24 cm) - Rose clair - Arc-en-ciel",
+  "qte": 0,
+  "cover": "covers/s698676.jpg"
+ },
+ {
+  "n": 707,
+  "titre": "Le Saint Coran - (ar-fr-ph) - Format moyen (13x17 cm) - aléatoire",
+  "qte": 0,
+  "cover": "covers/s689210.jpg"
+ },
+ {
+  "n": 708,
+  "titre": "Le Saint Coran - (ar-fr-ph) - Format moyen (13x17 cm) - bordeaux - Arc-en-ciel",
+  "qte": 0,
+  "cover": "covers/s699986.jpg"
+ },
+ {
+  "n": 709,
+  "titre": "Le Saint Coran - arabe hafs - (14x20 cm) - couverture aléatoire - Arc-en-ciel",
+  "qte": 0,
+  "cover": "covers/s698055.jpg"
+ },
+ {
+  "n": 710,
+  "titre": "Le Saint Coran - arabe ohtmani - (14x20 cm) - aléatoire",
+  "qte": 0,
+  "cover": "covers/s659250.jpg"
+ },
+ {
+  "n": 711,
+  "titre": "Le Saint Coran - bilingue (ar-fr) - Essai de traduction du Coran Maurice Gloton",
+  "qte": 0,
+  "cover": "covers/s679273.jpg"
+ },
+ {
+  "n": 712,
+  "titre": "Le Saint Coran - bilingue (ar-fr) - Format moyen (14x20 cm) - Bordeau- Dorure",
+  "qte": 0,
+  "cover": "covers/s699601.jpg"
+ },
+ {
+  "n": 713,
+  "titre": "Le Saint Coran - bilingue (ar-fr) - Poche (10x14 cm) - Argent - Dorure",
+  "qte": 0,
+  "cover": "covers/s700590.jpg"
+ },
+ {
+  "n": 714,
+  "titre": "Le Saint Coran - bilingue (ar-fr) - Poche (10x14 cm) - Blanc - Arc-en-ciel",
+  "qte": 0,
+  "cover": "covers/s697777.jpg"
+ },
+ {
+  "n": 715,
+  "titre": "Le Saint Coran - bilingue (ar-fr) - Poche (10x14 cm) - Bleu ciel - Dorure - Bilingue (arabe,français) - Poche (10x14)",
+  "qte": 0,
+  "cover": "covers/s700591.jpg"
+ },
+ {
+  "n": 716,
+  "titre": "Le Saint Coran - bilingue (ar-fr) - Poche (10x14 cm) - Vert clair",
+  "qte": 0,
+  "cover": "covers/s698463.jpg"
+ },
+ {
+  "n": 717,
+  "titre": "Le Saint Coran - bilingue grande écriture (ar-fr) - Grand Format A4 - (20x28 cm)) - A...",
+  "qte": 0,
+  "cover": "covers/s700175.jpg"
+ },
+ {
+  "n": 718,
+  "titre": "Le Saint Coran - bilingue Souple (ar-fr) - Format moyen (14x20 cm) - Argent",
+  "qte": 0,
+  "cover": "covers/s699614.jpg"
+ },
+ {
+  "n": 719,
+  "titre": "Le Saint Coran - Bleu foncé",
+  "qte": 0,
+  "cover": "covers/s705753.jpg"
+ },
+ {
+  "n": 720,
+  "titre": "Le Saint Coran - Essaie de traduction du Coran Maurice Gloton - Bilingue (AR-FR) - Bleu Nuit - Dorure",
+  "qte": 0,
+  "cover": "covers/s698665.jpg"
+ },
+ {
+  "n": 721,
+  "titre": "Le saint Coran - français - arabe - aec",
+  "qte": 0,
+  "cover": "covers/s699934.jpg"
+ },
+ {
+  "n": 722,
+  "titre": "Le Saint Coran - français - Broché - aléatoire",
+  "qte": 0,
+  "cover": "covers/s663349.jpg"
+ },
+ {
+  "n": 723,
+  "titre": "Le Saint Coran - français - Poche (10x14 cm) - Bleu ciel - Dorure",
+  "qte": 0,
+  "cover": "covers/s699937.jpg"
+ },
+ {
+  "n": 724,
+  "titre": "Le Saint Coran - français - Poche (10x14 cm) - Violet - Arc-en-ciel",
+  "qte": 0,
+  "cover": "covers/s699926.jpg"
+ },
+ {
+  "n": 725,
+  "titre": "Le Saint Coran - français - Poche (11x17 cm) - Bleu nuit - - Poche(11x17)",
+  "qte": 0,
+  "cover": "covers/s700409.jpg"
+ },
+ {
+  "n": 726,
+  "titre": "Le Saint Coran - français - Pochette (11 x 15 cm) - aléatoir",
+  "qte": 0,
+  "cover": "covers/s690999.jpg"
+ },
+ {
+  "n": 727,
+  "titre": "Le Saint Coran - français - Souple - Poche (10x14 cm) - Bronze",
+  "qte": 0,
+  "cover": "covers/s700600.jpg"
+ },
+ {
+  "n": 728,
+  "titre": "Le Saint Coran - Récitation de l'imam Warsh - Arabe - القرآن الكريم - رواية الإمام ورش ...",
+  "qte": 0,
+  "cover": "covers/s710205.jpg"
+ },
+ {
+  "n": 729,
+  "titre": "Le Saint Coran - traduit et commenté par si Hamza Boubakeur",
+  "qte": 0,
+  "cover": "covers/s698053.jpg"
+ },
+ {
+  "n": 730,
+  "titre": "Le Saint Coran arabe juz' amma hafs (17x24 cm) cm",
+  "qte": 0,
+  "cover": "covers/s698964.jpg"
+ },
+ {
+  "n": 731,
+  "titre": "Le Saint Coran arabe rubu yassin hafs (17x24 cm) cm",
+  "qte": 0,
+  "cover": "covers/s698965.jpg"
+ },
+ {
+  "n": 732,
+  "titre": "Le Saint Coran arabe soninke",
+  "qte": 0,
+  "cover": "covers/s698445.jpg"
+ },
+ {
+  "n": 733,
+  "titre": "Le Saint Coran arabe- phonétique - italien",
+  "qte": 0,
+  "cover": "covers/s697889.jpg"
+ },
+ {
+  "n": 734,
+  "titre": "Le Saint Coran bilingue (ar-fr) - Format moyen (14x20 cm) - Bleu ciel - Arc-en-ciel",
+  "qte": 0,
+  "cover": "covers/s698058.jpg"
+ },
+ {
+  "n": 735,
+  "titre": "Le Saint Coran bilingue cuir sans Dorure (14x21 cm)",
+  "qte": 0,
+  "cover": "covers/s665701.jpg"
+ },
+ {
+  "n": 736,
+  "titre": "Le Saint Coran hafs arabe (14x20 cm) - Blanc",
+  "qte": 0,
+  "cover": "covers/s702235.jpg"
+ },
+ {
+  "n": 737,
+  "titre": "Le Saint Coran tracé (Le) J'écris mon Coran - Blanc - (17x24 cm)",
+  "qte": 0,
+  "cover": "covers/s701774.jpg"
+ },
+ {
+  "n": 738,
+  "titre": "Le Saint Coran tracé J'écris mon Coran - Noir (20x28 cm) - J'écris mon Coran (30 livrets)",
+  "qte": 0,
+  "cover": "covers/s701782.jpg"
+ },
+ {
+  "n": 739,
+  "titre": "Le Saint Coran tracé J'écris mon Coran -Rose - (20x28 cm)",
+  "qte": 0,
+  "cover": "covers/s701779.jpg"
+ },
+ {
+  "n": 740,
+  "titre": "Le Saint Coran tracé J'écris mon Coran coffret Blanc - - J'écris mon Coran (30 livrets)",
+  "qte": 0,
+  "cover": "covers/s696964.jpg"
+ },
+ {
+  "n": 741,
+  "titre": "Le Sang et la foi d'al-Hallaj",
+  "qte": 0,
+  "cover": "covers/s687667.jpg"
+ },
+ {
+  "n": 742,
+  "titre": "Le Secret des secrets",
+  "qte": 0,
+  "cover": "covers/s659083.jpg"
+ },
+ {
+  "n": 743,
+  "titre": "Le Secret du vagabond",
+  "qte": 0,
+  "cover": "covers/s681692.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 744,
+  "titre": "Le Semeur d'émotion: 19 meditations en islam",
+  "qte": 0,
+  "cover": "covers/s688570.jpg"
+ },
+ {
+  "n": 745,
+  "titre": "Le Souffle de l'esprit",
+  "qte": 0,
+  "cover": "covers/s696578.jpg"
+ },
+ {
+  "n": 746,
+  "titre": "Le Soufisme : le voyage spirituel vers dieu",
+  "qte": 0,
+  "cover": "covers/s686420.jpg"
+ },
+ {
+  "n": 747,
+  "titre": "Le Soufisme : réalité et caricatures",
+  "qte": 0,
+  "cover": "covers/s683513.jpg"
+ },
+ {
+  "n": 748,
+  "titre": "Le Soufisme aux premiers temps de l'islam",
+  "qte": 0,
+  "cover": "covers/s666024.jpg"
+ },
+ {
+  "n": 749,
+  "titre": "Le Statut de la femme entre tradition et modernité",
+  "qte": 0,
+  "cover": "covers/s660315.jpg"
+ },
+ {
+  "n": 750,
+  "titre": "Le Symbolisme universel des châtons des sagesses - exposé complet des clés de compréhension du livre des fuçûç al-hikam d'ibn al-‘Arabî",
+  "qte": 0,
+  "cover": "covers/s702729.jpg"
+ },
+ {
+  "n": 751,
+  "titre": "Le Théosophisme",
+  "qte": 0,
+  "cover": "covers/s698993.jpg"
+ },
+ {
+  "n": 752,
+  "titre": "Le voile de maman",
+  "qte": 0,
+  "cover": "covers/s709334.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 753,
+  "titre": "Le Voile entre le caché et l'apparent",
+  "qte": 0,
+  "cover": "covers/s696968.jpg"
+ },
+ {
+  "n": 754,
+  "titre": "Le Voyage et l'ascension nocturnes du Prophète Muhammad (saw) - Bilingue",
+  "qte": 0,
+  "cover": "covers/s705885.jpg"
+ },
+ {
+  "n": 755,
+  "titre": "Les 10 péchés capitaux",
+  "qte": 0,
+  "cover": "covers/s665604.jpg"
+ },
+ {
+  "n": 756,
+  "titre": "Les 3M - le Nouveau - Tome 1",
+  "qte": 0,
+  "cover": "covers/s699155.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 757,
+  "titre": "Les 3M - À la fête foraine - Tome 2",
+  "qte": 0,
+  "cover": "covers/s699443.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 758,
+  "titre": "Les 40 hadiths - Bleu - (9x13 cm)",
+  "qte": 0,
+  "cover": "covers/s698691.jpg"
+ },
+ {
+  "n": 759,
+  "titre": "les 40 hadiths de Nawawi : ou le livre des quarante hadiths dans la construction de l'islam et les fondements des jugements",
+  "qte": 0,
+  "cover": "covers/s691179.jpg"
+ },
+ {
+  "n": 760,
+  "titre": "Les 50 rabbana (ar-fr-ph)",
+  "qte": 0,
+  "cover": "covers/s662943.jpg"
+ },
+ {
+  "n": 761,
+  "titre": "les 99 nom allah - Signification, Invocation, Introspection",
+  "qte": 0,
+  "cover": "covers/s702266.jpg"
+ },
+ {
+  "n": 762,
+  "titre": "Les 99 Noms d'Allah - Poche (9x13 cm) - Blanc",
+  "qte": 0,
+  "cover": "covers/s702002.jpg"
+ },
+ {
+  "n": 763,
+  "titre": "Les 99 noms les plus beaux d'Allah - Blanc",
+  "qte": 0,
+  "cover": "covers/s701085.jpg"
+ },
+ {
+  "n": 764,
+  "titre": "Les animaux dans le Saint Coran - الحيوانات في القرآن الكريم - bilingue",
+  "qte": 0,
+  "cover": "covers/s706198.jpg"
+ },
+ {
+  "n": 765,
+  "titre": "Les Arabes face à l'agression",
+  "qte": 0,
+  "cover": "covers/s663598.jpg"
+ },
+ {
+  "n": 766,
+  "titre": "Les aventures de Maryam - A la mode de Maryam - Tome 3",
+  "qte": 0,
+  "cover": "covers/s701268.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 767,
+  "titre": "Les aventures de Maryam - Aïd moubarak - Tome 4",
+  "qte": 0,
+  "cover": "covers/s701481.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 768,
+  "titre": "Les aventures de Maryam - Le chat de Maryam - Tome 6",
+  "qte": 0,
+  "cover": "covers/s702274.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 769,
+  "titre": "Les aventures de Maryam - Le Hajj le grand voyage de papa - Tome 5",
+  "qte": 0,
+  "cover": "covers/s702010.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 770,
+  "titre": "Les aventures de Maryam - Maryam se dispute - Tome 7",
+  "qte": 0,
+  "cover": "covers/s702275.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 772,
+  "titre": "Les Bénéfices spirituels de la maladie",
+  "qte": 0,
+  "cover": "covers/s659208.jpg"
+ },
+ {
+  "n": 773,
+  "titre": "Les Clefs d'ibn arabî",
+  "qte": 0,
+  "cover": "covers/s664298.jpg"
+ },
+ {
+  "n": 774,
+  "titre": "Les Compagnons du Prophète des diamants humains,",
+  "qte": 0,
+  "cover": "covers/s659189.jpg"
+ },
+ {
+  "n": 775,
+  "titre": "Les Compagnons du Prophète ﷺ sont mes modèles - صحابة رسول الله ﷺ قدوتي",
+  "qte": 0,
+  "cover": "covers/s706204.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 776,
+  "titre": "Les Concepts religieux et sociaux",
+  "qte": 0,
+  "cover": "covers/s700849.jpg"
+ },
+ {
+  "n": 777,
+  "titre": "Les Conseils précieux inspirés des hadîths qudsî - المواعظ في الأحاديث القدسية - bilingue - poche",
+  "qte": 0,
+  "cover": "covers/s700877.jpg"
+ },
+ {
+  "n": 778,
+  "titre": "Les Convenances de la compagnie spirituelle et des relations sociales - adâb as-suhba wa husn al-'ichra - Adâb as-Suhba wa husn al-'Ichra",
+  "qte": 0,
+  "cover": "covers/s682136.jpg"
+ },
+ {
+  "n": 780,
+  "titre": "Les Doctrines des grands maîtres - les gemmes et les joyaux dans l'exposition des opinions des grands maîtres - les gemmes et les joyaux dans l'exposition des opinions des grands maîtres",
+  "qte": 0,
+  "cover": "covers/s697921.jpg"
+ },
+ {
+  "n": 781,
+  "titre": "Les Essentiels - 100 hadiths - faciles à mémoriser",
+  "qte": 0,
+  "cover": "covers/s705532.jpg"
+ },
+ {
+  "n": 782,
+  "titre": "Les Essentiels - 55 recommandations du Messager (saw) - bilingue",
+  "qte": 0,
+  "cover": "covers/s702264.jpg"
+ },
+ {
+  "n": 783,
+  "titre": "Les Essentiels - 60 hadiths",
+  "qte": 0,
+  "cover": "covers/s701785.jpg"
+ },
+ {
+  "n": 784,
+  "titre": "Les Essentiels - la sîra - concis de la première biographie du Prophète Muhammad (saw)",
+  "qte": 0,
+  "cover": "covers/s701783.jpg"
+ },
+ {
+  "n": 785,
+  "titre": "Les Essentiels - le Saint Coran (français seul)",
+  "qte": 0,
+  "cover": "covers/s701784.jpg"
+ },
+ {
+  "n": 786,
+  "titre": "Les Etats multiples de l'être",
+  "qte": 0,
+  "cover": "covers/s698989.jpg"
+ },
+ {
+  "n": 787,
+  "titre": "Les femmes autour du Prophète - Livre sonore",
+  "qte": 0,
+  "cover": "covers/s709465.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 788,
+  "titre": "Les Femmes et hommes dans le Coran - quelle égalité?",
+  "qte": 0,
+  "cover": "covers/s666037.jpg"
+ },
+ {
+  "n": 790,
+  "titre": "Les Grands signes de la résurection - Al-Qiama",
+  "qte": 0,
+  "cover": "covers/s658996.jpg"
+ },
+ {
+  "n": 791,
+  "titre": "les Hadith qudsi",
+  "qte": 0,
+  "cover": "covers/s662944.jpg"
+ },
+ {
+  "n": 792,
+  "titre": "Les Histoires des Prophètes dans le Coran (beau livre, Dorure sur tranche) (19x27 cm)",
+  "qte": 0,
+  "cover": "covers/s698618.jpg"
+ },
+ {
+  "n": 793,
+  "titre": "Les Histoires des Prophètes dans le Coran version Luxe avec boite et numéroté",
+  "qte": 0,
+  "cover": "covers/s698619.jpg"
+ },
+ {
+  "n": 795,
+  "titre": "Les Héritiers des Prophètes",
+  "qte": 0,
+  "cover": "covers/s666023.jpg"
+ },
+ {
+  "n": 796,
+  "titre": "Les Invocations du matin et du soir",
+  "qte": 0,
+  "cover": "covers/s698410.jpg"
+ },
+ {
+  "n": 797,
+  "titre": "Les Invocations du Ramadan - (ar-fr-ph) - Poche (9x13 cm) - Noir",
+  "qte": 0,
+  "cover": "covers/s700628.jpg"
+ },
+ {
+  "n": 798,
+  "titre": "Les Invocations du Ramadan - Blanc - Poche (9x13 cm) - Poche (9x13)",
+  "qte": 0,
+  "cover": "covers/s700626.jpg"
+ },
+ {
+  "n": 799,
+  "titre": "Les Invocations excaucées - (ar-fr-ph) - Poche (10x14 cm) - Rose",
+  "qte": 0,
+  "cover": "covers/s700951.jpg"
+ },
+ {
+  "n": 800,
+  "titre": "Les Invocations excaucées - (arabe - français - phonétique) - Poche (10x14 cm) - Noir",
+  "qte": 0,
+  "cover": "covers/s700950.jpg"
+ },
+ {
+  "n": 801,
+  "titre": "Les invocations pour atteindre le grand objectif",
+  "qte": 0,
+  "cover": "covers/s697760.jpg"
+ },
+ {
+  "n": 802,
+  "titre": "Les Invocations selon l'ordre des plus beaux noms de Dieu (ar-fr-ph)",
+  "qte": 0,
+  "cover": "covers/s688116.jpg"
+ },
+ {
+  "n": 803,
+  "titre": "Les Maîtres de la pensée - L'universalité de la pensée à l'épreuve du regard arabe",
+  "qte": 0,
+  "cover": "covers/s707207.jpg"
+ },
+ {
+  "n": 804,
+  "titre": "Les merveilles du cœur - ‘ajâ'ib al-Qalb",
+  "qte": 0,
+  "cover": "covers/s665099.jpg"
+ },
+ {
+  "n": 806,
+  "titre": "Les mois de muharram, rajab et shaaban - les rites des mois sacrés en islam",
+  "qte": 0,
+  "cover": "covers/s702011.jpg"
+ },
+ {
+  "n": 807,
+  "titre": "Les moyens de transports - وسائل النقل - bilingue",
+  "qte": 0,
+  "cover": "covers/s701490.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 808,
+  "titre": "Les Ordonnances divines - La réforme du Royaume humain - al-Tadbîrât al-ilâhiyya fî islâh al-mamlakat al-insâniyya",
+  "qte": 0,
+  "cover": "covers/s700172.jpg"
+ },
+ {
+  "n": 809,
+  "titre": "Les Perles des cantique, poèmes chantés andalous",
+  "qte": 0,
+  "cover": "covers/s689198.jpg"
+ },
+ {
+  "n": 810,
+  "titre": "Les piliers de la Foi Musulmane - Qawâ‘id al-‘aqâ'id",
+  "qte": 0,
+  "cover": "covers/s664063.jpg"
+ },
+ {
+  "n": 812,
+  "titre": "Les plus Beaux Noms d'Allah - Al-maqṣad al-asnā fī sharḥ ma‘ānī asmā' Allāh al-ḥusnā",
+  "qte": 0,
+  "cover": "covers/s698419.jpg"
+ },
+ {
+  "n": 813,
+  "titre": "Les Principales fatwas",
+  "qte": 0,
+  "cover": "covers/s659256.jpg"
+ },
+ {
+  "n": 814,
+  "titre": "Les principes du calcul infinitesimal",
+  "qte": 0,
+  "cover": "covers/s700693.jpg"
+ },
+ {
+  "n": 815,
+  "titre": "Les Provisions indispensables à celui qui appelle à la religion d'Allâh",
+  "qte": 0,
+  "cover": "covers/s659108.jpg"
+ },
+ {
+  "n": 817,
+  "titre": "Les Qualités des croyants (sifât al-mu'minîn)",
+  "qte": 0,
+  "cover": null
+ },
+ {
+  "n": 818,
+  "titre": "Les Racines musulmanes de la france",
+  "qte": 0,
+  "cover": "covers/s667218.jpg"
+ },
+ {
+  "n": 819,
+  "titre": "Les Rayonnements des lumières - chawâriq al-anwâr / (ar-fr-phonétique)",
+  "qte": 0,
+  "cover": "covers/s684621.jpg"
+ },
+ {
+  "n": 820,
+  "titre": "Les Religions au service de l'homme",
+  "qte": 0,
+  "cover": "covers/s683897.jpg"
+ },
+ {
+  "n": 821,
+  "titre": "Les Réponses orientales aux questions de la philosophie occidentale",
+  "qte": 0,
+  "cover": "covers/s663652.jpg"
+ },
+ {
+  "n": 822,
+  "titre": "Les Révolutions et les cycles",
+  "qte": 0,
+  "cover": "covers/s659022.jpg"
+ },
+ {
+  "n": 823,
+  "titre": "Les Saints du mont liban",
+  "qte": 0,
+  "cover": "covers/s663265.jpg"
+ },
+ {
+  "n": 824,
+  "titre": "Les Secrets dans l'ordre des sourates du Coran - asrâr tartîb al-qor'an - Asrâr Tartîb al-Qor'an",
+  "qte": 0,
+  "cover": "covers/s704843.jpg"
+ },
+ {
+  "n": 825,
+  "titre": "Les secrets de l'amour divin - Voyage spirituel au cœur de l'islam",
+  "qte": 0,
+  "cover": "covers/s701280.jpg"
+ },
+ {
+  "n": 826,
+  "titre": "Les Secrets de l'invisible",
+  "qte": 0,
+  "cover": "covers/s663611.jpg"
+ },
+ {
+  "n": 827,
+  "titre": "Les Secrets de la prière - asrar as-salat - Asrar as-Salat",
+  "qte": 0,
+  "cover": "covers/s704030.jpg"
+ },
+ {
+  "n": 829,
+  "titre": "les Secrets des noms de dieu",
+  "qte": 0,
+  "cover": "covers/s659160.jpg"
+ },
+ {
+  "n": 831,
+  "titre": "les Secrets et bienfaits des invocations Coraniques -'awn 'ulama' al-salihîn",
+  "qte": 0,
+  "cover": "covers/s697604.jpg"
+ },
+ {
+  "n": 832,
+  "titre": "Les Signes de la fin du monde : l'essentiel des hadiths sur la fin des temps",
+  "qte": 0,
+  "cover": "covers/s691152.jpg"
+ },
+ {
+  "n": 833,
+  "titre": "Les Sourates salvatrices et d'autres versets - (Ar-Fr-Ph) - Poche (9x13 cm) - Blanc",
+  "qte": 0,
+  "cover": "covers/s701992.jpg"
+ },
+ {
+  "n": 834,
+  "titre": "Les Trois entités intelligentes : le malak, le jinn, l'homme",
+  "qte": 0,
+  "cover": "covers/s659236.jpg"
+ },
+ {
+  "n": 836,
+  "titre": "Les voies du bonheur - Ar-fr-ph",
+  "qte": 0,
+  "cover": "covers/s684620.jpg"
+ },
+ {
+  "n": 838,
+  "titre": "Lettre au vizir Abû Sa‘d",
+  "qte": 0,
+  "cover": "covers/s659125.jpg"
+ },
+ {
+  "n": 839,
+  "titre": "Lettre aux croyants - Suivie de Fenêtre sur le soufisme",
+  "qte": 0,
+  "cover": "covers/s707206.jpg"
+ },
+ {
+  "n": 840,
+  "titre": "Levez-vous!",
+  "qte": 0,
+  "cover": "covers/s701772.jpg"
+ },
+ {
+  "n": 841,
+  "titre": "Liban : le chaos, Hariri assassiné, A qui profite le crime?",
+  "qte": 0,
+  "cover": "covers/s659239.jpg"
+ },
+ {
+  "n": 842,
+  "titre": "Libérez votre islam!",
+  "qte": 0,
+  "cover": "covers/s702263.jpg"
+ },
+ {
+  "n": 844,
+  "titre": "Livre des haltes - Tome IV - de 100 à 143 - Kitâb al-Mawâqif",
+  "qte": 0,
+  "cover": "covers/s685447.jpg"
+ },
+ {
+  "n": 846,
+  "titre": "Loulou et Adam - Désolé Loulou !",
+  "qte": 0,
+  "cover": "covers/s709343.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 847,
+  "titre": "Loulou et Adam - Enfin, j'ai retrouvé ma dent !",
+  "qte": 0,
+  "cover": "covers/s709340.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 848,
+  "titre": "Loulou et Adam - Ma sœur est mon modèle !",
+  "qte": 0,
+  "cover": "covers/s709348.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 849,
+  "titre": "Loulou et Adam - Pardon Grand-mère !",
+  "qte": 0,
+  "cover": "covers/s709347.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 850,
+  "titre": "Lumière des jeunes musulmans - T2",
+  "qte": 0,
+  "cover": "covers/s701081.jpg"
+ },
+ {
+  "n": 851,
+  "titre": "Ma premiere prière - صلاتي - bilingue",
+  "qte": 0,
+  "cover": "covers/s701491.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 852,
+  "titre": "Ma première lecture - niveau 1",
+  "qte": 0,
+  "cover": "covers/s660231.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 853,
+  "titre": "Mafatihul-qira-ah - Apprentissage de la lecture du Qur'an et exerices d'écriture",
+  "qte": 0,
+  "cover": "covers/s701478.jpg"
+ },
+ {
+  "n": 854,
+  "titre": "Maghrébinologie, générale et sytématique, « citoyen de troisième classe",
+  "qte": 0,
+  "cover": "covers/s659195.jpg"
+ },
+ {
+  "n": 855,
+  "titre": "Manifestations divines",
+  "qte": 0,
+  "cover": "covers/s667323.jpg"
+ },
+ {
+  "n": 856,
+  "titre": "Manuel d'enseignement de la religion musulmane au regard du Coran et des hadiths",
+  "qte": 0,
+  "cover": "covers/s682137.jpg"
+ },
+ {
+  "n": 857,
+  "titre": "Maqamat alhariri - orange",
+  "qte": 0,
+  "cover": "covers/s701414.jpg"
+ },
+ {
+  "n": 858,
+  "titre": "Mardin, hégire, duite du péché et demeure de l'islam",
+  "qte": 0,
+  "cover": "covers/s659221.jpg"
+ },
+ {
+  "n": 859,
+  "titre": "Marie au regard de l'islam",
+  "qte": 0,
+  "cover": "covers/s686115.jpg"
+ },
+ {
+  "n": 860,
+  "titre": "Maryam fait le Ramadan - Les aventures de Maryam, tome 1 - Français",
+  "qte": 0,
+  "cover": "covers/s700684.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 861,
+  "titre": "Mes premières invocations bilingue",
+  "qte": 0,
+  "cover": "covers/s701494.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 862,
+  "titre": "Mes premières paroles d'islam - طَيِّبُ الْكَلَام - bilingue",
+  "qte": 0,
+  "cover": "covers/s701492.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 863,
+  "titre": "Message fraternel aux nouveaux convertis",
+  "qte": 0,
+  "cover": "covers/s701267.jpg"
+ },
+ {
+  "n": 864,
+  "titre": "Molla sadra - l'art de la présence",
+  "qte": 0,
+  "cover": "covers/s702261.jpg"
+ },
+ {
+  "n": 865,
+  "titre": "Mon bouquet floral du Ramadan (calendrier du Ramadan) - 30 cartes de sagesse",
+  "qte": 0,
+  "cover": "covers/s704041.jpg"
+ },
+ {
+  "n": 866,
+  "titre": "Mon cahier de coloriages - Géométrie récréative",
+  "qte": 0,
+  "cover": "covers/s682126.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 867,
+  "titre": "Mon cahier de coloriages - Motifs tapissiers berbères et turcs",
+  "qte": 0,
+  "cover": "covers/s682127.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 868,
+  "titre": "Mon cahier de jeux - Les motifs géométriques des arts de l'Islam",
+  "qte": 0,
+  "cover": "covers/s682125.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 869,
+  "titre": "Mon calendrier du Ramadan : 30 illustrations à colorier inspirées des arts de l'islam",
+  "qte": 0,
+  "cover": "covers/s682129.jpg"
+ },
+ {
+  "n": 870,
+  "titre": "Mon premier jour d'école - يوم في مدرستي - bilingue",
+  "qte": 0,
+  "cover": "covers/s701493.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 871,
+  "titre": "Mots français d'origine arabe",
+  "qte": 0,
+  "cover": "covers/s663344.jpg"
+ },
+ {
+  "n": 872,
+  "titre": "Moussa (as)",
+  "qte": 0,
+  "cover": "covers/s681310.jpg"
+ },
+ {
+  "n": 873,
+  "titre": "Muhammad ( sws ) est mon Prophète - مُحَمَّدٌ نَبِيِّي",
+  "qte": 0,
+  "cover": "covers/s706203.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 874,
+  "titre": "Muhammad (bsl), l'Envoyé de Dieu - Poche",
+  "qte": 0,
+  "cover": "covers/s663668.jpg"
+ },
+ {
+  "n": 875,
+  "titre": "Muhammad (saw)",
+  "qte": 0,
+  "cover": "covers/s679850.jpg"
+ },
+ {
+  "n": 876,
+  "titre": "Muhammad de l'hégire à la mort",
+  "qte": 0,
+  "cover": "covers/s663251.jpg"
+ },
+ {
+  "n": 877,
+  "titre": "Muhammad, (saw) le Prophète calomnié",
+  "qte": 0,
+  "cover": "covers/s659258.jpg"
+ },
+ {
+  "n": 878,
+  "titre": "Musulmans d'Europe et citoyenneté",
+  "qte": 0,
+  "cover": "covers/s690712.jpg"
+ },
+ {
+  "n": 879,
+  "titre": "Musulmans en occident - Pratique culturelle immuable, présence adaptée",
+  "qte": 0,
+  "cover": "covers/s706191.jpg"
+ },
+ {
+  "n": 881,
+  "titre": "Médecine prophétique - le guide du débutant",
+  "qte": 0,
+  "cover": "covers/s704027.jpg"
+ },
+ {
+  "n": 882,
+  "titre": "naissance de l'islam (BD)",
+  "qte": 0,
+  "cover": "covers/s659230.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 883,
+  "titre": "Nature et fonction du Prophète Muhammad, d'après ibn 'Arabî et les maîtres de son école",
+  "qte": 0,
+  "cover": "covers/s699133.jpg"
+ },
+ {
+  "n": 884,
+  "titre": "Nobile corano - Coran arabe phonétique italien",
+  "qte": 0,
+  "cover": "covers/s706589.jpg"
+ },
+ {
+  "n": 885,
+  "titre": "Nouveaux sermons du vendredi - rappel et exhortations",
+  "qte": 0,
+  "cover": "covers/s698072.jpg"
+ },
+ {
+  "n": 886,
+  "titre": "Nouvel essai de lecture d'une sourate du Coran : al-kKahf - sourate XVIII",
+  "qte": 0,
+  "cover": "covers/s665638.jpg"
+ },
+ {
+  "n": 887,
+  "titre": "O lord , please misunderstand me correctly",
+  "qte": 0,
+  "cover": "covers/s667324.jpg"
+ },
+ {
+  "n": 888,
+  "titre": "Océans de miséricorde, vers la présence divine",
+  "qte": 0,
+  "cover": "covers/s659033.jpg"
+ },
+ {
+  "n": 889,
+  "titre": "Océans de Sagesse",
+  "qte": 0,
+  "cover": "covers/s666035.jpg"
+ },
+ {
+  "n": 890,
+  "titre": "Orient et Occident",
+  "qte": 0,
+  "cover": "covers/s700164.jpg"
+ },
+ {
+  "n": 891,
+  "titre": "PACK 4 LIVRES SONORES avec la voix de MENNEL",
+  "qte": 0,
+  "cover": "covers/s715204.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 892,
+  "titre": "Paroles - calligraphies Lassaad Metoui",
+  "qte": 0,
+  "cover": "covers/s663448.jpg"
+ },
+ {
+  "n": 893,
+  "titre": "Paroles d'amour",
+  "qte": 0,
+  "cover": "covers/s687262.jpg"
+ },
+ {
+  "n": 894,
+  "titre": "Pense à moi… lettres aux intimes (1908-1920)",
+  "qte": 0,
+  "cover": "covers/s700182.jpg"
+ },
+ {
+  "n": 895,
+  "titre": "Perles de Sagesse : informe moi au sujet de l'islam",
+  "qte": 0,
+  "cover": "covers/s690379.jpg"
+ },
+ {
+  "n": 896,
+  "titre": "Perles de Sagesse : L'innovation - la bid'a",
+  "qte": 0,
+  "cover": "covers/s697918.jpg"
+ },
+ {
+  "n": 897,
+  "titre": "Perles de Sagesse : La création de l'homme",
+  "qte": 0,
+  "cover": "covers/s691172.jpg"
+ },
+ {
+  "n": 898,
+  "titre": "Perles de Sagesse : Les cinq piliers de l'islam",
+  "qte": 0,
+  "cover": "covers/s691171.jpg"
+ },
+ {
+  "n": 899,
+  "titre": "Pochette femme qui lit",
+  "qte": 0,
+  "cover": "covers/s706089.jpg"
+ },
+ {
+  "n": 900,
+  "titre": "Poster Ablutions (Fille) - Poster",
+  "qte": 0,
+  "cover": "covers/s704355.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 901,
+  "titre": "Poster Ablutions (Garçon) - Poster",
+  "qte": 0,
+  "cover": "covers/s704356.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 902,
+  "titre": "Poster Mon alphabet arabe - Poster",
+  "qte": 0,
+  "cover": "covers/s704357.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 903,
+  "titre": "Poster Prière seule (Fille) - Poster",
+  "qte": 0,
+  "cover": "covers/s704358.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 904,
+  "titre": "Poster Prière seule (Garçon) - Poster",
+  "qte": 0,
+  "cover": "covers/s704359.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 905,
+  "titre": "Poster Savoir prier (Garçon) - Poster",
+  "qte": 0,
+  "cover": null,
+  "pub": "J"
+ },
+ {
+  "n": 906,
+  "titre": "Poster savoir prier - (Fille) - Poster",
+  "qte": 0,
+  "cover": null,
+  "pub": "J"
+ },
+ {
+  "n": 907,
+  "titre": "Pour un Ramadan spirituel",
+  "qte": 0,
+  "cover": "covers/s701482.jpg"
+ },
+ {
+  "n": 908,
+  "titre": "Pour un sénégal humainement développé",
+  "qte": 0,
+  "cover": "covers/s702732.jpg"
+ },
+ {
+  "n": 909,
+  "titre": "Pourquoi je me suis converti à l'islam, itinéraire d'un français de souche",
+  "qte": 0,
+  "cover": "covers/s686118.jpg"
+ },
+ {
+  "n": 910,
+  "titre": "Poésie arabo-andalouse",
+  "qte": 0,
+  "cover": "covers/s666625.jpg"
+ },
+ {
+  "n": 911,
+  "titre": "Priez comme vous me voyez prier, à propos de l'adoration en islam",
+  "qte": 0,
+  "cover": "covers/s659170.jpg"
+ },
+ {
+  "n": 912,
+  "titre": "Prophétie et sainteté - lumière sur le récit de moïse et d'al-Khidr",
+  "qte": 0,
+  "cover": "covers/s697201.jpg"
+ },
+ {
+  "n": 913,
+  "titre": "Prédestination et libre arbitre",
+  "qte": 0,
+  "cover": "covers/s659204.jpg"
+ },
+ {
+  "n": 914,
+  "titre": "Puzzle salâtî : ma prière (Garçon)",
+  "qte": 0,
+  "cover": "covers/s660238.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 915,
+  "titre": "Qaf et les mystères du Coran glorieux",
+  "qte": 0,
+  "cover": "covers/s659242.jpg"
+ },
+ {
+  "n": 916,
+  "titre": "Qu'est-ce qu'une science utile ? - La quintessence du Soufisme - Khulâsat al-tasnîf fî al-tasawwuf",
+  "qte": 0,
+  "cover": "covers/s699009.jpg"
+ },
+ {
+  "n": 917,
+  "titre": "Qu'est-ce que le Coran?",
+  "qte": 0,
+  "cover": "covers/s664286.jpg"
+ },
+ {
+  "n": 918,
+  "titre": "Qu'est-ce que le soufisme? Principes et fondements",
+  "qte": 0,
+  "cover": "covers/s666155.jpg"
+ },
+ {
+  "n": 919,
+  "titre": "Quarante hadiths sur le soufisme",
+  "qte": 0,
+  "cover": "covers/s698642.jpg"
+ },
+ {
+  "n": 920,
+  "titre": "Que se passe-t-il après la mort?",
+  "qte": 0,
+  "cover": "covers/s659005.jpg"
+ },
+ {
+  "n": 921,
+  "titre": "Quel est mon rôle et mon engagement politique dans la société ?",
+  "qte": 0,
+  "cover": "covers/s704831.jpg"
+ },
+ {
+  "n": 923,
+  "titre": "Qui est Muhammad (saw) ? - Bordeaux",
+  "qte": 0,
+  "cover": "covers/s702742.jpg"
+ },
+ {
+  "n": 924,
+  "titre": "Qui est Muhammad (saw) le Prophète de l'islam ? - Noir",
+  "qte": 0,
+  "cover": "covers/s702739.jpg"
+ },
+ {
+  "n": 925,
+  "titre": "Qui est Muhammad, le Prophète de l'islam (les nobles traits",
+  "qte": 0,
+  "cover": "covers/s698070.jpg"
+ },
+ {
+  "n": 926,
+  "titre": "Quinze missives",
+  "qte": 0,
+  "cover": "covers/s666019.jpg"
+ },
+ {
+  "n": 927,
+  "titre": "Rahma planner - 365 jours pour faire fleurir en soi la miséricorde",
+  "qte": 0,
+  "cover": "covers/s701077.jpg"
+ },
+ {
+  "n": 928,
+  "titre": "Ramadan - l'essentiel des invocations pour le mois béni",
+  "qte": 0,
+  "cover": "covers/s701485.jpg"
+ },
+ {
+  "n": 929,
+  "titre": "Ramadan et santé - Pourquoi jeûner ?",
+  "qte": 0,
+  "cover": "covers/s701477.jpg"
+ },
+ {
+  "n": 930,
+  "titre": "Rappel de la Mort et de l'Au-delà - Kitâb dhikr al-mawt wa mâ ba‘dahu",
+  "qte": 0,
+  "cover": "covers/s666957.jpg"
+ },
+ {
+  "n": 931,
+  "titre": "Recommandations du Messager (bsl) (ar-fr) (3 éd.)",
+  "qte": 0,
+  "cover": "covers/s659001.jpg"
+ },
+ {
+  "n": 932,
+  "titre": "Rencontre avec le Pape : mettre fin aux préjugés",
+  "qte": 0,
+  "cover": "covers/s666907.jpg"
+ },
+ {
+  "n": 933,
+  "titre": "Rencontrer la langue arabe (5ème édition) avec 2 cd",
+  "qte": 0,
+  "cover": "covers/s659172.jpg"
+ },
+ {
+  "n": 934,
+  "titre": "Renouvellement de la pensée nationaliste arabe",
+  "qte": 0,
+  "cover": "covers/s664061.jpg"
+ },
+ {
+  "n": 935,
+  "titre": "Repenser le Coran et la tradition islamique : une introduction à la pensée de Fazlur Rahman",
+  "qte": 0,
+  "cover": "covers/s687475.jpg"
+ },
+ {
+  "n": 936,
+  "titre": "Retour à soi",
+  "qte": 0,
+  "cover": "covers/s664285.jpg"
+ },
+ {
+  "n": 937,
+  "titre": "Rimâh, un traité de sciences religieuses musulmanes",
+  "qte": 0,
+  "cover": "covers/s687117.jpg"
+ },
+ {
+  "n": 938,
+  "titre": "Rumi, le passionné d'amour",
+  "qte": 0,
+  "cover": "covers/s659174.jpg"
+ },
+ {
+  "n": 939,
+  "titre": "Réforme de la société",
+  "qte": 0,
+  "cover": "covers/s679385.jpg"
+ },
+ {
+  "n": 941,
+  "titre": "Résider au confluent du spirituel et du temporel",
+  "qte": 0,
+  "cover": "covers/s704024.jpg"
+ },
+ {
+  "n": 942,
+  "titre": "Sagesses de Jésus le Christ",
+  "qte": 0,
+  "cover": "covers/s659207.jpg"
+ },
+ {
+  "n": 943,
+  "titre": "Sagesses et confidences - Ḥikam wa Munâjât",
+  "qte": 0,
+  "cover": "covers/s686417.jpg"
+ },
+ {
+  "n": 944,
+  "titre": "Sagesses soufies",
+  "qte": 0,
+  "cover": "covers/s684437.jpg"
+ },
+ {
+  "n": 945,
+  "titre": "Sagesses sublimes : paroles des sages et expressions soufis",
+  "qte": 0,
+  "cover": "covers/s697920.jpg"
+ },
+ {
+  "n": 946,
+  "titre": "Saint bernard",
+  "qte": 0,
+  "cover": null
+ },
+ {
+  "n": 947,
+  "titre": "Saint Coran billignue",
+  "qte": 0,
+  "cover": "covers/s699599.jpg"
+ },
+ {
+  "n": 948,
+  "titre": "Saladin",
+  "qte": 0,
+  "cover": "covers/s697677.jpg"
+ },
+ {
+  "n": 949,
+  "titre": "Salah ad-dine - saladin le conquérant",
+  "qte": 0,
+  "cover": "covers/s683903.jpg"
+ },
+ {
+  "n": 950,
+  "titre": "Savoir prier - (Fille) - Blanc",
+  "qte": 0,
+  "cover": "covers/s704847.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 951,
+  "titre": "Savoir prier - (garçon) - noir",
+  "qte": 0,
+  "cover": "covers/s704845.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 952,
+  "titre": "Savoir prier - Conformément au Coran et à la tradition du Prophète ( sws ) - Fille",
+  "qte": 0,
+  "cover": "covers/s663347.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 953,
+  "titre": "Savoir prier - Garçon - Blanc",
+  "qte": 0,
+  "cover": "covers/s704844.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 954,
+  "titre": "Sayf al-nûr : l'épée de la lumière",
+  "qte": 0,
+  "cover": "covers/s684617.jpg"
+ },
+ {
+  "n": 956,
+  "titre": "Servir les gens",
+  "qte": 0,
+  "cover": "covers/s679388.jpg"
+ },
+ {
+  "n": 958,
+  "titre": "Seydi el-Hadj Malik Sy",
+  "qte": 0,
+  "cover": "covers/s700162.jpg"
+ },
+ {
+  "n": 960,
+  "titre": "Shi'isme, origines et principes",
+  "qte": 0,
+  "cover": "covers/s663262.jpg"
+ },
+ {
+  "n": 962,
+  "titre": "Soufisme et thérapie",
+  "qte": 0,
+  "cover": "covers/s704838.jpg"
+ },
+ {
+  "n": 963,
+  "titre": "Soufisme et wahabisme : querelles des textes ou choc des lectures",
+  "qte": 0,
+  "cover": "covers/s690713.jpg"
+ },
+ {
+  "n": 964,
+  "titre": "Soulaymane (as)",
+  "qte": 0,
+  "cover": "covers/s683899.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 965,
+  "titre": "Soupes et potages",
+  "qte": 0,
+  "cover": "covers/s667034.jpg"
+ },
+ {
+  "n": 966,
+  "titre": "Sourates salvatrices - et d'autres versets protecteurs",
+  "qte": 0,
+  "cover": "covers/s701484.jpg"
+ },
+ {
+  "n": 967,
+  "titre": "Splendeurs des enseignements soufis - Mahâsin al-majâlis",
+  "qte": 0,
+  "cover": "covers/s666021.jpg"
+ },
+ {
+  "n": 968,
+  "titre": "Stations of the wayfarers",
+  "qte": 0,
+  "cover": "covers/s665382.jpg"
+ },
+ {
+  "n": 969,
+  "titre": "Stop ! as-tu médité les 99 noms de dieu?",
+  "qte": 0,
+  "cover": "covers/s702733.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 970,
+  "titre": "Stratégies américaines pour le Format moyen-Orient",
+  "qte": 0,
+  "cover": "covers/s659081.jpg"
+ },
+ {
+  "n": 971,
+  "titre": "Stylo boite alb",
+  "qte": 0,
+  "cover": "covers/s706229.jpg"
+ },
+ {
+  "n": 972,
+  "titre": "Stylo plume alb",
+  "qte": 0,
+  "cover": "covers/s706230.jpg"
+ },
+ {
+  "n": 973,
+  "titre": "Suhrawardî et Gibran",
+  "qte": 0,
+  "cover": "covers/s659176.jpg"
+ },
+ {
+  "n": 974,
+  "titre": "Support Coran en bois (grand) - intérieur beige",
+  "qte": 0,
+  "cover": "covers/s704700.jpg"
+ },
+ {
+  "n": 975,
+  "titre": "Sur les traces du Messager - coffret 10 livres",
+  "qte": 0,
+  "cover": "covers/s701790.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 976,
+  "titre": "Sur les traces du Prophète (saw) Tome 10 : Je visite mes proches - Sur les traces du Prophète (saw)",
+  "qte": 0,
+  "cover": "covers/s704371.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 977,
+  "titre": "Sur les traces du Prophète (saw) Tome 8 : Je suis reconnaissant - Sur les traces du Prophète (saw)",
+  "qte": 0,
+  "cover": "covers/s704369.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 978,
+  "titre": "Sur les traces du Prophète (saw) Tome 9 : Je prends soin de mes parents - Sur les traces du Prophète (saw)",
+  "qte": 0,
+  "cover": "covers/s704370.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 979,
+  "titre": "Sur les Traces du Prophète Muhammad (saw) - T1 - Je fais le bien - Bilingue (6-8 ans)",
+  "qte": 0,
+  "cover": "covers/s704362.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 980,
+  "titre": "Sur les traces du Prophète Muhammad (saw) - T2 - Je veux apprendre - Bilingue (6-8 ans)",
+  "qte": 0,
+  "cover": "covers/s704363.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 981,
+  "titre": "Sur les traces du Prophète Muhammad (saw) - T3 - Je ne gaspille pas - Bilingue (6-8 ans)",
+  "qte": 0,
+  "cover": "covers/s704364.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 982,
+  "titre": "Sur les traces du Prophète Muhammad (saw) - T5 - Je tiens ma promesse - Bilingue (6-8 ans)",
+  "qte": 0,
+  "cover": "covers/s704366.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 983,
+  "titre": "Sur les traces du Prophète Muhammad (saw) - T6 - Je demande pardon quand je suis en tort - Bilingue (6-8 ans)",
+  "qte": 0,
+  "cover": "covers/s704367.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 984,
+  "titre": "Symboles de la science sacrée",
+  "qte": 0,
+  "cover": "covers/s700692.jpg"
+ },
+ {
+  "n": 985,
+  "titre": "Symbolisme de la croix",
+  "qte": 0,
+  "cover": "covers/s699100.jpg"
+ },
+ {
+  "n": 986,
+  "titre": "Tajines",
+  "qte": 0,
+  "cover": "covers/s667032.jpg"
+ },
+ {
+  "n": 987,
+  "titre": "The secrets of the fast",
+  "qte": 0,
+  "cover": "covers/s659080.jpg"
+ },
+ {
+  "n": 989,
+  "titre": "Tous les courages",
+  "qte": 0,
+  "cover": "covers/s699145.jpg"
+ },
+ {
+  "n": 990,
+  "titre": "Traduction et commentaire intégrale du Saint Coran - hafs (3 Tomes)",
+  "qte": 0,
+  "cover": "covers/s705110.jpg"
+ },
+ {
+  "n": 991,
+  "titre": "Traité sur l'homme universel: l'entrave du partant",
+  "qte": 0,
+  "cover": "covers/s688114.jpg"
+ },
+ {
+  "n": 992,
+  "titre": "Traité sur les noms divins",
+  "qte": 0,
+  "cover": "covers/s664013.jpg"
+ },
+ {
+  "n": 993,
+  "titre": "Trésors du généreux donateur - L'enseignement initiatique du Cheikh Ahmadou BAMBA MBACKE",
+  "qte": 0,
+  "cover": "covers/s701266.jpg"
+ },
+ {
+  "n": 994,
+  "titre": "Un goût de mon Algérie",
+  "qte": 0,
+  "cover": "covers/s706792.jpg"
+ },
+ {
+  "n": 995,
+  "titre": "Une approche du Coran par la grammaire et le lexique - nouvelle edition",
+  "qte": 0,
+  "cover": "covers/s684622.jpg"
+ },
+ {
+  "n": 996,
+  "titre": "Unité principielle et prophétie universelle",
+  "qte": 0,
+  "cover": "covers/s704029.jpg"
+ },
+ {
+  "n": 997,
+  "titre": "Venez à la prière - حيّ على الصلاة - bilingue fille",
+  "qte": 0,
+  "cover": "covers/s706236.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 998,
+  "titre": "Venez à la prière - حيّ على الصلاة - bilingue garçon",
+  "qte": 0,
+  "cover": "covers/s706235.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 999,
+  "titre": "Vie et enseignement du cheikh Ahmadou Bamba",
+  "qte": 0,
+  "cover": "covers/s659039.jpg"
+ },
+ {
+  "n": 1000,
+  "titre": "Vigilance du cœur et examen de conscience - kitâb al-murâqaba wa al-muhâsaba",
+  "qte": 0,
+  "cover": "covers/s666022.jpg"
+ },
+ {
+  "n": 1001,
+  "titre": "Vivre avec le Coran - T1 - Apprendre à s'aimer les uns les autres - Bilingue (6-8 ans)",
+  "qte": 0,
+  "cover": "covers/s704372.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 1002,
+  "titre": "Vivre avec le Coran - T10 - Le Messager (saw) de la miséricorde - Bilingue (6-8 ans)",
+  "qte": 0,
+  "cover": "covers/s704381.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 1003,
+  "titre": "Vivre avec le Coran - T2 - La confiance : une grande responsabilité - Bilingue (6-8 ans)",
+  "qte": 0,
+  "cover": "covers/s704373.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 1004,
+  "titre": "Vivre avec le Coran - T3 - La bienfaisance : Les mains du coeur (6-8 ans)",
+  "qte": 0,
+  "cover": "covers/s704374.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 1005,
+  "titre": "Vivre avec le Coran - T4 - Le trésor de la patience (6-8 ans)",
+  "qte": 0,
+  "cover": "covers/s704375.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 1006,
+  "titre": "Vivre avec le Coran - T5 - Main dans la main : fraternité et amour (6-8 ans)",
+  "qte": 0,
+  "cover": "covers/s704376.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 1007,
+  "titre": "Vivre avec le Coran - T6 - Donner c'est aimer - Bilingue (6-8 ans)",
+  "qte": 0,
+  "cover": "covers/s704377.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 1008,
+  "titre": "Vivre avec le Coran - T7 - Le Temps, un cadeau précieux - Bilingue (6-8 ans)",
+  "qte": 0,
+  "cover": "covers/s704378.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 1009,
+  "titre": "Vivre avec le Coran - T8 - Des conseils pour grandir ensemble - Bilingue (6-8 ans)",
+  "qte": 0,
+  "cover": "covers/s704379.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 1010,
+  "titre": "Vivre avec le Coran - T9 - Ne juge pas trop vite : évite la médisance - Bilingue (6-8 ans)",
+  "qte": 0,
+  "cover": "covers/s704380.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 1011,
+  "titre": "Vivre avec les 99 noms d'Allah - chevalet - calendrier",
+  "qte": 0,
+  "cover": "covers/s701082.jpg"
+ },
+ {
+  "n": 1012,
+  "titre": "Vivre avec les 99 noms de dieu - (chevalet)",
+  "qte": 0,
+  "cover": "covers/s702728.jpg"
+ },
+ {
+  "n": 1013,
+  "titre": "Vocation de l'islam",
+  "qte": 0,
+  "cover": "covers/s659014.jpg"
+ },
+ {
+  "n": 1014,
+  "titre": "Voltaire et l'islam",
+  "qte": 0,
+  "cover": "covers/s666042.jpg"
+ },
+ {
+  "n": 1015,
+  "titre": "Voyage à Médine - La Cité du Prophète (saw)",
+  "qte": 0,
+  "cover": "covers/s709329.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 1017,
+  "titre": "Youssouf (as)",
+  "qte": 0,
+  "cover": "covers/s681691.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 1020,
+  "titre": "Épître de la tolérance - Critère de distinction entre la croyance et l'incroyance - Faysal al-tafriqa bayna al-islâm wa-l-zandaqa",
+  "qte": 0,
+  "cover": "covers/s684439.jpg"
+ },
+ {
+  "n": 1021,
+  "titre": "Étincelles de sagesses, dans les livres de Fariduddin ‘Attar",
+  "qte": 0,
+  "cover": "covers/s659192.jpg"
  }
 ]

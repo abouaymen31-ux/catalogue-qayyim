@@ -717,7 +717,8 @@
   "n": 120,
   "titre": "Mémoires d'un témoin du siècle : l'enfant (1905-1930) - Malek Bennabi",
   "qte": 0,
-  "cover": "covers/120.jpg"
+  "cover": "covers/120.jpg",
+  "pub": "J"
  },
  {
   "n": 121,
@@ -958,5 +959,179 @@
   "titre": "La Régence d'Alger : histoire politique d'un État nord-africain (1516 - 1871) - Ali Amri Pacha",
   "qte": 0,
   "cover": "covers/160.jpg"
+ },
+ {
+  "n": 162,
+  "titre": "Activite de daawa islamiya en france et les problemes annexes",
+  "qte": 0,
+  "cover": "covers/s700478.jpg"
+ },
+ {
+  "n": 166,
+  "titre": "Bougies pour éclairer le jour : autour du débat contemporain religion-athéisme sur la question de l'existence de dieu",
+  "qte": 0,
+  "cover": "covers/s698583.jpg"
+ },
+ {
+  "n": 167,
+  "titre": "Causeries sur l'Islam préfaces de malek bennabi et sadek sellam",
+  "qte": 0,
+  "cover": "covers/s698580.jpg"
+ },
+ {
+  "n": 170,
+  "titre": "Colonisabilité",
+  "qte": 0,
+  "cover": "covers/s701813.jpg"
+ },
+ {
+  "n": 171,
+  "titre": "Comprendre facilement le fiqh et usûl al-fiqh",
+  "qte": 0,
+  "cover": "covers/s701815.jpg"
+ },
+ {
+  "n": 174,
+  "titre": "Etude sur le celibat musulman : vers un celibat force pour tous",
+  "qte": 0,
+  "cover": "covers/s698877.jpg"
+ },
+ {
+  "n": 176,
+  "titre": "Ibn fadlan - voyage au bout du monde (éditions bilingue)",
+  "qte": 0,
+  "cover": "covers/s701120.jpg"
+ },
+ {
+  "n": 183,
+  "titre": "L'Islam au secours de l'homme moderne",
+  "qte": 0,
+  "cover": "covers/s699121.jpg"
+ },
+ {
+  "n": 190,
+  "titre": "La france et ses musulmans",
+  "qte": 0,
+  "cover": "covers/s700853.jpg"
+ },
+ {
+  "n": 192,
+  "titre": "La Mère des cités de Sayyid Al-Furâtî",
+  "qte": 0,
+  "cover": "covers/s699390.jpg"
+ },
+ {
+  "n": 195,
+  "titre": "La prédication de l'islam, une histoire de la propagation de la foi musulmane",
+  "qte": 0,
+  "cover": "covers/s699120.jpg"
+ },
+ {
+  "n": 199,
+  "titre": "La vie d'un aveugle",
+  "qte": 0,
+  "cover": null
+ },
+ {
+  "n": 203,
+  "titre": "Le recueil benefique des enseignements coraniques",
+  "qte": 0,
+  "cover": "covers/s700495.jpg"
+ },
+ {
+  "n": 204,
+  "titre": "Le roman réformiste musulman d'expression française en Algérie dans l'entre-deux guerres (1919-1939)",
+  "qte": 0,
+  "cover": "covers/s698647.jpg"
+ },
+ {
+  "n": 206,
+  "titre": "Le sullam",
+  "qte": 0,
+  "cover": "covers/s700672.jpg"
+ },
+ {
+  "n": 208,
+  "titre": "Les Cles du Coran : Shaykh Taha Jabir Al Alwani",
+  "qte": 0,
+  "cover": "covers/s698876.jpg"
+ },
+ {
+  "n": 212,
+  "titre": "Les vertus de l'Islam - approches méthodologiques version bilingue approches méthodologiques version bilingue - approches méthodologiques version bilingue",
+  "qte": 0,
+  "cover": "covers/s700271.jpg"
+ },
+ {
+  "n": 216,
+  "titre": "Méditations",
+  "qte": 0,
+  "cover": null
+ },
+ {
+  "n": 217,
+  "titre": "Mémoires d'abdel krim",
+  "qte": 0,
+  "cover": null
+ },
+ {
+  "n": 218,
+  "titre": "Mémoires d'un algérien (T.2) - La passion de bâtir (1965-1978)",
+  "qte": 0,
+  "cover": "covers/s701599.jpg"
+ },
+ {
+  "n": 219,
+  "titre": "Mémoires d'un algérien - t1 - rêves et épreuves (1932 - 1965)",
+  "qte": 0,
+  "cover": "covers/s700730.jpg"
+ },
+ {
+  "n": 220,
+  "titre": "Notes diplomatiques : recueil d'articles et de discours (1982-1988)",
+  "qte": 0,
+  "cover": "covers/s704651.jpg"
+ },
+ {
+  "n": 222,
+  "titre": "Premier colloque méditerranéen de florence",
+  "qte": 0,
+  "cover": "covers/s700125.jpg"
+ },
+ {
+  "n": 224,
+  "titre": "Que sais-je de l'Islam",
+  "qte": 0,
+  "cover": null
+ },
+ {
+  "n": 225,
+  "titre": "Quelques rayons de la lumière de l'Islam",
+  "qte": 0,
+  "cover": null
+ },
+ {
+  "n": 226,
+  "titre": "Rayons de lumière islamique",
+  "qte": 0,
+  "cover": null
+ },
+ {
+  "n": 227,
+  "titre": "Réforme de l'homme musulman & renaissance islamique",
+  "qte": 0,
+  "cover": "covers/s700274.jpg"
+ },
+ {
+  "n": 228,
+  "titre": "Réformes nécessaires aux états musulmans - la plus sûre direction pour connaitre l\"état des nations",
+  "qte": 0,
+  "cover": "covers/s700180.jpg"
+ },
+ {
+  "n": 232,
+  "titre": "Une vie au service de l'Islam et l'algérie - compilation d'écrits du cheikh et d'articles traitant de sa vie et de sa pensée",
+  "qte": 0,
+  "cover": null
  }
 ]

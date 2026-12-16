@@ -129,13 +129,15 @@
   "n": 20,
   "titre": "Nassaïm - les bonnes manières du petit musulman",
   "qte": 0,
-  "cover": "covers/020.jpg"
+  "cover": "covers/020.jpg",
+  "pub": "J"
  },
  {
   "n": 21,
   "titre": "Nassaïm - les nobles vertus du petit musulman",
   "qte": 0,
-  "cover": "covers/021.jpg"
+  "cover": "covers/021.jpg",
+  "pub": "J"
  },
  {
   "n": 22,

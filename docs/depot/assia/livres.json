@@ -99,7 +99,8 @@
   "n": 17,
   "titre": "Fatawa relatives à l'enfant musulman",
   "qte": 0,
-  "cover": "covers/017.jpg"
+  "cover": "covers/017.jpg",
+  "pub": "J"
  },
  {
   "n": 18,
@@ -165,7 +166,8 @@
   "n": 28,
   "titre": "Les rapports mère-enfants en Islam - Oum Soufiane",
   "qte": 0,
-  "cover": "covers/028.jpg"
+  "cover": "covers/028.jpg",
+  "pub": "J"
  },
  {
   "n": 29,
@@ -286,5 +288,101 @@
   "titre": "Les leçons de l'Hégire",
   "qte": 0,
   "cover": "covers/048.jpg"
+ },
+ {
+  "n": 50,
+  "titre": "Apprendre et compendre le tawhid - bilingue français/arabe",
+  "qte": 0,
+  "cover": "covers/s703989.jpg"
+ },
+ {
+  "n": 52,
+  "titre": "Cours de tawhid : manuel scolaire déstiné aux jeunes musulmans (4 tomes), bilingue (fr-ar)",
+  "qte": 0,
+  "cover": "covers/s679257.jpg"
+ },
+ {
+  "n": 53,
+  "titre": "Erreurs commises dans la conception du Mariage - Nouvelle édition",
+  "qte": 0,
+  "cover": "covers/s672799.jpg"
+ },
+ {
+  "n": 54,
+  "titre": "Erreurs dans la conception du Mariage",
+  "qte": 0,
+  "cover": "covers/s706895.jpg"
+ },
+ {
+  "n": 55,
+  "titre": "Islam",
+  "qte": 0,
+  "cover": null
+ },
+ {
+  "n": 56,
+  "titre": "L'histoire de l'Islam - 3 tomes",
+  "qte": 0,
+  "cover": "covers/s706545.jpg"
+ },
+ {
+  "n": 57,
+  "titre": "L'histoire de l'Islam - de la période antéislamique à la mort du calife 'alî ibn abî tâlib",
+  "qte": 0,
+  "cover": "covers/s705719.jpg"
+ },
+ {
+  "n": 58,
+  "titre": "L'innovation - Sa définition, ses catégories, son statut",
+  "qte": 0,
+  "cover": "covers/s706549.jpg"
+ },
+ {
+  "n": 59,
+  "titre": "L'intention",
+  "qte": 0,
+  "cover": "covers/s706957.jpg"
+ },
+ {
+  "n": 62,
+  "titre": "La double attestation et ce qui la contredit",
+  "qte": 0,
+  "cover": "covers/s705693.jpg"
+ },
+ {
+  "n": 64,
+  "titre": "La Sounna - Une condition de la foi et de l'acceptation des oeuvres",
+  "qte": 0,
+  "cover": "covers/s706884.jpg"
+ },
+ {
+  "n": 65,
+  "titre": "Le commerce et les transactions usuraires",
+  "qte": 0,
+  "cover": "covers/s689241.jpg"
+ },
+ {
+  "n": 68,
+  "titre": "Les erreurs commises par les maris",
+  "qte": 0,
+  "cover": "covers/s706893.jpg"
+ },
+ {
+  "n": 69,
+  "titre": "Les erreurs commises par les maris - Nouvelle édition",
+  "qte": 0,
+  "cover": "covers/s698324.jpg"
+ },
+ {
+  "n": 70,
+  "titre": "Les erreurs commises par les épouses",
+  "qte": 0,
+  "cover": "covers/s698327.jpg"
+ },
+ {
+  "n": 76,
+  "titre": "Quelques traits de caractère du Prophète",
+  "qte": 0,
+  "cover": "covers/s705695.jpg"
  }
 ]

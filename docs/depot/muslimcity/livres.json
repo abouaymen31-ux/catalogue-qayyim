@@ -126,7 +126,8 @@
   "n": 21,
   "titre": "Youssef et le tapis magique - NaveedMir",
   "qte": 0,
-  "cover": "covers/021.jpg"
+  "cover": "covers/021.jpg",
+  "pub": "J"
  },
  {
   "n": 22,
@@ -283,5 +284,114 @@
   "titre": "Les leçons de la sourate Al-Fatiha - Dr. Anis Ahmad",
   "qte": 0,
   "cover": "covers/047.jpg"
+ },
+ {
+  "n": 48,
+  "titre": "114 conseils pour mémoriser le qur'an - un mode d'emploi pour devenir un compagnon du qur'an",
+  "qte": 0,
+  "cover": "covers/s702034.jpg"
+ },
+ {
+  "n": 49,
+  "titre": "40 hadiths sur la justice - L'approche prophétique de la réforme sociale",
+  "qte": 0,
+  "cover": "covers/s699394.jpg"
+ },
+ {
+  "n": 50,
+  "titre": "Des enfants autour du Prophète ﷺ - comment muhammad ﷺ a éduqué les jeunes compagnons",
+  "qte": 0,
+  "cover": "covers/s698492.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 51,
+  "titre": "Fais revivre ton coeur ! - remettre sa vie en perspective",
+  "qte": 0,
+  "cover": "covers/s700638.jpg"
+ },
+ {
+  "n": 53,
+  "titre": "L'europe Musulmane - Un voyage en quête de 1400 ans d'histoire",
+  "qte": 0,
+  "cover": "covers/s710281.jpg"
+ },
+ {
+  "n": 54,
+  "titre": "La chute de l'empire ottoman",
+  "qte": 0,
+  "cover": "covers/s698493.jpg"
+ },
+ {
+  "n": 55,
+  "titre": "La réalité divine - dieu, l'Islam et l'athéisme",
+  "qte": 0,
+  "cover": "covers/s698496.jpg"
+ },
+ {
+  "n": 56,
+  "titre": "La sîra du Prophète - une analyse originale et contemporaine - une analyse originale et contemporaine remplacer par 9782491948610",
+  "qte": 0,
+  "cover": "covers/s701287.jpg"
+ },
+ {
+  "n": 57,
+  "titre": "La sîra du Prophète ﷺ - une analyse originale et contemporaine (2ème édition)",
+  "qte": 0,
+  "cover": "covers/s704016.jpg"
+ },
+ {
+  "n": 58,
+  "titre": "Le coeur du Coran - les leçons de la sourate yâ-sîn",
+  "qte": 0,
+  "cover": "covers/s701117.jpg"
+ },
+ {
+  "n": 59,
+  "titre": "Le jour du jugement",
+  "qte": 0,
+  "cover": "covers/s700856.jpg"
+ },
+ {
+  "n": 61,
+  "titre": "Les 25 clés du bonheur - les secrets d'une vie heureuse selon le qur'an et la sunna",
+  "qte": 0,
+  "cover": "covers/s704014.jpg"
+ },
+ {
+  "n": 65,
+  "titre": "Les leçons de la sourate al-kahf - perles du qur'ân",
+  "qte": 0,
+  "cover": "covers/s700635.jpg"
+ },
+ {
+  "n": 67,
+  "titre": "Les prières des pieux",
+  "qte": 0,
+  "cover": "covers/s700858.jpg"
+ },
+ {
+  "n": 70,
+  "titre": "Mariés pour toujours - les clés d'un mariage heureux en Islam",
+  "qte": 0,
+  "cover": "covers/s704429.jpg"
+ },
+ {
+  "n": 71,
+  "titre": "Mon cher coeur",
+  "qte": 0,
+  "cover": "covers/s707173.jpg"
+ },
+ {
+  "n": 72,
+  "titre": "Pour ceux qui restent - L'approche islamique de la mort et du deuil",
+  "qte": 0,
+  "cover": "covers/s704013.jpg"
+ },
+ {
+  "n": 73,
+  "titre": "À la rencontre de muhammad - 30 tranches de vie du Prophète",
+  "qte": 0,
+  "cover": "covers/s699395.jpg"
  }
 ]

@@ -17,7 +17,8 @@
   "n": 3,
   "titre": "Apprends-moi le Tawhid",
   "qte": 0,
-  "cover": "covers/003.jpg"
+  "cover": "covers/003.jpg",
+  "pub": "J"
  },
  {
   "n": 4,
@@ -55,7 +56,8 @@
   "n": 10,
   "titre": "L'histoire du meilleur des Hommes : le Prophète Mohammad - Tome 2 : De la révélation Divine au voyage Nocturne",
   "qte": 0,
-  "cover": "covers/010.jpg"
+  "cover": "covers/010.jpg",
+  "pub": "J"
  },
  {
   "n": 11,
@@ -127,5 +129,68 @@
   "titre": "Cahier de Vacances des P'tits Mouslims - Livret 2 (CE1-CE2)",
   "qte": 0,
   "cover": "covers/021.jpg"
+ },
+ {
+  "n": 24,
+  "titre": "Fiqh niv. 1 - initiation a la priere initiation a la priere",
+  "qte": 0,
+  "cover": "covers/s702287.jpg"
+ },
+ {
+  "n": 25,
+  "titre": "Fiqh niv. 2 - initiation à la prière initiation à la prière - initiation à la prière",
+  "qte": 0,
+  "cover": "covers/s700243.jpg"
+ },
+ {
+  "n": 26,
+  "titre": "L'histoire du meilleurs des hommes : le Prophète mohammad (saws) tome 1 - de sa naissance à son mariage avec khadija",
+  "qte": 0,
+  "cover": "covers/s699167.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 27,
+  "titre": "Le saint Coran - chapitre amma chapitre amma - chapitre amma",
+  "qte": 0,
+  "cover": "covers/s700244.jpg"
+ },
+ {
+  "n": 28,
+  "titre": "Mon cahier d'activités sur le ramadan",
+  "qte": 0,
+  "cover": "covers/s698397.jpg"
+ },
+ {
+  "n": 29,
+  "titre": "Mon cahier des chiffres et des couleurs en arbe",
+  "qte": 0,
+  "cover": "covers/s701515.jpg"
+ },
+ {
+  "n": 30,
+  "titre": "Mon coloriage magique de l'alphabet arabe",
+  "qte": 0,
+  "cover": "covers/s700449.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 31,
+  "titre": "Mon guide d'écriture en arabe effaçable",
+  "qte": 0,
+  "cover": "covers/s699163.jpg"
+ },
+ {
+  "n": 32,
+  "titre": "Mon guide d'écriture pour les petits",
+  "qte": 0,
+  "cover": "covers/s701516.jpg"
+ },
+ {
+  "n": 34,
+  "titre": "Quiz spécial ramadan",
+  "qte": 0,
+  "cover": "covers/s698389.jpg",
+  "pub": "J"
  }
 ]
