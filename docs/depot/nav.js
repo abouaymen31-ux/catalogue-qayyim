@@ -20,8 +20,20 @@ nav#tabs a{flex:1;display:flex;flex-direction:column;align-items:center;justify-
 nav#tabs a b{font-size:23px;line-height:1}
 nav#tabs a.on{background:var(--gold);color:#fff}
 @media(min-width:700px){nav#tabs{max-width:560px;left:50%;right:auto;transform:translateX(-50%);border-radius:20px 20px 0 0;border:1px solid var(--line)}}
+
+:root{color-scheme:light;--paper:#fbf6ea;--card:#fff;--ink:#1d1a15;--muted:#6f675a;--line:#e8dcc2;--gold:#b08d57;--warn:#9b3a2a;--warn-soft:#fbeae5;--ok:#2f5d50;--ok-soft:#e3efe9;--g1:#24483e;--g2:#356456}
+body{background:var(--paper)!important;color:var(--ink)!important}
+header{background:linear-gradient(135deg,var(--g1),var(--g2))!important;color:#fbf5e6!important;border-bottom:4px solid var(--gold)!important;padding-bottom:18px!important}
+header .w{position:relative;padding-right:92px!important}
+header h1{color:#fff!important}header .sub{color:rgba(251,245,230,.78)!important}header .eyebrow{color:#e6cf9e!important}
+header .logo{position:absolute;right:16px;top:50%;transform:translateY(-50%);width:66px;height:66px;border-radius:50%;box-shadow:0 2px 10px rgba(0,0,0,.3);background:#fff}
+.back{min-height:56px!important;padding:0 26px!important;font-size:18px!important;font-weight:700!important;color:var(--g1)!important;background:#fff!important;border:2px solid var(--gold)!important}
+.btn.p{background:var(--g2)!important;border-color:var(--g2)!important}
+nav#tabs a.on{background:var(--g2)!important}
+.stat.on{outline-color:var(--g2)!important}
+.card,.list,table{background:#fff}
 @media print{nav#tabs{display:none}body{padding-bottom:0}}`;
 document.head.appendChild(st);
 const n=document.createElement("nav");n.id="tabs";
 n.innerHTML=T.map(([h,i,l,t])=>`<a href="${base}${h||"./"}" class="${t(path)?"on":""}"><b>${i}</b>${l}</a>`).join("");
-document.body.appendChild(n)})();
+document.body.appendChild(n);const hw=document.querySelector("header .w");if(hw){const i=document.createElement("img");i.className="logo";i.src=base+"logo.png";i.alt="Qayyim";hw.appendChild(i)}})();
