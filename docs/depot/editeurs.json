@@ -1228,5 +1228,11 @@
   "nom": "Tapis, charbon et divers",
   "cat": "Bagatelle",
   "rempli": true
+ },
+ {
+  "slug": "el-furqan",
+  "nom": "El Furqan",
+  "rempli": true,
+  "cat": "Livres"
  }
 ]

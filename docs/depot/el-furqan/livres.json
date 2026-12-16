@@ -1,0 +1,26 @@
+[
+ {
+  "n": 1,
+  "titre": "Al-Qaida Nouraniya - grand format",
+  "qte": 0,
+  "cover": "covers/n1.jpg"
+ },
+ {
+  "n": 2,
+  "titre": "Al-Qaida Nouraniya - petit format",
+  "qte": 0,
+  "cover": "covers/n2.jpg"
+ },
+ {
+  "n": 3,
+  "titre": "Al-Qaida Nouraniya - application sur Juz 'Amma, avec sourate Al-Fatiha",
+  "qte": 0,
+  "cover": "covers/n3.jpg"
+ },
+ {
+  "n": 4,
+  "titre": "Al-Qaida Nouraniya - application sur les dix derniers (Al-'Ashr al-Akhir), avec sourate Al-Fatiha",
+  "qte": 0,
+  "cover": "covers/n4.jpg"
+ }
+]
