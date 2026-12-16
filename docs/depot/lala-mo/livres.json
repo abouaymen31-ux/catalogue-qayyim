@@ -3,7 +3,7 @@
   "n": 1,
   "titre": "Hajj blocs + tapis de jeu",
   "qte": 0,
-  "cover": "covers/001.jpg"
+  "cover": null
  },
  {
   "n": 2,
@@ -16,7 +16,7 @@
   "n": 3,
   "titre": "Peek-a-boo house",
   "qte": 0,
-  "cover": "covers/003.jpg",
+  "cover": null,
   "pub": "J"
  },
  {

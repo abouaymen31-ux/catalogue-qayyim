@@ -3,7 +3,7 @@
   "n": 1,
   "titre": "La prière d'istikhâra - Abdullah al Hammadi",
   "qte": 0,
-  "cover": "covers/001.jpg"
+  "cover": "covers/s705814.jpg"
  },
  {
   "n": 2,
@@ -54,12 +54,6 @@
   "cover": "covers/009.jpg"
  },
  {
-  "n": 10,
-  "titre": "Sagesses et exhortations - Ibn Al Qayyim",
-  "qte": 0,
-  "cover": "covers/010.jpg"
- },
- {
   "n": 11,
   "titre": "Les lumières de la Prière - Farid Al Ansari",
   "qte": 0,
@@ -69,13 +63,13 @@
   "n": 12,
   "titre": "Les mérites du dhikr d'Allah - Ibn Qayyim",
   "qte": 0,
-  "cover": "covers/012.jpg"
+  "cover": "covers/s706918.jpg"
  },
  {
   "n": 13,
   "titre": "La Baraka (la bénédiction) - Amîn Ash-Shaqâwî",
   "qte": 0,
-  "cover": "covers/013.jpg"
+  "cover": "covers/s705715.jpg"
  },
  {
   "n": 14,
@@ -93,7 +87,7 @@
   "n": 16,
   "titre": "J'aime Mon épouse - 51 procédés",
   "qte": 0,
-  "cover": "covers/016.jpg"
+  "cover": "covers/s665249.jpg"
  },
  {
   "n": 17,
@@ -149,7 +143,7 @@
   "n": 25,
   "titre": "Adam - Le Père de l'Humanité (L'Histoire détaillé de l'Homme) - Mohamed Al-Hindi",
   "qte": 0,
-  "cover": "covers/025.jpg"
+  "cover": "covers/s705714.jpg"
  },
  {
   "n": 26,
@@ -197,20 +191,20 @@
   "n": 33,
   "titre": "Questions Embarrassantes de nos Enfants - Réponses et Solutions - 'AbdAllah 'Abd Al-Mu'ti",
   "qte": 0,
-  "cover": "covers/033.jpg",
+  "cover": "covers/s703809.jpg",
   "pub": "J"
  },
  {
   "n": 34,
   "titre": "Les Adorations du Cœur - Et leur Effets sur le Quotidien du Croyant - Dr Muhamad Ash- Sharif",
   "qte": 0,
-  "cover": "covers/034.jpg"
+  "cover": "covers/s705705.jpg"
  },
  {
   "n": 35,
   "titre": "Dialogue réussi - Bien communiquer avec les gens - Dr Târiq Al-Habib",
   "qte": 0,
-  "cover": "covers/035.jpg"
+  "cover": "covers/s702282.jpg"
  },
  {
   "n": 36,
@@ -228,7 +222,7 @@
   "n": 38,
   "titre": "Commentaire du livre les grands péchés d'Adh Dhahabi - al Utheymin",
   "qte": 0,
-  "cover": "covers/038.jpg"
+  "cover": "covers/s672986.jpg"
  },
  {
   "n": 39,
@@ -301,13 +295,13 @@
   "n": 50,
   "titre": "Comment Me REPENTIR Tels Les PIEUX (2éme Édition) - Shaykh Husayn Ya'qûb",
   "qte": 0,
-  "cover": "covers/050.jpg"
+  "cover": "covers/s705806.jpg"
  },
  {
   "n": 51,
   "titre": "Histoires merveilleuses et inédites - Récits des contemporains et des pieux prédécesseurs - Mahmud al Misri",
   "qte": 0,
-  "cover": "covers/051.jpg"
+  "cover": "covers/s704058.jpg"
  },
  {
   "n": 52,
@@ -350,13 +344,13 @@
   "n": 58,
   "titre": "La prière d'al fajr - Mohammed Shuman Arramli",
   "qte": 0,
-  "cover": "covers/058.jpg"
+  "cover": "covers/s705807.jpg"
  },
  {
   "n": 59,
   "titre": "Crainte et espoir - Attarghib wattarhib",
   "qte": 0,
-  "cover": "covers/059.jpg"
+  "cover": "covers/s705706.jpg"
  },
  {
   "n": 60,
@@ -368,7 +362,7 @@
   "n": 61,
   "titre": "Le bonheur dans la sourate Al-Furqân - Farid Al-Ansari",
   "qte": 0,
-  "cover": "covers/061.jpg"
+  "cover": "covers/s705712.jpg"
  },
  {
   "n": 62,
@@ -410,7 +404,7 @@
   "n": 68,
   "titre": "Les astuces de Satan pour corrompre les cœurs - AbduSalâm Bâli",
   "qte": 0,
-  "cover": "covers/068.jpg"
+  "cover": "covers/s673596.jpg"
  },
  {
   "n": 69,
@@ -422,7 +416,7 @@
   "n": 70,
   "titre": "Maladies faussement attribuées aux djinns et au mauvais Œil - 'Abd Ar-Rahîm Arrifâ'î",
   "qte": 0,
-  "cover": "covers/070.jpg"
+  "cover": "covers/s703996.jpg"
  },
  {
   "n": 71,
@@ -482,31 +476,13 @@
   "n": 80,
   "titre": "Aicha la bien-aimée du Prophète - Andalou Al-Andalousi",
   "qte": 0,
-  "cover": "covers/080.jpg"
+  "cover": "covers/s706897.jpg"
  },
  {
   "n": 81,
   "titre": "Recommandations du Prophète à ceux qui aspirent au bonheur - Usama Nuayn Mustapha",
   "qte": 0,
   "cover": "covers/081.jpg"
- },
- {
-  "n": 82,
-  "titre": "'Aisha La Bien-Aimée de Notre Prophète",
-  "qte": 0,
-  "cover": "covers/s706897.jpg"
- },
- {
-  "n": 84,
-  "titre": "Adam père de l'humanité - l'histoire detaillée de l'homme",
-  "qte": 0,
-  "cover": "covers/s705714.jpg"
- },
- {
-  "n": 85,
-  "titre": "Attarghib wattarhib - hadiths inspirant sur le désir du paradis et la crainte de l'enfer",
-  "qte": 0,
-  "cover": "covers/s705706.jpg"
  },
  {
   "n": 86,
@@ -518,7 +494,7 @@
   "n": 89,
   "titre": "Commentaire",
   "qte": 0,
-  "cover": "covers/s702281.jpg"
+  "cover": null
  },
  {
   "n": 90,
@@ -527,70 +503,10 @@
   "cover": "covers/s705819.jpg"
  },
  {
-  "n": 91,
-  "titre": "Commentaires sur les grands Peches",
-  "qte": 0,
-  "cover": "covers/s672986.jpg"
- },
- {
-  "n": 93,
-  "titre": "Dialogue",
-  "qte": 0,
-  "cover": "covers/s702282.jpg"
- },
- {
   "n": 95,
   "titre": "Explication du livre : Les Jardins des Vertueux Tome 1",
   "qte": 0,
-  "cover": "covers/s674985.jpg"
- },
- {
-  "n": 98,
-  "titre": "Histoires merveilleuses et inédites - Récits des pieux prédécesseurs et des contemporains: remplacée par 9789954948521",
-  "qte": 0,
-  "cover": "covers/s704058.jpg"
- },
- {
-  "n": 101,
-  "titre": "J'aime mon épouse",
-  "qte": 0,
-  "cover": "covers/s665249.jpg"
- },
- {
-  "n": 106,
-  "titre": "La baraka - la bénédiction, comment l'avoir dans son temps, dans ses biens, et dans toutes des affaires ?",
-  "qte": 0,
-  "cover": "covers/s705715.jpg"
- },
- {
-  "n": 108,
-  "titre": "La prière d'alfajr - ses mérites et comment y etre assidu ?",
-  "qte": 0,
-  "cover": "covers/s705807.jpg"
- },
- {
-  "n": 109,
-  "titre": "La prière d'istikhara - la prière de consultation",
-  "qte": 0,
-  "cover": "covers/s705814.jpg"
- },
- {
-  "n": 112,
-  "titre": "Le bonheur dans la pratique de la sourate al-furquan",
-  "qte": 0,
-  "cover": "covers/s705712.jpg"
- },
- {
-  "n": 115,
-  "titre": "Les adorations du coeur - et leur effet sur le quotidien du croyant",
-  "qte": 0,
-  "cover": "covers/s705705.jpg"
- },
- {
-  "n": 116,
-  "titre": "Les astuces de satan pour corrompre les coeur",
-  "qte": 0,
-  "cover": "covers/s673596.jpg"
+  "cover": null
  },
  {
   "n": 117,
@@ -599,34 +515,9 @@
   "cover": "covers/s705710.jpg"
  },
  {
-  "n": 119,
-  "titre": "Les mérites du dhikr d'Allah - Cent enseignement tirés du dhikr",
-  "qte": 0,
-  "cover": "covers/s706918.jpg"
- },
- {
-  "n": 120,
-  "titre": "Maladies faussement attribuées aux djinns et au mauvais oeil",
-  "qte": 0,
-  "cover": "covers/s703996.jpg"
- },
- {
-  "n": 122,
-  "titre": "Omment me repentir tels les pieux ?",
-  "qte": 0,
-  "cover": "covers/s705806.jpg"
- },
- {
   "n": 123,
   "titre": "Polygamie - ou ton mari a toi seule ?",
   "qte": 0,
   "cover": "covers/s705809.jpg"
- },
- {
-  "n": 125,
-  "titre": "Questions embarassantes de nos enfants - réponses et solutions",
-  "qte": 0,
-  "cover": "covers/s703809.jpg",
-  "pub": "J"
  }
 ]

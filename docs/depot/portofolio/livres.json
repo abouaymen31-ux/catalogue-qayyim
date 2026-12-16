@@ -3,7 +3,7 @@
   "n": 1,
   "titre": "Mon Livre de Prière (Version Fille) - Version Africaine",
   "qte": 0,
-  "cover": "covers/ceasy20.jpg",
+  "cover": "covers/ceasy22.jpg",
   "pub": "J"
  },
  {
@@ -11,13 +11,6 @@
   "titre": "Mon Livre de Prière (Version Garçon) - Version Africain",
   "qte": 0,
   "cover": "covers/ceasy21.jpg",
-  "pub": "J"
- },
- {
-  "n": 3,
-  "titre": "Mon Livre de Prière (Version Fille) - Version Europe",
-  "qte": 0,
-  "cover": "covers/ceasy22.jpg",
   "pub": "J"
  },
  {

@@ -154,7 +154,7 @@
   "n": 26,
   "titre": "L'indulgence - Cheikh Abd Al Razzaq Al Badr",
   "qte": 0,
-  "cover": "covers/026.jpg"
+  "cover": "covers/s702186.jpg"
  },
  {
   "n": 27,
@@ -202,13 +202,13 @@
   "n": 34,
   "titre": "La noblesse en islam - Cheikh Abd Al Razzaq Al Badr",
   "qte": 0,
-  "cover": "covers/034.jpg"
+  "cover": "covers/s702177.jpg"
  },
  {
   "n": 35,
   "titre": "Les maladies du cœur et leur remède - Ibn Taymiyya",
   "qte": 0,
-  "cover": "covers/035.jpg"
+  "cover": "covers/s702197.jpg"
  },
  {
   "n": 36,
@@ -409,13 +409,13 @@
   "n": 71,
   "titre": "40 Allahumma - Rose",
   "qte": 0,
-  "cover": "covers/s703827.jpg"
+  "cover": null
  },
  {
   "n": 72,
   "titre": "40 allâhumma - orange",
   "qte": 0,
-  "cover": "covers/s705678.jpg"
+  "cover": null
  },
  {
   "n": 73,
@@ -442,22 +442,10 @@
   "cover": null
  },
  {
-  "n": 80,
-  "titre": "Invocations avant de dormir tiré du Coran et de la sunna (beige) - arabe, français, phonétique",
-  "qte": 0,
-  "cover": "covers/s703820.jpg"
- },
- {
   "n": 81,
   "titre": "L'honnêteté, L'éthique du musulman",
   "qte": 0,
   "cover": "covers/s702182.jpg"
- },
- {
-  "n": 82,
-  "titre": "L'indulgence",
-  "qte": 0,
-  "cover": "covers/s702186.jpg"
  },
  {
   "n": 83,
@@ -514,28 +502,10 @@
   "cover": "covers/s702180.jpg"
  },
  {
-  "n": 93,
-  "titre": "La noblesse",
-  "qte": 0,
-  "cover": "covers/s702177.jpg"
- },
- {
   "n": 94,
   "titre": "La pudeur",
   "qte": 0,
   "cover": "covers/s702179.jpg"
- },
- {
-  "n": 98,
-  "titre": "La voie des itinérants",
-  "qte": 0,
-  "cover": "covers/s702338.jpg"
- },
- {
-  "n": 99,
-  "titre": "Le bon voisinnage",
-  "qte": 0,
-  "cover": "covers/s702181.jpg"
  },
  {
   "n": 101,
@@ -562,12 +532,6 @@
   "cover": "covers/s703811.jpg"
  },
  {
-  "n": 108,
-  "titre": "Les maladies du coeurs et leurs remèdes",
-  "qte": 0,
-  "cover": "covers/s702197.jpg"
- },
- {
   "n": 110,
   "titre": "Les sublimes 99 noms d'Allah expliqués tirés du Coran et de la sunna - beige",
   "qte": 0,
@@ -589,6 +553,6 @@
   "n": 113,
   "titre": "Paroles en or des pieux prédécésseurs - rose pastel et or",
   "qte": 0,
-  "cover": "covers/s702828.jpg"
+  "cover": null
  }
 ]

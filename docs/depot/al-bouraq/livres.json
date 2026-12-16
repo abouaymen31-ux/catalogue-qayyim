@@ -27,7 +27,7 @@
   "n": 5,
   "titre": "Salah Ad-Dine - Le Conquérant - Collection À la rencontre de",
   "qte": 0,
-  "cover": "covers/005.jpg"
+  "cover": "covers/s683903.jpg"
  },
  {
   "n": 6,
@@ -57,7 +57,7 @@
   "n": 10,
   "titre": "Le Livre de la réprobation des honneurs et de l'ostentation - Al-Ghazâlî",
   "qte": 0,
-  "cover": "covers/010.jpg"
+  "cover": "covers/s679552.jpg"
  },
  {
   "n": 11,
@@ -69,7 +69,7 @@
   "n": 12,
   "titre": "Le miroir du prince et le conseil aux rois - Al-Ghazâlî",
   "qte": 0,
-  "cover": "covers/012.jpg"
+  "cover": "covers/s667214.jpg"
  },
  {
   "n": 13,
@@ -99,19 +99,19 @@
   "n": 17,
   "titre": "Etudes Taymiyennes - Yahya Michot",
   "qte": 0,
-  "cover": "covers/017.jpg"
+  "cover": "covers/s697200.jpg"
  },
  {
   "n": 18,
   "titre": "De l’Homme à Dieu : voyage au coeur de la philosophie et de la littérature - Sofiane Meziani",
   "qte": 0,
-  "cover": "covers/018.jpg"
+  "cover": "covers/s681920.jpg"
  },
  {
   "n": 19,
   "titre": "Mardin - Hégire, Fuite du Péché et \"Demeure de l'Islam\" - Ibn Taymiyya",
   "qte": 0,
-  "cover": "covers/019.jpg"
+  "cover": "covers/s659221.jpg"
  },
  {
   "n": 20,
@@ -135,7 +135,7 @@
   "n": 23,
   "titre": "La Réprobation de l'avarice et de l'amour de l'argent - Al-Ghazâlî",
   "qte": 0,
-  "cover": "covers/023.jpg"
+  "cover": "covers/s667318.jpg"
  },
  {
   "n": 24,
@@ -231,13 +231,13 @@
   "n": 39,
   "titre": "Exégèse du Coran chapitre Amma",
   "qte": 0,
-  "cover": "covers/039.jpg"
+  "cover": "covers/s690383.jpg"
  },
  {
   "n": 40,
   "titre": "Averroès - Ibn Rochd - le philosophe de l´humanité",
   "qte": 0,
-  "cover": "covers/040.jpg"
+  "cover": "covers/s697763.jpg"
  },
  {
   "n": 41,
@@ -297,7 +297,8 @@
   "n": 50,
   "titre": "C’est quoi l'aïd el fitr ? - Irène Rekad",
   "qte": 0,
-  "cover": "covers/050.jpg"
+  "cover": "covers/050.jpg",
+  "pub": "J"
  },
  {
   "n": 51,
@@ -352,7 +353,7 @@
   "n": 59,
   "titre": "Rimah traité de mystique musulmane - cheikh hadj Omar",
   "qte": 0,
-  "cover": "covers/059.jpg"
+  "cover": "covers/s687117.jpg"
  },
  {
   "n": 60,
@@ -418,13 +419,13 @@
   "n": 70,
   "titre": "Les piliers de la Foi Musulmane - al Ghazali",
   "qte": 0,
-  "cover": "covers/070.jpg"
+  "cover": "covers/s664063.jpg"
  },
  {
   "n": 71,
   "titre": "Introduction aux fondements de l'Islam - al Ghazali",
   "qte": 0,
-  "cover": "covers/071.jpg"
+  "cover": "covers/s687113.jpg"
  },
  {
   "n": 72,
@@ -436,7 +437,7 @@
   "n": 73,
   "titre": "Quarante hadith sur le soufisme - al-Sulami",
   "qte": 0,
-  "cover": "covers/073.jpg"
+  "cover": "covers/s698642.jpg"
  },
  {
   "n": 74,
@@ -462,13 +463,15 @@
   "n": 77,
   "titre": "C’est quoi Médine ? - Irène Rekad",
   "qte": 0,
-  "cover": "covers/077.jpg"
+  "cover": "covers/077.jpg",
+  "pub": "J"
  },
  {
   "n": 78,
   "titre": "C'est qui Othmân ibn Affân ? - Irène Rekad",
   "qte": 0,
-  "cover": "covers/078.jpg"
+  "cover": "covers/078.jpg",
+  "pub": "J"
  },
  {
   "n": 79,
@@ -492,7 +495,7 @@
   "n": 82,
   "titre": "Comportements et traits de caractères du Prophète - poche - al Ghazâlî",
   "qte": 0,
-  "cover": "covers/082.jpg"
+  "cover": "covers/s700880.jpg"
  },
  {
   "n": 83,
@@ -565,7 +568,7 @@
   "n": 94,
   "titre": "La perle précieuse - Al-Ghazâlî",
   "qte": 0,
-  "cover": "covers/094.jpg"
+  "cover": "covers/s676977.jpg"
  },
  {
   "n": 95,
@@ -673,7 +676,7 @@
   "n": 112,
   "titre": "L'Arabe Ka'baéen - Origine communes des systèmes d'écriture - Nas E. Boutammina",
   "qte": 0,
-  "cover": "covers/112.jpg"
+  "cover": "covers/s663572.jpg"
  },
  {
   "n": 113,
@@ -685,7 +688,7 @@
   "n": 114,
   "titre": "L'apaisement du cœur - De la Jalousie à la Méditation - Al-Ghazalî",
   "qte": 0,
-  "cover": "covers/114.jpg"
+  "cover": "covers/s664015.jpg"
  },
  {
   "n": 115,
@@ -715,7 +718,7 @@
   "n": 119,
   "titre": "Les merveilles du cœur - Al-Ghazâlî",
   "qte": 0,
-  "cover": "covers/119.jpg"
+  "cover": "covers/s665099.jpg"
  },
  {
   "n": 120,
@@ -775,7 +778,7 @@
   "n": 129,
   "titre": "Comportements et traits de caractères du Prophète - Al-Ghazâlî",
   "qte": 0,
-  "cover": "covers/129.jpg"
+  "cover": "covers/s666904.jpg"
  },
  {
   "n": 130,
@@ -799,7 +802,7 @@
   "n": 133,
   "titre": "La maîtrise des deux désirs - Al-Ghazâlî",
   "qte": 0,
-  "cover": "covers/133.jpg"
+  "cover": "covers/s666038.jpg"
  },
  {
   "n": 134,
@@ -817,7 +820,7 @@
   "n": 136,
   "titre": "La condamnation de la colère, de la haine et de l'envie - Al-Ghazâlî",
   "qte": 0,
-  "cover": "covers/136.jpg"
+  "cover": "covers/s666958.jpg"
  },
  {
   "n": 137,
@@ -835,7 +838,7 @@
   "n": 139,
   "titre": "Joyaux du Coran (Jawâhir al-Qur'ân) - Al-Ghazâlî",
   "qte": 0,
-  "cover": "covers/139.jpg"
+  "cover": "covers/s667138.jpg"
  },
  {
   "n": 140,
@@ -901,7 +904,7 @@
   "n": 150,
   "titre": "Le livre des convenances du disciple - al Haddad",
   "qte": 0,
-  "cover": "covers/150.jpg"
+  "cover": "covers/s659201.jpg"
  },
  {
   "n": 151,
@@ -913,7 +916,7 @@
   "n": 152,
   "titre": "A la rencontre d'Ibn Sina",
   "qte": 0,
-  "cover": "covers/152.jpg"
+  "cover": "covers/s686114.jpg"
  },
  {
   "n": 153,
@@ -1075,13 +1078,13 @@
   "n": 179,
   "titre": "Sagesses et Confidences : Hikam et Munajât d'Ibn 'Atâ Allah - Ahmed ibn 'Ajibah",
   "qte": 0,
-  "cover": "covers/179.jpg"
+  "cover": "covers/s686417.jpg"
  },
  {
   "n": 180,
   "titre": "L´héritage en islam - Les Règles du droit successoral musulman (je veux comprendre…)",
   "qte": 0,
-  "cover": "covers/180.jpg"
+  "cover": "covers/s699001.jpg"
  },
  {
   "n": 181,
@@ -1123,7 +1126,7 @@
   "n": 187,
   "titre": "Le Théosophisme - René Guénon",
   "qte": 0,
-  "cover": "covers/187.jpg"
+  "cover": "covers/s698993.jpg"
  },
  {
   "n": 188,
@@ -1250,7 +1253,7 @@
   "n": 208,
   "titre": "Le Saint Coran et sa traduction en Soninké - Diakho Muhammad",
   "qte": 0,
-  "cover": "covers/208.jpg"
+  "cover": "covers/s691319.jpg"
  },
  {
   "n": 209,
@@ -1262,7 +1265,7 @@
   "n": 210,
   "titre": "Le Prophète (bilingue) - Gibran Khalil Gibran",
   "qte": 0,
-  "cover": "covers/210.jpg"
+  "cover": "covers/s700163.jpg"
  },
  {
   "n": 211,
@@ -1274,7 +1277,7 @@
   "n": 212,
   "titre": "Epître de la tolérance - al Ghazali",
   "qte": 0,
-  "cover": "covers/212.jpg"
+  "cover": "covers/s684439.jpg"
  },
  {
   "n": 213,
@@ -1334,7 +1337,7 @@
   "n": 222,
   "titre": "L’éducation de l’âme - poche - al Ghazali",
   "qte": 0,
-  "cover": "covers/222.jpg"
+  "cover": "covers/s700879.jpg"
  },
  {
   "n": 223,
@@ -1400,13 +1403,13 @@
   "n": 233,
   "titre": "Initiation à la foi - Al-Ghazâlî",
   "qte": 0,
-  "cover": "covers/233.jpg"
+  "cover": "covers/s659008.jpg"
  },
  {
   "n": 234,
   "titre": "Le livre de la vie retirée - Al-Ghazâlî",
   "qte": 0,
-  "cover": "covers/234.jpg"
+  "cover": "covers/s679847.jpg"
  },
  {
   "n": 235,
@@ -1590,7 +1593,7 @@
   "n": 264,
   "titre": "Al nahu alwadeh Tome 1",
   "qte": 0,
-  "cover": "covers/s701415.jpg"
+  "cover": null
  },
  {
   "n": 265,
@@ -1741,24 +1744,10 @@
   "pub": "J"
  },
  {
-  "n": 295,
-  "titre": "C'est qui Othman ibn Affan ? - le compagnon aux deux lumières",
-  "qte": 0,
-  "cover": "covers/s700768.jpg",
-  "pub": "J"
- },
- {
   "n": 296,
   "titre": "C'est quoi al-Quds ?",
   "qte": 0,
   "cover": "covers/s701771.jpg",
-  "pub": "J"
- },
- {
-  "n": 297,
-  "titre": "C'est quoi l'aid al-fitr ?",
-  "qte": 0,
-  "cover": "covers/s686421.jpg",
   "pub": "J"
  },
  {
@@ -1790,13 +1779,6 @@
   "pub": "J"
  },
  {
-  "n": 306,
-  "titre": "C'est quoi Médine ?",
-  "qte": 0,
-  "cover": "covers/s700871.jpg",
-  "pub": "J"
- },
- {
   "n": 308,
   "titre": "Calendrier fleuri du Ramadan - 30 jours de bonnes actions",
   "qte": 0,
@@ -1824,7 +1806,7 @@
   "n": 312,
   "titre": "Cheikh Ahmadou al-Khadîm le serviteur du Prophète et le leadership spirituel",
   "qte": 0,
-  "cover": "covers/s697919.jpg"
+  "cover": null
  },
  {
   "n": 313,
@@ -1893,18 +1875,6 @@
   "cover": "covers/s659135.jpg"
  },
  {
-  "n": 324,
-  "titre": "Comportements et traits de caractère du Prophète ( sws ) - Kitâb al-ma‘îsha wa akhlâq al-nubuwwa",
-  "qte": 0,
-  "cover": "covers/s666904.jpg"
- },
- {
-  "n": 325,
-  "titre": "Comportements et traits de caractère du Prophète (sws) - poche",
-  "qte": 0,
-  "cover": "covers/s700880.jpg"
- },
- {
   "n": 326,
   "titre": "Concevoir le monde : la vision de l'islam",
   "qte": 0,
@@ -1950,13 +1920,7 @@
   "n": 333,
   "titre": "Dala'il al khayrat - les voies du bonheur livre arabe",
   "qte": 0,
-  "cover": "covers/s701137.jpg"
- },
- {
-  "n": 334,
-  "titre": "De l'homme à dieu - Voyage au coeur de la philosophie et de la littérature",
-  "qte": 0,
-  "cover": "covers/s681920.jpg"
+  "cover": null
  },
  {
   "n": 335,
@@ -2124,12 +2088,6 @@
   "pub": "J"
  },
  {
-  "n": 365,
-  "titre": "Etudes taymiyennes - taymiyen studies (français - anglais)",
-  "qte": 0,
-  "cover": "covers/s697200.jpg"
- },
- {
   "n": 366,
   "titre": "Eveil du coeur : les secrets dévoilés des perles et des joyaux",
   "qte": 0,
@@ -2182,12 +2140,6 @@
   "titre": "Exégèse de la sourate Yusuf (Joseph)",
   "qte": 0,
   "cover": "covers/s666026.jpg"
- },
- {
-  "n": 376,
-  "titre": "Exégèse du Coran - tafhîm al-qur'ân - juz' amma",
-  "qte": 0,
-  "cover": "covers/s690383.jpg"
  },
  {
   "n": 377,
@@ -2317,18 +2269,6 @@
   "cover": "covers/s666550.jpg"
  },
  {
-  "n": 402,
-  "titre": "Ibn Rochd-Averroès le philosophe de l'humanité",
-  "qte": 0,
-  "cover": "covers/s697763.jpg"
- },
- {
-  "n": 403,
-  "titre": "Ibn Sina - le prince des savants",
-  "qte": 0,
-  "cover": "covers/s686114.jpg"
- },
- {
   "n": 404,
   "titre": "Ibrahim (as)",
   "qte": 0,
@@ -2351,7 +2291,7 @@
   "n": 407,
   "titre": "Ikwan al Safa - revolutions et les cycles",
   "qte": 0,
-  "cover": "covers/s672340.jpg"
+  "cover": null
  },
  {
   "n": 408,
@@ -2385,12 +2325,6 @@
   "cover": "covers/s704031.jpg"
  },
  {
-  "n": 414,
-  "titre": "Initiation à la foi - Bidayatu-l-Hidaya",
-  "qte": 0,
-  "cover": "covers/s659008.jpg"
- },
- {
   "n": 415,
   "titre": "Initiation à la foi musulmane - poche",
   "qte": 0,
@@ -2410,22 +2344,10 @@
   "pub": "J"
  },
  {
-  "n": 418,
-  "titre": "Intention, pureté et sincérité - kitâb an-niyya wa al-ikhlâs wa as-sidq",
-  "qte": 0,
-  "cover": "covers/s666018.jpg"
- },
- {
-  "n": 420,
-  "titre": "Introduction aux fondements de l'islam - Épître de Jérusalem - Al-Risâla al-Qudsiyya",
-  "qte": 0,
-  "cover": "covers/s687113.jpg"
- },
- {
   "n": 421,
   "titre": "Introduction aux questions de jurisprudence selon le rite malikite - arabe",
   "qte": 0,
-  "cover": "covers/s701331.jpg"
+  "cover": null
  },
  {
   "n": 422,
@@ -2747,12 +2669,6 @@
   "cover": "covers/s706789.jpg"
  },
  {
-  "n": 476,
-  "titre": "Joyaux du Coran et ses perles",
-  "qte": 0,
-  "cover": "covers/s667138.jpg"
- },
- {
   "n": 477,
   "titre": "Juzz Amma - Orange",
   "qte": 0,
@@ -2813,22 +2729,10 @@
   "cover": "covers/s666961.jpg"
  },
  {
-  "n": 489,
-  "titre": "L'Apaisement du coeur",
-  "qte": 0,
-  "cover": "covers/s664015.jpg"
- },
- {
   "n": 490,
   "titre": "L'Apocalypse de l'armagedôn,",
   "qte": 0,
   "cover": "covers/s660314.jpg"
- },
- {
-  "n": 491,
-  "titre": "L'Arabe ka‘baéen, origine commune des systèmes d'écriture",
-  "qte": 0,
-  "cover": "covers/s663572.jpg"
  },
  {
   "n": 492,
@@ -2903,12 +2807,6 @@
   "cover": "covers/s662956.jpg"
  },
  {
-  "n": 505,
-  "titre": "L'enfance de notre bien-aimé Muhammad (saw)",
-  "qte": 0,
-  "cover": "covers/s698638.jpg"
- },
- {
   "n": 506,
   "titre": "L'Enfant des vagues hautes",
   "qte": 0,
@@ -2976,12 +2874,6 @@
   "cover": "covers/s698990.jpg"
  },
  {
-  "n": 518,
-  "titre": "L'Héritage en islam - les règles du droit successoral - Les règles du droit successoral",
-  "qte": 0,
-  "cover": "covers/s699001.jpg"
- },
- {
   "n": 519,
   "titre": "L'Iinvocation tirée du Coran et de la sunna - Vert - Poche (9x13 cm) - Poche (9x13)",
   "qte": 0,
@@ -3009,7 +2901,7 @@
   "n": 524,
   "titre": "L'Inspiration du bien-aimé : les sublimes sagesses du cheikh Ahmadou Bamba Mbacké",
   "qte": 0,
-  "cover": "covers/s698421.jpg"
+  "cover": null
  },
  {
   "n": 525,
@@ -3128,12 +3020,6 @@
   "cover": "covers/s697667.jpg"
  },
  {
-  "n": 545,
-  "titre": "L'éducation de l'âme - poche",
-  "qte": 0,
-  "cover": "covers/s700879.jpg"
- },
- {
   "n": 546,
   "titre": "L'épître de l'oiseau- Risâlat at-Tayr - رسالة الطير - bilingue",
   "qte": 0,
@@ -3155,13 +3041,13 @@
   "n": 549,
   "titre": "La Citadelle du musulman - arabe - (12x17 cm)",
   "qte": 0,
-  "cover": "covers/s701143.jpg"
+  "cover": null
  },
  {
   "n": 550,
   "titre": "La Citadelle du musulman - arabe - Format moyen",
   "qte": 0,
-  "cover": "covers/s701134.jpg"
+  "cover": null
  },
  {
   "n": 551,
@@ -3180,18 +3066,6 @@
   "titre": "La Clef du paradis",
   "qte": 0,
   "cover": "covers/s663196.jpg"
- },
- {
-  "n": 554,
-  "titre": "La condamnation de l'orgueil et de l'infatuation - kitâb dhamm al-kibrvwa-l-'ajab",
-  "qte": 0,
-  "cover": "covers/s666905.jpg"
- },
- {
-  "n": 555,
-  "titre": "La condamnation de la colère, de la haine et de l'envie - Kitâb dhamm al-ghadab wa-l-hiqd wa-l-hasad",
-  "qte": 0,
-  "cover": "covers/s666958.jpg"
  },
  {
   "n": 556,
@@ -3221,7 +3095,7 @@
   "n": 560,
   "titre": "La Délivrance de l'erreur - al-munqidh min ad-dalâl ( 5ème édition ) - Al-Munqidh min ad-dalâl ( 5ème édition )",
   "qte": 0,
-  "cover": "covers/s667137.jpg"
+  "cover": null
  },
  {
   "n": 561,
@@ -3297,12 +3171,6 @@
   "cover": "covers/s706189.jpg"
  },
  {
-  "n": 573,
-  "titre": "La maîtrise des deux désirs - kitâb kasr al-shahwatayn",
-  "qte": 0,
-  "cover": "covers/s666038.jpg"
- },
- {
   "n": 574,
   "titre": "La Mdecine du Prophète Muhammad",
   "qte": 0,
@@ -3364,12 +3232,6 @@
   "cover": "covers/s703877.jpg"
  },
  {
-  "n": 586,
-  "titre": "La perle précieuse - ad-Durra al-Fâkhira",
-  "qte": 0,
-  "cover": "covers/s676977.jpg"
- },
- {
   "n": 587,
   "titre": "La Prière du vendredi, nvlle éd. augmentée",
   "qte": 0,
@@ -3416,12 +3278,6 @@
   "titre": "La Réforme en islam : quelques clés de lecture",
   "qte": 0,
   "cover": "covers/s687263.jpg"
- },
- {
-  "n": 596,
-  "titre": "La réprobation de l'avarice et de l'amour de l'argent - Kitāb dhamm al-bukhl wa hubb al-māl",
-  "qte": 0,
-  "cover": "covers/s667318.jpg"
  },
  {
   "n": 597,
@@ -3488,12 +3344,6 @@
   "pub": "J"
  },
  {
-  "n": 607,
-  "titre": "La Voie des pieux prédécesseurs - Écarter les gens du commun de la théologie - Iljâm al-‘awâm ‘an ‘ilm al-kalâm",
-  "qte": 0,
-  "cover": "covers/s700765.jpg"
- },
- {
   "n": 608,
   "titre": "La Voie du Taçawwuf - Minḥâj at-taçawwuf - Épître sur la voie soufie",
   "qte": 0,
@@ -3546,7 +3396,7 @@
   "n": 618,
   "titre": "Le Commentaire de la rissala - jurisprudence malikite - arabe",
   "qte": 0,
-  "cover": "covers/s701327.jpg"
+  "cover": null
  },
  {
   "n": 619,
@@ -3682,12 +3532,6 @@
   "cover": "covers/s663664.jpg"
  },
  {
-  "n": 643,
-  "titre": "Le Jardin des aspirants et le soutien des itinérants - Rawḍat at-ṭâlibîn wa ‘umdat as-sâlikîn",
-  "qte": 0,
-  "cover": "covers/s701274.jpg"
- },
- {
   "n": 644,
   "titre": "Le Jardin du Prophète (the garden of the prophet)",
   "qte": 0,
@@ -3727,7 +3571,7 @@
   "n": 650,
   "titre": "Le Le Saint Coran - Vert",
   "qte": 0,
-  "cover": "covers/s703845.jpg"
+  "cover": null
  },
  {
   "n": 651,
@@ -3766,28 +3610,10 @@
   "cover": "covers/s684618.jpg"
  },
  {
-  "n": 659,
-  "titre": "Le livre de la réprobation des honneurs et de l'ostentation - Kitâb dhamm al-jâh wa-l-riyâ'",
-  "qte": 0,
-  "cover": "covers/s679552.jpg"
- },
- {
-  "n": 660,
-  "titre": "Le livre de la vie retirée - Kitâb adâb al-‘Uzla",
-  "qte": 0,
-  "cover": "covers/s679847.jpg"
- },
- {
   "n": 661,
   "titre": "Le livre des bons rapports sociaux -Kitâb âdâb al-ulfa wa-l-ukhuwwa wa-l-suhba wa-l-mu‘âshara ma‘a asnâf al-khalq",
   "qte": 0,
   "cover": "covers/s667139.jpg"
- },
- {
-  "n": 662,
-  "titre": "Le Livre des convenances du disciple - Le livre des convenances pour le cheminement du disciple spirituel",
-  "qte": 0,
-  "cover": "covers/s659201.jpg"
  },
  {
   "n": 664,
@@ -3882,12 +3708,6 @@
   "cover": "covers/s659252.jpg"
  },
  {
-  "n": 680,
-  "titre": "Le miroir du prince et le conseil aux rois - Kitâb at-tibr al-masbûk fî nasîhat al-mulûk",
-  "qte": 0,
-  "cover": "covers/s667214.jpg"
- },
- {
   "n": 682,
   "titre": "Le Monde de l'invisible - une réalité supérieure - une réalité supérieure",
   "qte": 0,
@@ -3903,7 +3723,7 @@
   "n": 684,
   "titre": "Le Nectar cacheté : Biographie du Prophète Muhammad (bsl) - Format moyen (14x19 cm) - Argent - Arc-en-ciel",
   "qte": 0,
-  "cover": "covers/s699567.jpg"
+  "cover": null
  },
  {
   "n": 685,
@@ -3928,12 +3748,6 @@
   "titre": "Le Principe du juste milieu",
   "qte": 0,
   "cover": "covers/s667217.jpg"
- },
- {
-  "n": 689,
-  "titre": "Le Prophète - Bilingue (AR-FR)",
-  "qte": 0,
-  "cover": "covers/s700163.jpg"
  },
  {
   "n": 691,
@@ -4047,7 +3861,7 @@
   "n": 709,
   "titre": "Le Saint Coran - arabe hafs - (14x20 cm) - couverture aléatoire - Arc-en-ciel",
   "qte": 0,
-  "cover": "covers/s698055.jpg"
+  "cover": null
  },
  {
   "n": 710,
@@ -4107,19 +3921,19 @@
   "n": 719,
   "titre": "Le Saint Coran - Bleu foncé",
   "qte": 0,
-  "cover": "covers/s705753.jpg"
+  "cover": null
  },
  {
   "n": 720,
   "titre": "Le Saint Coran - Essaie de traduction du Coran Maurice Gloton - Bilingue (AR-FR) - Bleu Nuit - Dorure",
   "qte": 0,
-  "cover": "covers/s698665.jpg"
+  "cover": null
  },
  {
   "n": 721,
   "titre": "Le saint Coran - français - arabe - aec",
   "qte": 0,
-  "cover": "covers/s699934.jpg"
+  "cover": null
  },
  {
   "n": 722,
@@ -4131,13 +3945,13 @@
   "n": 723,
   "titre": "Le Saint Coran - français - Poche (10x14 cm) - Bleu ciel - Dorure",
   "qte": 0,
-  "cover": "covers/s699937.jpg"
+  "cover": null
  },
  {
   "n": 724,
   "titre": "Le Saint Coran - français - Poche (10x14 cm) - Violet - Arc-en-ciel",
   "qte": 0,
-  "cover": "covers/s699926.jpg"
+  "cover": null
  },
  {
   "n": 725,
@@ -4173,19 +3987,13 @@
   "n": 730,
   "titre": "Le Saint Coran arabe juz' amma hafs (17x24 cm) cm",
   "qte": 0,
-  "cover": "covers/s698964.jpg"
+  "cover": null
  },
  {
   "n": 731,
   "titre": "Le Saint Coran arabe rubu yassin hafs (17x24 cm) cm",
   "qte": 0,
   "cover": "covers/s698965.jpg"
- },
- {
-  "n": 732,
-  "titre": "Le Saint Coran arabe soninke",
-  "qte": 0,
-  "cover": "covers/s698445.jpg"
  },
  {
   "n": 733,
@@ -4197,13 +4005,13 @@
   "n": 734,
   "titre": "Le Saint Coran bilingue (ar-fr) - Format moyen (14x20 cm) - Bleu ciel - Arc-en-ciel",
   "qte": 0,
-  "cover": "covers/s698058.jpg"
+  "cover": null
  },
  {
   "n": 735,
   "titre": "Le Saint Coran bilingue cuir sans Dorure (14x21 cm)",
   "qte": 0,
-  "cover": "covers/s665701.jpg"
+  "cover": null
  },
  {
   "n": 736,
@@ -4239,7 +4047,7 @@
   "n": 741,
   "titre": "Le Sang et la foi d'al-Hallaj",
   "qte": 0,
-  "cover": "covers/s687667.jpg"
+  "cover": null
  },
  {
   "n": 742,
@@ -4297,12 +4105,6 @@
   "cover": "covers/s702729.jpg"
  },
  {
-  "n": 751,
-  "titre": "Le Théosophisme",
-  "qte": 0,
-  "cover": "covers/s698993.jpg"
- },
- {
   "n": 752,
   "titre": "Le voile de maman",
   "qte": 0,
@@ -4351,7 +4153,7 @@
   "n": 759,
   "titre": "les 40 hadiths de Nawawi : ou le livre des quarante hadiths dans la construction de l'islam et les fondements des jugements",
   "qte": 0,
-  "cover": "covers/s691179.jpg"
+  "cover": null
  },
  {
   "n": 760,
@@ -4453,7 +4255,7 @@
   "n": 776,
   "titre": "Les Concepts religieux et sociaux",
   "qte": 0,
-  "cover": "covers/s700849.jpg"
+  "cover": null
  },
  {
   "n": 777,
@@ -4601,12 +4403,6 @@
   "cover": "covers/s707207.jpg"
  },
  {
-  "n": 804,
-  "titre": "Les merveilles du cœur - ‘ajâ'ib al-Qalb",
-  "qte": 0,
-  "cover": "covers/s665099.jpg"
- },
- {
   "n": 806,
   "titre": "Les mois de muharram, rajab et shaaban - les rites des mois sacrés en islam",
   "qte": 0,
@@ -4630,12 +4426,6 @@
   "titre": "Les Perles des cantique, poèmes chantés andalous",
   "qte": 0,
   "cover": "covers/s689198.jpg"
- },
- {
-  "n": 810,
-  "titre": "Les piliers de la Foi Musulmane - Qawâ‘id al-‘aqâ'id",
-  "qte": 0,
-  "cover": "covers/s664063.jpg"
  },
  {
   "n": 812,
@@ -4875,13 +4665,7 @@
   "n": 857,
   "titre": "Maqamat alhariri - orange",
   "qte": 0,
-  "cover": "covers/s701414.jpg"
- },
- {
-  "n": 858,
-  "titre": "Mardin, hégire, duite du péché et demeure de l'islam",
-  "qte": 0,
-  "cover": "covers/s659221.jpg"
+  "cover": null
  },
  {
   "n": 859,
@@ -5058,7 +4842,7 @@
   "n": 887,
   "titre": "O lord , please misunderstand me correctly",
   "qte": 0,
-  "cover": "covers/s667324.jpg"
+  "cover": null
  },
  {
   "n": 888,
@@ -5131,7 +4915,7 @@
   "n": 899,
   "titre": "Pochette femme qui lit",
   "qte": 0,
-  "cover": "covers/s706089.jpg"
+  "cover": null
  },
  {
   "n": 900,
@@ -5256,12 +5040,6 @@
   "cover": "covers/s666155.jpg"
  },
  {
-  "n": 919,
-  "titre": "Quarante hadiths sur le soufisme",
-  "qte": 0,
-  "cover": "covers/s698642.jpg"
- },
- {
   "n": 920,
   "titre": "Que se passe-t-il après la mort?",
   "qte": 0,
@@ -5316,12 +5094,6 @@
   "cover": "covers/s701477.jpg"
  },
  {
-  "n": 930,
-  "titre": "Rappel de la Mort et de l'Au-delà - Kitâb dhikr al-mawt wa mâ ba‘dahu",
-  "qte": 0,
-  "cover": "covers/s666957.jpg"
- },
- {
   "n": 931,
   "titre": "Recommandations du Messager (bsl) (ar-fr) (3 éd.)",
   "qte": 0,
@@ -5358,12 +5130,6 @@
   "cover": "covers/s664285.jpg"
  },
  {
-  "n": 937,
-  "titre": "Rimâh, un traité de sciences religieuses musulmanes",
-  "qte": 0,
-  "cover": "covers/s687117.jpg"
- },
- {
   "n": 938,
   "titre": "Rumi, le passionné d'amour",
   "qte": 0,
@@ -5386,12 +5152,6 @@
   "titre": "Sagesses de Jésus le Christ",
   "qte": 0,
   "cover": "covers/s659207.jpg"
- },
- {
-  "n": 943,
-  "titre": "Sagesses et confidences - Ḥikam wa Munâjât",
-  "qte": 0,
-  "cover": "covers/s686417.jpg"
  },
  {
   "n": 944,
@@ -5422,12 +5182,6 @@
   "titre": "Saladin",
   "qte": 0,
   "cover": "covers/s697677.jpg"
- },
- {
-  "n": 949,
-  "titre": "Salah ad-dine - saladin le conquérant",
-  "qte": 0,
-  "cover": "covers/s683903.jpg"
  },
  {
   "n": 950,
@@ -5717,12 +5471,6 @@
   "cover": "covers/s659039.jpg"
  },
  {
-  "n": 1000,
-  "titre": "Vigilance du cœur et examen de conscience - kitâb al-murâqaba wa al-muhâsaba",
-  "qte": 0,
-  "cover": "covers/s666022.jpg"
- },
- {
   "n": 1001,
   "titre": "Vivre avec le Coran - T1 - Apprendre à s'aimer les uns les autres - Bilingue (6-8 ans)",
   "qte": 0,
@@ -5829,12 +5577,6 @@
   "qte": 0,
   "cover": "covers/s681691.jpg",
   "pub": "J"
- },
- {
-  "n": 1020,
-  "titre": "Épître de la tolérance - Critère de distinction entre la croyance et l'incroyance - Faysal al-tafriqa bayna al-islâm wa-l-zandaqa",
-  "qte": 0,
-  "cover": "covers/s684439.jpg"
  },
  {
   "n": 1021,

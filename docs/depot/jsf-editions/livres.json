@@ -85,7 +85,7 @@
   "n": 14,
   "titre": "Arabe pour les juniors - Locuteurs d'autres langues - Niveau 1 - Cahier d'exercice",
   "qte": 0,
-  "cover": "covers/014.jpg"
+  "cover": null
  },
  {
   "n": 15,
@@ -123,7 +123,7 @@
   "n": 20,
   "titre": "Ismael",
   "qte": 0,
-  "cover": "covers/020.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
@@ -217,12 +217,6 @@
   "cover": "covers/035.jpg"
  },
  {
-  "n": 36,
-  "titre": "J'aime la langue arabe - Une approche intégrée de l'enseignement de l'arabe aux jeunes locuteurs d'autres langues - cahier élève - 4",
-  "qte": 0,
-  "cover": "covers/036.jpg"
- },
- {
   "n": 37,
   "titre": "J'aime la langue arabe et je l'apprends - niveau 4 - cahier d'activités - أحب و أتعلم ا...",
   "qte": 0,
@@ -232,7 +226,7 @@
   "n": 38,
   "titre": "J'aime ma religion - manuel de l'élève - niveau préparatoire",
   "qte": 0,
-  "cover": "covers/038.jpg"
+  "cover": null
  },
  {
   "n": 39,
@@ -280,7 +274,7 @@
   "n": 46,
   "titre": "J'apprends l'arabe - Niveau 6 - Cahier d'exercice",
   "qte": 0,
-  "cover": "covers/046.jpg"
+  "cover": null
  },
  {
   "n": 47,

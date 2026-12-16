@@ -33,7 +33,7 @@
   "n": 6,
   "titre": "Les qualités sublimes du Prophète de l'Islam - Al-Ghazali",
   "qte": 0,
-  "cover": "covers/006.jpg"
+  "cover": "covers/s684633.jpg"
  },
  {
   "n": 7,
@@ -45,7 +45,7 @@
   "n": 8,
   "titre": "Magnifiques litanies & invocations - Al-Ghazali",
   "qte": 0,
-  "cover": "covers/008.jpg"
+  "cover": "covers/s701163.jpg"
  },
  {
   "n": 9,
@@ -57,7 +57,7 @@
   "n": 10,
   "titre": "L'approche spirituelle du Saint Coran - Al Ghazali",
   "qte": 0,
-  "cover": "covers/010.jpg"
+  "cover": "covers/s684644.jpg"
  },
  {
   "n": 11,
@@ -69,7 +69,7 @@
   "n": 12,
   "titre": "La bonne Intention, la sincérité et la véridicité - Al-Ghazâlî",
   "qte": 0,
-  "cover": "covers/012.jpg"
+  "cover": "covers/s684642.jpg"
  },
  {
   "n": 13,
@@ -126,12 +126,6 @@
   "cover": "covers/s696602.jpg"
  },
  {
-  "n": 22,
-  "titre": "L'Approche spirituelle du Saint Coran : Règles et convenances pieuses face au Coran. Ses mérites et ses vertus",
-  "qte": 0,
-  "cover": "covers/s684644.jpg"
- },
- {
   "n": 23,
   "titre": "L'Orgueil et l'auto-admiration : Un duo dévastateur !",
   "qte": 0,
@@ -144,28 +138,16 @@
   "cover": "covers/s706024.jpg"
  },
  {
-  "n": 25,
-  "titre": "La bonne intention la sincérité de la véridicité - trois moyens pour obtenir l'agrément de dieu pour tes actes",
-  "qte": 0,
-  "cover": "covers/s684642.jpg"
- },
- {
   "n": 26,
   "titre": "La colère, la rancune et la jalousie - Comment les vaincre par l'exercice spirituel ?",
   "qte": 0,
-  "cover": "covers/s684635.jpg"
+  "cover": null
  },
  {
   "n": 27,
   "titre": "La douniâ, une belle illusion : mieux connaître ses pièges pour mieux les éviter",
   "qte": 0,
   "cover": "covers/s684639.jpg"
- },
- {
-  "n": 28,
-  "titre": "La mort et la vie tombale - Porte de la félicité ou calvaire de la damnation",
-  "qte": 0,
-  "cover": "covers/s683892.jpg"
  },
  {
   "n": 29,
@@ -183,13 +165,13 @@
   "n": 32,
   "titre": "Le Voyage licite : Fiqh et spiritualité du voyageur,intentions,pratiques religieuses,dispenses,efforts sur soi et méditation",
   "qte": 0,
-  "cover": "covers/s684640.jpg"
+  "cover": null
  },
  {
   "n": 33,
   "titre": "Les Grandes lignes de la religion musulmane à travers quelques paroles du Prophète",
   "qte": 0,
-  "cover": "covers/s688258.jpg"
+  "cover": null
  },
  {
   "n": 34,
@@ -199,34 +181,10 @@
   "pub": "J"
  },
  {
-  "n": 35,
-  "titre": "Les Qualités Sublimes du Prophète de l'Islam : Sagesse, Courage, Chasteté, Équité, Sincérité, Fidélité, Intégrité, Magnanimité, Clémence,...",
-  "qte": 0,
-  "cover": "covers/s684633.jpg"
- },
- {
-  "n": 36,
-  "titre": "Les secret de la Zakât",
-  "qte": 0,
-  "cover": "covers/s701125.jpg"
- },
- {
-  "n": 37,
-  "titre": "Les secret du jeûne",
-  "qte": 0,
-  "cover": null
- },
- {
   "n": 38,
   "titre": "Les secret du Pèlerinage",
   "qte": 0,
   "cover": "covers/s701124.jpg"
- },
- {
-  "n": 39,
-  "titre": "Magnifiques litanie et invocation",
-  "qte": 0,
-  "cover": "covers/s701163.jpg"
  },
  {
   "n": 41,

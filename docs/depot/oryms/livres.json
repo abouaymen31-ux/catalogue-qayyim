@@ -27,7 +27,8 @@
   "n": 5,
   "titre": "Saladin - Tome 2 - Remonter le Temps, rencontrer l’Histoire - Lyess Chacal",
   "qte": 0,
-  "cover": "covers/005.jpg"
+  "cover": "covers/s699083.jpg",
+  "pub": "J"
  },
  {
   "n": 6,
@@ -69,7 +70,8 @@
   "n": 12,
   "titre": "Nour et Saladin - Les labyrinthes du Temps - Tome 4 - Lyess Chacal",
   "qte": 0,
-  "cover": "covers/012.jpg"
+  "cover": "covers/s706001.jpg",
+  "pub": "J"
  },
  {
   "n": 13,
@@ -93,7 +95,8 @@
   "n": 16,
   "titre": "Nour & Saladin : les voyages olfactifs - Tome 5 - Lyess Chacal",
   "qte": 0,
-  "cover": "covers/016.jpg"
+  "cover": "covers/016.jpg",
+  "pub": "J"
  },
  {
   "n": 17,
@@ -131,7 +134,8 @@
   "n": 22,
   "titre": "Saladin tome 7 - Lyess Chacal",
   "qte": 0,
-  "cover": "covers/022.jpg"
+  "cover": "covers/s706003.jpg",
+  "pub": "J"
  },
  {
   "n": 23,
@@ -227,7 +231,7 @@
   "n": 38,
   "titre": "Eduquer et transmettre dans les pas de Muhammad (bsl)",
   "qte": 0,
-  "cover": "covers/s688805.jpg"
+  "cover": null
  },
  {
   "n": 39,
@@ -239,12 +243,6 @@
   "n": 40,
   "titre": "L'orgeuil et l'admiration de soi - selon al ghazâlî",
   "qte": 0,
-  "cover": "covers/s698884.jpg"
- },
- {
-  "n": 41,
-  "titre": "L'orgueil et l'admiration de soi",
-  "qte": 0,
   "cover": "covers/s690932.jpg"
  },
  {
@@ -252,12 +250,6 @@
   "titre": "L'ostentation - selon al ghazâlî",
   "qte": 0,
   "cover": "covers/s698885.jpg"
- },
- {
-  "n": 43,
-  "titre": "L'éclat de lumière dans l'errance",
-  "qte": 0,
-  "cover": "covers/s699907.jpg"
  },
  {
   "n": 44,
@@ -281,27 +273,13 @@
   "n": 47,
   "titre": "Les separatistes",
   "qte": 0,
-  "cover": "covers/s698887.jpg"
+  "cover": null
  },
  {
   "n": 48,
   "titre": "Les éprouvés",
   "qte": 0,
   "cover": "covers/s700148.jpg"
- },
- {
-  "n": 49,
-  "titre": "Nour et saladin - t4 - les labyrinthes du temps",
-  "qte": 0,
-  "cover": "covers/s706001.jpg",
-  "pub": "J"
- },
- {
-  "n": 50,
-  "titre": "Nour et Saladin - T5 - Les voyages olfactifs",
-  "qte": 0,
-  "cover": "covers/s700343.jpg",
-  "pub": "J"
  },
  {
   "n": 51,
@@ -317,20 +295,6 @@
   "pub": "J"
  },
  {
-  "n": 53,
-  "titre": "Saladin - T7",
-  "qte": 0,
-  "cover": "covers/s706003.jpg",
-  "pub": "J"
- },
- {
-  "n": 54,
-  "titre": "Saladin remonte le temps à la rencontre de l'histoire - T2",
-  "qte": 0,
-  "cover": "covers/s699083.jpg",
-  "pub": "J"
- },
- {
   "n": 55,
   "titre": "Vices de l'âme 2 : l'ostentation",
   "qte": 0,
@@ -340,6 +304,6 @@
   "n": 56,
   "titre": "Vices de l'âme 4 : Se laisser duper par l'ici-bas et par le Diable",
   "qte": 0,
-  "cover": "covers/s690935.jpg"
+  "cover": null
  }
 ]

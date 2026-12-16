@@ -89,7 +89,7 @@
   "n": 15,
   "titre": "L’islam honore la femme – Cheikh Raslan",
   "qte": 0,
-  "cover": "covers/015.jpg"
+  "cover": "covers/s701896.jpg"
  },
  {
   "n": 16,
@@ -173,7 +173,7 @@
   "n": 29,
   "titre": "Riba : La mise en garde contre l’usure - Cheikh Raslan",
   "qte": 0,
-  "cover": "covers/029.jpg"
+  "cover": "covers/s706614.jpg"
  },
  {
   "n": 30,
@@ -210,7 +210,7 @@
   "n": 35,
   "titre": "Les six fondements - Explication de An-Najmi , Al Uthaymin et Raslan",
   "qte": 0,
-  "cover": "covers/035.jpg"
+  "cover": "covers/s707458.jpg"
  },
  {
   "n": 36,
@@ -264,7 +264,7 @@
   "n": 44,
   "titre": "La bonté envers la mère - Mohammed Said Raslan",
   "qte": 0,
-  "cover": "covers/044.jpg"
+  "cover": "covers/s701151.jpg"
  },
  {
   "n": 45,
@@ -369,18 +369,6 @@
   "cover": "covers/s702145.jpg"
  },
  {
-  "n": 65,
-  "titre": "L'inimitié de satan",
-  "qte": 0,
-  "cover": "covers/s701893.jpg"
- },
- {
-  "n": 66,
-  "titre": "L'Islam honore la femme",
-  "qte": 0,
-  "cover": "covers/s701896.jpg"
- },
- {
   "n": 68,
   "titre": "L'éducation des enfants selon la méthodologie prophétique et leurs droits en Islam",
   "qte": 0,
@@ -397,12 +385,6 @@
   "titre": "La bienfaisance envers les parents et les personnes âgées",
   "qte": 0,
   "cover": "covers/s705859.jpg"
- },
- {
-  "n": 71,
-  "titre": "La bonté envers la mère - source de bénédictions ici-bas et de miséricorde dans l'au-delà",
-  "qte": 0,
-  "cover": "covers/s701151.jpg"
  },
  {
   "n": 72,
@@ -432,7 +414,7 @@
   "n": 77,
   "titre": "La sounnah - définition importance et réponses aux ambiguïtés (volume 1)",
   "qte": 0,
-  "cover": "covers/s704925.jpg"
+  "cover": null
  },
  {
   "n": 78,
@@ -465,12 +447,6 @@
   "cover": "covers/s705862.jpg"
  },
  {
-  "n": 86,
-  "titre": "Les six fondement",
-  "qte": 0,
-  "cover": "covers/s707458.jpg"
- },
- {
   "n": 89,
   "titre": "Leçons de tawhid (version garçon)",
   "qte": 0,
@@ -496,12 +472,6 @@
   "cover": "covers/s704926.jpg"
  },
  {
-  "n": 93,
-  "titre": "RIBA - La mise en garde contre l'usure",
-  "qte": 0,
-  "cover": "covers/s706614.jpg"
- },
- {
   "n": 94,
   "titre": "Rouqyah - Remède et traitements en islam",
   "qte": 0,
@@ -517,6 +487,6 @@
   "n": 96,
   "titre": "Stickers XXL - Ablutions",
   "qte": 0,
-  "cover": "covers/s701544.jpg"
+  "cover": null
  }
 ]

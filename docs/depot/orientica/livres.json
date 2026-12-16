@@ -27,14 +27,7 @@
   "n": 5,
   "titre": "Les Histoires des Prophètes racontées aux enfants - Souple",
   "qte": 0,
-  "cover": "covers/005.jpg",
-  "pub": "J"
- },
- {
-  "n": 6,
-  "titre": "Les histoires des prophètes racontées aux enfants - Rigide",
-  "qte": 0,
-  "cover": "covers/006.jpg",
+  "cover": "covers/s686210.jpg",
   "pub": "J"
  },
  {
@@ -73,7 +66,7 @@
   "n": 12,
   "titre": "La Roqya - Comment se protéger des djinns et démons ? - Cherif Zahar",
   "qte": 0,
-  "cover": "covers/012.jpg"
+  "cover": "covers/s689275.jpg"
  },
  {
   "n": 13,
@@ -86,7 +79,7 @@
   "n": 14,
   "titre": "Le Paradis - Imâm Al-Qurtubî",
   "qte": 0,
-  "cover": "covers/014.jpg"
+  "cover": "covers/s702569.jpg"
  },
  {
   "n": 15,
@@ -175,7 +168,7 @@
   "n": 29,
   "titre": "Cinq minutes pour un récit coranique (Livre avec pages cartonnées)",
   "qte": 0,
-  "cover": "covers/029.jpg"
+  "cover": "covers/s704433.jpg"
  },
  {
   "n": 30,
@@ -345,7 +338,8 @@
   "n": 58,
   "titre": "Allah, le Créateur - Saniyasnain Khan",
   "qte": 0,
-  "cover": "covers/058.jpg"
+  "cover": "covers/058.jpg",
+  "pub": "J"
  },
  {
   "n": 59,
@@ -621,7 +615,7 @@
   "n": 100,
   "titre": "Le grand livre de Jouha – Histoires & sagesse orientale pour enfants",
   "qte": 0,
-  "cover": "covers/100.jpg",
+  "cover": "covers/s706416.jpg",
   "pub": "J"
  },
  {
@@ -775,7 +769,7 @@
   "n": 124,
   "titre": "Les 365 histoires du Prophète Muhammad - Saniyasnain Khan - Gooword",
   "qte": 0,
-  "cover": "covers/124.jpg"
+  "cover": "covers/s698200.jpg"
  },
  {
   "n": 125,
@@ -806,7 +800,7 @@
   "n": 129,
   "titre": "40 Hadiths... 40 Histoires remplacée par 9782356351364",
   "qte": 0,
-  "cover": "covers/s685905.jpg"
+  "cover": null
  },
  {
   "n": 131,
@@ -855,13 +849,6 @@
   "cover": "covers/s703730.jpg"
  },
  {
-  "n": 138,
-  "titre": "Allah, le Créateur - Histoire tirées du coran pour remercier Allah de ses bienfaits",
-  "qte": 0,
-  "cover": "covers/s704159.jpg",
-  "pub": "J"
- },
- {
   "n": 139,
   "titre": "Apprendre la langue arabe avec la méthode de Médine - Tome 1 + CD",
   "qte": 0,
@@ -871,13 +858,13 @@
   "n": 140,
   "titre": "Apprendre la langue arabe avec La Méthode de Médine - Tome 3 (Méthode d'apprentissage de l'université de Médine)",
   "qte": 0,
-  "cover": "covers/s690601.jpg"
+  "cover": null
  },
  {
   "n": 141,
   "titre": "Apprendre le Tawhîd aux enfants - Bilingue fr-ar",
   "qte": 0,
-  "cover": "covers/s686229.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
@@ -897,12 +884,6 @@
   "titre": "Chapitre 'amma, commentaire authentique",
   "qte": 0,
   "cover": "covers/s704211.jpg"
- },
- {
-  "n": 149,
-  "titre": "Cinq minutes pour un récit coraniques",
-  "qte": 0,
-  "cover": "covers/s704433.jpg"
  },
  {
   "n": 150,
@@ -953,7 +934,7 @@
   "n": 157,
   "titre": "Dictionnaire de référence français arabe / arabe français",
   "qte": 0,
-  "cover": "covers/s663374.jpg"
+  "cover": null
  },
  {
   "n": 158,
@@ -965,20 +946,20 @@
   "n": 159,
   "titre": "Dix compagnons promis au Prophète (bsl)",
   "qte": 0,
-  "cover": "covers/s685924.jpg"
+  "cover": null
  },
  {
   "n": 160,
   "titre": "DVD Mon Imagier bilingue français-arabe (5 à 9 ans)",
   "qte": 0,
-  "cover": "covers/s690617.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 161,
   "titre": "Explication des quatre principes de base",
   "qte": 0,
-  "cover": "covers/s690585.jpg"
+  "cover": null
  },
  {
   "n": 162,
@@ -1014,13 +995,6 @@
   "pub": "J"
  },
  {
-  "n": 168,
-  "titre": "Histoires des prophètes racontées aux enfants - d'après les sources les plus authentiques (dès 5 ans) livre rigide",
-  "qte": 0,
-  "cover": "covers/s686210.jpg",
-  "pub": "J"
- },
- {
   "n": 169,
   "titre": "Houd (Hûd)",
   "qte": 0,
@@ -1051,28 +1025,28 @@
   "n": 174,
   "titre": "J'apprends la vertu et les bonnes manières avec sâlah - 10 récits éducatifs sur les belles qualités",
   "qte": 0,
-  "cover": "covers/s685922.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 175,
   "titre": "J'apprends le bon comportement avec Bouby",
   "qte": 0,
-  "cover": "covers/s685925.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 176,
   "titre": "J'apprends le coloriage pour les petites musulmanes 6 - 12 ans",
   "qte": 0,
-  "cover": "covers/s686230.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 177,
   "titre": "J'apprends mon hadith - aimer sourire",
   "qte": 0,
-  "cover": "covers/s702590.jpg"
+  "cover": null
  },
  {
   "n": 178,
@@ -1102,7 +1076,7 @@
   "n": 182,
   "titre": "J'apprends mon hadith - l'importance de la propreté",
   "qte": 0,
-  "cover": "covers/s702592.jpg"
+  "cover": null
  },
  {
   "n": 183,
@@ -1139,7 +1113,7 @@
   "n": 188,
   "titre": "Jeu apprendre l'alphabet arabe - apprendre l'alphabet arabe en s'amusant",
   "qte": 0,
-  "cover": "covers/s704314.jpg"
+  "cover": null
  },
  {
   "n": 189,
@@ -1211,7 +1185,7 @@
   "n": 199,
   "titre": "L'arabe pour les francophones perfectionnement pc",
   "qte": 0,
-  "cover": "covers/s665107.jpg"
+  "cover": null
  },
  {
   "n": 201,
@@ -1237,13 +1211,13 @@
   "n": 207,
   "titre": "L'Histoire du Prophète Mohammed suivie de nombreux témoignages,",
   "qte": 0,
-  "cover": "covers/s688658.jpg"
+  "cover": null
  },
  {
   "n": 209,
   "titre": "L'Islam en chiffres,",
   "qte": 0,
-  "cover": "covers/s685941.jpg"
+  "cover": null
  },
  {
   "n": 210,
@@ -1289,23 +1263,10 @@
   "cover": "covers/s685918.jpg"
  },
  {
-  "n": 219,
-  "titre": "La roqya",
-  "qte": 0,
-  "cover": "covers/s689275.jpg"
- },
- {
   "n": 220,
   "titre": "la Vie du prophete - tome 2",
   "qte": 0,
   "cover": "covers/s671446.jpg"
- },
- {
-  "n": 221,
-  "titre": "Le grand livre de jouha - histoires et leçons d'un farceur légendaires",
-  "qte": 0,
-  "cover": "covers/s706416.jpg",
-  "pub": "J"
  },
  {
   "n": 222,
@@ -1324,13 +1285,13 @@
   "n": 225,
   "titre": "Le livre d'histoires du Prophète muhammad (cartonné) - tome 2 : mariage, prophétie et premières années à la mecque",
   "qte": 0,
-  "cover": "covers/s690611.jpg"
+  "cover": null
  },
  {
   "n": 226,
   "titre": "Le livre d'histoires du Prophète muhammad (cartonné) - tome 3 : la mission du Prophète à la mecque",
   "qte": 0,
-  "cover": "covers/s690612.jpg"
+  "cover": null
  },
  {
   "n": 227,
@@ -1349,12 +1310,6 @@
   "titre": "Le Noble Coran bilingue français/arabe Edition de luxe - Couverture cartonnée en cuir couleur Blanc ivoire doré",
   "qte": 0,
   "cover": "covers/s706708.jpg"
- },
- {
-  "n": 230,
-  "titre": "Le paradis",
-  "qte": 0,
-  "cover": "covers/s702569.jpg"
  },
  {
   "n": 231,
@@ -1394,13 +1349,13 @@
   "n": 246,
   "titre": "Le rappel en poche n°2 : le bon chemin",
   "qte": 0,
-  "cover": "covers/s685915.jpg"
+  "cover": null
  },
  {
   "n": 247,
   "titre": "Le rappel en poche n°3 : récits d'une jeunesse tranquille",
   "qte": 0,
-  "cover": "covers/s685916.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
@@ -1440,12 +1395,6 @@
   "cover": "covers/s704439.jpg"
  },
  {
-  "n": 255,
-  "titre": "Les 365 histroires du prophète muhammad",
-  "qte": 0,
-  "cover": "covers/s698200.jpg"
- },
- {
   "n": 256,
   "titre": "Les 40 hadiths an-Nawawî - (bilingue français/arabe) BLANC",
   "qte": 0,
@@ -1474,28 +1423,28 @@
   "n": 260,
   "titre": "Les Animaux de la ferme",
   "qte": 0,
-  "cover": "covers/s685914.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 261,
   "titre": "Les Animeaux de la jungle",
   "qte": 0,
-  "cover": "covers/s685911.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 262,
   "titre": "Les Animeaux domestiques",
   "qte": 0,
-  "cover": "covers/s685910.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 263,
   "titre": "Les Animeaux marins",
   "qte": 0,
-  "cover": "covers/s685913.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
@@ -1528,7 +1477,7 @@
   "n": 270,
   "titre": "Les Règles du jeûne,",
   "qte": 0,
-  "cover": "covers/s685942.jpg"
+  "cover": null
  },
  {
   "n": 271,
@@ -1548,7 +1497,7 @@
   "n": 273,
   "titre": "Les récits des prophètes à la lumière du Coran et de la Sunna : Muhammad (SAW) - Le dernier prophète",
   "qte": 0,
-  "cover": "covers/s690609.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
@@ -1574,7 +1523,7 @@
   "n": 278,
   "titre": "Mon alphabet arabe + CD",
   "qte": 0,
-  "cover": "covers/s685938.jpg"
+  "cover": null
  },
  {
   "n": 279,
@@ -1679,7 +1628,7 @@
   "n": 297,
   "titre": "Salomon",
   "qte": 0,
-  "cover": "covers/s666914.jpg"
+  "cover": null
  },
  {
   "n": 298,
@@ -1692,7 +1641,7 @@
   "n": 299,
   "titre": "Sur le chemin de la foi",
   "qte": 0,
-  "cover": "covers/s687283.jpg"
+  "cover": null
  },
  {
   "n": 300,

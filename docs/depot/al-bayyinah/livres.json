@@ -143,7 +143,7 @@
   "n": 24,
   "titre": "Les qualités de l’épouse vertueuse - Shaykh Al-Badr - Al Bayinah",
   "qte": 0,
-  "cover": "covers/024.jpg"
+  "cover": "covers/s700127.jpg"
  },
  {
   "n": 25,
@@ -842,19 +842,19 @@
   "n": 140,
   "titre": "3 livres dans la croyance",
   "qte": 0,
-  "cover": "covers/s690620.jpg"
+  "cover": null
  },
  {
   "n": 141,
   "titre": "50 questions & réponses concernant la croyance",
   "qte": 0,
-  "cover": "covers/s690655.jpg"
+  "cover": null
  },
  {
   "n": 142,
   "titre": "Ahl as-sounnah - le juste milieu entre les khawârij et les mourji'ah",
   "qte": 0,
-  "cover": "covers/s690621.jpg"
+  "cover": null
  },
  {
   "n": 143,
@@ -872,7 +872,7 @@
   "n": 148,
   "titre": "Ceci est ma croyance",
   "qte": 0,
-  "cover": "covers/s690660.jpg"
+  "cover": null
  },
  {
   "n": 149,
@@ -914,49 +914,43 @@
   "n": 156,
   "titre": "De la critique de l'orientalisme à la critique de la modernité",
   "qte": 0,
-  "cover": "covers/s704070.jpg"
+  "cover": null
  },
  {
   "n": 158,
   "titre": "Ensemble d'épîtres sur le tawhîd (majmou' at-tawhîd)",
   "qte": 0,
-  "cover": "covers/s690635.jpg"
- },
- {
-  "n": 162,
-  "titre": "Explication des fondements de la sounnah",
-  "qte": 0,
-  "cover": "covers/s690666.jpg"
+  "cover": null
  },
  {
   "n": 163,
   "titre": "Explication des quatre règles (al-qawâ'id al-arba'a)",
   "qte": 0,
-  "cover": "covers/s690636.jpg"
+  "cover": null
  },
  {
   "n": 164,
   "titre": "Explication des Trois Fondements (Hâshiyatou Thalâthah Al-Ousûl)",
   "qte": 0,
-  "cover": "covers/s690641.jpg"
+  "cover": null
  },
  {
   "n": 170,
   "titre": "Islam et sciences humaines",
   "qte": 0,
-  "cover": "covers/s704071.jpg"
+  "cover": null
  },
  {
   "n": 171,
   "titre": "L'art de méditer sur le Coran",
   "qte": 0,
-  "cover": "covers/s704068.jpg"
+  "cover": null
  },
  {
   "n": 174,
   "titre": "L'heureux mariage",
   "qte": 0,
-  "cover": "covers/s690633.jpg"
+  "cover": null
  },
  {
   "n": 175,
@@ -968,19 +962,13 @@
   "n": 176,
   "titre": "L'Islam et le savoir",
   "qte": 0,
-  "cover": "covers/s704069.jpg"
- },
- {
-  "n": 177,
-  "titre": "L'Islam et le savoir - panorama de la pensée islamique contemporaine",
-  "qte": 0,
   "cover": "covers/s701824.jpg"
  },
  {
   "n": 178,
   "titre": "L'islam, l'art de lire un livre et de penser avec méthode",
   "qte": 0,
-  "cover": "covers/s699899.jpg"
+  "cover": null
  },
  {
   "n": 182,
@@ -992,7 +980,7 @@
   "n": 184,
   "titre": "La méthode la plus simple pour mémoriser le Coran",
   "qte": 0,
-  "cover": "covers/s690634.jpg"
+  "cover": null
  },
  {
   "n": 185,
@@ -1022,13 +1010,13 @@
   "n": 191,
   "titre": "La signification de La ilaha illa Allah",
   "qte": 0,
-  "cover": "covers/s690653.jpg"
+  "cover": null
  },
  {
   "n": 192,
   "titre": "La vie du Prophète - (mokhtassar)",
   "qte": 0,
-  "cover": "covers/s690622.jpg"
+  "cover": null
  },
  {
   "n": 193,
@@ -1040,7 +1028,7 @@
   "n": 194,
   "titre": "Le Coran et les relations internationales",
   "qte": 0,
-  "cover": "covers/s705181.jpg"
+  "cover": null
  },
  {
   "n": 195,
@@ -1052,7 +1040,7 @@
   "n": 197,
   "titre": "Le Guide de la Croyance Authentique (Al-Irshâd) - souple",
   "qte": 0,
-  "cover": "covers/s690649.jpg"
+  "cover": null
  },
  {
   "n": 200,
@@ -1064,25 +1052,25 @@
   "n": 202,
   "titre": "Le phénomène coranique",
   "qte": 0,
-  "cover": "covers/s699123.jpg"
+  "cover": null
  },
  {
   "n": 203,
   "titre": "Le polytheisme dans l'obeissance",
   "qte": 0,
-  "cover": "covers/s690626.jpg"
+  "cover": null
  },
  {
   "n": 204,
   "titre": "Le polythéisme majeur",
   "qte": 0,
-  "cover": "covers/s690625.jpg"
+  "cover": null
  },
  {
   "n": 205,
   "titre": "Le précepte de marrakech",
   "qte": 0,
-  "cover": "covers/s690507.jpg"
+  "cover": null
  },
  {
   "n": 209,
@@ -1094,7 +1082,7 @@
   "n": 211,
   "titre": "Les invocations du matin et du soir",
   "qte": 0,
-  "cover": "covers/s690643.jpg"
+  "cover": null
  },
  {
   "n": 212,
@@ -1106,37 +1094,31 @@
   "n": 213,
   "titre": "Les mérites et les conditions de la parole de l'unicité",
   "qte": 0,
-  "cover": "covers/s690667.jpg"
- },
- {
-  "n": 214,
-  "titre": "Les qualités de l'épouse vertueuse",
-  "qte": 0,
-  "cover": "covers/s700127.jpg"
+  "cover": null
  },
  {
   "n": 215,
   "titre": "Les règles de fiqh et ses fondements",
   "qte": 0,
-  "cover": "covers/s690503.jpg"
+  "cover": null
  },
  {
   "n": 216,
   "titre": "Les règles du commerce de l'héritage du jugement et des témoignages selon le rite hanbalite",
   "qte": 0,
-  "cover": "covers/s690508.jpg"
+  "cover": null
  },
  {
   "n": 218,
   "titre": "Les sahâbiyyât un exemple à suivre",
   "qte": 0,
-  "cover": "covers/s690498.jpg"
+  "cover": null
  },
  {
   "n": 219,
   "titre": "Les signes de l'heure",
   "qte": 0,
-  "cover": "covers/s690651.jpg"
+  "cover": null
  },
  {
   "n": 222,
@@ -1172,7 +1154,7 @@
   "n": 228,
   "titre": "Recueil d'épitres bénéfiques sur la croyance authentique volume 1",
   "qte": 0,
-  "cover": "covers/s690638.jpg"
+  "cover": null
  },
  {
   "n": 230,
@@ -1184,13 +1166,13 @@
   "n": 233,
   "titre": "Saint Coran arabe français couverture aléatoire et dorure ( hafs)",
   "qte": 0,
-  "cover": "covers/s699558.jpg"
+  "cover": null
  },
  {
   "n": 234,
   "titre": "Sharh kitâb at-tawhid - résumé de l'explication du livre du monothéisme",
   "qte": 0,
-  "cover": "covers/s689137.jpg"
+  "cover": null
  },
  {
   "n": 235,

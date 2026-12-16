@@ -24,7 +24,7 @@
   "n": 4,
   "titre": "Allez ! les 10 singes !",
   "qte": 0,
-  "cover": "covers/004.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
@@ -38,14 +38,14 @@
   "n": 6,
   "titre": "Alya et les trois chats Arabe solidaire",
   "qte": 0,
-  "cover": "covers/006.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 7,
   "titre": "Alya et les trois chats Français solidaire",
   "qte": 0,
-  "cover": "covers/007.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
@@ -86,20 +86,20 @@
   "n": 13,
   "titre": "Haut potentiel intellectuel",
   "qte": 0,
-  "cover": "covers/013.jpg"
+  "cover": null
  },
  {
   "n": 14,
   "titre": "Home sweet home",
   "qte": 0,
-  "cover": "covers/014.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 15,
   "titre": "Kharouf al yawm assabeî (le mouton du septième jour)",
   "qte": 0,
-  "cover": "covers/015.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
@@ -113,14 +113,14 @@
   "n": 17,
   "titre": "L'Arbre au secret (français)",
   "qte": 0,
-  "cover": "covers/017.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 18,
   "titre": "L'Arbre au secret, - v-fr",
   "qte": 0,
-  "cover": "covers/018.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
@@ -141,38 +141,38 @@
   "n": 21,
   "titre": "La Dent de lait,",
   "qte": 0,
-  "cover": "covers/021.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 22,
   "titre": "La dyscalculie",
   "qte": 0,
-  "cover": "covers/022.jpg"
+  "cover": null
  },
  {
   "n": 23,
   "titre": "La dyslexie",
   "qte": 0,
-  "cover": "covers/023.jpg"
+  "cover": null
  },
  {
   "n": 24,
   "titre": "La dysphasie",
   "qte": 0,
-  "cover": "covers/024.jpg"
+  "cover": null
  },
  {
   "n": 25,
   "titre": "La dyspraxie",
   "qte": 0,
-  "cover": "covers/025.jpg"
+  "cover": null
  },
  {
   "n": 26,
   "titre": "La Fleur arc-en-ciel",
   "qte": 0,
-  "cover": "covers/026.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
@@ -186,7 +186,7 @@
   "n": 28,
   "titre": "La Leçon des grenouilles v- fr",
   "qte": 0,
-  "cover": "covers/028.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
@@ -207,7 +207,7 @@
   "n": 31,
   "titre": "La terre de la sagesse - livre en français",
   "qte": 0,
-  "cover": "covers/031.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
@@ -269,7 +269,7 @@
   "n": 40,
   "titre": "Le tdah",
   "qte": 0,
-  "cover": "covers/040.jpg"
+  "cover": null
  },
  {
   "n": 41,
@@ -349,7 +349,7 @@
   "n": 52,
   "titre": "Qu'est ce que je vois Français solidaire",
   "qte": 0,
-  "cover": "covers/052.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
@@ -384,19 +384,19 @@
   "n": 57,
   "titre": "Tifirellas, le secret des signes berbères",
   "qte": 0,
-  "cover": "covers/057.jpg"
+  "cover": null
  },
  {
   "n": 58,
   "titre": "Trouble du spectre autistique",
   "qte": 0,
-  "cover": "covers/058.jpg"
+  "cover": null
  },
  {
   "n": 59,
   "titre": "Un zèbre est un zèbre",
   "qte": 0,
-  "cover": "covers/059.jpg",
+  "cover": null,
   "pub": "J"
  },
  {

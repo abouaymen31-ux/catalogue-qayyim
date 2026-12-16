@@ -245,7 +245,7 @@
   "n": 41,
   "titre": "Eviter les deux extrêmes en revenant aux savants",
   "qte": 0,
-  "cover": "covers/cdine55.jpg"
+  "cover": "covers/s707790.jpg"
  },
  {
   "n": 42,
@@ -332,12 +332,6 @@
   "cover": "covers/s702396.jpg"
  },
  {
-  "n": 58,
-  "titre": "Eviter les deux extrêmes (extrêmisme et laxisme)",
-  "qte": 0,
-  "cover": "covers/s707790.jpg"
- },
- {
   "n": 59,
   "titre": "L'authentique des rappels - blanc",
   "qte": 0,
@@ -359,7 +353,7 @@
   "n": 67,
   "titre": "La parole de l'unicité : Ses mérites, son sens, ses conditions et ses annulatifs - 0",
   "qte": 0,
-  "cover": "covers/s707785.jpg"
+  "cover": null
  },
  {
   "n": 70,
@@ -385,11 +379,5 @@
   "qte": 0,
   "cover": "covers/s704885.jpg",
   "pub": "J"
- },
- {
-  "n": 76,
-  "titre": "Questions réponses sur les courants contemporains",
-  "qte": 0,
-  "cover": "covers/a76.jpg"
  }
 ]

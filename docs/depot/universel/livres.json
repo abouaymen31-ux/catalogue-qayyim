@@ -45,7 +45,7 @@
   "n": 8,
   "titre": "Mohammed Messager de Dieu - Ali Nadwi",
   "qte": 0,
-  "cover": "covers/008.jpg"
+  "cover": "covers/s659683.jpg"
  },
  {
   "n": 9,
@@ -87,7 +87,7 @@
   "n": 15,
   "titre": "Les Mères des Croyants - Épouses du Prophète Mohammed - Fdal Haja & H. Hosseine Essayyid",
   "qte": 0,
-  "cover": "covers/015.jpg"
+  "cover": "covers/s659714.jpg"
  },
  {
   "n": 16,
@@ -111,7 +111,7 @@
   "n": 19,
   "titre": "Les qualités sublimes du prophète mohammed",
   "qte": 0,
-  "cover": "covers/019.jpg"
+  "cover": "covers/s659688.jpg"
  },
  {
   "n": 20,
@@ -141,7 +141,7 @@
   "n": 24,
   "titre": "Khadija - Épouse du Prophète Muhammed - Fdal Haja",
   "qte": 0,
-  "cover": "covers/024.jpg"
+  "cover": "covers/s659689.jpg"
  },
  {
   "n": 25,
@@ -153,7 +153,7 @@
   "n": 26,
   "titre": "Les évocations authentiques du jour et de la nuit - Cheikh Al-Albânî",
   "qte": 0,
-  "cover": "covers/026.jpg"
+  "cover": "covers/s689844.jpg"
  },
  {
   "n": 27,
@@ -177,7 +177,7 @@
   "n": 30,
   "titre": "Ach-chifa : Mohammed le sceau des Prophètes - Al Qadi 'Iyad",
   "qte": 0,
-  "cover": "covers/030.jpg"
+  "cover": "covers/s659705.jpg"
  },
  {
   "n": 31,
@@ -273,7 +273,7 @@
   "n": 46,
   "titre": "Les filles du Prophète Muhammad - Fdal Haja",
   "qte": 0,
-  "cover": "covers/046.jpg"
+  "cover": "covers/s659691.jpg"
  },
  {
   "n": 47,
@@ -291,7 +291,7 @@
   "n": 49,
   "titre": "La biographie des successeurs des compagnons - Ibn Kathir",
   "qte": 0,
-  "cover": "covers/049.jpg"
+  "cover": "covers/s706874.jpg"
  },
  {
   "n": 50,
@@ -354,12 +354,6 @@
   "cover": "covers/059.jpg"
  },
  {
-  "n": 60,
-  "titre": "Ach-Chifa sur la reconnaissance des droits de l'élu Mohamed (BSL)",
-  "qte": 0,
-  "cover": "covers/s659705.jpg"
- },
- {
   "n": 61,
   "titre": "Ar-Rissâla - Les fondements du Droit Musulman",
   "qte": 0,
@@ -384,12 +378,6 @@
   "cover": "covers/s663655.jpg"
  },
  {
-  "n": 67,
-  "titre": "Khadija, epouse du Prophète mohammed",
-  "qte": 0,
-  "cover": "covers/s659689.jpg"
- },
- {
   "n": 68,
   "titre": "L'accueil du nouveau-né - 1000 prénoms arabes et des conseils médicaux",
   "qte": 0,
@@ -400,12 +388,6 @@
   "titre": "L'orphelin et la veuve en Islam",
   "qte": 0,
   "cover": "covers/s706063.jpg"
- },
- {
-  "n": 70,
-  "titre": "La biographie des successeurs des compagnons - La première génération après les Compagnons du Prophète",
-  "qte": 0,
-  "cover": "covers/s706874.jpg"
  },
  {
   "n": 71,
@@ -451,30 +433,6 @@
   "cover": "covers/s659710.jpg"
  },
  {
-  "n": 82,
-  "titre": "Les Filles du Prophète Mohammad",
-  "qte": 0,
-  "cover": "covers/s659691.jpg"
- },
- {
-  "n": 83,
-  "titre": "Les Mères des croyants / épouse du Prophètes Mohamed (bsl)",
-  "qte": 0,
-  "cover": "covers/s659714.jpg"
- },
- {
-  "n": 84,
-  "titre": "Les qualités Sublimes du Prophète Mohammad (bsl) - La morale du Prophète",
-  "qte": 0,
-  "cover": "covers/s659688.jpg"
- },
- {
-  "n": 87,
-  "titre": "Mohammed(saws) - messager de dieu",
-  "qte": 0,
-  "cover": "covers/s659683.jpg"
- },
- {
   "n": 88,
   "titre": "Riyad Es-Salihine - Les jardins de la vertu",
   "qte": 0,
@@ -484,19 +442,13 @@
   "n": 89,
   "titre": "Résumé de sahih mouslim",
   "qte": 0,
-  "cover": "covers/s705736.jpg"
+  "cover": null
  },
  {
   "n": 90,
   "titre": "Sahih al boukhari complet arabe-français - 4 volumes - editions universel",
   "qte": 0,
   "cover": "covers/s704611.jpg"
- },
- {
-  "n": 91,
-  "titre": "Sahih al-azkar: Les évocations authentiques du jour et de la nuit",
-  "qte": 0,
-  "cover": "covers/s689844.jpg"
  },
  {
   "n": 93,

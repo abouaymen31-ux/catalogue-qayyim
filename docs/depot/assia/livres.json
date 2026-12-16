@@ -3,7 +3,7 @@
   "n": 1,
   "titre": "L'intention - Abdullah Al Jibrine",
   "qte": 0,
-  "cover": "covers/001.jpg"
+  "cover": "covers/s706957.jpg"
  },
  {
   "n": 2,
@@ -209,7 +209,7 @@
   "n": 35,
   "titre": "Quelques traits de catactère du Prophète - Abdoul Hamid As-Souhibani",
   "qte": 0,
-  "cover": "covers/035.jpg"
+  "cover": "covers/s705695.jpg"
  },
  {
   "n": 36,
@@ -263,7 +263,7 @@
   "n": 44,
   "titre": "La Sounna : une condition de la foi et de l'acceptation des œuvres - Abdoul Mouhsin Al Badr",
   "qte": 0,
-  "cover": "covers/044.jpg"
+  "cover": "covers/s706884.jpg"
  },
  {
   "n": 45,
@@ -338,22 +338,10 @@
   "cover": "covers/s706549.jpg"
  },
  {
-  "n": 59,
-  "titre": "L'intention",
-  "qte": 0,
-  "cover": "covers/s706957.jpg"
- },
- {
   "n": 62,
   "titre": "La double attestation et ce qui la contredit",
   "qte": 0,
   "cover": "covers/s705693.jpg"
- },
- {
-  "n": 64,
-  "titre": "La Sounna - Une condition de la foi et de l'acceptation des oeuvres",
-  "qte": 0,
-  "cover": "covers/s706884.jpg"
  },
  {
   "n": 65,
@@ -378,11 +366,5 @@
   "titre": "Les erreurs commises par les épouses",
   "qte": 0,
   "cover": "covers/s698327.jpg"
- },
- {
-  "n": 76,
-  "titre": "Quelques traits de caractère du Prophète",
-  "qte": 0,
-  "cover": "covers/s705695.jpg"
  }
 ]

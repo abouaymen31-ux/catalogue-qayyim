@@ -15,7 +15,7 @@
   "n": 3,
   "titre": "Moïse, Jésus, Mohamed - Les Messages de Dieu à travers l'Ancien, le Nouveau et le Dernier Testament.",
   "qte": 0,
-  "cover": "covers/003.jpg"
+  "cover": "covers/s659981.jpg"
  },
  {
   "n": 4,
@@ -111,7 +111,7 @@
   "n": 19,
   "titre": "La guérison de l'âme - Abd ar-Rahmane Sulami",
   "qte": 0,
-  "cover": "covers/019.jpg"
+  "cover": "covers/s665396.jpg"
  },
  {
   "n": 20,
@@ -142,7 +142,7 @@
   "n": 24,
   "titre": "Imagine",
   "qte": 0,
-  "cover": "covers/024.jpg"
+  "cover": "covers/s659992.jpg"
  },
  {
   "n": 25,
@@ -190,22 +190,10 @@
   "pub": "J"
  },
  {
-  "n": 33,
-  "titre": "Imagine-Toi ! La mort et l'au-delà",
-  "qte": 0,
-  "cover": "covers/s659992.jpg"
- },
- {
   "n": 36,
   "titre": "La Graine de Nigelle (Habba Sawda) : Remède sacré ou sacré remède",
   "qte": 0,
   "cover": "covers/s665384.jpg"
- },
- {
-  "n": 37,
-  "titre": "La guérison de l'âme - les maladies de l'âme et leurs remèdes",
-  "qte": 0,
-  "cover": "covers/s665396.jpg"
  },
  {
   "n": 38,
@@ -217,7 +205,7 @@
   "n": 39,
   "titre": "La prière sur le Prophète",
   "qte": 0,
-  "cover": "covers/s665389.jpg"
+  "cover": null
  },
  {
   "n": 40,
@@ -243,12 +231,6 @@
   "titre": "Manifestation de la vérité : Débats islamo-chrétiens",
   "qte": 0,
   "cover": "covers/s682162.jpg"
- },
- {
-  "n": 50,
-  "titre": "Moïse, Jésus et Mohammad",
-  "qte": 0,
-  "cover": "covers/s659981.jpg"
  },
  {
   "n": 51,

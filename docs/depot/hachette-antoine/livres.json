@@ -3,35 +3,35 @@
   "n": 1,
   "titre": "10 façons stupéfiantes d'aider la planète Terre, par Grover - 10 turuq muzhilah min gharghur limussaadat kawkab al 'ard",
   "qte": 0,
-  "cover": "covers/001.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 2,
   "titre": "5-6 sanawat (Arabe) (Les p'tits incollables, maternelle grande section, 5-6 ans : 300 questions-réponses en images)",
   "qte": 0,
-  "cover": "covers/002.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 3,
   "titre": "7-8 sanawat (Arabe) (Les incollables CE1 7-8 ans : 800 questions-réponses)",
   "qte": 0,
-  "cover": "covers/003.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 4,
   "titre": "A New World / Al aalam al jadid (Anglais-Arabe) (Un nouveau monde)",
   "qte": 0,
-  "cover": "covers/004.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 5,
   "titre": "Ahamm al tawarikh fi al hadarah al islamyyah (Arabe) (Les grandes dates de l'islam)",
   "qte": 0,
-  "cover": "covers/005.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
@@ -50,20 +50,20 @@
   "n": 8,
   "titre": "Al 'amirah wa bent al rih : Qussat 'amirah arabyyah haqiqyyah (Arabe) (La princesse et le poulain)",
   "qte": 0,
-  "cover": "covers/008.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 9,
   "titre": "Al 'aruzz wa al risotto : Yatadamman 'aydan baad wasafat al sushi (Arabe) (Riz et risotto : Contient aussi quelques recettes de Sushi)",
   "qte": 0,
-  "cover": "covers/009.jpg"
+  "cover": null
  },
  {
   "n": 10,
   "titre": "Al 'enkliziyah llmubtadi'in (Arabe-Anglais) (Les incollables English débutant)",
   "qte": 0,
-  "cover": "covers/010.jpg"
+  "cover": null
  },
  {
   "n": 11,
@@ -75,20 +75,20 @@
   "n": 12,
   "titre": "Al dalil al kaml likhusubat al mar'a (Arabe) (Le guide complet de la fertilité chez la femme)",
   "qte": 0,
-  "cover": "covers/012.jpg"
+  "cover": null
  },
  {
   "n": 13,
   "titre": "AL EIRZAL AL SEHRIY 4 : Kanz alqarasinah (Arabe) (LA CABANE MAGIQUE 4 : Le trésor des pirates)",
   "qte": 0,
-  "cover": "covers/013.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 14,
   "titre": "AL EIRZAL AL SEHRIY 5 : Mughamarah fi alamzone (Arabe) (LA CABANE MAGIQUE 5 : Sur le fleuve Amazone)",
   "qte": 0,
-  "cover": "covers/014.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
@@ -107,7 +107,7 @@
   "n": 17,
   "titre": "Al mouhajjaba / La Femme voilée",
   "qte": 0,
-  "cover": "covers/017.jpg"
+  "cover": null
  },
  {
   "n": 18,
@@ -119,80 +119,80 @@
   "n": 19,
   "titre": "Al nizam al ghiza'i al sahih lilwiqayah min al saratan (Arabe) (Le vrai régime anticancer)",
   "qte": 0,
-  "cover": "covers/019.jpg"
+  "cover": null
  },
  {
   "n": 20,
   "titre": "Aladdin - C'est moi le Génie de la lampe magique - 'ana jini khadem al mesbah",
   "qte": 0,
-  "cover": "covers/020.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 21,
   "titre": "Alaik al-lahfa - Cartonné + cd",
   "qte": 0,
-  "cover": "covers/021.jpg"
+  "cover": null
  },
  {
   "n": 22,
   "titre": "Alaik al-lahfa - souple",
   "qte": 0,
-  "cover": "covers/022.jpg"
+  "cover": null
  },
  {
   "n": 23,
   "titre": "Allons colorier avec Bague et Ticky",
   "qte": 0,
-  "cover": "covers/023.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 24,
   "titre": "Amirat al-jalid (doumiyawa hikaya) / La reine des neiges (Arabe) (avec figurines)",
   "qte": 0,
-  "cover": "covers/024.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 25,
   "titre": "Apprends en t'amusant avec Doc McStuffins",
   "qte": 0,
-  "cover": "covers/025.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 26,
   "titre": "Apprends en t'amusant avec Doc McStuffins Activités de l'école maternelle - 2 à 3 ans - 'ataallam wa 'amrah maa Doc McStuffins 'anchitat ar-rawdah 2-3 sanawat",
   "qte": 0,
-  "cover": "covers/026.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 27,
   "titre": "Apprends en t'amusant avec la princesse Sofia",
   "qte": 0,
-  "cover": "covers/027.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 28,
   "titre": "Attention ! peau de banane ! Et d'autres consignes de sécurité… - entabeh! Qushrat mawz! Wa ghayruha min irshadat as-salamah",
   "qte": 0,
-  "cover": "covers/028.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 29,
   "titre": "Au jardin des couleurs - gc cahier d'ecriture",
   "qte": 0,
-  "cover": "covers/029.jpg"
+  "cover": null
  },
  {
   "n": 30,
   "titre": "Au jardin des couleurs - ms fichiers - 2017",
   "qte": 0,
-  "cover": "covers/030.jpg"
+  "cover": null
  },
  {
   "n": 31,
@@ -204,7 +204,7 @@
   "n": 32,
   "titre": "Aventures d'isabelle a l'ecole",
   "qte": 0,
-  "cover": "covers/032.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
@@ -218,7 +218,7 @@
   "n": 34,
   "titre": "Bilad a-sham fi l-`usur al-islamiah",
   "qte": 0,
-  "cover": "covers/034.jpg"
+  "cover": null
  },
  {
   "n": 35,
@@ -230,7 +230,7 @@
   "n": 36,
   "titre": "Cars 3 (angl.arabe)",
   "qte": 0,
-  "cover": "covers/036.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
@@ -251,13 +251,6 @@
   "n": 39,
   "titre": "Cars pour l'amour de la course (fr.arabe)",
   "qte": 0,
-  "cover": "covers/039.jpg",
-  "pub": "J"
- },
- {
-  "n": 40,
-  "titre": "CARS POUR L'AMOUR DE LA COURSE abandon parution",
-  "qte": 0,
   "cover": "covers/040.jpg",
   "pub": "J"
  },
@@ -265,13 +258,13 @@
   "n": 41,
   "titre": "Chadi Asaghir Assayad - Le petit Chadi : Le pêcheur",
   "qte": 0,
-  "cover": "covers/041.jpg"
+  "cover": null
  },
  {
   "n": 42,
   "titre": "Chadi Asaghir hikayat achita' - Le petit Chadi contes d'hiver",
   "qte": 0,
-  "cover": "covers/042.jpg"
+  "cover": null
  },
  {
   "n": 43,
@@ -291,14 +284,14 @@
   "n": 45,
   "titre": "Colère et candaces - Ghadab wa kandâkât - (Arabe)",
   "qte": 0,
-  "cover": "covers/045.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 46,
   "titre": "Danny's Blog / Mudawwanat Dany (Anglais-Arabe) (Le blog de Danny)",
   "qte": 0,
-  "cover": "covers/046.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
@@ -312,14 +305,14 @@
   "n": 48,
   "titre": "Dessine-moi un proverbe Les proverbes libanais racontés à nos enfants - ursume li mathalan 'amthal lubnaniyyah nahkiha li 'atfalina",
   "qte": 0,
-  "cover": "covers/048.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 49,
   "titre": "Dictionnaire La Source français-arabe / Qamus daghir firansi-`arabi",
   "qte": 0,
-  "cover": "covers/049.jpg"
+  "cover": null
  },
  {
   "n": 50,
@@ -332,27 +325,27 @@
   "n": 51,
   "titre": "Droit Commercial Tome 1 Actes de commerce Commerçants - Fonds de commerce - Sociétés",
   "qte": 0,
-  "cover": "covers/051.jpg"
+  "cover": null
  },
  {
   "n": 52,
   "titre": "Elena d'avalor",
   "qte": 0,
-  "cover": "covers/052.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 53,
   "titre": "Elena d'Avalor Les aventures d'Isabel à l'école - Elena min Avalor Mughamarat Isabel fi al madrassah",
   "qte": 0,
-  "cover": "covers/053.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 54,
   "titre": "Ferrari les voitures de course livre de coloriage geant",
   "qte": 0,
-  "cover": "covers/054.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
@@ -366,7 +359,7 @@
   "n": 56,
   "titre": "Fleche raconte",
   "qte": 0,
-  "cover": "covers/056.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
@@ -380,86 +373,86 @@
   "n": 58,
   "titre": "Frozen ii olaf et les lumières du nord une histoire et un mini-projecteur magique ! - olaf wa adwae al chimal qoussat mesbah aajib (arabe)",
   "qte": 0,
-  "cover": "covers/058.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 59,
   "titre": "Gibran Khalil Gibran - Sira",
   "qte": 0,
-  "cover": "covers/059.jpg"
+  "cover": null
  },
  {
   "n": 60,
   "titre": "Globe-trotter : Comment j'ai vu le monde - Al rahhâla",
   "qte": 0,
-  "cover": "covers/060.jpg"
+  "cover": null
  },
  {
   "n": 61,
   "titre": "Guide Juridique des Investissements au Liban",
   "qte": 0,
-  "cover": "covers/061.jpg"
+  "cover": null
  },
  {
   "n": 62,
   "titre": "Hadiqat al-'alwan -rawdah 'ula - 3 album",
   "qte": 0,
-  "cover": "covers/062.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 63,
   "titre": "Hadiqat al-'alwan rawdah thaniah 3 albumat - Yawm fi madrassati",
   "qte": 0,
-  "cover": "covers/063.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 64,
   "titre": "Hadiqat al-'alwan tabaah khassah rawdah 1 fasl 1 albumat - Alwan fi koul makan",
   "qte": 0,
-  "cover": "covers/064.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 65,
   "titre": "Hadiqat al-'alwan tabaah khassah rawdah 1 fasl 1 bitaqat musawarah - Quaws kouzah",
   "qte": 0,
-  "cover": "covers/065.jpg"
+  "cover": null
  },
  {
   "n": 66,
   "titre": "Hadiqat al-'alwan tabaah khassah rawdah 1 fasl 2 albumat - Doumiat Hanan",
   "qte": 0,
-  "cover": "covers/066.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 67,
   "titre": "Hadiqat al-'alwan tabaah khassah rawdah 2 fasl 1 albumat - Yawm fi madrassati",
   "qte": 0,
-  "cover": "covers/067.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 68,
   "titre": "Hadiqat al-'alwan tabaah khassah rawdah 2 fasl 1baqat huruf wa arqam",
   "qte": 0,
-  "cover": "covers/068.jpg"
+  "cover": null
  },
  {
   "n": 69,
   "titre": "Hadiqat al-'alwan tabaah khassah rawdah 2 fasl 2 albumat - Nadim youfajio oumaho",
   "qte": 0,
-  "cover": "covers/069.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 70,
   "titre": "Hadiqat al-'alwan tabaah khassah rawdah 2 fasl 2 bitaqat al-muta`alim",
   "qte": 0,
-  "cover": "covers/070.jpg"
+  "cover": null
  },
  {
   "n": 71,
@@ -479,7 +472,7 @@
   "n": 73,
   "titre": "Haqibati al thalisah, 5-6 sanawat (Arabe) (Mon cartable de maternelle : Tout le programme de grande section, 5-6 ans)",
   "qte": 0,
-  "cover": "covers/073.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
@@ -493,70 +486,70 @@
   "n": 75,
   "titre": "I am a Jedi (Je suis un Jedi) - anglais",
   "qte": 0,
-  "cover": "covers/075.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 76,
   "titre": "I am a Sith (Je suis un Sith) - anglais",
   "qte": 0,
-  "cover": "covers/076.jpg"
+  "cover": null
  },
  {
   "n": 77,
   "titre": "Ils ont fait l'Egypte moderne - woujouh misr al haditha - (Arabe)",
   "qte": 0,
-  "cover": "covers/077.jpg"
+  "cover": null
  },
  {
   "n": 78,
   "titre": "Iqbal un garçon courageux du Pakistan - Malala une fille courageuse du Pakistan",
   "qte": 0,
-  "cover": "covers/078.jpg"
+  "cover": null
  },
  {
   "n": 79,
   "titre": "Je fais attention aux autres et je partage - 'ahtam wa 'ucharek",
   "qte": 0,
-  "cover": "covers/079.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 80,
   "titre": "Je joue et je colorie….... Mes petits amis",
   "qte": 0,
-  "cover": "covers/080.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 81,
   "titre": "Jeunes maîtres - Glace 10-11 - Al Barioun Al siar - Moualajat 10-11OUVRAGE ARABE",
   "qte": 0,
-  "cover": "covers/081.jpg"
+  "cover": null
  },
  {
   "n": 82,
   "titre": "Jeunes maîtres - Glace 6-7 - Al Barioun Al siar - Moualajat 6-7OUVRAGE ARABE",
   "qte": 0,
-  "cover": "covers/082.jpg"
+  "cover": null
  },
  {
   "n": 83,
   "titre": "Jeunes maîtres - glace 7-8 - al barioun al siar - moualajat 7-8ouvrage arabe",
   "qte": 0,
-  "cover": "covers/083.jpg"
+  "cover": null
  },
  {
   "n": 84,
   "titre": "Jeunes maîtres - glace 8-9 - al barioun al siar - moualajat 8-9ouvrage arabe",
   "qte": 0,
-  "cover": "covers/084.jpg"
+  "cover": null
  },
  {
   "n": 85,
   "titre": "Jeunes maîtres - Glace 9-10 - Al Barioun Al siar - Moualajat 9-10OUVRAGE ARABE",
   "qte": 0,
-  "cover": "covers/085.jpg"
+  "cover": null
  },
  {
   "n": 86,
@@ -568,26 +561,26 @@
   "n": 87,
   "titre": "Kalimati al'ula bil suwar (Mes premiers mots en images)",
   "qte": 0,
-  "cover": "covers/087.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 88,
   "titre": "Khafyy fi al sukun al tabanni : Qussati wa 'ayyami al thalathun al 'akhira fi Beyrouth (Arabe) (Ma quête au Liban: L'adoption et le chemin du bonheur)",
   "qte": 0,
-  "cover": "covers/088.jpg"
+  "cover": null
  },
  {
   "n": 89,
   "titre": "Koloubohom ma'na wa Kanabilohom 'Alayna",
   "qte": 0,
-  "cover": "covers/089.jpg"
+  "cover": null
  },
  {
   "n": 90,
   "titre": "L'école secrète de Nasreen Une histoire vraie en Afghanistan - Nasreen wa madrassatuha as-siriyyah qussat hakikiyyah min Afghanistan",
   "qte": 0,
-  "cover": "covers/090.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
@@ -600,20 +593,20 @@
   "n": 92,
   "titre": "La Fille de la couturière - Bint el khayyâta",
   "qte": 0,
-  "cover": "covers/092.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 93,
   "titre": "La flamme bleue les lettres de gibran khalil gibran a may",
   "qte": 0,
-  "cover": "covers/093.jpg"
+  "cover": null
  },
  {
   "n": 94,
   "titre": "La Force de l'équipe - Quwwat al fariq",
   "qte": 0,
-  "cover": "covers/094.jpg"
+  "cover": null
  },
  {
   "n": 95,
@@ -625,13 +618,13 @@
   "n": 96,
   "titre": "La Jeune fille et la nuit , as,sabiyya wa al,layl",
   "qte": 0,
-  "cover": "covers/096.jpg"
+  "cover": null
  },
  {
   "n": 97,
   "titre": "La pat'patrouille - dawriyyat al mikhlab",
   "qte": 0,
-  "cover": "covers/097.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
@@ -672,40 +665,40 @@
   "n": 103,
   "titre": "La shay' (Arabe) (Ce n'est rien)",
   "qte": 0,
-  "cover": "covers/103.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 104,
   "titre": "La sultane du Caire - Sultanatu al Caire",
   "qte": 0,
-  "cover": "covers/104.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 105,
   "titre": "La Vie secrète des écrivains - Hayat al kateb al seriyyah - (Arabe)",
   "qte": 0,
-  "cover": "covers/105.jpg"
+  "cover": null
  },
  {
   "n": 106,
   "titre": "La Vie à bras ouverts",
   "qte": 0,
-  "cover": "covers/106.jpg"
+  "cover": null
  },
  {
   "n": 107,
   "titre": "Lann oughâdir mannzili / Je ne quitterai pas ma maison",
   "qte": 0,
-  "cover": "covers/107.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 108,
   "titre": "Le garçon - al waladouvrage arabe",
   "qte": 0,
-  "cover": "covers/108.jpg"
+  "cover": null
  },
  {
   "n": 109,
@@ -729,40 +722,40 @@
   "n": 112,
   "titre": "Le monde de dory - survivre dans l ocean",
   "qte": 0,
-  "cover": "covers/112.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 113,
   "titre": "Le Monde n'est pas un rectangle L'histoire de l'architecte Zaha Hadid - Al aalam layssa moustatîlann qussat al muhandissah al mehmariyyah Zaha Hadid",
   "qte": 0,
-  "cover": "covers/113.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 114,
   "titre": "Le raëd illustré des écoliers - raed al tullab al mussawar",
   "qte": 0,
-  "cover": "covers/114.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 115,
   "titre": "Le Roman d'Oxford - Riwâyat Oxford",
   "qte": 0,
-  "cover": "covers/115.jpg"
+  "cover": null
  },
  {
   "n": 116,
   "titre": "Le troisième sexe : Ce que Platon m'a confié sur son lit de mort",
   "qte": 0,
-  "cover": "covers/116.jpg"
+  "cover": null
  },
  {
   "n": 117,
   "titre": "Les Aventures du bonhomme de neige",
   "qte": 0,
-  "cover": "covers/117.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
@@ -775,84 +768,84 @@
   "n": 119,
   "titre": "Les Carnets du bohémien - Dafâter al Qorbât - (Arabe)",
   "qte": 0,
-  "cover": "covers/119.jpg"
+  "cover": null
  },
  {
   "n": 120,
   "titre": "Les Chiots sauvent une créature marine - Paw Patrol al jarae tounqez makhloukan bahriyan - (Arabe)",
   "qte": 0,
-  "cover": "covers/120.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 121,
   "titre": "Les Femmes ne meurent plus d amour",
   "qte": 0,
-  "cover": "covers/121.jpg"
+  "cover": null
  },
  {
   "n": 122,
   "titre": "Les Indestructibles 2",
   "qte": 0,
-  "cover": "covers/122.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 123,
   "titre": "Les Indestructibles Flèche l'extraordinaire - The Incredibles Flash al khareq",
   "qte": 0,
-  "cover": "covers/123.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 124,
   "titre": "Les Maximes - Al wasâya",
   "qte": 0,
-  "cover": "covers/124.jpg"
+  "cover": null
  },
  {
   "n": 125,
   "titre": "Les Miséreux d'Hiérapolis - Saalîq Hirapolis",
   "qte": 0,
-  "cover": "covers/125.jpg"
+  "cover": null
  },
  {
   "n": 126,
   "titre": "Les Nuits gitanes : al layali al ghajariyah - (Ar)",
   "qte": 0,
-  "cover": "covers/126.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 127,
   "titre": "Les petites mignonnes",
   "qte": 0,
-  "cover": "covers/127.jpg"
+  "cover": null
  },
  {
   "n": 128,
   "titre": "Les vies de papier - 'emra'a la luzum laha",
   "qte": 0,
-  "cover": "covers/128.jpg"
+  "cover": null
  },
  {
   "n": 129,
   "titre": "Les étapes - Nouvelle édition - Al Marael - Taba jadidaOUVRAGE ARABE",
   "qte": 0,
-  "cover": "covers/129.jpg"
+  "cover": null
  },
  {
   "n": 130,
   "titre": "Ma'nufah wa al bisat al tta'er (Arabe) (Le tapis volant de Ma'noufa)",
   "qte": 0,
-  "cover": "covers/130.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 131,
   "titre": "Macaron bleu, Elmo rouge ! - kaaki 'azraq, Elmo 'ahmar",
   "qte": 0,
-  "cover": "covers/131.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
@@ -865,13 +858,13 @@
   "n": 133,
   "titre": "Matlub fatat tahwa al musiqa, tahwa al raqs (Arabe) (Recherche jeune femme aimant danser)",
   "qte": 0,
-  "cover": "covers/133.jpg"
+  "cover": null
  },
  {
   "n": 134,
   "titre": "Maximum Max, Métamorphose sur la Montagne magique : Inspiré des aventures de Maxime Cha...",
   "qte": 0,
-  "cover": "covers/134.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
@@ -885,49 +878,42 @@
   "n": 136,
   "titre": "Mes premiers mots - kalimâtil oûla",
   "qte": 0,
-  "cover": "covers/136.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 137,
   "titre": "Mes premiers pas - les formes",
   "qte": 0,
-  "cover": "covers/137.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 138,
   "titre": "Mes premiers pas - à la ferme",
   "qte": 0,
-  "cover": "covers/138.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 139,
   "titre": "Mes premiers pas Mon imagier des couleurs",
   "qte": 0,
-  "cover": "covers/139.jpg",
-  "pub": "J"
- },
- {
-  "n": 140,
-  "titre": "Mes premiers pas Mon imagier des couleurs - khutuwati al ula kitabi al musawwar aan al alwan",
-  "qte": 0,
-  "cover": "covers/140.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 141,
   "titre": "Mickey et les challengers Une aventure sur les pistes de ski - Mickey wa al mutassabiqun mughamarat at-tazalluj",
   "qte": 0,
-  "cover": "covers/141.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 142,
   "titre": "min al-'alf 'ila l-ya' tamhidi tabaah khassah daftar tatbiqat 1",
   "qte": 0,
-  "cover": "covers/142.jpg"
+  "cover": null
  },
  {
   "n": 143,
@@ -939,19 +925,19 @@
   "n": 144,
   "titre": "min al-'alf 'ila l-ya' tamhidi tabaah khassah mawad mukamilah 1",
   "qte": 0,
-  "cover": "covers/144.jpg"
+  "cover": null
  },
  {
   "n": 145,
   "titre": "min al-'alif 'ila l-ya' tamhidi tabaah khassah fasl 1 kitab",
   "qte": 0,
-  "cover": "covers/145.jpg"
+  "cover": null
  },
  {
   "n": 146,
   "titre": "min al-alif ila l-ya': assaf at-tamhidi daftar 2 tabaah 2012",
   "qte": 0,
-  "cover": "covers/146.jpg"
+  "cover": null
  },
  {
   "n": 147,
@@ -987,13 +973,13 @@
   "n": 152,
   "titre": "min at-tahlil ila l-'ibdaa` saf tasi` 'assasi daftar 1",
   "qte": 0,
-  "cover": "covers/152.jpg"
+  "cover": null
  },
  {
   "n": 153,
   "titre": "min at-tahlil ila l-'ibdaa` saf tasi` 'assasi daftar 2",
   "qte": 0,
-  "cover": "covers/153.jpg"
+  "cover": null
  },
  {
   "n": 154,
@@ -1011,7 +997,7 @@
   "n": 156,
   "titre": "min ilalf ila l-ya': assaf al-'awal al-'assasi daftar 1",
   "qte": 0,
-  "cover": "covers/156.jpg"
+  "cover": null
  },
  {
   "n": 157,
@@ -1031,7 +1017,7 @@
   "n": 159,
   "titre": "Montessori En Arabe - Pour Lire et Ecrire",
   "qte": 0,
-  "cover": "covers/159.jpg"
+  "cover": null
  },
  {
   "n": 160,
@@ -1043,61 +1029,61 @@
   "n": 161,
   "titre": "Niveau 1 Compréhension et Expression ( 6,7 ans)",
   "qte": 0,
-  "cover": "covers/161.jpg"
+  "cover": null
  },
  {
   "n": 162,
   "titre": "Niveau 1 Grammaire, Conjugaison et Dictee ( 6,7 ans)",
   "qte": 0,
-  "cover": "covers/162.jpg"
+  "cover": null
  },
  {
   "n": 163,
   "titre": "Niveau 2 Compréhension et Expression (7,8 ans)",
   "qte": 0,
-  "cover": "covers/163.jpg"
+  "cover": null
  },
  {
   "n": 164,
   "titre": "Niveau 2 Grammaire, Conjugaison et Dictee (7,8 ans)",
   "qte": 0,
-  "cover": "covers/164.jpg"
+  "cover": null
  },
  {
   "n": 165,
   "titre": "Niveau 3 Compréhension et Expression ( 8,9 ans)",
   "qte": 0,
-  "cover": "covers/165.jpg"
+  "cover": null
  },
  {
   "n": 166,
   "titre": "Niveau 4 Compréhension et Expression ( 9,10 ans)",
   "qte": 0,
-  "cover": "covers/166.jpg"
+  "cover": null
  },
  {
   "n": 167,
   "titre": "Niveau 4 Grammaire, Conjugaison et Dictee ( 9,10 ans)",
   "qte": 0,
-  "cover": "covers/167.jpg"
+  "cover": null
  },
  {
   "n": 168,
   "titre": "Niveau 5 Compréhension et Expression ( 10,11 ans)",
   "qte": 0,
-  "cover": "covers/168.jpg"
+  "cover": null
  },
  {
   "n": 169,
   "titre": "Niveau 5 Grammaire, Conjugaison et Dictee ( 10,11 ans)",
   "qte": 0,
-  "cover": "covers/169.jpg"
+  "cover": null
  },
  {
   "n": 170,
   "titre": "Niveau 6 Compréhension et Expression ( 11,12 ans)",
   "qte": 0,
-  "cover": "covers/170.jpg"
+  "cover": null
  },
  {
   "n": 171,
@@ -1123,14 +1109,14 @@
   "n": 174,
   "titre": "Oxford children's visual Dictionary / Qamus Oxford al basariy lil'atfal : Anglais-Arabe",
   "qte": 0,
-  "cover": "covers/174.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 175,
   "titre": "Paddington fi al hadiqah (Arabe) (Paddington jardine)",
   "qte": 0,
-  "cover": "covers/175.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
@@ -1144,42 +1130,42 @@
   "n": 177,
   "titre": "Princesse - meilleur coloriage - enfant",
   "qte": 0,
-  "cover": "covers/177.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 178,
   "titre": "Princesse - meilleur coloriage - s'habiller et jouer",
   "qte": 0,
-  "cover": "covers/178.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 179,
   "titre": "Princesse - s'habiller pour impressioner",
   "qte": 0,
-  "cover": "covers/179.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 180,
   "titre": "Princesse sofia (angl.arabe)",
   "qte": 0,
-  "cover": "covers/180.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 181,
   "titre": "Princesses - Du bon gâteau!",
   "qte": 0,
-  "cover": "covers/181.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 182,
   "titre": "Qamusi al'awwal bil suwar (Mon premier dictionnaire en images)",
   "qte": 0,
-  "cover": "covers/182.jpg"
+  "cover": null
  },
  {
   "n": 183,
@@ -1220,21 +1206,21 @@
   "n": 188,
   "titre": "Red Rock / Al sakhratu al hamra' (Anglais-Arabe) (Le rocher rouge)",
   "qte": 0,
-  "cover": "covers/188.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 189,
   "titre": "Serrez vos ceintures - coloriage - couverture brillante",
   "qte": 0,
-  "cover": "covers/189.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 190,
   "titre": "shajarat al defla / Le Laurier",
   "qte": 0,
-  "cover": "covers/190.jpg"
+  "cover": null
  },
  {
   "n": 191,
@@ -1253,14 +1239,14 @@
   "n": 193,
   "titre": "Tale of Tala / L'Histoire de Tala",
   "qte": 0,
-  "cover": "covers/193.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 194,
   "titre": "The Third Sex",
   "qte": 0,
-  "cover": "covers/194.jpg"
+  "cover": null
  },
  {
   "n": 195,
@@ -1278,38 +1264,38 @@
   "n": 197,
   "titre": "Un Homme de satin - Rajol min satin",
   "qte": 0,
-  "cover": "covers/197.jpg"
+  "cover": null
  },
  {
   "n": 198,
   "titre": "Une femme comme elle - imraa MelahaOUVRAGE ARABE",
   "qte": 0,
-  "cover": "covers/198.jpg"
+  "cover": null
  },
  {
   "n": 199,
   "titre": "Vignoble sur la piste - Nouvelle édition - Karem ala dareb - Taba jadidaOUVRAGE ARABE",
   "qte": 0,
-  "cover": "covers/199.jpg"
+  "cover": null
  },
  {
   "n": 200,
   "titre": "Wasafat chahiyah men matbakh al kassr (Arabe) (Les recettes de la cuisine du palais)",
   "qte": 0,
-  "cover": "covers/200.jpg"
+  "cover": null
  },
  {
   "n": 201,
   "titre": "Where's Toto / 'Ayna khtafa Toto (Anglais-Arabe) (Où est Toto )",
   "qte": 0,
-  "cover": "covers/201.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 202,
   "titre": "Winnie the Pooh : 'Afdal men al aasal (Arabe) (Winnie l'Ourson : Mieux que le miel )",
   "qte": 0,
-  "cover": "covers/202.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
@@ -1414,7 +1400,7 @@
   "n": 219,
   "titre": "À la découverte des formes (Arabe) - Luaabat al bahith aan al 'ashkal",
   "qte": 0,
-  "cover": "covers/219.jpg",
+  "cover": null,
   "pub": "J"
  },
  {

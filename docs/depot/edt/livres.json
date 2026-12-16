@@ -95,7 +95,7 @@
   "n": 16,
   "titre": "Dico du débutant - qamous al moubtadi",
   "qte": 0,
-  "cover": "covers/016.jpg"
+  "cover": null
  },
  {
   "n": 17,
@@ -308,13 +308,13 @@
   "n": 50,
   "titre": "Mon guide omra au féminin",
   "qte": 0,
-  "cover": "covers/050.jpg"
+  "cover": null
  },
  {
   "n": 51,
   "titre": "Mon guide omra édition enfants",
   "qte": 0,
-  "cover": "covers/051.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
@@ -418,7 +418,7 @@
   "n": 67,
   "titre": "Reconnaître l'authenticité du sahih al boukhâri , un devoir pour chaque musulman",
   "qte": 0,
-  "cover": "covers/067.jpg"
+  "cover": null
  },
  {
   "n": 68,
@@ -503,7 +503,7 @@
   "n": 81,
   "titre": "Wij, kinderen van Gaza",
   "qte": 0,
-  "cover": "covers/081.jpg"
+  "cover": null
  },
  {
   "n": 82,

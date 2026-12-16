@@ -27,7 +27,7 @@
   "n": 5,
   "titre": "33 méthodes pour éviter la mort",
   "qte": 0,
-  "cover": "covers/s679515.jpg"
+  "cover": null
  },
  {
   "n": 6,
@@ -39,31 +39,31 @@
   "n": 7,
   "titre": "Banlieues insurrection ou ras le bol",
   "qte": 0,
-  "cover": "covers/s665311.jpg"
+  "cover": null
  },
  {
   "n": 8,
   "titre": "Banlieues vertes : Faire converger le social et l'écologie dans les quartiers populaires",
   "qte": 0,
-  "cover": "covers/s667196.jpg"
+  "cover": null
  },
  {
   "n": 9,
   "titre": "Comment lire l'étiquette d'un aliment et reconnaître faux produits naturels et vrais produits chimiques !",
   "qte": 0,
-  "cover": "covers/s687257.jpg"
+  "cover": null
  },
  {
   "n": 10,
   "titre": "Comment se défendre de son propre avocat : Dix conseils (presque) gratuits (pour une fois !)",
   "qte": 0,
-  "cover": "covers/s685625.jpg"
+  "cover": null
  },
  {
   "n": 11,
   "titre": "DAECH : L'état de la Barbarie",
   "qte": 0,
-  "cover": "covers/s681696.jpg"
+  "cover": null
  },
  {
   "n": 12,
@@ -75,7 +75,7 @@
   "n": 13,
   "titre": "Education et vivre ensemble",
   "qte": 0,
-  "cover": "covers/s686120.jpg"
+  "cover": null
  },
  {
   "n": 14,
@@ -87,13 +87,13 @@
   "n": 15,
   "titre": "Gerard philipe murmure d un ange",
   "qte": 0,
-  "cover": "covers/s665331.jpg"
+  "cover": null
  },
  {
   "n": 16,
   "titre": "hierarchie initiatique",
   "qte": 0,
-  "cover": "covers/s708110.jpg"
+  "cover": null
  },
  {
   "n": 18,
@@ -105,25 +105,25 @@
   "n": 19,
   "titre": "La Banque mondiale dans la réduction de la faim et de l'extrême pauvreté",
   "qte": 0,
-  "cover": "covers/s679263.jpg"
+  "cover": null
  },
  {
   "n": 20,
   "titre": "La Route des consuls : Les territoires de la diplomatie à Tunis",
   "qte": 0,
-  "cover": "covers/s683507.jpg"
+  "cover": null
  },
  {
   "n": 21,
   "titre": "Le Gaston Couté : Merle du peuple",
   "qte": 0,
-  "cover": "covers/s665276.jpg"
+  "cover": null
  },
  {
   "n": 22,
   "titre": "Le Roman d'Abd el-Kader",
   "qte": 0,
-  "cover": "covers/s684236.jpg"
+  "cover": null
  },
  {
   "n": 23,
@@ -141,7 +141,7 @@
   "n": 25,
   "titre": "Mission Djihad",
   "qte": 0,
-  "cover": "covers/s685469.jpg"
+  "cover": null
  },
  {
   "n": 26,
@@ -153,13 +153,13 @@
   "n": 27,
   "titre": "Penser le sensible tome 1 : L'organisation",
   "qte": 0,
-  "cover": "covers/s686643.jpg"
+  "cover": null
  },
  {
   "n": 28,
   "titre": "Penser le sensible Tome 2 : La génération",
   "qte": 0,
-  "cover": "covers/s687487.jpg"
+  "cover": null
  },
  {
   "n": 29,
@@ -171,19 +171,19 @@
   "n": 30,
   "titre": "Pourquoi j'ai cessé d'être islamiste : Itinéraire au coeur de l'islam en France",
   "qte": 0,
-  "cover": "covers/s681697.jpg"
+  "cover": null
  },
  {
   "n": 31,
   "titre": "Pourquoi je suis SYNDICALISTE",
   "qte": 0,
-  "cover": "covers/s685623.jpg"
+  "cover": null
  },
  {
   "n": 32,
   "titre": "Pourquoi je suis écologiste",
   "qte": 0,
-  "cover": "covers/s690417.jpg"
+  "cover": null
  },
  {
   "n": 33,
@@ -219,6 +219,6 @@
   "n": 38,
   "titre": "Syrie documents secrets d'une guerre programmée",
   "qte": 0,
-  "cover": "covers/s690714.jpg"
+  "cover": null
  }
 ]

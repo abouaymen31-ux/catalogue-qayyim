@@ -69,7 +69,7 @@
   "n": 12,
   "titre": "Grammaire simplifiée (ar)",
   "qte": 0,
-  "cover": "covers/s701612.jpg"
+  "cover": null
  },
  {
   "n": 13,
@@ -83,12 +83,6 @@
   "titre": "J'apprends l'arabe (niveau 2)",
   "qte": 0,
   "cover": "covers/s701611.jpg"
- },
- {
-  "n": 15,
-  "titre": "Khatim an nabiyine",
-  "qte": 0,
-  "cover": "covers/s701609.jpg"
  },
  {
   "n": 16,

@@ -94,26 +94,26 @@
   "n": 16,
   "titre": "La chahada série pilier de l'Islam",
   "qte": 0,
-  "cover": "covers/s705173.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 17,
   "titre": "La zakat",
   "qte": 0,
-  "cover": "covers/s705171.jpg"
+  "cover": null
  },
  {
   "n": 18,
   "titre": "Mon petit pélerinage",
   "qte": 0,
-  "cover": "covers/s705172.jpg"
+  "cover": null
  },
  {
   "n": 19,
   "titre": "Omra moubaraka - Guide complet d'invocations",
   "qte": 0,
-  "cover": "covers/s707528.jpg"
+  "cover": null
  },
  {
   "n": 20,
@@ -125,12 +125,12 @@
   "n": 21,
   "titre": "Une fête pour ma prière - fille",
   "qte": 0,
-  "cover": "covers/s705170.jpg"
+  "cover": null
  },
  {
   "n": 22,
   "titre": "Une fête pour ma prière - garçon",
   "qte": 0,
-  "cover": "covers/s705169.jpg"
+  "cover": null
  }
 ]

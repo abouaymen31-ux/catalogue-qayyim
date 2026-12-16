@@ -81,7 +81,7 @@
   "n": 14,
   "titre": "L'Éthique du Musulman - Les Fondements de la Morale - Mohammad Al Ghazali",
   "qte": 0,
-  "cover": "covers/014.jpg"
+  "cover": "covers/s688402.jpg"
  },
  {
   "n": 15,
@@ -288,12 +288,6 @@
   "cover": "covers/s683147.jpg"
  },
  {
-  "n": 51,
-  "titre": "L'éthique du muslman - les fondements de la morale",
-  "qte": 0,
-  "cover": "covers/s688402.jpg"
- },
- {
   "n": 52,
   "titre": "La bienfaisance envers les père et mère - Ou les règles de la piété filiale en islam",
   "qte": 0,
@@ -336,12 +330,6 @@
   "cover": "covers/s683060.jpg"
  },
  {
-  "n": 62,
-  "titre": "Le projet de renaissance Arabe - Lecture critique",
-  "qte": 0,
-  "cover": "covers/s701961.jpg"
- },
- {
   "n": 63,
   "titre": "Le péché du pape - Contre l'afrique (nouvelle édition)",
   "qte": 0,
@@ -375,7 +363,7 @@
   "n": 73,
   "titre": "Sahîh al-boukhârî - collection des 5 tomes (arabe - français)",
   "qte": 0,
-  "cover": "covers/s667287.jpg"
+  "cover": null
  },
  {
   "n": 74,

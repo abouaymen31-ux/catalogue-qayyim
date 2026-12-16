@@ -38,7 +38,7 @@
   "n": 6,
   "titre": "Mouslim quizz : 101 questions/réponses sur les prophétes",
   "qte": 0,
-  "cover": "covers/006.jpg"
+  "cover": null
  },
  {
   "n": 7,
@@ -50,7 +50,7 @@
   "n": 8,
   "titre": "Mouslim quizz: 101 questions/réponses sur le Prophète",
   "qte": 0,
-  "cover": "covers/008.jpg",
+  "cover": null,
   "pub": "J"
  }
 ]

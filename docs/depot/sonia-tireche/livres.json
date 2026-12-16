@@ -56,7 +56,7 @@
   "n": 9,
   "titre": "Mon calendrier défi des houroufs",
   "qte": 0,
-  "cover": "covers/009.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
@@ -69,6 +69,6 @@
   "n": 11,
   "titre": "Tome 2 remplacé par 9782956820086 - l'abécédaire arabe à toucher",
   "qte": 0,
-  "cover": "covers/011.jpg"
+  "cover": null
  }
 ]

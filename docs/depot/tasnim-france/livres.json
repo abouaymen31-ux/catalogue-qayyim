@@ -17,7 +17,7 @@
   "n": 3,
   "titre": "Jeu d'empliage",
   "qte": 0,
-  "cover": "covers/003.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
@@ -31,7 +31,7 @@
   "n": 5,
   "titre": "Les rites du hajj",
   "qte": 0,
-  "cover": "covers/005.jpg"
+  "cover": null
  },
  {
   "n": 6,
@@ -44,21 +44,21 @@
   "n": 7,
   "titre": "Ma mosquée à encastrement",
   "qte": 0,
-  "cover": "covers/007.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 8,
   "titre": "Ma première tablette d'activité",
   "qte": 0,
-  "cover": "covers/008.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 9,
   "titre": "Ma rampe de voiture",
   "qte": 0,
-  "cover": "covers/009.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
@@ -105,7 +105,7 @@
   "n": 16,
   "titre": "Mon petit train en bois",
   "qte": 0,
-  "cover": "covers/016.jpg",
+  "cover": null,
   "pub": "J"
  },
  {

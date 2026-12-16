@@ -9,7 +9,7 @@
   "n": 2,
   "titre": "Abrégé du Sahih Moslim (Bilingue)",
   "qte": 0,
-  "cover": "covers/002.jpg"
+  "cover": null
  },
  {
   "n": 3,
@@ -45,7 +45,7 @@
   "n": 8,
   "titre": "Femme musulmane entre l'emancipation du Coran et les restrictions juristes",
   "qte": 0,
-  "cover": "covers/008.jpg"
+  "cover": null
  },
  {
   "n": 9,
@@ -57,7 +57,7 @@
   "n": 10,
   "titre": "Islam capitalisme et marxisme",
   "qte": 0,
-  "cover": "covers/010.jpg"
+  "cover": null
  },
  {
   "n": 11,
@@ -69,7 +69,7 @@
   "n": 12,
   "titre": "La justice sociale en Islam",
   "qte": 0,
-  "cover": "covers/012.jpg"
+  "cover": null
  },
  {
   "n": 13,
@@ -153,13 +153,13 @@
   "n": 26,
   "titre": "Quelques mystères du Coran",
   "qte": 0,
-  "cover": "covers/026.jpg"
+  "cover": null
  },
  {
   "n": 27,
   "titre": "Secrets et bienfaits des invocations coraniques",
   "qte": 0,
-  "cover": "covers/027.jpg"
+  "cover": null
  },
  {
   "n": 28,

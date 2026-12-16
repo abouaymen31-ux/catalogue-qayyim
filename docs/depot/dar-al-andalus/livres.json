@@ -9,7 +9,7 @@
   "n": 2,
   "titre": "Ibn khaldûn, sa vie, son oeuvre, sa pensée",
   "qte": 0,
-  "cover": "covers/002.jpg"
+  "cover": null
  },
  {
   "n": 3,
@@ -33,7 +33,7 @@
   "n": 6,
   "titre": "My alphabet",
   "qte": 0,
-  "cover": "covers/006.jpg",
+  "cover": null,
   "pub": "J"
  }
 ]

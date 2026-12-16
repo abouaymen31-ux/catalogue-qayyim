@@ -184,7 +184,7 @@
   "n": 29,
   "titre": "Le monothéisme",
   "qte": 0,
-  "cover": "covers/029.jpg"
+  "cover": "covers/s705402.jpg"
  },
  {
   "n": 30,
@@ -209,12 +209,6 @@
   "titre": "Comportement des mémorisateurs du Coran",
   "qte": 0,
   "cover": "covers/033.jpg"
- },
- {
-  "n": 34,
-  "titre": "Les 4 règles",
-  "qte": 0,
-  "cover": "covers/034.jpg"
  },
  {
   "n": 35,
@@ -280,7 +274,7 @@
   "n": 45,
   "titre": "La faiblesse de la croyance à notre époque",
   "qte": 0,
-  "cover": "covers/045.jpg"
+  "cover": "covers/s701311.jpg"
  },
  {
   "n": 46,
@@ -304,7 +298,7 @@
   "n": 49,
   "titre": "40 hadiths d'al-Nawawî (enfants)",
   "qte": 0,
-  "cover": "covers/049.jpg",
+  "cover": "covers/s704661.jpg",
   "pub": "J"
  },
  {
@@ -487,7 +481,7 @@
   "n": 80,
   "titre": "Les œuvres fruits de la science - Al-Badr",
   "qte": 0,
-  "cover": "covers/080.jpg"
+  "cover": "covers/s706562.jpg"
  },
  {
   "n": 81,
@@ -722,7 +716,7 @@
   "n": 124,
   "titre": "Parmi les trésors du noble Qur'an - Al-Abbad",
   "qte": 0,
-  "cover": "covers/124.jpg"
+  "cover": "covers/s701304.jpg"
  },
  {
   "n": 125,
@@ -834,12 +828,6 @@
   "cover": "covers/146.jpg"
  },
  {
-  "n": 147,
-  "titre": "40 hadiths an-nawawi destinés aux enfants et adolescents",
-  "qte": 0,
-  "cover": "covers/s704661.jpg"
- },
- {
   "n": 148,
   "titre": "Al-wassitiyya",
   "qte": 0,
@@ -909,7 +897,7 @@
   "n": 163,
   "titre": "Explication du poème al-miyyah",
   "qte": 0,
-  "cover": "covers/s701437.jpg"
+  "cover": null
  },
  {
   "n": 165,
@@ -923,24 +911,6 @@
   "titre": "L'éthique Des Mémorisateurs Du Coran",
   "qte": 0,
   "cover": "covers/s701317.jpg"
- },
- {
-  "n": 172,
-  "titre": "La croyance le monotheisme, les mœurs et des règles puisées du Coran",
-  "qte": 0,
-  "cover": "covers/s705402.jpg"
- },
- {
-  "n": 173,
-  "titre": "La croyance à notre epoque - ses aspects et comment les soigner",
-  "qte": 0,
-  "cover": "covers/s701311.jpg"
- },
- {
-  "n": 176,
-  "titre": "La nourriture des coeurs et la dissipation des afflictions",
-  "qte": 0,
-  "cover": "covers/s701310.jpg"
  },
  {
   "n": 177,
@@ -976,19 +946,13 @@
   "n": 184,
   "titre": "Le noble quran :juz''amma- aléatoire",
   "qte": 0,
-  "cover": "covers/s701445.jpg"
+  "cover": null
  },
  {
   "n": 192,
   "titre": "Les nobles moralités - minal alif ilal ya: de a à z",
   "qte": 0,
   "cover": "covers/s704660.jpg"
- },
- {
-  "n": 193,
-  "titre": "Les oeuvres fruits de la science",
-  "qte": 0,
-  "cover": "covers/s706562.jpg"
  },
  {
   "n": 194,
@@ -1001,12 +965,6 @@
   "titre": "Moi, la jeune musulmane",
   "qte": 0,
   "cover": "covers/s704991.jpg"
- },
- {
-  "n": 196,
-  "titre": "Parmi les trésors du noble qur'àn - exégèse de certains versets du puissant livre",
-  "qte": 0,
-  "cover": "covers/s701304.jpg"
  },
  {
   "n": 197,

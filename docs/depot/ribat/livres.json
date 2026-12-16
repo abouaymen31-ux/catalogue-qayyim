@@ -171,7 +171,7 @@
   "n": 31,
   "titre": "Héros de l'Islam, les 30 figures les plus inspirantes",
   "qte": 0,
-  "cover": "covers/s697720.jpg"
+  "cover": null
  },
  {
   "n": 32,
@@ -189,7 +189,7 @@
   "n": 34,
   "titre": "La conquête musulmane de l'espagne",
   "qte": 0,
-  "cover": "covers/s691416.jpg"
+  "cover": null
  },
  {
   "n": 35,
@@ -214,7 +214,7 @@
   "n": 39,
   "titre": "Le faucon de quraysh, la vie de 'abd ar-rahmân 1er ou la naissance des omeyyades de cordoue",
   "qte": 0,
-  "cover": "covers/s697718.jpg"
+  "cover": null
  },
  {
   "n": 40,
@@ -232,7 +232,7 @@
   "n": 43,
   "titre": "Le petit livre d'al-quds, jérusalem en Islam",
   "qte": 0,
-  "cover": "covers/s699059.jpg"
+  "cover": null
  },
  {
   "n": 44,
@@ -245,12 +245,6 @@
   "titre": "Le roman des janissaires",
   "qte": 0,
   "cover": "covers/s702779.jpg"
- },
- {
-  "n": 46,
-  "titre": "Le roman des janissaires - une autre histoire de l'empire ottoman",
-  "qte": 0,
-  "cover": "covers/s700722.jpg"
  },
  {
   "n": 47,

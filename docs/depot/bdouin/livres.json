@@ -3,7 +3,7 @@
   "n": 1,
   "titre": "La Famille Foulane - Tome 1",
   "qte": 0,
-  "cover": "covers/001.jpg",
+  "cover": "covers/s701234.jpg",
   "serie": "La Famille Foulane",
   "pub": "J"
  },
@@ -11,7 +11,7 @@
   "n": 2,
   "titre": "La Famille Foulane - Tome 2",
   "qte": 0,
-  "cover": "covers/002.jpg",
+  "cover": "covers/s701236.jpg",
   "serie": "La Famille Foulane",
   "pub": "J"
  },
@@ -35,7 +35,7 @@
   "n": 5,
   "titre": "La Famille Foulane - Tome 5",
   "qte": 0,
-  "cover": "covers/005.jpg",
+  "cover": "covers/s701232.jpg",
   "serie": "La Famille Foulane",
   "pub": "J"
  },
@@ -401,21 +401,7 @@
   "n": 54,
   "titre": "Darsschool livret 4",
   "qte": 0,
-  "cover": "covers/s691044.jpg"
- },
- {
-  "n": 55,
-  "titre": "Famille Foulane - T.1 LE ROBOT",
-  "qte": 0,
-  "cover": "covers/s701234.jpg",
-  "pub": "J"
- },
- {
-  "n": 56,
-  "titre": "Famille foulane - T.2 Camping",
-  "qte": 0,
-  "cover": "covers/s701236.jpg",
-  "pub": "J"
+  "cover": null
  },
  {
   "n": 57,
@@ -429,13 +415,6 @@
   "titre": "Famille Foulane - T.4 Des récréation pleine d'histoire",
   "qte": 0,
   "cover": "covers/s701235.jpg",
-  "pub": "J"
- },
- {
-  "n": 59,
-  "titre": "Famille foulane - T.5 ça glisse !",
-  "qte": 0,
-  "cover": "covers/s701232.jpg",
   "pub": "J"
  },
  {
@@ -496,25 +475,6 @@
   "cover": "covers/s708638.jpg"
  },
  {
-  "n": 69,
-  "titre": "L'Agence règle tout - T1 - Mauvaise influence",
-  "qte": 0,
-  "cover": "covers/s704414.jpg",
-  "pub": "J"
- },
- {
-  "n": 70,
-  "titre": "L'Agence règle tout - T2 - Le sorcier des marécages",
-  "qte": 0,
-  "cover": "covers/s704412.jpg"
- },
- {
-  "n": 71,
-  "titre": "L'Agence règle tout - T3 - Les harceleurs",
-  "qte": 0,
-  "cover": "covers/s704413.jpg"
- },
- {
   "n": 72,
   "titre": "L'Agence règle tout - T4 - L'islamophobe",
   "qte": 0,
@@ -559,7 +519,7 @@
   "n": 79,
   "titre": "Pack 3 \"Walad Et Binti\" les BD au format XXL",
   "qte": 0,
-  "cover": "covers/s706660.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
@@ -572,21 +532,21 @@
   "n": 81,
   "titre": "Pack 9 famille foulane",
   "qte": 0,
-  "cover": "covers/s701943.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 82,
   "titre": "PACK AWLAD (Avec Abonnement AWLAD SCHOOL)",
   "qte": 0,
-  "cover": "covers/s707241.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 83,
   "titre": "Pack foulane 10 + 11",
   "qte": 0,
-  "cover": "covers/s704267.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
@@ -600,7 +560,7 @@
   "n": 85,
   "titre": "Pack guide",
   "qte": 0,
-  "cover": "covers/s707243.jpg",
+  "cover": null,
   "pub": "J"
  },
  {

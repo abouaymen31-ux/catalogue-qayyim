@@ -3,19 +3,19 @@
   "n": 1,
   "titre": "AKFADOU un an avec le colonel Amirouche",
   "qte": 0,
-  "cover": "covers/001.jpg"
+  "cover": null
  },
  {
   "n": 2,
   "titre": "Al Qaida au Maghreb Islamique",
   "qte": 0,
-  "cover": "covers/002.jpg"
+  "cover": null
  },
  {
   "n": 3,
   "titre": "Algérie les rappels de l'histoire",
   "qte": 0,
-  "cover": "covers/003.jpg"
+  "cover": null
  },
  {
   "n": 4,
@@ -27,7 +27,7 @@
   "n": 5,
   "titre": "An icelandic dream",
   "qte": 0,
-  "cover": "covers/005.jpg"
+  "cover": null
  },
  {
   "n": 6,
@@ -51,13 +51,13 @@
   "n": 9,
   "titre": "Champ de mots, (Ce)",
   "qte": 0,
-  "cover": "covers/009.jpg"
+  "cover": null
  },
  {
   "n": 10,
   "titre": "Chemin de traverse",
   "qte": 0,
-  "cover": "covers/010.jpg"
+  "cover": null
  },
  {
   "n": 11,
@@ -69,7 +69,7 @@
   "n": 12,
   "titre": "De la Numidie à l'Algérie gradeurs et ruptures",
   "qte": 0,
-  "cover": "covers/012.jpg"
+  "cover": null
  },
  {
   "n": 13,
@@ -117,7 +117,7 @@
   "n": 20,
   "titre": "Dzayer, Alger: Ville portée, ville rêvée, imaginée",
   "qte": 0,
-  "cover": "covers/020.jpg"
+  "cover": null
  },
  {
   "n": 21,
@@ -147,13 +147,13 @@
   "n": 25,
   "titre": "Esthétique de boucher",
   "qte": 0,
-  "cover": "covers/025.jpg"
+  "cover": null
  },
  {
   "n": 26,
   "titre": "Et L'Ombre Assassine La Lumière",
   "qte": 0,
-  "cover": "covers/026.jpg"
+  "cover": null
  },
  {
   "n": 27,
@@ -171,7 +171,7 @@
   "n": 29,
   "titre": "Grangaud d'Alger à El-Djazair",
   "qte": 0,
-  "cover": "covers/029.jpg"
+  "cover": null
  },
  {
   "n": 30,
@@ -195,31 +195,31 @@
   "n": 33,
   "titre": "Ils Ont Défié L'Empire",
   "qte": 0,
-  "cover": "covers/033.jpg"
+  "cover": null
  },
  {
   "n": 34,
   "titre": "Introduction à l'analyse démographique",
   "qte": 0,
-  "cover": "covers/034.jpg"
+  "cover": null
  },
  {
   "n": 35,
   "titre": "Introduction à l'étude de droit constitutionnel algérien",
   "qte": 0,
-  "cover": "covers/035.jpg"
+  "cover": null
  },
  {
   "n": 36,
   "titre": "Je brûlerai la mer",
   "qte": 0,
-  "cover": "covers/036.jpg"
+  "cover": null
  },
  {
   "n": 37,
   "titre": "Jean Amrouche l'éternel exilé",
   "qte": 0,
-  "cover": "covers/037.jpg"
+  "cover": null
  },
  {
   "n": 38,
@@ -249,19 +249,19 @@
   "n": 42,
   "titre": "L'Art en Algérie,",
   "qte": 0,
-  "cover": "covers/042.jpg"
+  "cover": null
  },
  {
   "n": 43,
   "titre": "L'Autre rive du paradis,",
   "qte": 0,
-  "cover": "covers/043.jpg"
+  "cover": null
  },
  {
   "n": 44,
   "titre": "L'Autre versant,",
   "qte": 0,
-  "cover": "covers/044.jpg"
+  "cover": null
  },
  {
   "n": 45,
@@ -279,7 +279,7 @@
   "n": 47,
   "titre": "L'éclaircie",
   "qte": 0,
-  "cover": "covers/047.jpg"
+  "cover": null
  },
  {
   "n": 48,
@@ -291,13 +291,13 @@
   "n": 49,
   "titre": "La 7 eme wilaya,",
   "qte": 0,
-  "cover": "covers/049.jpg"
+  "cover": null
  },
  {
   "n": 50,
   "titre": "La belle et le poète,",
   "qte": 0,
-  "cover": "covers/050.jpg"
+  "cover": null
  },
  {
   "n": 51,
@@ -309,37 +309,37 @@
   "n": 52,
   "titre": "La Dette extérieure de l' Algé",
   "qte": 0,
-  "cover": "covers/052.jpg"
+  "cover": null
  },
  {
   "n": 53,
   "titre": "La Femme en clair-obscur,",
   "qte": 0,
-  "cover": "covers/053.jpg"
+  "cover": null
  },
  {
   "n": 54,
   "titre": "La Fenêtre rouge,",
   "qte": 0,
-  "cover": "covers/054.jpg"
+  "cover": null
  },
  {
   "n": 55,
   "titre": "La Mort à Paris,",
   "qte": 0,
-  "cover": "covers/055.jpg"
+  "cover": null
  },
  {
   "n": 56,
   "titre": "La pétaudière",
   "qte": 0,
-  "cover": "covers/056.jpg"
+  "cover": null
  },
  {
   "n": 57,
   "titre": "La Rivale mystérieuse,",
   "qte": 0,
-  "cover": "covers/057.jpg"
+  "cover": null
  },
  {
   "n": 58,
@@ -363,7 +363,7 @@
   "n": 61,
   "titre": "La Voie des Ancetres",
   "qte": 0,
-  "cover": "covers/061.jpg"
+  "cover": null
  },
  {
   "n": 62,
@@ -375,7 +375,7 @@
   "n": 63,
   "titre": "Le comédien",
   "qte": 0,
-  "cover": "covers/063.jpg"
+  "cover": null
  },
  {
   "n": 64,
@@ -399,25 +399,25 @@
   "n": 67,
   "titre": "Le Geant aux yeux bleus,",
   "qte": 0,
-  "cover": "covers/067.jpg"
+  "cover": null
  },
  {
   "n": 68,
   "titre": "Le Lutin curieux qui voulait aller dans la lune,",
   "qte": 0,
-  "cover": "covers/068.jpg"
+  "cover": null
  },
  {
   "n": 69,
   "titre": "Le Monde en crise, - Dérives de la finance, (Les)",
   "qte": 0,
-  "cover": "covers/069.jpg"
+  "cover": null
  },
  {
   "n": 70,
   "titre": "Le Prince et le cheval enchanté,",
   "qte": 0,
-  "cover": "covers/070.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
@@ -436,7 +436,7 @@
   "n": 73,
   "titre": "Le Retour du silence,",
   "qte": 0,
-  "cover": "covers/073.jpg"
+  "cover": null
  },
  {
   "n": 74,
@@ -508,26 +508,26 @@
   "n": 85,
   "titre": "M'hammed Boukhobza",
   "qte": 0,
-  "cover": "covers/085.jpg"
+  "cover": null
  },
  {
   "n": 86,
   "titre": "Malek le petit fennec du marché",
   "qte": 0,
-  "cover": "covers/086.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 87,
   "titre": "Mammeri",
   "qte": 0,
-  "cover": "covers/087.jpg"
+  "cover": null
  },
  {
   "n": 88,
   "titre": "Mohamed Belkheir poème d'amour et de guerre",
   "qte": 0,
-  "cover": "covers/088.jpg"
+  "cover": null
  },
  {
   "n": 89,
@@ -539,13 +539,13 @@
   "n": 90,
   "titre": "Mutations socio-culturelles en algérie",
   "qte": 0,
-  "cover": "covers/090.jpg"
+  "cover": null
  },
  {
   "n": 91,
   "titre": "Mémoires - Tome 1 : Les contours d'une vie (1929-1979)",
   "qte": 0,
-  "cover": "covers/091.jpg"
+  "cover": null
  },
  {
   "n": 92,
@@ -569,7 +569,7 @@
   "n": 95,
   "titre": "Post-Scriptum",
   "qte": 0,
-  "cover": "covers/095.jpg"
+  "cover": null
  },
  {
   "n": 96,
@@ -581,13 +581,13 @@
   "n": 97,
   "titre": "Quand les voiles se lèvent",
   "qte": 0,
-  "cover": "covers/097.jpg"
+  "cover": null
  },
  {
   "n": 98,
   "titre": "Question d'etat",
   "qte": 0,
-  "cover": "covers/098.jpg"
+  "cover": null
  },
  {
   "n": 99,
@@ -605,13 +605,13 @@
   "n": 101,
   "titre": "Rien q'une empreinte digitale",
   "qte": 0,
-  "cover": "covers/101.jpg"
+  "cover": null
  },
  {
   "n": 102,
   "titre": "Roses de printemps et feuilles d'automne",
   "qte": 0,
-  "cover": "covers/102.jpg"
+  "cover": null
  },
  {
   "n": 103,
@@ -623,7 +623,7 @@
   "n": 104,
   "titre": "Sahara occidental, Que veut l' ONU",
   "qte": 0,
-  "cover": "covers/104.jpg"
+  "cover": null
  },
  {
   "n": 105,
@@ -636,13 +636,13 @@
   "n": 106,
   "titre": "Samia, la marginale",
   "qte": 0,
-  "cover": "covers/106.jpg"
+  "cover": null
  },
  {
   "n": 107,
   "titre": "Seigneur triste, la jeune fille et les mois de l'année",
   "qte": 0,
-  "cover": "covers/107.jpg"
+  "cover": null
  },
  {
   "n": 108,
@@ -654,7 +654,7 @@
   "n": 109,
   "titre": "Si salah : mystère et vérités",
   "qte": 0,
-  "cover": "covers/109.jpg"
+  "cover": null
  },
  {
   "n": 110,
@@ -666,7 +666,7 @@
   "n": 111,
   "titre": "Sur les allées de ma mémoire",
   "qte": 0,
-  "cover": "covers/111.jpg"
+  "cover": null
  },
  {
   "n": 112,
@@ -678,7 +678,7 @@
   "n": 113,
   "titre": "Tom L'Atome et le Big-Bang",
   "qte": 0,
-  "cover": "covers/113.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
@@ -691,7 +691,7 @@
   "n": 115,
   "titre": "Un dernier voeu avant l'aube",
   "qte": 0,
-  "cover": "covers/115.jpg"
+  "cover": null
  },
  {
   "n": 116,

@@ -3,13 +3,13 @@
   "n": 1,
   "titre": "Comme dans un film",
   "qte": 0,
-  "cover": "covers/001.jpg"
+  "cover": null
  },
  {
   "n": 2,
   "titre": "L'Islam, religion universelle",
   "qte": 0,
-  "cover": "covers/002.jpg"
+  "cover": null
  },
  {
   "n": 3,
@@ -27,7 +27,7 @@
   "n": 5,
   "titre": "Les evangélistes à l'assaut de",
   "qte": 0,
-  "cover": "covers/005.jpg"
+  "cover": null
  },
  {
   "n": 6,
@@ -39,6 +39,6 @@
   "n": 7,
   "titre": "Les Versets authentiques",
   "qte": 0,
-  "cover": "covers/007.jpg"
+  "cover": null
  }
 ]

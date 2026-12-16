@@ -564,12 +564,6 @@
   "cat": "Livres"
  },
  {
-  "slug": "afpi",
-  "nom": "Afpi",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
   "slug": "autopublie",
   "nom": "Autopublié",
   "rempli": true,
@@ -1260,24 +1254,6 @@
   "cat": "Livres"
  },
  {
-  "slug": "3-petits-points",
-  "nom": "3 Petits Points",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "afrique-orient",
-  "nom": "Afrique Orient",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "afrodya",
-  "nom": "Afrodya",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
   "slug": "akhira",
   "nom": "Akhira",
   "rempli": true,
@@ -1394,12 +1370,6 @@
  {
   "slug": "dar-najd",
   "nom": "Dar Najd",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "digital-future",
-  "nom": "Digital Future",
   "rempli": true,
   "cat": "Livres"
  },

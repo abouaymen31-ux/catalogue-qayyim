@@ -141,7 +141,7 @@
   "n": 24,
   "titre": "La prédication de l'Islam - Sir Thomas W.Arnold",
   "qte": 0,
-  "cover": "covers/024.jpg"
+  "cover": "covers/s699120.jpg"
  },
  {
   "n": 25,
@@ -363,7 +363,7 @@
   "n": 61,
   "titre": "Activité de da‘wa islamiyya en France et les problèmes annexes - Muhammad Hamidullah",
   "qte": 0,
-  "cover": "covers/061.jpg"
+  "cover": "covers/s700478.jpg"
  },
  {
   "n": 62,
@@ -961,12 +961,6 @@
   "cover": "covers/160.jpg"
  },
  {
-  "n": 162,
-  "titre": "Activite de daawa islamiya en france et les problemes annexes",
-  "qte": 0,
-  "cover": "covers/s700478.jpg"
- },
- {
   "n": 166,
   "titre": "Bougies pour éclairer le jour : autour du débat contemporain religion-athéisme sur la question de l'existence de dieu",
   "qte": 0,
@@ -994,7 +988,7 @@
   "n": 174,
   "titre": "Etude sur le celibat musulman : vers un celibat force pour tous",
   "qte": 0,
-  "cover": "covers/s698877.jpg"
+  "cover": null
  },
  {
   "n": 176,
@@ -1017,18 +1011,6 @@
  {
   "n": 192,
   "titre": "La Mère des cités de Sayyid Al-Furâtî",
-  "qte": 0,
-  "cover": "covers/s699390.jpg"
- },
- {
-  "n": 195,
-  "titre": "La prédication de l'islam, une histoire de la propagation de la foi musulmane",
-  "qte": 0,
-  "cover": "covers/s699120.jpg"
- },
- {
-  "n": 199,
-  "titre": "La vie d'un aveugle",
   "qte": 0,
   "cover": null
  },
@@ -1054,7 +1036,7 @@
   "n": 208,
   "titre": "Les Cles du Coran : Shaykh Taha Jabir Al Alwani",
   "qte": 0,
-  "cover": "covers/s698876.jpg"
+  "cover": null
  },
  {
   "n": 212,
@@ -1065,12 +1047,6 @@
  {
   "n": 216,
   "titre": "Méditations",
-  "qte": 0,
-  "cover": null
- },
- {
-  "n": 217,
-  "titre": "Mémoires d'abdel krim",
   "qte": 0,
   "cover": null
  },
@@ -1099,20 +1075,8 @@
   "cover": "covers/s700125.jpg"
  },
  {
-  "n": 224,
-  "titre": "Que sais-je de l'Islam",
-  "qte": 0,
-  "cover": null
- },
- {
   "n": 225,
   "titre": "Quelques rayons de la lumière de l'Islam",
-  "qte": 0,
-  "cover": null
- },
- {
-  "n": 226,
-  "titre": "Rayons de lumière islamique",
   "qte": 0,
   "cover": null
  },

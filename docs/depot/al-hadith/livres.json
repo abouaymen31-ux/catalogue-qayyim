@@ -1604,7 +1604,7 @@
   "n": 259,
   "titre": "99 noms d'Allah - mieux le conaître pour mieux l'adorer",
   "qte": 0,
-  "cover": "covers/s700086.jpg"
+  "cover": null
  },
  {
   "n": 260,
@@ -1640,7 +1640,7 @@
   "n": 268,
   "titre": "Arc-en-ciel 6",
   "qte": 0,
-  "cover": "covers/s701524.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
@@ -1653,7 +1653,7 @@
   "n": 271,
   "titre": "Cahier d'écriture 21x29,7cm avec la marge à droite pour écrire en arabe (64 pages)",
   "qte": 0,
-  "cover": "covers/s700073.jpg"
+  "cover": null
  },
  {
   "n": 272,
@@ -1665,7 +1665,7 @@
   "n": 273,
   "titre": "Cheminer vers Allah",
   "qte": 0,
-  "cover": "covers/s705146.jpg"
+  "cover": null
  },
  {
   "n": 277,
@@ -1732,7 +1732,7 @@
   "n": 288,
   "titre": "Juz amma - blanc - avec la sourate al-fatiha et le verset du trône",
   "qte": 0,
-  "cover": "covers/s704301.jpg"
+  "cover": null
  },
  {
   "n": 290,
@@ -1744,7 +1744,7 @@
   "n": 291,
   "titre": "L'amour du pouvoir",
   "qte": 0,
-  "cover": "covers/s702395.jpg"
+  "cover": null
  },
  {
   "n": 293,
@@ -1949,7 +1949,7 @@
   "n": 343,
   "titre": "Le preche, obligation religieuse et devoir citoyen",
   "qte": 0,
-  "cover": "covers/s698822.jpg"
+  "cover": null
  },
  {
   "n": 344,
@@ -1980,12 +1980,6 @@
   "titre": "Les causes du retard des musulmans",
   "qte": 0,
   "cover": "covers/s698767.jpg"
- },
- {
-  "n": 349,
-  "titre": "Les coranistes",
-  "qte": 0,
-  "cover": "covers/s698785.jpg"
  },
  {
   "n": 351,

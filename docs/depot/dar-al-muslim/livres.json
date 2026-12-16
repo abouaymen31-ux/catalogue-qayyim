@@ -45,7 +45,7 @@
   "n": 8,
   "titre": "La Révélation du Saint Coran - Shaykh Muqbil Al-Wadi'y",
   "qte": 0,
-  "cover": "covers/008.jpg"
+  "cover": "covers/s704544.jpg"
  },
  {
   "n": 9,
@@ -154,7 +154,7 @@
   "n": 26,
   "titre": "Commentaire du livre les leçons importantes - Cheikh Ibn Bâz",
   "qte": 0,
-  "cover": "covers/026.jpg"
+  "cover": "covers/s690604.jpg"
  },
  {
   "n": 27,
@@ -190,7 +190,7 @@
   "n": 32,
   "titre": "Les quatre imams - al Maqdissi",
   "qte": 0,
-  "cover": "covers/032.jpg"
+  "cover": "covers/s698329.jpg"
  },
  {
   "n": 33,
@@ -202,7 +202,7 @@
   "n": 34,
   "titre": "Les Djinns - Al-Imâm As-Suyûtî",
   "qte": 0,
-  "cover": "covers/034.jpg"
+  "cover": "covers/s704985.jpg"
  },
  {
   "n": 35,
@@ -281,12 +281,6 @@
   "titre": "La croyance authentique At-tawhid",
   "qte": 0,
   "cover": "covers/047.jpg"
- },
- {
-  "n": 48,
-  "titre": "La biographie de Muhammad - Le dernier des Prophètes - rigide",
-  "qte": 0,
-  "cover": "covers/048.jpg"
  },
  {
   "n": 49,
@@ -370,13 +364,13 @@
   "n": 62,
   "titre": "La pureté du coeur - Sa'id Al Qahtani",
   "qte": 0,
-  "cover": "covers/062.jpg"
+  "cover": "covers/s706615.jpg"
  },
  {
   "n": 63,
   "titre": "Le repentir - Salih Ibn Ghanim As-Sadlan",
   "qte": 0,
-  "cover": "covers/063.jpg"
+  "cover": "covers/s706617.jpg"
  },
  {
   "n": 64,
@@ -469,12 +463,6 @@
   "cover": "covers/s706651.jpg"
  },
  {
-  "n": 83,
-  "titre": "Commentaire du livre \"Les Leçons importantes à l'ensemble de la communauté\" - Texte bilingue vocalisé",
-  "qte": 0,
-  "cover": "covers/s690604.jpg"
- },
- {
   "n": 84,
   "titre": "Commentaire du livre: al 'aqida al wasitiyya - la profession de foi d'ibn tawmiyya",
   "qte": 0,
@@ -483,12 +471,6 @@
  {
   "n": 85,
   "titre": "Conseils aux femmes musulmanes - Suivi de questions-réponses",
-  "qte": 0,
-  "cover": "covers/s700906.jpg"
- },
- {
-  "n": 86,
-  "titre": "Conseils pour la femme musulmane",
   "qte": 0,
   "cover": "covers/s706659.jpg"
  },
@@ -547,18 +529,6 @@
   "cover": "covers/s704519.jpg"
  },
  {
-  "n": 100,
-  "titre": "La Pureté du Cœur",
-  "qte": 0,
-  "cover": "covers/s706615.jpg"
- },
- {
-  "n": 101,
-  "titre": "La révélation du saint Coran - les hadiths authentiques expliquant leurs circonstances",
-  "qte": 0,
-  "cover": "covers/s704544.jpg"
- },
- {
   "n": 102,
   "titre": "La science les savants - et la conduite que doivent adopter les etudiants",
   "qte": 0,
@@ -571,34 +541,16 @@
   "cover": "covers/s702339.jpg"
  },
  {
-  "n": 104,
-  "titre": "Le chant et la musique - À la lumière du coran, de la sunnah et des citations des compagnons",
-  "qte": 0,
-  "cover": "covers/s706376.jpg"
- },
- {
   "n": 105,
   "titre": "Le commentaire des 3 principes fondamentaux de cheikh Sâlih El-Fawzân",
   "qte": 0,
-  "cover": "covers/s698591.jpg"
+  "cover": null
  },
  {
   "n": 107,
   "titre": "Le divorce - ses causes et ses remèdes",
   "qte": 0,
   "cover": "covers/s706628.jpg"
- },
- {
-  "n": 108,
-  "titre": "Le faux messie et le retour de issa fils de marie",
-  "qte": 0,
-  "cover": null
- },
- {
-  "n": 112,
-  "titre": "Le Repentir",
-  "qte": 0,
-  "cover": "covers/s706617.jpg"
  },
  {
   "n": 113,
@@ -625,22 +577,10 @@
   "cover": "covers/s689949.jpg"
  },
  {
-  "n": 118,
-  "titre": "Les djinns",
-  "qte": 0,
-  "cover": "covers/s704985.jpg"
- },
- {
   "n": 119,
   "titre": "Les lumières de la Prière (Kanadîl A-Salât)",
   "qte": 0,
-  "cover": "covers/s698162.jpg"
- },
- {
-  "n": 121,
-  "titre": "Les quatre imams - à l'origine des quatre écoles de jurisprudence",
-  "qte": 0,
-  "cover": "covers/s698329.jpg"
+  "cover": null
  },
  {
   "n": 122,

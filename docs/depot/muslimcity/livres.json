@@ -28,7 +28,7 @@
   "n": 5,
   "titre": "À la rencontre de Muhammad - 30 tranches de vie - Omar Suleiman",
   "qte": 0,
-  "cover": "covers/005.jpg"
+  "cover": "covers/s699395.jpg"
  },
  {
   "n": 6,
@@ -193,7 +193,7 @@
   "n": 32,
   "titre": "Mariés pour toujours - Ali Hammuda",
   "qte": 0,
-  "cover": "covers/032.jpg"
+  "cover": "covers/s704429.jpg"
  },
  {
   "n": 33,
@@ -305,12 +305,6 @@
   "pub": "J"
  },
  {
-  "n": 51,
-  "titre": "Fais revivre ton coeur ! - remettre sa vie en perspective",
-  "qte": 0,
-  "cover": "covers/s700638.jpg"
- },
- {
   "n": 53,
   "titre": "L'europe Musulmane - Un voyage en quête de 1400 ans d'histoire",
   "qte": 0,
@@ -359,39 +353,15 @@
   "cover": "covers/s704014.jpg"
  },
  {
-  "n": 65,
-  "titre": "Les leçons de la sourate al-kahf - perles du qur'ân",
-  "qte": 0,
-  "cover": "covers/s700635.jpg"
- },
- {
   "n": 67,
   "titre": "Les prières des pieux",
   "qte": 0,
   "cover": "covers/s700858.jpg"
  },
  {
-  "n": 70,
-  "titre": "Mariés pour toujours - les clés d'un mariage heureux en Islam",
-  "qte": 0,
-  "cover": "covers/s704429.jpg"
- },
- {
   "n": 71,
   "titre": "Mon cher coeur",
   "qte": 0,
   "cover": "covers/s707173.jpg"
- },
- {
-  "n": 72,
-  "titre": "Pour ceux qui restent - L'approche islamique de la mort et du deuil",
-  "qte": 0,
-  "cover": "covers/s704013.jpg"
- },
- {
-  "n": 73,
-  "titre": "À la rencontre de muhammad - 30 tranches de vie du Prophète",
-  "qte": 0,
-  "cover": "covers/s699395.jpg"
  }
 ]

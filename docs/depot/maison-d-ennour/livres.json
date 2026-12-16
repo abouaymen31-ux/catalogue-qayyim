@@ -172,7 +172,7 @@
   "n": 29,
   "titre": "Al-Kaffârât - Les Moyens de gagner le Pardon de Dieu - Corentin Pabiot",
   "qte": 0,
-  "cover": "covers/029.jpg"
+  "cover": "covers/s690809.jpg"
  },
  {
   "n": 30,
@@ -244,7 +244,7 @@
   "n": 41,
   "titre": "Dictionnaire Al-Baraka - Francais-Arabe avec la phonétique (قاموس البركة فرنسي-عربي)",
   "qte": 0,
-  "cover": "covers/041.jpg"
+  "cover": "covers/s697583.jpg"
  },
  {
   "n": 42,
@@ -481,13 +481,13 @@
   "n": 80,
   "titre": "La spiritualité coranique - Ibrahim As-Sakran",
   "qte": 0,
-  "cover": "covers/080.jpg"
+  "cover": "covers/s700813.jpg"
  },
  {
   "n": 81,
   "titre": "La 'Aqida Tahâwiyya - Imam At-Tahâwiyy",
   "qte": 0,
-  "cover": "covers/081.jpg"
+  "cover": "covers/s683343.jpg"
  },
  {
   "n": 82,
@@ -505,7 +505,7 @@
   "n": 84,
   "titre": "Les messagers de Dieu (1) - Adam à Ibrahim - Mehmet Dogru",
   "qte": 0,
-  "cover": "covers/084.jpg"
+  "cover": "covers/s700935.jpg"
  },
  {
   "n": 85,
@@ -523,7 +523,7 @@
   "n": 87,
   "titre": "Les quatre califes bien-guidés - Abderrazak Mahri",
   "qte": 0,
-  "cover": "covers/087.jpg"
+  "cover": "covers/107.jpg"
  },
  {
   "n": 88,
@@ -578,7 +578,7 @@
   "n": 96,
   "titre": "Les Compagnons du Prophète pour les débutants (1) - Abderrazak Mahri",
   "qte": 0,
-  "cover": "covers/096.jpg"
+  "cover": "covers/s702370.jpg"
  },
  {
   "n": 97,
@@ -641,12 +641,6 @@
   "cover": "covers/106.jpg"
  },
  {
-  "n": 107,
-  "titre": "Les quatre califes bien-guidés - Abderrazaq Mahri",
-  "qte": 0,
-  "cover": "covers/107.jpg"
- },
- {
   "n": 108,
   "titre": "Exégèse de la sourate Marie",
   "qte": 0,
@@ -662,7 +656,7 @@
   "n": 110,
   "titre": "La Zakât sur les salaires - Abdellah Dliouah",
   "qte": 0,
-  "cover": "covers/110.jpg"
+  "cover": "covers/s690792.jpg"
  },
  {
   "n": 111,
@@ -831,7 +825,8 @@
   "n": 137,
   "titre": "Le Prophète Noé - Sümeyye Öcal",
   "qte": 0,
-  "cover": "covers/137.jpg"
+  "cover": "covers/s691094.jpg",
+  "pub": "J"
  },
  {
   "n": 138,
@@ -903,7 +898,7 @@
   "n": 149,
   "titre": "Livre Avant de te marier",
   "qte": 0,
-  "cover": "covers/149.jpg"
+  "cover": "covers/s685545.jpg"
  },
  {
   "n": 150,
@@ -927,7 +922,7 @@
   "n": 153,
   "titre": "Adam, la merveilleuse histoire de la création du premier homme",
   "qte": 0,
-  "cover": "covers/s690804.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
@@ -941,25 +936,19 @@
   "n": 155,
   "titre": "Ahmed Un adolescent découvre la vie du Prophète",
   "qte": 0,
-  "cover": "covers/s662978.jpg"
+  "cover": null
  },
  {
   "n": 156,
   "titre": "Al ma thurat",
   "qte": 0,
-  "cover": "covers/s690781.jpg"
+  "cover": null
  },
  {
   "n": 157,
   "titre": "Al-muwatta (la doctrine établie) 2 volumes",
   "qte": 0,
   "cover": "covers/s689128.jpg"
- },
- {
-  "n": 158,
-  "titre": "Alkaffârât les moyens de gagner le pardon de dieu",
-  "qte": 0,
-  "cover": "covers/s690809.jpg"
  },
  {
   "n": 159,
@@ -1014,12 +1003,6 @@
   "cover": "covers/s683265.jpg"
  },
  {
-  "n": 168,
-  "titre": "Avant de te marier(quelques réflexions pour un bon départ)",
-  "qte": 0,
-  "cover": "covers/s685545.jpg"
- },
- {
   "n": 169,
   "titre": "Aysar attafâsîr ( 3 volumes) commentaire du Coran",
   "qte": 0,
@@ -1047,7 +1030,7 @@
   "n": 174,
   "titre": "Conte du petit lézard vert",
   "qte": 0,
-  "cover": "covers/s690801.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
@@ -1055,12 +1038,6 @@
   "titre": "Création de l'homme et son développement entre la science et le Coran intemporel",
   "qte": 0,
   "cover": "covers/s690795.jpg"
- },
- {
-  "n": 179,
-  "titre": "Dictionnaire AL BARAKA Fr Ar Phonetique",
-  "qte": 0,
-  "cover": "covers/s697583.jpg"
  },
  {
   "n": 183,
@@ -1108,7 +1085,7 @@
   "n": 190,
   "titre": "Guide du Pèlerin",
   "qte": 0,
-  "cover": "covers/s661355.jpg"
+  "cover": null
  },
  {
   "n": 191,
@@ -1134,7 +1111,7 @@
   "n": 194,
   "titre": "Houd et la destruction du peuple de l'âd",
   "qte": 0,
-  "cover": "covers/s663160.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
@@ -1176,13 +1153,13 @@
   "n": 201,
   "titre": "Juz amma 17x24 arabe",
   "qte": 0,
-  "cover": "covers/s701353.jpg"
+  "cover": null
  },
  {
   "n": 202,
   "titre": "Juzz Amma - 15x21 - ALEATOIRE",
   "qte": 0,
-  "cover": "covers/s700901.jpg"
+  "cover": null
  },
  {
   "n": 203,
@@ -1194,7 +1171,7 @@
   "n": 204,
   "titre": "L'abrégé de la sîra du Prophète",
   "qte": 0,
-  "cover": "covers/s690808.jpg"
+  "cover": null
  },
  {
   "n": 205,
@@ -1224,13 +1201,13 @@
   "n": 209,
   "titre": "l'Authentique de l'exégèse de la sourate La Royauté 9*15",
   "qte": 0,
-  "cover": "covers/s690813.jpg"
+  "cover": null
  },
  {
   "n": 211,
   "titre": "l'Authentique de l'exégèse du verset du Trône 8*10",
   "qte": 0,
-  "cover": "covers/s697837.jpg"
+  "cover": null
  },
  {
   "n": 212,
@@ -1248,7 +1225,7 @@
   "n": 214,
   "titre": "l'Epreuve de Job (Ayoub)",
   "qte": 0,
-  "cover": "covers/s659580.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
@@ -1268,7 +1245,7 @@
   "n": 218,
   "titre": "L'intention et la sincérité (yûsuf al-qaradâwî)",
   "qte": 0,
-  "cover": "covers/s705178.jpg"
+  "cover": null
  },
  {
   "n": 219,
@@ -1283,12 +1260,6 @@
   "cover": "covers/s672607.jpg"
  },
  {
-  "n": 221,
-  "titre": "La aqida tahâwiyya (la profession de foi des gens de la sunna)",
-  "qte": 0,
-  "cover": "covers/s683343.jpg"
- },
- {
   "n": 222,
   "titre": "la Barque de Zaïd",
   "qte": 0,
@@ -1299,7 +1270,7 @@
   "n": 224,
   "titre": "La citadelle du musulman - bleu - nouvelle édition revue, corrigée et augmentée",
   "qte": 0,
-  "cover": "covers/s702716.jpg"
+  "cover": null
  },
  {
   "n": 225,
@@ -1318,7 +1289,7 @@
   "n": 227,
   "titre": "La Compréhension Des Priorités",
   "qte": 0,
-  "cover": "covers/s700120.jpg"
+  "cover": null
  },
  {
   "n": 228,
@@ -1336,19 +1307,19 @@
   "n": 232,
   "titre": "la Foi musulmane",
   "qte": 0,
-  "cover": "covers/s690811.jpg"
+  "cover": null
  },
  {
   "n": 233,
   "titre": "la Fraternité humaine en Islam",
   "qte": 0,
-  "cover": "covers/s690770.jpg"
+  "cover": null
  },
  {
   "n": 235,
   "titre": "la Prière expliquée aux garçons",
   "qte": 0,
-  "cover": "covers/s690791.jpg"
+  "cover": null
  },
  {
   "n": 236,
@@ -1375,12 +1346,6 @@
   "titre": "la Science des priorités",
   "qte": 0,
   "cover": "covers/s677998.jpg"
- },
- {
-  "n": 242,
-  "titre": "La spiritualitŽ coranique",
-  "qte": 0,
-  "cover": "covers/s700813.jpg"
  },
  {
   "n": 243,
@@ -1413,12 +1378,6 @@
   "cover": "covers/s671653.jpg"
  },
  {
-  "n": 250,
-  "titre": "La Zakat sur les salaires, comment s'acquitter correctement de la zakat annuelle",
-  "qte": 0,
-  "cover": "covers/s690792.jpg"
- },
- {
   "n": 251,
   "titre": "Le but de l'Islam expliqué aux jeunes (illustration photos)",
   "qte": 0,
@@ -1436,7 +1395,7 @@
   "n": 253,
   "titre": "Le chant de la colombe",
   "qte": 0,
-  "cover": "covers/s667575.jpg"
+  "cover": null
  },
  {
   "n": 255,
@@ -1451,12 +1410,6 @@
   "cover": "covers/s681747.jpg"
  },
  {
-  "n": 258,
-  "titre": "Le Jour Dernier et les signes de la fin du monde Nouvelle édition",
-  "qte": 0,
-  "cover": "covers/s674408.jpg"
- },
- {
   "n": 259,
   "titre": "Le livre de l'amour",
   "qte": 0,
@@ -1466,7 +1419,7 @@
   "n": 260,
   "titre": "le Livre de la méditation",
   "qte": 0,
-  "cover": "covers/s690799.jpg"
+  "cover": null
  },
  {
   "n": 261,
@@ -1520,13 +1473,6 @@
   "pub": "J"
  },
  {
-  "n": 274,
-  "titre": "Le Prophète noé (nûh)",
-  "qte": 0,
-  "cover": "covers/s691094.jpg",
-  "pub": "J"
- },
- {
   "n": 275,
   "titre": "Le Prophète salomon (sulayman)",
   "qte": 0,
@@ -1554,7 +1500,7 @@
   "n": 280,
   "titre": "Le Saint Coran - Argenté - 0 - Avec la traduction française et la translittération phonétique",
   "qte": 0,
-  "cover": "covers/s707701.jpg"
+  "cover": null
  },
  {
   "n": 281,
@@ -1584,25 +1530,19 @@
   "n": 285,
   "titre": "Les 40 Rabbanâ",
   "qte": 0,
-  "cover": "covers/s702804.jpg"
+  "cover": null
  },
  {
   "n": 287,
   "titre": "les Actions surérogatoires",
   "qte": 0,
-  "cover": "covers/s690779.jpg"
+  "cover": null
  },
  {
   "n": 288,
   "titre": "les Cinq piliers de l'islam",
   "qte": 0,
   "cover": "covers/s661342.jpg"
- },
- {
-  "n": 289,
-  "titre": "Les compagnons du Prophète pour les débutants - tome 1",
-  "qte": 0,
-  "cover": "covers/s702370.jpg"
  },
  {
   "n": 293,
@@ -1652,13 +1592,13 @@
   "n": 301,
   "titre": "les Invocations fomulées après la prière 8*10cm",
   "qte": 0,
-  "cover": "covers/s697816.jpg"
+  "cover": null
  },
  {
   "n": 302,
   "titre": "les Larmes de Bassim",
   "qte": 0,
-  "cover": "covers/s675086.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
@@ -1669,23 +1609,17 @@
   "pub": "J"
  },
  {
-  "n": 304,
-  "titre": "Les messagers de dieu - tome 1",
-  "qte": 0,
-  "cover": "covers/s700935.jpg"
- },
- {
   "n": 305,
   "titre": "Les messagers de dieu raconter aux enfants - tome 4",
   "qte": 0,
-  "cover": "covers/s706606.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 306,
   "titre": "les Mérites de la prière de l'aube Format 8*10cm",
   "qte": 0,
-  "cover": "covers/s697826.jpg"
+  "cover": null
  },
  {
   "n": 307,
@@ -1746,14 +1680,14 @@
   "n": 320,
   "titre": "Nouri et Noura les foulards de maman",
   "qte": 0,
-  "cover": "covers/s659584.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
   "n": 321,
   "titre": "Pauvre Malik",
   "qte": 0,
-  "cover": "covers/s690802.jpg",
+  "cover": null,
   "pub": "J"
  },
  {
@@ -1761,12 +1695,6 @@
   "titre": "Plus nobles caractères-les- 13.5*21 cm",
   "qte": 0,
   "cover": "covers/s685544.jpg"
- },
- {
-  "n": 325,
-  "titre": "Qu'est ce que la Bid'a",
-  "qte": 0,
-  "cover": "covers/s681180.jpg"
  },
  {
   "n": 326,
@@ -1778,7 +1706,7 @@
   "n": 327,
   "titre": "Quelque paroles édifiantes 11*18 cm",
   "qte": 0,
-  "cover": "covers/s690772.jpg"
+  "cover": null
  },
  {
   "n": 328,
@@ -1833,7 +1761,7 @@
   "n": 336,
   "titre": "Vision musulmane de l'Homme et de l'Univers",
   "qte": 0,
-  "cover": "covers/s697845.jpg"
+  "cover": null
  },
  {
   "n": 338,
