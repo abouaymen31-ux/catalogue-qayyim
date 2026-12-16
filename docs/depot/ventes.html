@@ -8,7 +8,7 @@
 <script>
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const href=(s,q)=>(s==="al-hadith"?"al-hadith/?q=":"editeur.html?e="+encodeURIComponent(s)+"&q=")+encodeURIComponent(q);
-Promise.all([fetch("catalogue.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()),Stats.load()]).then(([c])=>{
+Promise.all([fetch("catalogue.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()),Stats.load()]).then(([c])=>{c.l=c.l.filter(l=>Stats.inDepot(l[0]));
  const R=Stats.releves;maj.textContent=Stats.maj?"Dernier relevé le "+Stats.fr(Stats.maj)+" · "+R.length+" relevé"+(R.length>1?"s":""):"";
  if(!Stats.ready){g.innerHTML=`<div class="note">Premier relevé enregistré le <b>${Stats.fr(Stats.maj)}</b>. Les statistiques (ventes par semaine, par mois, livres qui partent le mieux) apparaissent dès la <b>prochaine mise à jour des quantités</b> : elles sont calculées à partir de la baisse du stock entre deux relevés. Plus les relevés sont réguliers, plus c'est précis.</div>`;return}
  const N={};c.e.forEach(e=>N[e.s]=e.nom);

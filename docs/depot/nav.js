@@ -1,6 +1,6 @@
 (()=>{const base=document.currentScript.src.replace(/[^/]*$/,"");
 const path=location.pathname.replace(/\/index\.html$/,"/");
-const T=[["","🏠","Accueil",p=>/\/depot\/$/.test(p)||/categorie|editeur|al-hadith/.test(p)],["stock.html","📚","En stock",p=>/stock\.html/.test(p)],["commander.html","🛒","À commander",p=>/commander/.test(p)],["ventes.html","📈","Ventes",p=>/ventes/.test(p)]];
+const T=[["","🏠","Accueil",p=>/\/depot\/$/.test(p)||/categorie|editeur|al-hadith|colomiers|bagatelle/.test(p)],["stock.html","📚","En stock",p=>/stock\.html/.test(p)],["commander.html","🛒","À commander",p=>/commander/.test(p)],["ventes.html","📈","Ventes",p=>/ventes/.test(p)]];
 const st=document.createElement("style");st.textContent=`
 body{padding-bottom:92px}
 header{background:linear-gradient(180deg,rgba(176,141,87,.18),transparent)}
@@ -38,4 +38,4 @@ nav#tabs a.on{background:var(--g2)!important}
 document.head.appendChild(st);
 const n=document.createElement("nav");n.id="tabs";
 n.innerHTML=T.map(([h,i,l,t])=>`<a href="${base}${h||"./"}" class="${t(path)?"on":""}"><b>${i}</b>${l}</a>`).join("");
-document.body.appendChild(n);if("serviceWorker" in navigator)navigator.serviceWorker.register(base+"sw.js").catch(()=>{});const hw=document.querySelector("header .w");if(hw){const i=document.createElement("img");i.className="logo";i.src=base+"logo.png";i.alt="Qayyim";hw.appendChild(i)}})();
+document.body.appendChild(n);if(/(commander|stock|ventes)\.html/.test(location.pathname)){const eb=document.querySelector("header .eyebrow");if(eb)eb.textContent="Dépôt de "+(Stats.depot()==="bagatelle"?"Bagatelle":"Colomiers")}/*depotName*/if("serviceWorker" in navigator)navigator.serviceWorker.register(base+"sw.js").catch(()=>{});const hw=document.querySelector("header .w");if(hw){const i=document.createElement("img");i.className="logo";i.src=base+"logo.png";i.alt="Qayyim";hw.appendChild(i)}})();
