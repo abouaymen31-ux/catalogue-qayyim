@@ -20,6 +20,12 @@ a.ed{display:flex;flex-direction:column;gap:6px;background:var(--card);border:1p
 a.ed:active{transform:scale(.98)}
 .ed b{font-size:18px}
 .ed span{color:var(--muted);font-size:13px}
+.lt{margin:18px 0 0;font-size:22px;color:var(--gold);scroll-margin-top:8px}
+.lt+.grid{padding-top:8px;padding-bottom:6px}
+a.ed.last{outline:3px solid var(--gold)}
+main.w{padding-right:30px}
+#az{position:fixed;right:0;top:70px;bottom:84px;width:28px;display:flex;flex-direction:column;justify-content:space-between;align-items:center;z-index:35;background:var(--card);border:1px solid var(--line);border-right:0;border-radius:14px 0 0 14px;padding:4px 0;touch-action:none;user-select:none;-webkit-user-select:none}
+#az a{font-size:12px;font-weight:700;color:var(--gold);text-decoration:none;width:28px;text-align:center;line-height:1;flex:1;display:flex;align-items:center;justify-content:center}
 </style>
 </head>
 <body>
@@ -30,7 +36,7 @@ a.ed:active{transform:scale(.98)}
 <p class="sub" id="u"></p>
 </div></header>
 <div class="w"><input id="s" type="search" placeholder="Rechercher…" aria-label="Rechercher" style="width:100%;font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:10px 16px;margin-top:10px"></div>
-<main class="w"><div id="g"></div></main>
+<main class="w"><div id="g"></div></main><nav id="az" hidden aria-label="Lettres"></nav>
 <script>
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const norm=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
@@ -38,13 +44,35 @@ const C=["Livres","Jeux","Parfums","Bagatelle"].includes(new URLSearchParams(loc
 t.textContent={Livres:"Maisons d'édition",Jeux:"Jeux",Parfums:"Parfums",Bagatelle:"Dépôt de Bagatelle"}[C];document.title="Dépôt de Colomiers – "+t.textContent;
 let E=[];
 const href=e=>e.slug==="al-hadith"?"al-hadith/":"editeur.html?e="+encodeURIComponent(e.slug);
-function card(e){return `<a class="ed" href="${href(e)}"><b>${esc(e.nom)}</b><span>${e.s==null?"…":e.s>0?e.s+" titres en stock · "+e.q+" exemplaires":"Aucun stock pour l'instant"}</span></a>`}
+const KEY="cat-last-"+C;let restored=0,loading=1;
+history.scrollRestoration="manual";
+function card(e){return `<a class="ed" data-s="${esc(e.slug)}" href="${href(e)}"><b>${esc(e.nom)}</b><span>${e.s==null?"…":e.s>0?e.s+" titres en stock · "+e.q+" exemplaires":"Aucun stock pour l'instant"}</span></a>`}
+const L1=e=>{const c=norm(e.nom).replace(/[^a-z0-9]/g,"")[0]||"#";return /[a-z]/.test(c)?c.toUpperCase():"#"};
+function restore(force){if(s.value.trim())return;const k=localStorage.getItem(KEY);if(!k)return;const el=g.querySelector('[data-s="'+CSS.escape(k)+'"]');if(el){el.classList.add("last");if(force||!restored){el.scrollIntoView({block:"center"});restored=1}}}
 function draw(){const q=norm(s.value.trim());
- const a=E.filter(e=>norm(e.nom).includes(q)).sort((x,y)=>x.nom.localeCompare(y.nom,"fr")).sort((x,y)=>((y.q||0)>0)-((x.q||0)>0));
- const l=a.filter(e=>(e.cat||"Livres")===C);g.innerHTML=`<div class="grid">${l.map(card).join("")}</div>`;u.textContent=l.length+" "+(C==="Livres"?"maisons d'édition":C==="Jeux"?"marques de jeux":C==="Bagatelle"?"rayons":"marques de parfums")}
+ const a=E.filter(e=>norm(e.nom).includes(q)).sort((x,y)=>x.nom.localeCompare(y.nom,"fr"));
+ const l=a.filter(e=>(e.cat||"Livres")===C);
+ const st=l.filter(e=>(e.q||0)>0),rest=l.filter(e=>!((e.q||0)>0)),G={};
+ rest.forEach(e=>(G[L1(e)]=G[L1(e)]||[]).push(e));
+ const ks=Object.keys(G).sort((x,y)=>x==="#"?1:y==="#"?-1:x.localeCompare(y));
+ let h="";
+ if(st.length)h+=`<h2 class="lt" id="L-stock">En stock</h2><div class="grid">${st.map(card).join("")}</div>`;
+ ks.forEach(k=>h+=`<h2 class="lt" id="L-${k==="#"?"z":k}">${k}</h2><div class="grid">${G[k].map(card).join("")}</div>`);
+ g.innerHTML=h;
+ const bar=document.getElementById("az");
+ if(l.length>25&&!q){bar.hidden=false;bar.innerHTML=(st.length?'<a href="#L-stock" data-t="L-stock">★</a>':"")+ks.map(k=>`<a href="#L-${k==="#"?"z":k}" data-t="L-${k==="#"?"z":k}">${k}</a>`).join("")}else bar.hidden=true;
+ u.textContent=l.length+" "+(C==="Livres"?"maisons d'édition":C==="Jeux"?"marques de jeux":C==="Bagatelle"?"rayons":"marques de parfums");
+ restore(0)}
+g.addEventListener("click",ev=>{const a=ev.target.closest("a.ed");if(a)localStorage.setItem(KEY,a.dataset.s)});
+const az=document.getElementById("az");
+function jump(x,y){const el=document.elementFromPoint(x,y);const a=el&&el.closest&&el.closest("#az a");if(a){const t=document.getElementById(a.dataset.t);if(t)t.scrollIntoView({block:"start"})}}
+az.addEventListener("click",ev=>{ev.preventDefault();jump(ev.clientX,ev.clientY)});
+az.addEventListener("touchmove",ev=>{ev.preventDefault();const t=ev.touches[0];jump(t.clientX,t.clientY)},{passive:false});
+az.addEventListener("touchstart",ev=>{const t=ev.touches[0];jump(t.clientX,t.clientY)},{passive:true});
 fetch("editeurs.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(d=>{E=d;draw();
- d.forEach(e=>{if(!e.rempli){e.s=0;e.q=0;return}
-  fetch(e.slug+"/livres.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(L=>{e.s=L.filter(b=>(b.qte||0)>0).length;e.q=L.reduce((a,b)=>a+(b.qte||0),0);draw()})})});
+ let n=d.length;const done=()=>{if(--n<=0){loading=0;draw();restore(1)}};
+ d.forEach(e=>{if(!e.rempli){e.s=0;e.q=0;done();return}
+  fetch(e.slug+"/livres.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(L=>{e.s=L.filter(b=>(b.qte||0)>0).length;e.q=L.reduce((a,b)=>a+(b.qte||0),0);done()}).catch(done)})});
 s.oninput=draw;
 </script>
 <script src="nav.js"></script>
