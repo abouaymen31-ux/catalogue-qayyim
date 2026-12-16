@@ -1,12 +1,5 @@
 [
  {
-  "n": 1,
-  "titre": "Dix comportements en or",
-  "qte": 0,
-  "cover": "covers/001.jpg",
-  "pub": "J"
- },
- {
   "n": 2,
   "titre": "Qui est ALLAH ? MUSLIMKID",
   "qte": 0,
@@ -294,27 +287,6 @@
   "pub": "J"
  },
  {
-  "n": 43,
-  "titre": "Crains Allah où que tu sois",
-  "qte": 0,
-  "cover": "covers/043.jpg",
-  "pub": "J"
- },
- {
-  "n": 44,
-  "titre": "Allah est mon Créateur",
-  "qte": 0,
-  "cover": "covers/044.jpg",
-  "pub": "J"
- },
- {
-  "n": 45,
-  "titre": "La bonté envers les parents",
-  "qte": 0,
-  "cover": "covers/045.jpg",
-  "pub": "J"
- },
- {
   "n": 46,
   "titre": "Les compagnons du Prophète ﷺ",
   "qte": 0,
@@ -326,13 +298,6 @@
   "titre": "L’histoire magnifique de Salman le Perse",
   "qte": 0,
   "cover": "covers/047.jpg",
-  "pub": "J"
- },
- {
-  "n": 48,
-  "titre": "Accroche",
-  "qte": 0,
-  "cover": "covers/048.jpg",
   "pub": "J"
  },
  {
@@ -452,6 +417,34 @@
   "titre": "Questions-réponses sur la croyance - 3-6 ans",
   "qte": 0,
   "cover": "covers/069.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 70,
+  "titre": "Raconte-moi une histoire : L'honneteté",
+  "qte": 0,
+  "cover": "covers/cmk02.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 71,
+  "titre": "Raconte-moi une histoire : La generosité",
+  "qte": 0,
+  "cover": "covers/cmk03.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 72,
+  "titre": "Questions/Réponses sur la Croyance dès 14 ans",
+  "qte": 0,
+  "cover": "covers/cmk22.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 73,
+  "titre": "Je n'adore qu'Allah , version Africaine",
+  "qte": 0,
+  "cover": "covers/cmk29.jpg",
   "pub": "J"
  }
 ]

@@ -82,5 +82,68 @@
   "qte": 0,
   "cover": "covers/012.jpg",
   "pub": "J"
+ },
+ {
+  "n": 13,
+  "titre": "Oussoul Thalata expliqué aux enfants",
+  "qte": 0,
+  "cover": "covers/ceasy00.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 14,
+  "titre": "Le Coran est ma lumière",
+  "qte": 0,
+  "cover": "covers/ceasy01.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 15,
+  "titre": "Allah existe-t-il?",
+  "qte": 0,
+  "cover": "covers/ceasy02.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 16,
+  "titre": "Bolide : La Patience",
+  "qte": 0,
+  "cover": "covers/ceasy03.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 17,
+  "titre": "Bolide : Le Mensonge",
+  "qte": 0,
+  "cover": "covers/ceasy04.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 18,
+  "titre": "Bolide : La Tolérance",
+  "qte": 0,
+  "cover": "covers/ceasy05.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 19,
+  "titre": "Bolide : La fraternité",
+  "qte": 0,
+  "cover": "covers/ceasy06.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 20,
+  "titre": "Je découvre! Les animaux cités dans le Coran",
+  "qte": 0,
+  "cover": "covers/ceasy18.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 21,
+  "titre": "Les 5 piliers de l'Islam pour enfants",
+  "qte": 0,
+  "cover": "covers/ceasy19.jpg",
+  "pub": "J"
  }
 ]

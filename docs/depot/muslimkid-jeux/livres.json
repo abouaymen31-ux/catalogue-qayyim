@@ -28,5 +28,41 @@
   "titre": "TA'LIM-CUBE - 10 cubes à empiler - Apprendre sa religion et l'arabe",
   "qte": 0,
   "cover": "covers/005.jpg"
+ },
+ {
+  "n": 6,
+  "titre": "Ludik's cube",
+  "qte": 0,
+  "cover": "covers/cmk53.jpg"
+ },
+ {
+  "n": 7,
+  "titre": "Puzzle La Girafe",
+  "qte": 0,
+  "cover": "covers/cmk54.jpg"
+ },
+ {
+  "n": 8,
+  "titre": "Puzzle Le Flamant rose",
+  "qte": 0,
+  "cover": "covers/cmk55.jpg"
+ },
+ {
+  "n": 9,
+  "titre": "Puzzle Le Zèbre",
+  "qte": 0,
+  "cover": "covers/cmk56.jpg"
+ },
+ {
+  "n": 10,
+  "titre": "Puzzle l'Ours",
+  "qte": 0,
+  "cover": "covers/cmk57.jpg"
+ },
+ {
+  "n": 11,
+  "titre": "Puzzle le Tigre",
+  "qte": 0,
+  "cover": "covers/cmk58.jpg"
  }
 ]
