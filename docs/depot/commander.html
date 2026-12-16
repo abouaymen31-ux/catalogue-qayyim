@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>À commander – Dépôt de Colomiers</title><link rel="stylesheet" href="app.css"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icone-192.png"><meta name="theme-color" content="#b08d57">
+</head><body>
+<header><div class="w"><a class="back noprint" href="./">← Accueil</a><div class="eyebrow">Dépôt de Colomiers</div><h1>À commander</h1><p class="sub" id="maj"></p></div></header>
+<main class="w">
+<div class="row noprint"><label>Alerte à partir de <input type="number" id="sv" min="0" max="99"> exemplaires ou moins</label>
+<select id="m"><option value="2">Ruptures + stock bas</option><option value="1">Ruptures seulement</option><option value="3">Stock bas seulement</option></select>
+<button id="cp">Copier la liste</button><button id="pr">Imprimer</button></div>
+<p class="sub" id="nb"></p><div id="g"></div>
+<p class="note noprint">Seuls les éditeurs qui ont déjà du stock au dépôt sont suivis ici. Le seuil d'alerte est mémorisé sur cet appareil.</p>
+</main>
+<script src="stats.js"></script>
+<script>
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let C=null,TXT="",PUB={};
+const href=(s,q)=>(s==="al-hadith"?"al-hadith/?q=":"editeur.html?e="+encodeURIComponent(s)+"&q=")+encodeURIComponent(q);
+function draw(){const sv=parseInt(sv_.value)||0,mode=m.value;Stats.setSeuil(sv);const T={},N={};C.e.forEach(e=>N[e.s]=e.nom);C.l.forEach(l=>{if((l[3]||0)>0)T[l[0]]=1});
+ const by={};let n=0;PUB={};C.l.forEach(l=>{if(!T[l[0]])return;const q=l[3];const low=q!=null&&q>0&&q<=sv;const need=mode==="3"?low:(q===0||(mode==="2"&&low));if(!need)return;(by[l[0]]=by[l[0]]||[]).push(l);n++});
+ const ks=Object.keys(by).sort((a,b)=>N[a].localeCompare(N[b],"fr"));
+ TXT="À COMMANDER – Dépôt de Colomiers"+(Stats.maj?" ("+Stats.fr(Stats.maj)+")":"")+"\n";
+ g.innerHTML=ks.map(k=>{by[k].sort((a,b)=>a[2].localeCompare(b[2],"fr"));TXT+="\n"+N[k]+"\n";PUB[k]="À commander – "+N[k]+"\n";
+  return `<h2>${esc(N[k])} <small style="color:var(--muted);font-weight:400">${by[k].length}</small> <button class="noprint" data-k="${esc(k)}" style="font-size:12px;padding:3px 10px;margin-left:8px">Copier</button></h2><div class="list">`+by[k].map(l=>{const s=Stats.of(l[0],l[1],l[3]);TXT+="- "+l[2]+" ("+l[3]+")\n";PUB[l[0]]+="- "+l[2]+" ("+l[3]+")\n";
+   return `<a class="it" href="${href(l[0],l[2])}"><div>${esc(l[2])}${s&&s.tot?`<small>${esc(Stats.line(s))}</small>`:""}</div><span class="tag ${l[3]===0?"r":""}">${l[3]===0?"Rupture":l[3]+" en stock"}</span></a>`}).join("")+"</div>"}).join("")||'<div class="note">Rien à commander avec ces réglages.</div>';
+ nb.textContent=n+" livre"+(n>1?"s":"")+" à commander"}
+const sv_=document.getElementById("sv");sv_.value=Stats.seuil();
+Promise.all([fetch("catalogue.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()),Stats.load()]).then(([c])=>{C=c;maj.textContent=Stats.maj?"Quantités mises à jour le "+Stats.fr(Stats.maj):"";draw()});
+sv_.oninput=m.onchange=()=>C&&draw();
+g.onclick=async e=>{const b=e.target.closest('button[data-k]');if(!b)return;try{await navigator.clipboard.writeText(PUB[b.dataset.k]);b.textContent='Copié ✓'}catch(x){prompt('Copie la liste :',PUB[b.dataset.k])}setTimeout(()=>b.textContent='Copier',1800)};
+cp.onclick=async()=>{try{await navigator.clipboard.writeText(TXT);cp.textContent="Copié ✓"}catch(e){prompt("Copie la liste :",TXT)}setTimeout(()=>cp.textContent="Copier la liste",1800)};
+pr.onclick=()=>print();
+</script></body></html>

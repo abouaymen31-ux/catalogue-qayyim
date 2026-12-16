@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex">
+<meta name="robots" content="noindex"><link rel="manifest" href="../manifest.webmanifest"><link rel="apple-touch-icon" href="../icone-192.png"><meta name="theme-color" content="#b08d57">
 <title>Éditions Al Hadith – Stock dépôt de Colomiers</title>
 <style>
 :root{--paper:#fffcf5;--card:#fff;--ink:#141414;--muted:#6b6457;--line:#ebe1cb;--gold:#b08d57;--warn:#9b3a2a;--warn-soft:#fbeae5;--ok:#3d6b3a;--ok-soft:#e9f2e7}
@@ -45,6 +45,7 @@ main{padding:0 16px 40px}
 .lb small{display:block;font-weight:500;opacity:.8;margin-top:4px}
 footer{max-width:1100px;margin:0 auto;padding:0 16px 30px;color:var(--muted);font-size:13px}
 .sec{grid-column:1/-1;margin:18px 0 0;font-size:1.15rem;border-bottom:1px solid var(--line);padding-bottom:6px}.sec small{color:var(--muted);font-weight:400;font-size:.8em}
+.bar button{flex:0 0 auto}button{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;cursor:pointer}.q.out{background:var(--warn-soft);color:var(--warn)}.st{font-size:12px;color:var(--muted)}@media print{.bar,.back,.lb{display:none!important}body{background:#fff}.grid{grid-template-columns:repeat(5,1fr)}.card{break-inside:avoid}}
 </style>
 </head>
 <body>
@@ -57,6 +58,7 @@ footer{max-width:1100px;margin:0 auto;padding:0 16px 30px;color:var(--muted);fon
 <div class="stat"><b id="nt">–</b><span>titres au catalogue</span></div>
 <div class="stat"><b id="ns">–</b><span>titres en stock</span></div>
 <div class="stat"><b id="nq">–</b><span>exemplaires en stock</span></div>
+<div class="stat"><b id="mj">–</b><span>mise à jour</span></div>
 </div></div></header>
 <div class="w bar">
 <input id="s" type="search" placeholder="Rechercher un titre…" aria-label="Rechercher un titre">
@@ -65,16 +67,20 @@ footer{max-width:1100px;margin:0 auto;padding:0 16px 30px;color:var(--muted);fon
 <option value="qd">Quantité ↓</option>
 <option value="qa">Quantité ↑</option>
 </select>
+<button id="ex">Exporter (Excel)</button><button id="pr">Imprimer</button>
 </div>
 <main class="w"><div class="grid" id="g"></div><div class="none" id="e" hidden>Aucun livre trouvé.</div></main>
 <div class="lb" id="lb" role="dialog" aria-label="Couverture"></div>
 <footer>Stock du dépôt de Colomiers au 15/12/2026.</footer>
+<script src="../stats.js"></script>
 <script>
 const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const norm=s=>s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
-let L=[],VIS=[];
+let L=[],VIS=[],TR=false,SV=3;
+const SLG="al-hadith";
+const ST=b=>{const x=Stats.of(SLG,b.n,b.qte);return x?`<div class="st">${esc(Stats.line(x))}</div>`:""};
 fetch("livres.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(d=>{L=d;
- nt.textContent=L.length;ns.textContent=L.filter(b=>(b.qte||0)>0).length;nq.textContent=L.reduce((a,b)=>a+(b.qte||0),0);draw()});
+ TR=L.some(b=>(b.qte||0)>0);nt.textContent=L.length;ns.textContent=L.filter(b=>(b.qte||0)>0).length;nq.textContent=L.reduce((a,b)=>a+(b.qte||0),0);draw()});
 function draw(){
  const q=norm(s.value.trim());let a=L.filter(b=>norm(b.titre).includes(q));
  const k=o.value;a.sort((x,y)=>x.titre.localeCompare(y.titre,"fr"));
@@ -86,12 +92,17 @@ function draw(){
  const card=b=>{
   const ph=`<div class="ph">${esc(b.titre)}</div>`;
   const img=!b.cover?ph:`<img loading="lazy" referrerpolicy="no-referrer" src="${b.cover}" alt="Couverture : ${esc(b.titre)}" onerror="this.parentNode.innerHTML=this.dataset.ph" data-ph="${esc(ph)}">`;
-  return `<article class="card"><div class="cv">${img}</div><div class="info"><div class="t">${esc(b.titre)}</div>${b.qte==null?`<div class="q unk">Quantité à confirmer</div>`:b.qte===0?`<div class="q zero">0 en stock</div>`:`<div class="q${b.qte<=5?" low":""}">${b.qte} en stock</div>`}</div></article>`};
+  return `<article class="card"><div class="cv">${img}</div><div class="info"><div class="t">${esc(b.titre)}</div>${b.qte==null?`<div class="q unk">Quantité à confirmer</div>`:b.qte===0?`<div class="q ${TR?"out":"zero"}">${TR?"Rupture":"0 en stock"}</div>`:`<div class="q${b.qte<=SV?" low":""}">${b.qte} en stock</div>`}${ST(b)}</div></article>`};
  const hasJ=a.some(b=>b.pub==='J'),hasA=a.some(b=>b.pub!=='J'),split=L.some(b=>b.pub==='J')&&L.some(b=>b.pub!=='J');
  const G=split?[['Adulte',a.filter(b=>b.pub!=='J')],['Jeunesse',a.filter(b=>b.pub==='J')]].filter(x=>x[1].length):[['',a]];
  VIS=[].concat(...G.map(x=>x[1]));g.innerHTML=G.map(([h,l])=>(h?`<h2 class="sec">${h} <small>${l.length}</small></h2>`:'')+l.map(card).join('')).join('');
  e.hidden=a.length>0}
 s.oninput=draw;o.onchange=draw;
+s.value=new URLSearchParams(location.search).get("q")||"";
+Stats.load("../").then(()=>{SV=Stats.seuil();mj.textContent=Stats.maj?Stats.fr(Stats.maj).slice(0,5):"–";draw()});
+pr.onclick=()=>print();
+ex.onclick=()=>{const r=[["Titre","Public","Quantité"]];L.slice().sort((a,b)=>a.titre.localeCompare(b.titre,"fr")).forEach(b=>r.push([b.titre,b.pub==="J"?"Jeunesse":"Adulte",b.qte==null?"":b.qte]));
+ const t="\ufeff"+r.map(x=>x.map(c=>'"'+String(c).replace(/"/g,'""')+'"').join(";")).join("\r\n");const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([t],{type:"text/csv;charset=utf-8"}));a.download=(SLG||"export")+".csv";a.click()};
 const lb=document.getElementById("lb");
 g.addEventListener("click",ev=>{const c=ev.target.closest(".card");if(!c)return;
  const i=[...g.querySelectorAll('.card')].indexOf(c),b=VIS[i];if(!b)return;

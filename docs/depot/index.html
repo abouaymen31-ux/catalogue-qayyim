@@ -1,22 +1,35 @@
 <!doctype html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
-<title>Dépôt de Colomiers</title>
-<style>
-:root{--paper:#fffcf5;--card:#fff;--ink:#141414;--muted:#6b6457;--line:#ebe1cb;--gold:#b08d57}
-@media (prefers-color-scheme:dark){:root{--paper:#121110;--card:#1c1a17;--ink:#f5efe2;--muted:#a79e8c;--line:#37322a;--gold:#e3c996}}
-*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-.w{max-width:900px;margin:0 auto;padding:0 16px}header{padding:28px 0 8px}
-.eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--gold)}
-h1{margin:4px 0 0;font-size:clamp(24px,4vw,34px)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;padding:22px 0 40px}
-a.c{display:flex;flex-direction:column;gap:8px;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:14px;padding:26px 20px;color:inherit;text-decoration:none}
-a.c:active{transform:scale(.98)}a.c b{font-size:22px}a.c span{color:var(--muted);font-size:14px}
-</style></head><body>
-<header><div class="w"><div class="eyebrow">Dépôt de Colomiers</div><h1>Inventaire</h1></div></header>
-<main class="w"><div class="grid" id="g"></div></main>
+<title>Dépôt de Colomiers</title><link rel="stylesheet" href="app.css"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icone-192.png"><meta name="theme-color" content="#b08d57">
+</head><body>
+<header><div class="w"><div class="eyebrow">Dépôt de Colomiers</div><h1>Inventaire</h1><p class="sub" id="maj"></p></div></header>
+<main class="w">
+<div class="stats" id="st"></div>
+<input type="search" id="q" placeholder="Rechercher un livre dans tout le dépôt…" aria-label="Rechercher">
+<div class="list" id="res" hidden style="margin-top:10px"></div>
+<div class="row noprint"><a class="btn p" href="commander.html">À commander</a><a class="btn" href="ventes.html">Ventes</a><button id="ex">Exporter tout (Excel)</button></div>
+<div class="grid" id="g"></div>
+</main>
+<script src="stats.js"></script>
 <script>
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const norm=s=>s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
 const D=[["Livres","Maisons d'édition"],["Jeux","Jeux"],["Parfums","Parfums"]];
-function draw(n){g.innerHTML=D.map(([c,t])=>`<a class="c" href="categorie.html?c=${c}"><b>${t}</b><span>${n[c]!=null?n[c]+" "+(c==="Livres"?"maisons d'édition":"marques"):"…"}</span></a>`).join("")}
-draw({});
-fetch("editeurs.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(d=>{const n={};d.forEach(e=>{const c=e.cat||"Livres";n[c]=(n[c]||0)+1});draw(n)});
+let C=null,N={},CAT={};
+const href=(s,q)=>(s==="al-hadith"?"al-hadith/?q=":"editeur.html?e="+encodeURIComponent(s)+"&q=")+encodeURIComponent(q||"");
+Promise.all([fetch("catalogue.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()),Stats.load()]).then(([c])=>{C=c;
+ c.e.forEach(e=>{N[e.s]=e.nom;CAT[e.s]=e.cat});
+ maj.textContent=Stats.maj?"Quantités mises à jour le "+Stats.fr(Stats.maj):"";
+ const T={};c.l.forEach(l=>{if((l[3]||0)>0)T[l[0]]=1});
+ const sv=Stats.seuil();let ex=0,bas=0,rup=0,tit=0;
+ c.l.forEach(l=>{if(!T[l[0]])return;if((l[3]||0)>0){tit++;ex+=l[3];if(l[3]<=sv)bas++}else if(l[3]===0)rup++});
+ st.innerHTML=`<div class="stat"><b>${tit}</b><span>titres en stock</span></div><div class="stat"><b>${ex}</b><span>exemplaires</span></div><div class="stat r"><b>${rup}</b><span>ruptures</span></div><div class="stat r"><b>${bas}</b><span>stock bas (≤ ${sv})</span></div><div class="stat"><b>${Object.keys(T).length}</b><span>éditeurs suivis</span></div>`;
+ const n={};c.e.forEach(e=>n[e.cat]=(n[e.cat]||0)+1);
+ g.innerHTML=D.map(([k,t])=>`<a class="c" href="categorie.html?c=${k}"><b>${t}</b><span>${n[k]||0} ${k==="Livres"?"maisons d'édition":"marques"}</span></a>`).join("")});
+q.oninput=()=>{const v=norm(q.value.trim());if(v.length<2||!C){res.hidden=true;return}
+ const a=C.l.filter(l=>norm(l[2]).includes(v)).sort((x,y)=>(y[3]||0)-(x[3]||0)).slice(0,60);
+ res.hidden=false;res.innerHTML=a.length?a.map(l=>`<a class="it" href="${href(l[0],l[2])}"><div>${esc(l[2])}<small>${esc(N[l[0]]||l[0])}</small></div><span class="tag ${l[3]>0?"":"g"}">${l[3]==null?"?":l[3]+" en stock"}</span></a>`).join(""):'<div class="it">Aucun résultat</div>'};
+ex.onclick=()=>{if(!C)return;const r=[["Éditeur","Catégorie","Titre","Public","Quantité"]];C.l.slice().sort((a,b)=>(N[a[0]]||"").localeCompare(N[b[0]]||"","fr")||a[2].localeCompare(b[2],"fr")).forEach(l=>r.push([N[l[0]],CAT[l[0]],l[2],l[4]?"Jeunesse":"Adulte",l[3]==null?"":l[3]]));
+ const t="﻿"+r.map(x=>x.map(c=>'"'+String(c).replace(/"/g,'""')+'"').join(";")).join("\r\n");
+ const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([t],{type:"text/csv;charset=utf-8"}));a.download="inventaire-depot-colomiers.csv";a.click()};
 </script></body></html>
