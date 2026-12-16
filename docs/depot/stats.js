@@ -22,4 +22,7 @@ const isB=s=>String(s).indexOf("bagatelle-")===0;
 const depot=()=>{try{return localStorage.getItem("depot")==="bagatelle"?"bagatelle":"colomiers"}catch(e){return"colomiers"}};
 const setDepot=d=>{try{localStorage.setItem("depot",d)}catch(e){}};
 const inDepot=s=>depot()==="bagatelle"?isB(s):!isB(s);
-return {isB,depot,setDepot,inDepot,load,of,line,th,qt,fr,seuil,setSeuil,get ready(){return ready},get maj(){return maj},get span(){return span},get total(){return T},get releves(){return R}}})();
+const share=async(title,text,btn)=>{const old=btn&&btn.textContent;const fb=m=>{if(btn){btn.textContent=m;setTimeout(()=>btn.textContent=old,1800)}};
+ try{if(navigator.share){await navigator.share({title,text});return}}catch(e){if(e&&e.name==="AbortError")return}
+ try{await navigator.clipboard.writeText(text);fb("Copié ✓ (colle-le dans WhatsApp)")}catch(e){prompt("Copie la liste :",text)}};
+return {share,isB,depot,setDepot,inDepot,load,of,line,th,qt,fr,seuil,setSeuil,get ready(){return ready},get maj(){return maj},get span(){return span},get total(){return T},get releves(){return R}}})();
