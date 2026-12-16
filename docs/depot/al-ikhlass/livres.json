@@ -32,5 +32,19 @@
   "titre": "Mouslim quizz pocket - 101 questions réponses sur la prière",
   "qte": 0,
   "cover": "covers/007.jpg"
+ },
+ {
+  "n": 8,
+  "titre": "Mon livre des ablutions - version garçon",
+  "qte": 0,
+  "cover": "covers/003.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 9,
+  "titre": "Mon livre des ablutions - version fille",
+  "qte": 0,
+  "cover": "covers/002.jpg",
+  "pub": "J"
  }
 ]

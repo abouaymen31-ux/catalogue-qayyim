@@ -1619,5 +1619,29 @@
   "qte": 0,
   "cover": "covers/s663649.jpg",
   "pub": "J"
+ },
+ {
+  "n": 301,
+  "titre": "Le mariage islamique",
+  "qte": 0,
+  "cover": "covers/s698199.jpg"
+ },
+ {
+  "n": 302,
+  "titre": "J'apprends mon hadith - apprendre à partager",
+  "qte": 0,
+  "cover": "covers/s702595.jpg"
+ },
+ {
+  "n": 303,
+  "titre": "J'apprends mon hadith - contrôler sa colère",
+  "qte": 0,
+  "cover": "covers/s702593.jpg"
+ },
+ {
+  "n": 304,
+  "titre": "J'apprends mon hadith - etre patient",
+  "qte": 0,
+  "cover": "covers/s702591.jpg"
  }
 ]

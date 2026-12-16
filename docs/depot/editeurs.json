@@ -1792,5 +1792,11 @@
   "nom": "Ma Petite Lumière",
   "rempli": true,
   "cat": "Livres"
+ },
+ {
+  "slug": "institut-amana",
+  "nom": "Institut Amana",
+  "rempli": true,
+  "cat": "Livres"
  }
 ]
