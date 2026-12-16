@@ -230,13 +230,15 @@
   "n": 39,
   "titre": "L'histoire du prophète Adam (Livre avec pages cartonnées)",
   "qte": 0,
-  "cover": "covers/039.jpg"
+  "cover": "covers/039.jpg",
+  "pub": "J"
  },
  {
   "n": 40,
   "titre": "L'histoire du prophète Houd (Livre avec pages cartonnées)",
   "qte": 0,
-  "cover": "covers/040.jpg"
+  "cover": "covers/040.jpg",
+  "pub": "J"
  },
  {
   "n": 41,
@@ -266,7 +268,7 @@
   "n": 45,
   "titre": "L'histoire du Prophète Yoûnous et l'énorme poisson (Livre avec pages cartonnées)",
   "qte": 0,
-  "cover": "covers/045.jpg"
+  "cover": "covers/061.jpg"
  },
  {
   "n": 46,
@@ -314,7 +316,8 @@
   "n": 53,
   "titre": "L'histoire du Prophète Sâlih (Livre avec pages cartonnées)",
   "qte": 0,
-  "cover": "covers/053.jpg"
+  "cover": "covers/053.jpg",
+  "pub": "J"
  },
  {
   "n": 54,
@@ -352,12 +355,6 @@
   "titre": "Le Prophète Youssouf - Saniyasnain Khan",
   "qte": 0,
   "cover": "covers/060.jpg"
- },
- {
-  "n": 61,
-  "titre": "Le Prophète Younous",
-  "qte": 0,
-  "cover": "covers/061.jpg"
  },
  {
   "n": 62,
@@ -466,13 +463,6 @@
   "pub": "J"
  },
  {
-  "n": 78,
-  "titre": "Le prophète Houd",
-  "qte": 0,
-  "cover": "covers/078.jpg",
-  "pub": "J"
- },
- {
   "n": 79,
   "titre": "Ibrâhîm & Ismâ'îl - Histoires des prophètes pour les petits",
   "qte": 0,
@@ -505,13 +495,6 @@
   "titre": "Le Prophète Noûh - Histoires des Prophètes pour les petits",
   "qte": 0,
   "cover": "covers/083.jpg",
-  "pub": "J"
- },
- {
-  "n": 84,
-  "titre": "Le Prophète Sâlih",
-  "qte": 0,
-  "cover": "covers/084.jpg",
   "pub": "J"
  },
  {
@@ -1181,13 +1164,6 @@
   "titre": "L'enfer - sa description et ses supplices",
   "qte": 0,
   "cover": "covers/s705192.jpg"
- },
- {
-  "n": 205,
-  "titre": "L'histoire du prophète Adam",
-  "qte": 0,
-  "cover": null,
-  "pub": "J"
  },
  {
   "n": 207,

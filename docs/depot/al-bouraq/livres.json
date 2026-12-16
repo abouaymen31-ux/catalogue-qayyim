@@ -707,7 +707,7 @@
   "n": 117,
   "titre": "Abû Hanifa - Sa vie, son combat, son oeuvre - Muhammad Diakho",
   "qte": 0,
-  "cover": "covers/117.jpg"
+  "cover": "covers/178.jpg"
  },
  {
   "n": 118,
@@ -941,7 +941,7 @@
   "n": 156,
   "titre": "Initiation à la Foi Musulmane - Al-Ghazâlî",
   "qte": 0,
-  "cover": "covers/156.jpg"
+  "cover": "covers/s659008.jpg"
  },
  {
   "n": 157,
@@ -989,7 +989,7 @@
   "n": 164,
   "titre": "Nectar cacheté : biographie du prophète Muhammad",
   "qte": 0,
-  "cover": "covers/164.jpg"
+  "cover": "covers/203.jpg"
  },
  {
   "n": 165,
@@ -1025,7 +1025,7 @@
   "n": 170,
   "titre": "Nana Asma´u (Je veux connaître)",
   "qte": 0,
-  "cover": "covers/170.jpg"
+  "cover": "covers/s698420.jpg"
  },
  {
   "n": 171,
@@ -1068,12 +1068,6 @@
   "titre": "Les plus beaux noms d'Allah - al Ghazali",
   "qte": 0,
   "cover": "covers/s698419.jpg"
- },
- {
-  "n": 178,
-  "titre": "Abû Hanifa : Sa vie, son oeuvre, son combat - Diakho Muhammad",
-  "qte": 0,
-  "cover": "covers/178.jpg"
  },
  {
   "n": 179,
@@ -1220,12 +1214,6 @@
   "titre": "Le mois de Ramadan - Les rites des mois en Islam - Abdelkader al Jilani",
   "qte": 0,
   "cover": "covers/202.jpg"
- },
- {
-  "n": 203,
-  "titre": "Le Nectar Cacheté - Biographie du Prophète Muhammad - Mubarakfuri",
-  "qte": 0,
-  "cover": "covers/203.jpg"
  },
  {
   "n": 204,
@@ -1401,13 +1389,7 @@
   "n": 232,
   "titre": "La Sicile musulmane : Histoire essentielle de Siqilîa - Abderrahim Bouzelmate",
   "qte": 0,
-  "cover": "covers/232.jpg"
- },
- {
-  "n": 233,
-  "titre": "Initiation à la foi - Al-Ghazâlî",
-  "qte": 0,
-  "cover": "covers/s659008.jpg"
+  "cover": "covers/s704839.jpg"
  },
  {
   "n": 234,
@@ -2261,7 +2243,7 @@
   "n": 407,
   "titre": "Ikwan al Safa - revolutions et les cycles",
   "qte": 0,
-  "cover": null
+  "cover": "covers/s659022.jpg"
  },
  {
   "n": 408,
@@ -2505,12 +2487,6 @@
   "titre": "Je veux comprendre les 99 noms d'Allah",
   "qte": 0,
   "cover": "covers/s662942.jpg"
- },
- {
-  "n": 453,
-  "titre": "Je veux connaitre - Nana Asma'u - un idéal féminin",
-  "qte": 0,
-  "cover": "covers/s698420.jpg"
  },
  {
   "n": 454,
@@ -3266,12 +3242,6 @@
   "titre": "La Shâdhiliyya - une voie soufie dans le monde - Une voie soufie dans le monde",
   "qte": 0,
   "cover": "covers/s702736.jpg"
- },
- {
-  "n": 600,
-  "titre": "La Sicile musulmnane - histoire essentielle de la siqilîa - Histoire essentielle de la Siqilîa",
-  "qte": 0,
-  "cover": "covers/s704839.jpg"
  },
  {
   "n": 601,
@@ -4426,12 +4396,6 @@
   "titre": "Les Réponses orientales aux questions de la philosophie occidentale",
   "qte": 0,
   "cover": "covers/s663652.jpg"
- },
- {
-  "n": 822,
-  "titre": "Les Révolutions et les cycles",
-  "qte": 0,
-  "cover": "covers/s659022.jpg"
  },
  {
   "n": 823,

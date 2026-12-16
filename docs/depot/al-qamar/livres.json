@@ -50,7 +50,8 @@
   "n": 9,
   "titre": "L’Histoire Du Meilleur Des Hommes, Le Prophète Mohammad ﷺ - Tome 1",
   "qte": 0,
-  "cover": "covers/009.jpg"
+  "cover": "covers/009.jpg",
+  "pub": "J"
  },
  {
   "n": 10,
@@ -141,13 +142,6 @@
   "titre": "Fiqh niv. 2 - initiation à la prière initiation à la prière - initiation à la prière",
   "qte": 0,
   "cover": "covers/s700243.jpg"
- },
- {
-  "n": 26,
-  "titre": "L'histoire du meilleurs des hommes : le Prophète mohammad (saws) tome 1 - de sa naissance à son mariage avec khadija",
-  "qte": 0,
-  "cover": "covers/s699167.jpg",
-  "pub": "J"
  },
  {
   "n": 27,

@@ -19,7 +19,7 @@
   "n": 3,
   "titre": "La Famille Foulane - Tome 3",
   "qte": 0,
-  "cover": "covers/003.jpg",
+  "cover": "covers/s701237.jpg",
   "serie": "La Famille Foulane",
   "pub": "J"
  },
@@ -27,7 +27,7 @@
   "n": 4,
   "titre": "La Famille Foulane - Tome 4",
   "qte": 0,
-  "cover": "covers/004.jpg",
+  "cover": "covers/s701235.jpg",
   "serie": "La Famille Foulane",
   "pub": "J"
  },
@@ -51,7 +51,7 @@
   "n": 7,
   "titre": "La Famille Foulane - Tome 7",
   "qte": 0,
-  "cover": "covers/007.jpg",
+  "cover": "covers/s701231.jpg",
   "serie": "La Famille Foulane",
   "pub": "J"
  },
@@ -59,7 +59,7 @@
   "n": 8,
   "titre": "La Famille Foulane - Tome 8",
   "qte": 0,
-  "cover": "covers/008.jpg",
+  "cover": "covers/s701238.jpg",
   "serie": "La Famille Foulane",
   "pub": "J"
  },
@@ -404,38 +404,10 @@
   "cover": null
  },
  {
-  "n": 57,
-  "titre": "Famille foulane - T.3 La cbane pâtisserie",
-  "qte": 0,
-  "cover": "covers/s701237.jpg",
-  "pub": "J"
- },
- {
-  "n": 58,
-  "titre": "Famille Foulane - T.4 Des récréation pleine d'histoire",
-  "qte": 0,
-  "cover": "covers/s701235.jpg",
-  "pub": "J"
- },
- {
   "n": 60,
   "titre": "Famille foulane - T.6 Les 30 défis de Walad",
   "qte": 0,
   "cover": "covers/s701233.jpg",
-  "pub": "J"
- },
- {
-  "n": 61,
-  "titre": "Famille Foulane - T.7 Le voleur",
-  "qte": 0,
-  "cover": "covers/s701231.jpg",
-  "pub": "J"
- },
- {
-  "n": 62,
-  "titre": "Famille Foulane - T.8 La bataille du château",
-  "qte": 0,
-  "cover": "covers/s701238.jpg",
   "pub": "J"
  },
  {
