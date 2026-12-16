@@ -15,5 +15,6 @@ const f1=x=>x<10?(Math.round(x*10)/10).toString().replace(".",","):Math.round(x)
 function of(s,n,cur){if(!ready)return null;const k=s+"|"+n,tot=S[k]||0;
  if(!tot)return cur>0?{tot:0,label:"Aucune sortie"}:null;
  return {tot,sem:f1(tot/span*7),mois:f1(tot/span*30.4),pct:Math.round(tot/T*100),label:lab[k]}}
+const th=l=>l[5]?`<img class="th" loading="lazy" referrerpolicy="no-referrer" alt="" src="${l[0]}/${l[5]}">`:`<span class="th ph">📖</span>`;
 const line=x=>x?(x.tot?`≈ ${x.sem}/sem · ${x.mois}/mois · ${x.label}`:x.label):"";
-return {load,of,line,fr,seuil,setSeuil,get ready(){return ready},get maj(){return maj},get span(){return span},get total(){return T},get releves(){return R}}})();
+return {load,of,line,th,fr,seuil,setSeuil,get ready(){return ready},get maj(){return maj},get span(){return span},get total(){return T},get releves(){return R}}})();

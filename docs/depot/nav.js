@@ -32,6 +32,8 @@ header .logo{position:absolute;right:16px;top:50%;transform:translateY(-50%);wid
 nav#tabs a.on{background:var(--g2)!important}
 .stat.on{outline-color:var(--g2)!important}
 .card,.list,table{background:#fff}
+.th{width:56px;height:76px;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:8px;flex:none}.th.ph{display:flex;align-items:center;justify-content:center;font-size:24px;background:var(--line)}
+.it{gap:14px!important;padding:10px 14px!important;min-height:96px}.it>div{flex:1;min-width:0}.it>div:not(small){font-weight:600}
 @media print{nav#tabs{display:none}body{padding-bottom:0}}`;
 document.head.appendChild(st);
 const n=document.createElement("nav");n.id="tabs";
