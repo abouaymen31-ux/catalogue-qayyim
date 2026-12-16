@@ -219,7 +219,7 @@
   "n": 37,
   "titre": "Livre de la méditation - al Ghazali",
   "qte": 0,
-  "cover": "covers/037.jpg"
+  "cover": "covers/s666623.jpg"
  },
  {
   "n": 38,
@@ -761,7 +761,7 @@
   "n": 126,
   "titre": "Le défi du sens - Sofiane Meziani",
   "qte": 0,
-  "cover": "covers/126.jpg"
+  "cover": "covers/s681919.jpg"
  },
  {
   "n": 127,
@@ -1001,13 +1001,13 @@
   "n": 166,
   "titre": "La guérison de l'âme - Sofiane Meziani",
   "qte": 0,
-  "cover": "covers/166.jpg"
+  "cover": "covers/s698257.jpg"
  },
  {
   "n": 167,
   "titre": "Les 99 noms d'Allah - Maurice Gloton",
   "qte": 0,
-  "cover": "covers/167.jpg"
+  "cover": "covers/s702266.jpg"
  },
  {
   "n": 168,
@@ -1298,7 +1298,7 @@
   "n": 217,
   "titre": "Le concis en matière de croyance - al Ghazali",
   "qte": 0,
-  "cover": "covers/217.jpg"
+  "cover": "covers/s700694.jpg"
  },
  {
   "n": 218,
@@ -1427,12 +1427,6 @@
   "titre": "30 jours avec le Coran - trente versets choisis. trois femmes - trente versets choisis",
   "qte": 0,
   "cover": "covers/s700686.jpg"
- },
- {
-  "n": 240,
-  "titre": "30 jours de méditation pour le Ramadan - Blanc",
-  "qte": 0,
-  "cover": "covers/s701483.jpg"
  },
  {
   "n": 241,
@@ -2187,12 +2181,6 @@
   "n": 396,
   "titre": "Histoires des Prophètes (qisas al-anbiya) Ibn Kathir - Poche (12x17 cm) - Blanc - Arc-en-ciel",
   "qte": 0,
-  "cover": "covers/s700420.jpg"
- },
- {
-  "n": 397,
-  "titre": "Histoires des Prophètes (qisas al-anbiya) Ibn Kathir - Poche (12x17 cm) - Rose - Dorure",
-  "qte": 0,
   "cover": "covers/s700425.jpg"
  },
  {
@@ -2218,14 +2206,8 @@
   "n": 404,
   "titre": "Ibrahim (as)",
   "qte": 0,
-  "cover": "covers/s710326.jpg",
+  "cover": "covers/s681921.jpg",
   "pub": "J"
- },
- {
-  "n": 405,
-  "titre": "Ibrahim (as) - Abraham",
-  "qte": 0,
-  "cover": "covers/s681921.jpg"
  },
  {
   "n": 406,
@@ -2595,12 +2577,6 @@
   "titre": "Journal et planner du Ramadan",
   "qte": 0,
   "cover": "covers/s699128.jpg"
- },
- {
-  "n": 475,
-  "titre": "Journal-Planner de Ramadan - 30 jours de méditation",
-  "qte": 0,
-  "cover": "covers/s706789.jpg"
  },
  {
   "n": 477,
@@ -3026,12 +3002,6 @@
   "cover": "covers/s700874.jpg"
  },
  {
-  "n": 560,
-  "titre": "La Délivrance de l'erreur - al-munqidh min ad-dalâl ( 5ème édition ) - Al-Munqidh min ad-dalâl ( 5ème édition )",
-  "qte": 0,
-  "cover": null
- },
- {
   "n": 561,
   "titre": "La Fatiha - la clé de la miséricorde divine et l'ouverture du Coran - La clé de la Miséricorde divine et l'ouverture du Coran",
   "qte": 0,
@@ -3072,12 +3042,6 @@
   "titre": "La Grande triade",
   "qte": 0,
   "cover": "covers/s704347.jpg"
- },
- {
-  "n": 568,
-  "titre": "La Guérison de l'âme : l'art de cheminer vers Allâh",
-  "qte": 0,
-  "cover": "covers/s698257.jpg"
  },
  {
   "n": 569,
@@ -3321,12 +3285,6 @@
   "cover": null
  },
  {
-  "n": 619,
-  "titre": "Le Concis en matière de Croyance - al-Iqtiṣād fī-l-i‘tiqād",
-  "qte": 0,
-  "cover": "covers/s700694.jpg"
- },
- {
   "n": 620,
   "titre": "Le Consumérisme selon l'islam",
   "qte": 0,
@@ -3424,12 +3382,6 @@
   "cover": "covers/s686116.jpg"
  },
  {
-  "n": 636,
-  "titre": "Le Défi du sens - pour une nouvelle poétique de l'homme - Pour une nouvelle poétique de l'Homme",
-  "qte": 0,
-  "cover": "covers/s681919.jpg"
- },
- {
   "n": 637,
   "titre": "Le Environnement et l'islam",
   "qte": 0,
@@ -3518,12 +3470,6 @@
   "titre": "Le Livre de l'ascension",
   "qte": 0,
   "cover": "covers/s696577.jpg"
- },
- {
-  "n": 657,
-  "titre": "Le livre de la méditation - Kitâb al-Tafakkur",
-  "qte": 0,
-  "cover": "covers/s666623.jpg"
  },
  {
   "n": 658,
@@ -4070,12 +4016,6 @@
   "titre": "Les 50 rabbana (ar-fr-ph)",
   "qte": 0,
   "cover": "covers/s662943.jpg"
- },
- {
-  "n": 761,
-  "titre": "les 99 nom allah - Signification, Invocation, Introspection",
-  "qte": 0,
-  "cover": "covers/s702266.jpg"
  },
  {
   "n": 762,

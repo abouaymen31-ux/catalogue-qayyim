@@ -89,8 +89,8 @@ function draw(){
  const k=o.value;a.sort((x,y)=>((x.o??999)-(y.o??999))||x.titre.localeCompare(y.titre,"fr"));
   if(k==="qd")a.sort((x,y)=>(y.qte||0)-(x.qte||0)||x.titre.localeCompare(y.titre,"fr"));
  if(k==="qa")a.sort((x,y)=>(x.qte||0)-(y.qte||0)||x.titre.localeCompare(y.titre,"fr"));
- const key=b=>b.serie||b.titre;const st={};a.forEach(b=>{if((b.qte||0)>0)st[key(b)]=1});
- if(k==="n")a.sort((x,y)=>(st[key(x)]?0:1)-(st[key(y)]?0:1)||((x.o??999)-(y.o??999))||key(x).localeCompare(key(y),"fr")||x.n-y.n);
+ const base=b=>b.titre.split(/\s[-–—:]\s|:\s/)[0].toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/\([^)]*\)/g," ").replace(/[’']/g," ").replace(/^(le|la|les|l|un|une|des|du|de|al|el)\s+/,"").replace(/\s+/g," ").trim()||b.titre;const key=b=>b.serie||base(b);const st={};a.forEach(b=>{if((b.qte||0)>0)st[key(b)]=1});
+ if(k==="n")a.sort((x,y)=>(st[key(x)]?0:1)-(st[key(y)]?0:1)||((x.o??999)-(y.o??999))||key(x).localeCompare(key(y),"fr")||x.titre.localeCompare(y.titre,"fr",{numeric:true})||x.n-y.n);
  else a.sort((x,y)=>((x.qte||0)===0)-((y.qte||0)===0));
  const card=b=>{
   const ph=`<div class="ph">${esc(b.titre)}</div>`;
