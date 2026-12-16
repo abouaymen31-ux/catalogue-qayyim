@@ -42,11 +42,6 @@
   "cat": "Livres"
  },
  {
-  "slug": "assil",
-  "nom": "Assil",
-  "cat": "Livres"
- },
- {
   "slug": "bayane",
   "nom": "Bayane",
   "rempli": true,
@@ -95,11 +90,6 @@
   "cat": "Livres"
  },
  {
-  "slug": "dar-al-kotob-a-ilmiyah",
-  "nom": "Dar Al-Kotob A-ilmiyah",
-  "cat": "Livres"
- },
- {
   "slug": "al-qalam",
   "nom": "Al Qalam",
   "rempli": true,
@@ -139,11 +129,6 @@
   "slug": "la-maison-de-la-sagesse",
   "nom": "La Maison de la Sagesse",
   "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "dar-el-ilm-lil-malayin",
-  "nom": "Dar El-ilm lil-Malayin",
   "cat": "Livres"
  },
  {
@@ -189,11 +174,6 @@
   "cat": "Livres"
  },
  {
-  "slug": "miswa",
-  "nom": "Miswa",
-  "cat": "Livres"
- },
- {
   "slug": "editions-iqra",
   "nom": "Éditions Iqra",
   "rempli": true,
@@ -230,11 +210,6 @@
   "cat": "Livres"
  },
  {
-  "slug": "al-farouq",
-  "nom": "Al Farouq",
-  "cat": "Livres"
- },
- {
   "slug": "le-savoir",
   "nom": "Le Savoir",
   "rempli": true,
@@ -257,11 +232,6 @@
   "nom": "El Nabil",
   "cat": "Parfums",
   "rempli": true
- },
- {
-  "slug": "dar-al-salam",
-  "nom": "Dar Al-Salam",
-  "cat": "Livres"
  },
  {
   "slug": "osratouna",
@@ -378,11 +348,6 @@
   "cat": "Livres"
  },
  {
-  "slug": "ibn-al-qayyim",
-  "nom": "Ibn Al-Qayyim",
-  "cat": "Livres"
- },
- {
   "slug": "dar-al-firdaws",
   "nom": "Dar Al-Firdaws",
   "cat": "Livres",
@@ -392,11 +357,6 @@
   "slug": "al-albani",
   "nom": "Al-Albani",
   "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "gheras",
-  "nom": "Gheras",
   "cat": "Livres"
  },
  {
@@ -487,11 +447,6 @@
   "slug": "aya-horizons",
   "nom": "Aya Horizons",
   "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "balqis",
-  "nom": "Balqis",
   "cat": "Livres"
  },
  {
@@ -615,11 +570,6 @@
   "cat": "Livres"
  },
  {
-  "slug": "pyramyd",
-  "nom": "Pyramyd",
-  "cat": "Livres"
- },
- {
   "slug": "autopublie",
   "nom": "Autopublié",
   "rempli": true,
@@ -635,11 +585,6 @@
   "slug": "alcazar",
   "nom": "Alcazar",
   "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "al-barakah",
-  "nom": "Al Barakah",
   "cat": "Livres"
  },
  {
@@ -664,11 +609,6 @@
   "slug": "amana",
   "nom": "Amana",
   "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "sahaba-heroes",
-  "nom": "Sahaba Heroes",
   "cat": "Livres"
  },
  {
@@ -720,11 +660,6 @@
   "cat": "Livres"
  },
  {
-  "slug": "wildane",
-  "nom": "Wildane",
-  "cat": "Livres"
- },
- {
   "slug": "positivekitab",
   "nom": "PositiveKitab",
   "rempli": true,
@@ -770,11 +705,6 @@
   "slug": "doa",
   "nom": "Doa",
   "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "islam-audio",
-  "nom": "Islam Audio",
   "cat": "Livres"
  },
  {
@@ -883,11 +813,6 @@
   "slug": "portfolio",
   "nom": "Portfolio",
   "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "quitaf",
-  "nom": "Quitaf",
   "cat": "Livres"
  },
  {
@@ -1050,11 +975,6 @@
   "slug": "islam-way",
   "nom": "Islam Way",
   "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "el-mouhrim",
-  "nom": "El Mouhrim",
   "cat": "Livres"
  },
  {
