@@ -1,0 +1,407 @@
+[
+ {
+  "n": 1,
+  "titre": "A la recherche du trésor des Almohades (français)",
+  "qte": 0,
+  "cover": "covers/001.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 2,
+  "titre": "Abir",
+  "qte": 0,
+  "cover": "covers/002.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 3,
+  "titre": "Album Bébé",
+  "qte": 0,
+  "cover": "covers/003.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 4,
+  "titre": "Allez ! les 10 singes !",
+  "qte": 0,
+  "cover": "covers/004.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 5,
+  "titre": "Alya and the three cats",
+  "qte": 0,
+  "cover": "covers/005.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 6,
+  "titre": "Alya et les trois chats Arabe solidaire",
+  "qte": 0,
+  "cover": "covers/006.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 7,
+  "titre": "Alya et les trois chats Français solidaire",
+  "qte": 0,
+  "cover": "covers/007.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 8,
+  "titre": "Aoulout (bilingue français-arabe)",
+  "qte": 0,
+  "cover": "covers/008.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 9,
+  "titre": "Bladi mon Amérique",
+  "qte": 0,
+  "cover": "covers/009.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 10,
+  "titre": "Combien y a t il d'animaux",
+  "qte": 0,
+  "cover": "covers/010.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 11,
+  "titre": "Entre le croissant et l'étoile",
+  "qte": 0,
+  "cover": "covers/011.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 12,
+  "titre": "Hammam Lalla Taja (français)",
+  "qte": 0,
+  "cover": "covers/012.jpg"
+ },
+ {
+  "n": 13,
+  "titre": "Haut potentiel intellectuel",
+  "qte": 0,
+  "cover": "covers/013.jpg"
+ },
+ {
+  "n": 14,
+  "titre": "Home sweet home",
+  "qte": 0,
+  "cover": "covers/014.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 15,
+  "titre": "Kharouf al yawm assabeî (le mouton du septième jour)",
+  "qte": 0,
+  "cover": "covers/015.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 16,
+  "titre": "Kosteau - Le poisson qui n'aimait pas l'eau",
+  "qte": 0,
+  "cover": "covers/016.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 17,
+  "titre": "L'Arbre au secret (français)",
+  "qte": 0,
+  "cover": "covers/017.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 18,
+  "titre": "L'Arbre au secret, - v-fr",
+  "qte": 0,
+  "cover": "covers/018.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 19,
+  "titre": "L'inquiétude de Layl ( Hayrato layl )",
+  "qte": 0,
+  "cover": "covers/019.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 20,
+  "titre": "La Bonne foi et la mauvaise foi (bilingue français-arabe)",
+  "qte": 0,
+  "cover": "covers/020.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 21,
+  "titre": "La Dent de lait,",
+  "qte": 0,
+  "cover": "covers/021.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 22,
+  "titre": "La dyscalculie",
+  "qte": 0,
+  "cover": "covers/022.jpg"
+ },
+ {
+  "n": 23,
+  "titre": "La dyslexie",
+  "qte": 0,
+  "cover": "covers/023.jpg"
+ },
+ {
+  "n": 24,
+  "titre": "La dysphasie",
+  "qte": 0,
+  "cover": "covers/024.jpg"
+ },
+ {
+  "n": 25,
+  "titre": "La dyspraxie",
+  "qte": 0,
+  "cover": "covers/025.jpg"
+ },
+ {
+  "n": 26,
+  "titre": "La Fleur arc-en-ciel",
+  "qte": 0,
+  "cover": "covers/026.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 27,
+  "titre": "La Guerre des poubelles",
+  "qte": 0,
+  "cover": "covers/027.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 28,
+  "titre": "La Leçon des grenouilles v- fr",
+  "qte": 0,
+  "cover": "covers/028.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 29,
+  "titre": "La Nuit du destin (français) - souple",
+  "qte": 0,
+  "cover": "covers/029.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 30,
+  "titre": "La part des orques",
+  "qte": 0,
+  "cover": "covers/030.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 31,
+  "titre": "La terre de la sagesse - livre en français",
+  "qte": 0,
+  "cover": "covers/031.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 32,
+  "titre": "La Tortue, la mésange et la grenouille (bilingue français-arabe)",
+  "qte": 0,
+  "cover": "covers/032.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 33,
+  "titre": "Lalla Mizette au bled de l'arganier (français)",
+  "qte": 0,
+  "cover": "covers/033.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 34,
+  "titre": "Le Feu de bois d'Achoura (français)",
+  "qte": 0,
+  "cover": "covers/034.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 35,
+  "titre": "Le juste Milieu",
+  "qte": 0,
+  "cover": "covers/035.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 36,
+  "titre": "Le Mariage de tata Keltoum (français) - souple",
+  "qte": 0,
+  "cover": "covers/036.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 37,
+  "titre": "Le masque de l'étranger(Qinaa Al Gharib)",
+  "qte": 0,
+  "cover": "covers/037.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 38,
+  "titre": "Le Tajine de Ftouma (arabe)",
+  "qte": 0,
+  "cover": "covers/038.jpg"
+ },
+ {
+  "n": 39,
+  "titre": "Le Tajine de Ftouma (français) - souple",
+  "qte": 0,
+  "cover": "covers/039.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 40,
+  "titre": "Le tdah",
+  "qte": 0,
+  "cover": "covers/040.jpg"
+ },
+ {
+  "n": 41,
+  "titre": "Les Jnouns de la médina de Fès (français)",
+  "qte": 0,
+  "cover": "covers/041.jpg"
+ },
+ {
+  "n": 42,
+  "titre": "Les Noces des loups et des renards (bilingue français-arabe) Cartonné !!!",
+  "qte": 0,
+  "cover": "covers/042.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 43,
+  "titre": "Les Promenades de Lina à Casablanca",
+  "qte": 0,
+  "cover": "covers/043.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 44,
+  "titre": "Mi Lalla et Bassidi à Merzouga (français)",
+  "qte": 0,
+  "cover": "covers/044.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 45,
+  "titre": "Moabi",
+  "qte": 0,
+  "cover": "covers/045.jpg"
+ },
+ {
+  "n": 46,
+  "titre": "Mon p'tit imagier : Animaux (français-arabe-anglais)",
+  "qte": 0,
+  "cover": "covers/046.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 47,
+  "titre": "Mon p'tit imagier : Bébé (français-arabe-anglais)",
+  "qte": 0,
+  "cover": "covers/047.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 48,
+  "titre": "Mon p'tit imagier : Fruits (français-arabe-anglais)",
+  "qte": 0,
+  "cover": "covers/048.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 49,
+  "titre": "Mon p'tit imagier : Légumes (français-arabe-anglais)",
+  "qte": 0,
+  "cover": "covers/049.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 50,
+  "titre": "Mon p'tit imagier : transports (français-arabe-anglais)",
+  "qte": 0,
+  "cover": null,
+  "pub": "J"
+ },
+ {
+  "n": 51,
+  "titre": "Proverbes populaires du Maroc : Paroles et calligraphies de femmes",
+  "qte": 0,
+  "cover": "covers/051.jpg"
+ },
+ {
+  "n": 52,
+  "titre": "Qu'est ce que je vois Français solidaire",
+  "qte": 0,
+  "cover": "covers/052.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 53,
+  "titre": "Raconte-moi Chqara et la musique andalouse",
+  "qte": 0,
+  "cover": "covers/053.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 54,
+  "titre": "Raconte-moi Ibn Battouta",
+  "qte": 0,
+  "cover": "covers/054.jpg"
+ },
+ {
+  "n": 55,
+  "titre": "Raconte-moi le Luth",
+  "qte": 0,
+  "cover": "covers/055.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 56,
+  "titre": "Raconte-moi le Zellige (français)",
+  "qte": 0,
+  "cover": "covers/056.jpg"
+ },
+ {
+  "n": 57,
+  "titre": "Tifirellas, le secret des signes berbères",
+  "qte": 0,
+  "cover": "covers/057.jpg"
+ },
+ {
+  "n": 58,
+  "titre": "Trouble du spectre autistique",
+  "qte": 0,
+  "cover": "covers/058.jpg"
+ },
+ {
+  "n": 59,
+  "titre": "Un zèbre est un zèbre",
+  "qte": 0,
+  "cover": "covers/059.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 60,
+  "titre": "Yasmine et les boutons : Découvrir les couleurs, apprendre à compter",
+  "qte": 0,
+  "cover": "covers/060.jpg",
+  "pub": "J"
+ }
+]

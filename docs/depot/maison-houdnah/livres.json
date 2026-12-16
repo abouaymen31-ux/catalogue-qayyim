@@ -1,0 +1,50 @@
+[
+ {
+  "n": 1,
+  "titre": "Le Dico des filles musulmanes - 10/13 ans",
+  "qte": 0,
+  "cover": "covers/001.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 2,
+  "titre": "Le Dico des garçons musulmans - 10/13 ans",
+  "qte": 0,
+  "cover": "covers/002.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 3,
+  "titre": "Le Dico des jeunes musulmanes - 14-18 ans",
+  "qte": 0,
+  "cover": "covers/003.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 4,
+  "titre": "Le Dico des jeunes musulmans - 14-18 ans",
+  "qte": 0,
+  "cover": "covers/004.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 5,
+  "titre": "Le Premier Dico des enfants musulmans - 7/10 ans",
+  "qte": 0,
+  "cover": "covers/005.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 6,
+  "titre": "Les Us et Coutumes du Saint Prophète Mohammed ﷺ",
+  "qte": 0,
+  "cover": "covers/006.jpg"
+ },
+ {
+  "n": 7,
+  "titre": "Là où demain commence - Mes années collège, ma foi & tout le reste",
+  "qte": 0,
+  "cover": "covers/007.jpg",
+  "pub": "J"
+ }
+]

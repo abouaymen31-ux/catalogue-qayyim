@@ -1,0 +1,39 @@
+[
+ {
+  "n": 1,
+  "titre": "Amour et foi (jeu de carte)",
+  "qte": 0,
+  "cover": "covers/001.jpg"
+ },
+ {
+  "n": 2,
+  "titre": "Jeu les petits héros du bien",
+  "qte": 0,
+  "cover": "covers/002.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 3,
+  "titre": "Les prophètes - jeu de carte - explorez la vie des prophètes en vous amusant avec vos proches !",
+  "qte": 0,
+  "cover": "covers/003.jpg"
+ },
+ {
+  "n": 4,
+  "titre": "Nous les femmes (jeu de carte)",
+  "qte": 0,
+  "cover": "covers/004.jpg"
+ },
+ {
+  "n": 5,
+  "titre": "Quiz sur la sira",
+  "qte": 0,
+  "cover": "covers/005.jpg"
+ },
+ {
+  "n": 6,
+  "titre": "Stickers muraux avec des invocations",
+  "qte": 0,
+  "cover": "covers/006.jpg"
+ }
+]

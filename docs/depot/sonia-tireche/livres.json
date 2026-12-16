@@ -1,0 +1,72 @@
+[
+ {
+  "n": 1,
+  "titre": "J'écris en arabe avec les houroufs",
+  "qte": 0,
+  "cover": "covers/001.jpg"
+ },
+ {
+  "n": 2,
+  "titre": "Jeu de 7 familles houroufs",
+  "qte": 0,
+  "cover": "covers/002.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 3,
+  "titre": "L'abécédaire arabe à toucher du monde merveilleux des houroufs - tome 2",
+  "qte": 0,
+  "cover": "covers/003.jpg"
+ },
+ {
+  "n": 4,
+  "titre": "Le monde merveilleux des houroufs (tome 3) - le voyage fantastique",
+  "qte": 0,
+  "cover": "covers/004.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 5,
+  "titre": "Le Monde merveilleux des Houroufs - Lire l'arabe devient un jeu d'enfant",
+  "qte": 0,
+  "cover": "covers/005.jpg"
+ },
+ {
+  "n": 6,
+  "titre": "Les houroufs en boite",
+  "qte": 0,
+  "cover": "covers/006.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 7,
+  "titre": "Mes premiers mots en arabe",
+  "qte": 0,
+  "cover": "covers/007.jpg"
+ },
+ {
+  "n": 8,
+  "titre": "Mon cahier d'activités du monde merveilleux des Houroufs",
+  "qte": 0,
+  "cover": "covers/008.jpg"
+ },
+ {
+  "n": 9,
+  "titre": "Mon calendrier défi des houroufs",
+  "qte": 0,
+  "cover": "covers/009.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 10,
+  "titre": "Tome 1 remplacé par 9782956820079 - tome 1",
+  "qte": 0,
+  "cover": "covers/010.jpg"
+ },
+ {
+  "n": 11,
+  "titre": "Tome 2 remplacé par 9782956820086 - l'abécédaire arabe à toucher",
+  "qte": 0,
+  "cover": "covers/011.jpg"
+ }
+]

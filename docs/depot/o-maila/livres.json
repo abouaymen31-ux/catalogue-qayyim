@@ -1,0 +1,47 @@
+[
+ {
+  "n": 1,
+  "titre": "La maison d'effroy",
+  "qte": 0,
+  "cover": "covers/001.jpg"
+ },
+ {
+  "n": 2,
+  "titre": "Le printemps de mon coeur",
+  "qte": 0,
+  "cover": "covers/002.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 3,
+  "titre": "Le printemps de mon coeur - T2",
+  "qte": 0,
+  "cover": "covers/003.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 4,
+  "titre": "Le rêve d'amani",
+  "qte": 0,
+  "cover": "covers/004.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 5,
+  "titre": "Les contes de kelly (tome 1) - vingt récits originaux",
+  "qte": 0,
+  "cover": "covers/005.jpg"
+ },
+ {
+  "n": 6,
+  "titre": "Les contes de kelly (tome 2) - vingt récits originaux",
+  "qte": 0,
+  "cover": "covers/006.jpg"
+ },
+ {
+  "n": 7,
+  "titre": "Louve",
+  "qte": 0,
+  "cover": "covers/007.jpg"
+ }
+]

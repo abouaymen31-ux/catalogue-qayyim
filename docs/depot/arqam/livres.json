@@ -1,0 +1,39 @@
+[
+ {
+  "n": 1,
+  "titre": "Carte de vœux - epreuve",
+  "qte": 0,
+  "cover": "covers/001.jpg"
+ },
+ {
+  "n": 2,
+  "titre": "Carte de vœux - mariage",
+  "qte": 0,
+  "cover": "covers/002.jpg"
+ },
+ {
+  "n": 3,
+  "titre": "Carte de vœux - naissance",
+  "qte": 0,
+  "cover": "covers/003.jpg"
+ },
+ {
+  "n": 4,
+  "titre": "Carte de vœux - remerciement",
+  "qte": 0,
+  "cover": "covers/004.jpg"
+ },
+ {
+  "n": 5,
+  "titre": "Les cartes blanches",
+  "qte": 0,
+  "cover": "covers/005.jpg"
+ },
+ {
+  "n": 6,
+  "titre": "Mon kit créatif famille - kit généalogie",
+  "qte": 0,
+  "cover": "covers/006.jpg",
+  "pub": "J"
+ }
+]

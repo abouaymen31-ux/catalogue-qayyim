@@ -1,0 +1,422 @@
+[
+ {
+  "n": 1,
+  "titre": "Chapitre al-zareeat avec Coran tajweed - (arabe)",
+  "qte": 0,
+  "cover": "covers/001.jpg"
+ },
+ {
+  "n": 2,
+  "titre": "Chapitre amma + chapitre tabark + qad samea (14 x 20) avec Coran tajweed - (arabe)",
+  "qte": 0,
+  "cover": "covers/002.jpg"
+ },
+ {
+  "n": 3,
+  "titre": "Chapitre amma + chapitre tabark + qad samea (17 x 24) avec Coran tajweed, lecture warsh - (arabe)",
+  "qte": 0,
+  "cover": "covers/003.jpg"
+ },
+ {
+  "n": 4,
+  "titre": "Chapitre amma + chapitre tabark 17 x 25 avec tajweed et lecture warsh - (arabe)",
+  "qte": 0,
+  "cover": "covers/004.jpg"
+ },
+ {
+  "n": 5,
+  "titre": "Chapitre amma 17 x 24 avec tajweed, lecture warsh - (arabe)",
+  "qte": 0,
+  "cover": "covers/005.jpg"
+ },
+ {
+  "n": 6,
+  "titre": "Chapitre amma 35 X 50 sur papier cartonné dans un boitier avec stylo lecteur and smart card(lecture Hafs) - (Arabe)",
+  "qte": 0,
+  "cover": "covers/006.jpg"
+ },
+ {
+  "n": 7,
+  "titre": "Chapitre qad samea avec Coran tajweed - (arabe)",
+  "qte": 0,
+  "cover": "covers/007.jpg"
+ },
+ {
+  "n": 8,
+  "titre": "Chapitre tabarak 17 x 24 avec tajweed & lecture warsh - (arabe)",
+  "qte": 0,
+  "cover": "covers/008.jpg"
+ },
+ {
+  "n": 9,
+  "titre": "Chapitre tabarak avec Coran tajweed - (arabe)",
+  "qte": 0,
+  "cover": "covers/009.jpg"
+ },
+ {
+  "n": 10,
+  "titre": "Chapitre tabarak du Coran tajweed lecture warsh - (arabe) - 25 x 35",
+  "qte": 0,
+  "cover": "covers/010.jpg"
+ },
+ {
+  "n": 11,
+  "titre": "Coran (17 x 24) - sourate al baqara hafs (arabe) tajweed",
+  "qte": 0,
+  "cover": "covers/011.jpg"
+ },
+ {
+  "n": 12,
+  "titre": "Coran (25 x 35) tajweed - chapitre amma",
+  "qte": 0,
+  "cover": "covers/012.jpg"
+ },
+ {
+  "n": 13,
+  "titre": "Coran - Chapitre Amma - (Arabe avec traduction des sens en Français)",
+  "qte": 0,
+  "cover": "covers/013.jpg"
+ },
+ {
+  "n": 14,
+  "titre": "Coran Al Tajwid Arabe Français Phonétique avec QR Codes - Noir",
+  "qte": 0,
+  "cover": "covers/014.jpg"
+ },
+ {
+  "n": 15,
+  "titre": "Coran Al Tajwid Arabe Français Phonétique avec QR Codes - Rouge",
+  "qte": 0,
+  "cover": "covers/015.jpg"
+ },
+ {
+  "n": 16,
+  "titre": "Coran Al Tajwid Arabe Français Phonétique avec QR Codes - Vert",
+  "qte": 0,
+  "cover": "covers/016.jpg"
+ },
+ {
+  "n": 17,
+  "titre": "Coran Al-Tajwid en Arabe avec Traduction des Sens en Français et Phonétique - Juz 'Tabarak",
+  "qte": 0,
+  "cover": null
+ },
+ {
+  "n": 18,
+  "titre": "Coran tajweed (avec mots du coran et index des thèmes coraniques) - (Arabe)",
+  "qte": 0,
+  "cover": null
+ },
+ {
+  "n": 19,
+  "titre": "Coran tajweed - arabe (couverture cuir rose)",
+  "qte": 0,
+  "cover": "covers/019.jpg"
+ },
+ {
+  "n": 20,
+  "titre": "Coran tajweed - velour rose (arabe)",
+  "qte": 0,
+  "cover": "covers/020.jpg"
+ },
+ {
+  "n": 21,
+  "titre": "Coran tajweed 10 X 14 - zipper - (Arabe)",
+  "qte": 0,
+  "cover": "covers/021.jpg"
+ },
+ {
+  "n": 22,
+  "titre": "Coran tajweed 12 x 17 avec calligraphie indienne (code couleur) - (arabe)",
+  "qte": 0,
+  "cover": "covers/022.jpg"
+ },
+ {
+  "n": 23,
+  "titre": "Coran tajweed 14 x 20 - avec boitier en cuivre doré ou argenté - (arabe)",
+  "qte": 0,
+  "cover": "covers/023.jpg"
+ },
+ {
+  "n": 24,
+  "titre": "Coran tajweed 14 X 20 - zipper - (Arabe)",
+  "qte": 0,
+  "cover": "covers/024.jpg"
+ },
+ {
+  "n": 25,
+  "titre": "Coran tajweed 17 x 24 - 30 parties (chaque page en deux sections) - (arabe)",
+  "qte": 0,
+  "cover": "covers/025.jpg"
+ },
+ {
+  "n": 26,
+  "titre": "Coran tajweed 17 X 24 - avec boitier en cuivre doré ou argenté - (Arabe)",
+  "qte": 0,
+  "cover": "covers/026.jpg"
+ },
+ {
+  "n": 27,
+  "titre": "Coran tajweed 17 x 24 : dans boitier (avec mots du Coran et index des thèmes coraniques) - (arabe)",
+  "qte": 0,
+  "cover": "covers/027.jpg"
+ },
+ {
+  "n": 28,
+  "titre": "Coran tajweed 17 X 24 avec traduction des sens et translittération turc avec stylo lecteur 8g & smart card - (Ar - Turc)",
+  "qte": 0,
+  "cover": "covers/028.jpg"
+ },
+ {
+  "n": 29,
+  "titre": "Coran tajweed 25 X 35 dans un cartable (30 parties) - (Arabe)",
+  "qte": 0,
+  "cover": "covers/029.jpg"
+ },
+ {
+  "n": 30,
+  "titre": "Coran tajweed 8 X 12 - avec boitier en cuivre doré ou argenté - (Arabe)",
+  "qte": 0,
+  "cover": "covers/030.jpg"
+ },
+ {
+  "n": 31,
+  "titre": "Coran tajweed 8 x 12 cartable (30 partie)",
+  "qte": 0,
+  "cover": "covers/031.jpg"
+ },
+ {
+  "n": 32,
+  "titre": "Coran tajweed Chapitre tabaraka 14x20 (Ar)",
+  "qte": 0,
+  "cover": "covers/032.jpg"
+ },
+ {
+  "n": 33,
+  "titre": "Coran tajweed17 X 24 (Ar-All) - (Ar - All)",
+  "qte": 0,
+  "cover": "covers/033.jpg"
+ },
+ {
+  "n": 34,
+  "titre": "Corân Al - Tajwid Avec Traduction des sens en français avec Transversion",
+  "qte": 0,
+  "cover": "covers/034.jpg"
+ },
+ {
+  "n": 35,
+  "titre": "Qad samea avec Coran tajweed, lecture warsh - (Arabe)",
+  "qte": 0,
+  "cover": "covers/035.jpg"
+ },
+ {
+  "n": 36,
+  "titre": "Saint Coran (35 x 50) tajweed - (arabe)",
+  "qte": 0,
+  "cover": "covers/036.jpg"
+ },
+ {
+  "n": 37,
+  "titre": "Saint coran - Chapitre Yasin à An-Nas (grand format)",
+  "qte": 0,
+  "cover": "covers/037.jpg"
+ },
+ {
+  "n": 38,
+  "titre": "Saint Coran 12 x 17 avec tajweed et couverture flexy - (arabe)",
+  "qte": 0,
+  "cover": "covers/038.jpg"
+ },
+ {
+  "n": 39,
+  "titre": "Saint Coran 12 x 17 couverture avec la mecque & qr code (arabe)",
+  "qte": 0,
+  "cover": "covers/039.jpg"
+ },
+ {
+  "n": 40,
+  "titre": "Saint Coran 12 x 17 tajweed - (arabe)",
+  "qte": 0,
+  "cover": "covers/040.jpg"
+ },
+ {
+  "n": 41,
+  "titre": "Saint Coran 14 x 20 tajweed - (arabe)",
+  "qte": 0,
+  "cover": "covers/041.jpg"
+ },
+ {
+  "n": 42,
+  "titre": "Saint Coran 14 x 20 tajweed - plaque argent",
+  "qte": 0,
+  "cover": "covers/042.jpg"
+ },
+ {
+  "n": 43,
+  "titre": "Saint Coran 17 X 24 tajweed & mémorisation avec traduction en anglais - (Ar - Ang)",
+  "qte": 0,
+  "cover": "covers/043.jpg"
+ },
+ {
+  "n": 44,
+  "titre": "Saint Coran 17 X 24 tajweed dans boitier (papier spécial) - (Arabe)",
+  "qte": 0,
+  "cover": "covers/044.jpg"
+ },
+ {
+  "n": 45,
+  "titre": "Saint Coran 17 x 24 tajweed, - plaque argent",
+  "qte": 0,
+  "cover": "covers/045.jpg"
+ },
+ {
+  "n": 46,
+  "titre": "Saint Coran 25 x 35 avec tajweed et stylo lecteur 8g & smart card - (arabe)",
+  "qte": 0,
+  "cover": "covers/046.jpg"
+ },
+ {
+  "n": 47,
+  "titre": "Saint Coran 8 x 12 tajweed - traduction sens des versets (arabe-anglais)",
+  "qte": 0,
+  "cover": "covers/047.jpg"
+ },
+ {
+  "n": 48,
+  "titre": "Saint Coran Tajweed",
+  "qte": 0,
+  "cover": "covers/048.jpg"
+ },
+ {
+  "n": 49,
+  "titre": "Saint Coran tajweed 12 x 17 avec lecture warsh et couverture cuir spéciale - (arabe)",
+  "qte": 0,
+  "cover": null
+ },
+ {
+  "n": 50,
+  "titre": "Saint Coran tajweed 12 X 17 avec mémorisation - (Arabe) - Vert",
+  "qte": 0,
+  "cover": "covers/050.jpg"
+ },
+ {
+  "n": 51,
+  "titre": "Saint Coran tajweed 12 X 17 couverture avec les noms de Dieu & QR code (Arabe)",
+  "qte": 0,
+  "cover": "covers/051.jpg"
+ },
+ {
+  "n": 52,
+  "titre": "Saint Coran tajweed 12 X 8 avec couvertures daims aléatoires sans index thématiques",
+  "qte": 0,
+  "cover": "covers/052.jpg"
+ },
+ {
+  "n": 53,
+  "titre": "Saint Coran tajweed 14 x 20 - plaque dorée",
+  "qte": 0,
+  "cover": "covers/053.jpg"
+ },
+ {
+  "n": 54,
+  "titre": "Saint Coran tajweed 14 x 20 couverture avec la mecque & qr code (arabe)",
+  "qte": 0,
+  "cover": "covers/054.jpg"
+ },
+ {
+  "n": 55,
+  "titre": "Saint Coran tajweed 17 X 24 (Ar-An) - (Ar - Ang)",
+  "qte": 0,
+  "cover": "covers/055.jpg"
+ },
+ {
+  "n": 56,
+  "titre": "Saint Coran tajweed 17 x 24 - plaque dorée",
+  "qte": 0,
+  "cover": "covers/056.jpg"
+ },
+ {
+  "n": 57,
+  "titre": "Saint Coran tajweed 17 x 24 : 30 parties - (arabe)",
+  "qte": 0,
+  "cover": "covers/057.jpg"
+ },
+ {
+  "n": 58,
+  "titre": "Saint Coran tajweed 17 x 24 avec couverture la mecque & qr code (arabe)",
+  "qte": 0,
+  "cover": "covers/058.jpg"
+ },
+ {
+  "n": 59,
+  "titre": "Saint Coran tajweed 17 X 24 avec traduction des sens chinese - (Ar - Chinois)",
+  "qte": 0,
+  "cover": "covers/059.jpg"
+ },
+ {
+  "n": 60,
+  "titre": "Saint Coran tajweed 17 x 24 avec traduction des sens et translittération français - (ar - fr)",
+  "qte": 0,
+  "cover": "covers/060.jpg"
+ },
+ {
+  "n": 61,
+  "titre": "Saint Coran tajweed 17 X 24 Boite cuir avec traduction des sens et translittération anglais divisé - (Ar - Ang)",
+  "qte": 0,
+  "cover": "covers/061.jpg"
+ },
+ {
+  "n": 62,
+  "titre": "Saint Coran tajweed 25 X 35 : 30 parties dans un cartable - (Arabe)",
+  "qte": 0,
+  "cover": "covers/062.jpg"
+ },
+ {
+  "n": 63,
+  "titre": "Saint Coran tajweed 25 X 35 : avec 10 lectures coraniques en marge - (Arabe)",
+  "qte": 0,
+  "cover": "covers/063.jpg"
+ },
+ {
+  "n": 64,
+  "titre": "Saint Coran tajweed 25 x 35 avec mots du Coran et les noms de dieu sur la couverture sans index thématique (arabe)",
+  "qte": 0,
+  "cover": "covers/064.jpg"
+ },
+ {
+  "n": 65,
+  "titre": "Saint Coran tajweed 25 X 35 couverture daim couleurs vives aléatoires (Arabe)",
+  "qte": 0,
+  "cover": "covers/065.jpg"
+ },
+ {
+  "n": 66,
+  "titre": "Saint Coran tajweed 25 X 35 dans boitier (papier spécial) - (Arabe)",
+  "qte": 0,
+  "cover": "covers/066.jpg"
+ },
+ {
+  "n": 67,
+  "titre": "Saint Coran tajweed 35 x 50",
+  "qte": 0,
+  "cover": "covers/067.jpg"
+ },
+ {
+  "n": 68,
+  "titre": "Saint Coran tajweed 7 X 10 - zipper - (Arabe)",
+  "qte": 0,
+  "cover": "covers/068.jpg"
+ },
+ {
+  "n": 69,
+  "titre": "Sept salvatrices al-sabaa al-munjyat (sourates avec Coran tajweed avec invocation & azkar) - (arabe)",
+  "qte": 0,
+  "cover": "covers/069.jpg"
+ },
+ {
+  "n": 70,
+  "titre": "Sourate (al ahkaf) à sourate (al nas) 17 X 24 avec Coran tajweed - (Arabe)",
+  "qte": 0,
+  "cover": "covers/070.jpg"
+ }
+]

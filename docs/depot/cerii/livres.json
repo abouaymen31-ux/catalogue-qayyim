@@ -1,0 +1,32 @@
+[
+ {
+  "n": 1,
+  "titre": "Islam : fondements, valeurs et pratiques - Manuel de l'élève - Tome 3",
+  "qte": 0,
+  "cover": "covers/001.jpg"
+ },
+ {
+  "n": 2,
+  "titre": "Islam : fondements, valeurs et pratiques manuel du professeur (Tome 3)",
+  "qte": 0,
+  "cover": null
+ },
+ {
+  "n": 3,
+  "titre": "Islam fondements, valeurs et pratique - manuel du professeur - niveau : 1",
+  "qte": 0,
+  "cover": "covers/003.jpg"
+ },
+ {
+  "n": 4,
+  "titre": "Islam Fondements, valeurs et pratiques - Manuel de l'élève - Niveau : 2",
+  "qte": 0,
+  "cover": "covers/004.jpg"
+ },
+ {
+  "n": 5,
+  "titre": "Islam Fondements, valeurs et pratiques - Manuel du professeur - Niveau : 2",
+  "qte": 0,
+  "cover": "covers/005.jpg"
+ }
+]

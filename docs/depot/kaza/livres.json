@@ -1,0 +1,67 @@
+[
+ {
+  "n": 1,
+  "titre": "Alive",
+  "qte": 0,
+  "cover": "covers/001.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 2,
+  "titre": "Anty - l'ami mecanique - cœur de métal",
+  "qte": 0,
+  "cover": "covers/002.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 3,
+  "titre": "Contes et légendes - histoires du monde",
+  "qte": 0,
+  "cover": "covers/003.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 4,
+  "titre": "Les Doks - Le piège à Doks",
+  "qte": 0,
+  "cover": "covers/004.jpg"
+ },
+ {
+  "n": 5,
+  "titre": "Rais - et l'île du démon - n° 4",
+  "qte": 0,
+  "cover": "covers/005.jpg"
+ },
+ {
+  "n": 6,
+  "titre": "Sudoku - num 1",
+  "qte": 0,
+  "cover": "covers/006.jpg"
+ },
+ {
+  "n": 7,
+  "titre": "Sudoku - n° 2",
+  "qte": 0,
+  "cover": "covers/007.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 8,
+  "titre": "Toby score - num 1",
+  "qte": 0,
+  "cover": "covers/008.jpg"
+ },
+ {
+  "n": 9,
+  "titre": "Toby score - n° 2",
+  "qte": 0,
+  "cover": "covers/009.jpg"
+ },
+ {
+  "n": 10,
+  "titre": "Toby score - N° 4",
+  "qte": 0,
+  "cover": "covers/010.jpg",
+  "pub": "J"
+ }
+]

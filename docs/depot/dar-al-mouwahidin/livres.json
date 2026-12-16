@@ -1,0 +1,50 @@
+[
+ {
+  "n": 1,
+  "titre": "Ce que vous devez savoir sur le Coran - couverture rigide",
+  "qte": 0,
+  "cover": "covers/001.jpg"
+ },
+ {
+  "n": 2,
+  "titre": "Ce que vous devez savoir à propos du Coran - couverture souple",
+  "qte": 0,
+  "cover": "covers/002.jpg"
+ },
+ {
+  "n": 3,
+  "titre": "Les fondements de l'appel des pieux prédécesseurs",
+  "qte": 0,
+  "cover": "covers/003.jpg"
+ },
+ {
+  "n": 4,
+  "titre": "Les piliers de l'Islam : questions liées au jeûne et au ramadan.",
+  "qte": 0,
+  "cover": "covers/004.jpg"
+ },
+ {
+  "n": 5,
+  "titre": "Réponses des grands savants - Au sujet de la hijra",
+  "qte": 0,
+  "cover": "covers/005.jpg"
+ },
+ {
+  "n": 6,
+  "titre": "Réponses des grands savants aux questions des musulmans d'occident",
+  "qte": 0,
+  "cover": "covers/006.jpg"
+ },
+ {
+  "n": 7,
+  "titre": "Réponses des grands savants aux questions des musulmans d'occident ii",
+  "qte": 0,
+  "cover": "covers/007.jpg"
+ },
+ {
+  "n": 8,
+  "titre": "Réponses des grands savants: aux questions liées au mariage",
+  "qte": 0,
+  "cover": "covers/008.jpg"
+ }
+]

@@ -1,0 +1,36 @@
+[
+ {
+  "n": 1,
+  "titre": "Dans les yeux d'Hanna",
+  "qte": 0,
+  "cover": "covers/001.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 2,
+  "titre": "Mon cahier de coloriage et d'activites",
+  "qte": 0,
+  "cover": "covers/002.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 3,
+  "titre": "Mon rêve d'Afrique",
+  "qte": 0,
+  "cover": "covers/003.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 4,
+  "titre": "Pourquoi le lac rose est-il rose",
+  "qte": 0,
+  "cover": "covers/004.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 5,
+  "titre": "Youma face à sa peur",
+  "qte": 0,
+  "cover": "covers/005.jpg"
+ }
+]

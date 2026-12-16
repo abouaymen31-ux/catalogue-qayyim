@@ -1,0 +1,48 @@
+[
+ {
+  "n": 1,
+  "titre": "Maty - T1 - Désillusion",
+  "qte": 0,
+  "cover": "covers/001.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 2,
+  "titre": "Maty - T1 - Désillusion (Relié)",
+  "qte": 0,
+  "cover": "covers/002.jpg"
+ },
+ {
+  "n": 3,
+  "titre": "Maty - T2 - La promesse",
+  "qte": 0,
+  "cover": "covers/003.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 4,
+  "titre": "Maty - T2 - La promesse (Relié)",
+  "qte": 0,
+  "cover": "covers/004.jpg"
+ },
+ {
+  "n": 5,
+  "titre": "Maty - T3 - Le dilemme",
+  "qte": 0,
+  "cover": "covers/005.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 6,
+  "titre": "Maty - T3 - Le dilemme (Relié)",
+  "qte": 0,
+  "cover": "covers/006.jpg"
+ },
+ {
+  "n": 7,
+  "titre": "Maty - T4 - Le choix",
+  "qte": 0,
+  "cover": "covers/007.jpg",
+  "pub": "J"
+ }
+]

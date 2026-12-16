@@ -1,0 +1,512 @@
+[
+ {
+  "n": 1,
+  "titre": "30 jours pour raffermir ta foi",
+  "qte": 0,
+  "cover": "covers/001.jpg"
+ },
+ {
+  "n": 2,
+  "titre": "Abdallah dit toujours Al Hamdoulilah",
+  "qte": 0,
+  "cover": "covers/002.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 3,
+  "titre": "Aime chaque jour",
+  "qte": 0,
+  "cover": "covers/003.jpg"
+ },
+ {
+  "n": 4,
+  "titre": "Apprendre à lire l'arabe facilement - coffret livre + cahier niveau grand débutant",
+  "qte": 0,
+  "cover": "covers/004.jpg"
+ },
+ {
+  "n": 5,
+  "titre": "Après la douleur vient la douceur",
+  "qte": 0,
+  "cover": "covers/005.jpg"
+ },
+ {
+  "n": 6,
+  "titre": "Au-delà des maux",
+  "qte": 0,
+  "cover": "covers/006.jpg"
+ },
+ {
+  "n": 7,
+  "titre": "Auto-thérapie Islamique - L'apaisement au bout de l'encre",
+  "qte": 0,
+  "cover": "covers/007.jpg"
+ },
+ {
+  "n": 8,
+  "titre": "Ayesha at last (numérique)",
+  "qte": 0,
+  "cover": "covers/008.jpg"
+ },
+ {
+  "n": 9,
+  "titre": "Comprendre l'Islam",
+  "qte": 0,
+  "cover": "covers/009.jpg"
+ },
+ {
+  "n": 10,
+  "titre": "Connaissez-vous vraiment la Palestine ? - Histoire des puissances successives, de l'Antiquité à 1949",
+  "qte": 0,
+  "cover": "covers/010.jpg"
+ },
+ {
+  "n": 11,
+  "titre": "Conseils pour une vie meilleure - ici-bas et dans l'au delà",
+  "qte": 0,
+  "cover": "covers/011.jpg"
+ },
+ {
+  "n": 12,
+  "titre": "Des mots doux pour ton coeur",
+  "qte": 0,
+  "cover": "covers/012.jpg"
+ },
+ {
+  "n": 13,
+  "titre": "Deux petits carnets bleus",
+  "qte": 0,
+  "cover": "covers/013.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 14,
+  "titre": "Devenir la Muslima qu'Allah veut que tu sois",
+  "qte": 0,
+  "cover": "covers/014.jpg"
+ },
+ {
+  "n": 15,
+  "titre": "Deviens la meilleure version de toi à travers le modèle prophétique",
+  "qte": 0,
+  "cover": "covers/015.jpg"
+ },
+ {
+  "n": 16,
+  "titre": "Dico du débutant - qamous al moubtadi",
+  "qte": 0,
+  "cover": "covers/016.jpg"
+ },
+ {
+  "n": 17,
+  "titre": "Dini : mon cahier d'activités - 4-5 ans",
+  "qte": 0,
+  "cover": "covers/017.jpg"
+ },
+ {
+  "n": 18,
+  "titre": "Dini : mon cahier d'activités - 6-9 ans",
+  "qte": 0,
+  "cover": "covers/018.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 19,
+  "titre": "Douce Âme",
+  "qte": 0,
+  "cover": "covers/019.jpg"
+ },
+ {
+  "n": 20,
+  "titre": "Développement personnel travers et solutions - Décryptés à la lumière du Coran et de la...",
+  "qte": 0,
+  "cover": "covers/020.jpg"
+ },
+ {
+  "n": 21,
+  "titre": "Floraison de l'âme et du cœur",
+  "qte": 0,
+  "cover": "covers/021.jpg"
+ },
+ {
+  "n": 22,
+  "titre": "Guidé par le coran - Messages spirituels pour éclairer votre chemin et réconforter votre âme",
+  "qte": 0,
+  "cover": "covers/022.jpg"
+ },
+ {
+  "n": 23,
+  "titre": "Islam at home - cahier d'activités islamiques",
+  "qte": 0,
+  "cover": "covers/023.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 24,
+  "titre": "Itinéraire d'un Mouhajir",
+  "qte": 0,
+  "cover": "covers/024.jpg"
+ },
+ {
+  "n": 25,
+  "titre": "Kiva han - la légende du premier café au monde",
+  "qte": 0,
+  "cover": "covers/025.jpg"
+ },
+ {
+  "n": 26,
+  "titre": "L'art du mariage en Islam - les erreurs à éviter pour préserver votre couple",
+  "qte": 0,
+  "cover": "covers/026.jpg"
+ },
+ {
+  "n": 27,
+  "titre": "L'incroyable liste de Bilqiss",
+  "qte": 0,
+  "cover": "covers/027.jpg"
+ },
+ {
+  "n": 28,
+  "titre": "L'Islam m'a appris",
+  "qte": 0,
+  "cover": "covers/028.jpg"
+ },
+ {
+  "n": 29,
+  "titre": "L'éthique du musulman à la lumière de l'enseignement prophétique",
+  "qte": 0,
+  "cover": null
+ },
+ {
+  "n": 30,
+  "titre": "La dignité de l'âme",
+  "qte": 0,
+  "cover": "covers/030.jpg"
+ },
+ {
+  "n": 31,
+  "titre": "La Roqya à la lumière du Tawhid - Traité sur la Roqya",
+  "qte": 0,
+  "cover": "covers/031.jpg"
+ },
+ {
+  "n": 32,
+  "titre": "La Sîra simplifiée I - L'histoire du Prophète Muhammad ﷺ",
+  "qte": 0,
+  "cover": "covers/032.jpg"
+ },
+ {
+  "n": 33,
+  "titre": "Le concept du taqlîd - définition, délimitation et importance",
+  "qte": 0,
+  "cover": "covers/033.jpg"
+ },
+ {
+  "n": 34,
+  "titre": "Le grand départ",
+  "qte": 0,
+  "cover": "covers/034.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 35,
+  "titre": "Le journal d'une hijabi",
+  "qte": 0,
+  "cover": "covers/035.jpg"
+ },
+ {
+  "n": 36,
+  "titre": "Le muslim test",
+  "qte": 0,
+  "cover": "covers/036.jpg"
+ },
+ {
+  "n": 37,
+  "titre": "Le parfum de l'aube",
+  "qte": 0,
+  "cover": "covers/037.jpg"
+ },
+ {
+  "n": 38,
+  "titre": "Le secret du Book Shop",
+  "qte": 0,
+  "cover": "covers/038.jpg"
+ },
+ {
+  "n": 39,
+  "titre": "Les grands-parents de maryam",
+  "qte": 0,
+  "cover": "covers/039.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 40,
+  "titre": "Les orphelins de Shajar - Les deux royaumes",
+  "qte": 0,
+  "cover": "covers/040.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 41,
+  "titre": "Les orphelins de Shajar - T2 - le Peuple de la Lune",
+  "qte": 0,
+  "cover": "covers/041.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 42,
+  "titre": "Les plans d'Allah sont meilleurs que les rêves",
+  "qte": 0,
+  "cover": "covers/042.jpg"
+ },
+ {
+  "n": 43,
+  "titre": "Les Racines du coran - Vocabulaire essentiel du Coran",
+  "qte": 0,
+  "cover": "covers/043.jpg"
+ },
+ {
+  "n": 44,
+  "titre": "Les secrets du coeur - réflexion",
+  "qte": 0,
+  "cover": "covers/044.jpg"
+ },
+ {
+  "n": 45,
+  "titre": "Lumière sur les ahadith : guide quotidien du musulman",
+  "qte": 0,
+  "cover": "covers/045.jpg"
+ },
+ {
+  "n": 46,
+  "titre": "Là où fleurissent les âmes",
+  "qte": 0,
+  "cover": "covers/046.jpg"
+ },
+ {
+  "n": 47,
+  "titre": "Mini guide omra - enfant (jaune)",
+  "qte": 0,
+  "cover": "covers/047.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 48,
+  "titre": "Mon 1er cahier de coloriage de la omra",
+  "qte": 0,
+  "cover": "covers/048.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 49,
+  "titre": "Mon carnet ramadan : le compagnon idéal des petits croyants qui les aide enfin à comprendre, aimer et réussir le ramadan !",
+  "qte": 0,
+  "cover": "covers/049.jpg"
+ },
+ {
+  "n": 50,
+  "titre": "Mon guide omra au féminin",
+  "qte": 0,
+  "cover": "covers/050.jpg"
+ },
+ {
+  "n": 51,
+  "titre": "Mon guide omra édition enfants",
+  "qte": 0,
+  "cover": "covers/051.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 52,
+  "titre": "Mon guide pour un ramadan sain - la nutrition pour un outil de conscience et de réforme",
+  "qte": 0,
+  "cover": "covers/052.jpg"
+ },
+ {
+  "n": 53,
+  "titre": "Moonajah - L'art d'invoquer Allah - Noir",
+  "qte": 0,
+  "cover": "covers/053.jpg"
+ },
+ {
+  "n": 54,
+  "titre": "Noor et naïm (tome 1) - a la quête du mont d'or",
+  "qte": 0,
+  "cover": "covers/054.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 55,
+  "titre": "NOOR ET NAïM - T2 - Et le diadème de rosée",
+  "qte": 0,
+  "cover": "covers/055.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 56,
+  "titre": "NOOR ET NAïM - T3 - Et le coffre aux secrets",
+  "qte": 0,
+  "cover": "covers/056.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 57,
+  "titre": "Nous, enfants de Gaza",
+  "qte": 0,
+  "cover": "covers/057.jpg"
+ },
+ {
+  "n": 58,
+  "titre": "Paix & Progrès",
+  "qte": 0,
+  "cover": "covers/058.jpg"
+ },
+ {
+  "n": 59,
+  "titre": "Parceque je veux la jannah - 100 rappels pour trouver la paix intérieur et mener une vi...",
+  "qte": 0,
+  "cover": "covers/059.jpg"
+ },
+ {
+  "n": 60,
+  "titre": "Perles de sagesse éternelles",
+  "qte": 0,
+  "cover": "covers/060.jpg"
+ },
+ {
+  "n": 61,
+  "titre": "Planifie-toi pour Allah",
+  "qte": 0,
+  "cover": null
+ },
+ {
+  "n": 62,
+  "titre": "Pour mes girls - tome 1",
+  "qte": 0,
+  "cover": "covers/062.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 63,
+  "titre": "Pour mes perles - tome 2",
+  "qte": 0,
+  "cover": "covers/063.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 64,
+  "titre": "Qalbi - lorsque le coeur s'exprime",
+  "qte": 0,
+  "cover": "covers/064.jpg"
+ },
+ {
+  "n": 65,
+  "titre": "Quand la rose accepte les épines",
+  "qte": 0,
+  "cover": "covers/065.jpg"
+ },
+ {
+  "n": 66,
+  "titre": "Quoi de plus beau ?",
+  "qte": 0,
+  "cover": "covers/066.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 67,
+  "titre": "Reconnaître l'authenticité du sahih al boukhâri , un devoir pour chaque musulman",
+  "qte": 0,
+  "cover": "covers/067.jpg"
+ },
+ {
+  "n": 68,
+  "titre": "S'aimer pour Allah",
+  "qte": 0,
+  "cover": "covers/068.jpg"
+ },
+ {
+  "n": 69,
+  "titre": "Sabr et Nour - Surmonte la douleur",
+  "qte": 0,
+  "cover": "covers/069.jpg"
+ },
+ {
+  "n": 70,
+  "titre": "Sakîna dua (cartes d'invocation) - l'art d'invoquer Allah - bleu",
+  "qte": 0,
+  "cover": "covers/070.jpg"
+ },
+ {
+  "n": 71,
+  "titre": "Sakînah dua (cartes d'invocation) - l'art d'invoquer Allah - noir",
+  "qte": 0,
+  "cover": "covers/071.jpg"
+ },
+ {
+  "n": 72,
+  "titre": "Salam - Je me détroune du bruit du monde et je laisse ma paix s'installer",
+  "qte": 0,
+  "cover": "covers/072.jpg"
+ },
+ {
+  "n": 73,
+  "titre": "Simplement musulmane - à cœur ouvert",
+  "qte": 0,
+  "cover": "covers/073.jpg"
+ },
+ {
+  "n": 74,
+  "titre": "Suivre le chemin du prophète Muhammad (Saw)",
+  "qte": 0,
+  "cover": "covers/074.jpg"
+ },
+ {
+  "n": 75,
+  "titre": "Surmonte la dunya - coeur pur et âme bienveillante qui traverse cette vie",
+  "qte": 0,
+  "cover": "covers/075.jpg"
+ },
+ {
+  "n": 76,
+  "titre": "Tata est partie",
+  "qte": 0,
+  "cover": "covers/076.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 77,
+  "titre": "Tawakkul - Et si c'était un bien ?",
+  "qte": 0,
+  "cover": "covers/077.jpg"
+ },
+ {
+  "n": 78,
+  "titre": "Une vie ephémère",
+  "qte": 0,
+  "cover": "covers/078.jpg"
+ },
+ {
+  "n": 79,
+  "titre": "Vers les Jardins Éternels - Un souffle,un pas, un jour à la fois...",
+  "qte": 0,
+  "cover": "covers/079.jpg"
+ },
+ {
+  "n": 80,
+  "titre": "We, children of gaza",
+  "qte": 0,
+  "cover": "covers/080.jpg"
+ },
+ {
+  "n": 81,
+  "titre": "Wij, kinderen van Gaza",
+  "qte": 0,
+  "cover": "covers/081.jpg"
+ },
+ {
+  "n": 82,
+  "titre": "Éclairs de lucidité - pensées et réflexions basées sur le Coran et la Sounna pour avanc...",
+  "qte": 0,
+  "cover": "covers/082.jpg"
+ }
+]
