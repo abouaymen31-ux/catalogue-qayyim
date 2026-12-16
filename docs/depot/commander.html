@@ -26,8 +26,8 @@ function draw(){const sv=parseInt(sv_.value)||0,mode=m.value;Stats.setSeuil(sv);
 const sv_=document.getElementById("sv");sv_.value=Stats.seuil();{const pm=new URLSearchParams(location.search).get("m");if(pm)m.value=pm}
 Promise.all([fetch("catalogue.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()),Stats.load()]).then(([c])=>{C=c;C.l=C.l.filter(l=>Stats.inDepot(l[0]));maj.textContent=Stats.maj?"Quantités mises à jour le "+Stats.fr(Stats.maj):"";draw()});
 sv_.oninput=m.onchange=()=>C&&draw();
-g.onclick=async e=>{const sb=e.target.closest('button[data-s]');if(sb){Stats.share('À commander',PUB[sb.dataset.s],sb);return}const b=e.target.closest('button[data-k]');if(!b)return;try{await navigator.clipboard.writeText(PUB[b.dataset.k]);b.textContent='Copié ✓'}catch(x){prompt('Copie la liste :',PUB[b.dataset.k])}setTimeout(()=>b.textContent='Copier',1800)};
-sh.onclick=()=>Stats.share("À commander",TXT,sh);
+g.onclick=async e=>{const sb=e.target.closest('button[data-s]');if(sb){Stats.share('À commander',PUB[sb.dataset.s],sb,Stats.here(sb.dataset.s==='al-hadith'?'al-hadith/':'editeur.html','e='+encodeURIComponent(sb.dataset.s)+'&f=out'));return}const b=e.target.closest('button[data-k]');if(!b)return;try{await navigator.clipboard.writeText(PUB[b.dataset.k]);b.textContent='Copié ✓'}catch(x){prompt('Copie la liste :',PUB[b.dataset.k])}setTimeout(()=>b.textContent='Copier',1800)};
+sh.onclick=()=>Stats.share("À commander",TXT,sh,Stats.here("commander.html","m="+m.value+"&d="+Stats.depot()));
 cp.onclick=async()=>{try{await navigator.clipboard.writeText(TXT);cp.textContent="Copié ✓"}catch(e){prompt("Copie la liste :",TXT)}setTimeout(()=>cp.textContent="Copier la liste",1800)};
 pr.onclick=()=>print();
 </script></body></html>

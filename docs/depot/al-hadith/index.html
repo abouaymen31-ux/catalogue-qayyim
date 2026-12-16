@@ -104,7 +104,7 @@ Stats.load("../").then(()=>{SV=Stats.seuil();mj.textContent=Stats.maj?Stats.fr(S
 pr.onclick=()=>print();
 {const sh=document.createElement("button");sh.textContent="Partager";sh.className=pr.className;pr.after(sh);
  sh.onclick=()=>{const t=document.querySelector("h1").textContent,d=Stats.maj?" ("+Stats.fr(Stats.maj)+")":"";const A=L.filter(b=>(b.qte||0)>0).sort((a,b)=>a.titre.localeCompare(b.titre,"fr")),Z=L.filter(b=>b.qte===0).sort((a,b)=>a.titre.localeCompare(b.titre,"fr"));
-  const f=b=>"- "+b.titre+" : "+b.qte+(b.unite?" "+b.unite:"");let x=t+d+"\n\nEN STOCK\n"+(A.map(f).join("\n")||"-");if(Z.length)x+="\n\nRUPTURES\n"+Z.map(b=>"- "+b.titre).join("\n");Stats.share(t,x,sh)}}
+  const f=b=>"- "+b.titre+" : "+b.qte+(b.unite?" "+b.unite:"");let x=t+d+"\n\nEN STOCK\n"+(A.map(f).join("\n")||"-");if(Z.length)x+="\n\nRUPTURES\n"+Z.map(b=>"- "+b.titre).join("\n");Stats.share(t,x,sh,location.href)}}
 document.querySelectorAll('.stat[data-f]').forEach(t=>t.onclick=()=>{F=t.dataset.f;draw();g.scrollIntoView({behavior:'smooth'})});
 ex.onclick=()=>{const r=[["Titre","Public","Quantité"]];L.slice().sort((a,b)=>a.titre.localeCompare(b.titre,"fr")).forEach(b=>r.push([b.titre,b.pub==="J"?"Jeunesse":"Adulte",b.qte==null?"":b.qte]));
  const t="\ufeff"+r.map(x=>x.map(c=>'"'+String(c).replace(/"/g,'""')+'"').join(";")).join("\r\n");const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([t],{type:"text/csv;charset=utf-8"}));a.download=(SLG||"export")+".csv";a.click()};
