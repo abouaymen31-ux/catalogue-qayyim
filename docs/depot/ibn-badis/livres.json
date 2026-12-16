@@ -396,7 +396,8 @@
   "n": 63,
   "titre": "L'éducation des enfants et la base de leur formation - Ferkous",
   "qte": 0,
-  "cover": "covers/063.jpg"
+  "cover": "covers/063.jpg",
+  "pub": "J"
  },
  {
   "n": 64,
@@ -763,7 +764,8 @@
   "n": 135,
   "titre": "Dix piliers pour l'éducation des enfants - Al-Badr",
   "qte": 0,
-  "cover": "covers/135.jpg"
+  "cover": "covers/135.jpg",
+  "pub": "J"
  },
  {
   "n": 136,

@@ -47,7 +47,8 @@
   "n": 8,
   "titre": "La Voie du petit Musulman",
   "qte": 0,
-  "cover": "covers/008.jpg"
+  "cover": "covers/008.jpg",
+  "pub": "J"
  },
  {
   "n": 9,
@@ -59,55 +60,64 @@
   "n": 10,
   "titre": "Histoires des Prophètes racontées par Le Coran : Adam - Idrîs - Nûh - Tome 1",
   "qte": 0,
-  "cover": "covers/010.jpg"
+  "cover": "covers/010.jpg",
+  "pub": "J"
  },
  {
   "n": 11,
   "titre": "Histoires des Prophètes racontées par Le Coran : Houd - Salih - Loth - Tome 2",
   "qte": 0,
-  "cover": "covers/011.jpg"
+  "cover": "covers/011.jpg",
+  "pub": "J"
  },
  {
   "n": 12,
   "titre": "Histoires des Prophètes racontées par Le Coran : Ibrahîm - Tome 3",
   "qte": 0,
-  "cover": "covers/012.jpg"
+  "cover": "covers/012.jpg",
+  "pub": "J"
  },
  {
   "n": 13,
   "titre": "Histoires des Prophètes racontées par Le Coran : Youcef - Tome 4",
   "qte": 0,
-  "cover": "covers/013.jpg"
+  "cover": "covers/013.jpg",
+  "pub": "J"
  },
  {
   "n": 14,
   "titre": "Histoires des Prophètes racontées par Le Coran : Ya'qoub - Shou'ayb - Ayoub - Tome 5",
   "qte": 0,
-  "cover": "covers/014.jpg"
+  "cover": "covers/014.jpg",
+  "pub": "J"
  },
  {
   "n": 15,
   "titre": "Histoires des Prophètes racontées par Le Coran : Moussa - Tome 6",
   "qte": 0,
-  "cover": "covers/015.jpg"
+  "cover": "covers/015.jpg",
+  "pub": "J"
  },
  {
   "n": 16,
   "titre": "Histoires des Prophètes racontées par Le Coran : Dâwud - Sulaymân - Yunus - Tome 7",
   "qte": 0,
-  "cover": "covers/016.jpg"
+  "cover": "covers/016.jpg",
+  "pub": "J"
  },
  {
   "n": 17,
   "titre": "Histoires des Prophètes racontées par Le Coran : Zakarya - Yahya - Issa - Tome 8",
   "qte": 0,
-  "cover": "covers/017.jpg"
+  "cover": "covers/017.jpg",
+  "pub": "J"
  },
  {
   "n": 18,
   "titre": "Histoires des Prophètes racontées par Le Coran : Muhammad - Tome 9",
   "qte": 0,
-  "cover": "covers/018.jpg"
+  "cover": "covers/018.jpg",
+  "pub": "J"
  },
  {
   "n": 19,
@@ -144,7 +154,8 @@
   "n": 24,
   "titre": "99 Noms d'Allah pour aller au Paradis - Amine Rahali",
   "qte": 0,
-  "cover": "covers/024.jpg"
+  "cover": "covers/024.jpg",
+  "pub": "J"
  },
  {
   "n": 25,
@@ -162,7 +173,8 @@
   "n": 27,
   "titre": "La Voie du petit Musulman - Tome 2",
   "qte": 0,
-  "cover": "covers/027.jpg"
+  "cover": "covers/027.jpg",
+  "pub": "J"
  },
  {
   "n": 28,
@@ -186,49 +198,57 @@
   "n": 31,
   "titre": "Le Coran expliqué à mon enfant Tome 6",
   "qte": 0,
-  "cover": "covers/031.jpg"
+  "cover": "covers/031.jpg",
+  "pub": "J"
  },
  {
   "n": 32,
   "titre": "Le Coran Expliqué à Mon Enfant - Tome 1 - PIXELGRAF",
   "qte": 0,
-  "cover": "covers/032.jpg"
+  "cover": "covers/032.jpg",
+  "pub": "J"
  },
  {
   "n": 33,
   "titre": "Le Coran Expliqué à Mon Enfant - Tome 2 - PIXELGRAF",
   "qte": 0,
-  "cover": "covers/033.jpg"
+  "cover": "covers/033.jpg",
+  "pub": "J"
  },
  {
   "n": 34,
   "titre": "Le Coran Expliqué à Mon Enfant - Tome 3 - PIXELGRAF",
   "qte": 0,
-  "cover": "covers/034.jpg"
+  "cover": "covers/034.jpg",
+  "pub": "J"
  },
  {
   "n": 35,
   "titre": "Le Coran Expliqué à Mon Enfant - Tome 4 - PIXELGRAF",
   "qte": 0,
-  "cover": "covers/035.jpg"
+  "cover": "covers/035.jpg",
+  "pub": "J"
  },
  {
   "n": 36,
   "titre": "Le Coran Expliqué à Mon Enfant - Tome 5 - PIXELGRAF",
   "qte": 0,
-  "cover": "covers/036.jpg"
+  "cover": "covers/036.jpg",
+  "pub": "J"
  },
  {
   "n": 37,
   "titre": "Le Coran Expliqué À Mon Enfant (Tome 9) - Pixelgraf : Sûrat \"Al-Qalam\", \"Al Mulk\", \"Ayatu-L-Kursiy\"",
   "qte": 0,
-  "cover": "covers/037.jpg"
+  "cover": "covers/037.jpg",
+  "pub": "J"
  },
  {
   "n": 38,
   "titre": "Le Coran Expliqué À Mon Enfant (Tome 8) - Pixelgraf : De Sûrat \"Nûh\" Jusqu'à Sûrat \"Al-Hâqqa\"",
   "qte": 0,
-  "cover": "covers/038.jpg"
+  "cover": "covers/038.jpg",
+  "pub": "J"
  },
  {
   "n": 39,
@@ -276,19 +296,22 @@
   "n": 46,
   "titre": "Maman, Dis-moi Pourquoi ? Les Grandes questions des enfants et des ados sur la religion l'Islam et la foi",
   "qte": 0,
-  "cover": "covers/046.jpg"
+  "cover": "covers/046.jpg",
+  "pub": "J"
  },
  {
   "n": 47,
   "titre": "Les petits musulmans se posent aussi des questions sur la sexualité ! - Amina Nassi",
   "qte": 0,
-  "cover": "covers/047.jpg"
+  "cover": "covers/047.jpg",
+  "pub": "J"
  },
  {
   "n": 48,
   "titre": "Le Coran expliqué à mon enfant (Tome 10) - Pixelgraf : Al Kahf",
   "qte": 0,
-  "cover": "covers/048.jpg"
+  "cover": "covers/048.jpg",
+  "pub": "J"
  },
  {
   "n": 49,
@@ -331,7 +354,8 @@
   "n": 55,
   "titre": "La voie du petit musulman - tome 3",
   "qte": 0,
-  "cover": "covers/055.jpg"
+  "cover": "covers/055.jpg",
+  "pub": "J"
  },
  {
   "n": 56,
@@ -349,7 +373,8 @@
   "n": 58,
   "titre": "Mes activités du Hajj et de la Oumra (pour les grands 7 ans et +) - Learning Roots",
   "qte": 0,
-  "cover": "covers/058.jpg"
+  "cover": "covers/058.jpg",
+  "pub": "J"
  },
  {
   "n": 59,
@@ -368,13 +393,15 @@
   "n": 61,
   "titre": "Les aventures des héros mouslims - l'écologie au coeur du Coran et de la Sunna",
   "qte": 0,
-  "cover": "covers/061.jpg"
+  "cover": "covers/061.jpg",
+  "pub": "J"
  },
  {
   "n": 62,
   "titre": "Allah M'aime - Kudret Eren Yavuz",
   "qte": 0,
-  "cover": "covers/062.jpg"
+  "cover": "covers/062.jpg",
+  "pub": "J"
  },
  {
   "n": 63,
@@ -453,7 +480,8 @@
   "n": 75,
   "titre": "Le Coran expliqué à mon enfant Tome 7",
   "qte": 0,
-  "cover": "covers/075.jpg"
+  "cover": "covers/075.jpg",
+  "pub": "J"
  },
  {
   "n": 76,
@@ -549,6 +577,48 @@
   "n": 91,
   "titre": "Apprendre l’Arabe : Méthode intensive pour les francophones",
   "qte": 0,
-  "cover": "covers/091.jpg"
+  "cover": "covers/091.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 92,
+  "titre": "Pack Histoires des Prophètes racontées par le Coran - 9 livres",
+  "qte": 0,
+  "cover": null,
+  "pub": "J"
+ },
+ {
+  "n": 93,
+  "titre": "Pack Le Tajwid expliqué aux enfants - tomes 1 & 2 - Farid Ouyalize",
+  "qte": 0,
+  "cover": null,
+  "pub": "J"
+ },
+ {
+  "n": 94,
+  "titre": "Le voyage vers le Paradis : une trilogie pour les enfants musulmans - Pack (3 livres)",
+  "qte": 0,
+  "cover": null,
+  "pub": "J"
+ },
+ {
+  "n": 95,
+  "titre": "Pack collection Merci Allah : livres d'éveil spirituel pour enfants (0-5 ans)",
+  "qte": 0,
+  "cover": null,
+  "pub": "J"
+ },
+ {
+  "n": 96,
+  "titre": "Pack (10 livres) Le Coran expliqué à mon enfant - Pixelgraf",
+  "qte": 0,
+  "cover": null,
+  "pub": "J"
+ },
+ {
+  "n": 97,
+  "titre": "Classification des points notables d'Al-Bidâya wa An-Nihâya (Le commencement et la fin) - Ibn Kathîr",
+  "qte": 0,
+  "cover": null
  }
 ]
