@@ -3,13 +3,13 @@
   "n": 1,
   "titre": "84 annonces du prophète Mohammed dans la Bible",
   "qte": 0,
-  "cover": "covers/001.jpg"
+  "cover": "covers/mumma001.jpg"
  },
  {
   "n": 2,
   "titre": "La Sunna au quotidien",
   "qte": 0,
-  "cover": "covers/002.jpg"
+  "cover": "covers/mumma003.jpg"
  },
  {
   "n": 3,
@@ -34,7 +34,7 @@
   "n": 6,
   "titre": "Le comportement du musulman tiré des sermons de la mosquée du Prophète",
   "qte": 0,
-  "cover": "covers/006.jpg"
+  "cover": "covers/mumma004.jpg"
  },
  {
   "n": 7,
@@ -46,7 +46,7 @@
   "n": 8,
   "titre": "Les hadiths sur le faux messie - avec cartes modernes",
   "qte": 0,
-  "cover": "covers/008.jpg"
+  "cover": "covers/mumma005.jpg"
  },
  {
   "n": 9,
@@ -84,5 +84,11 @@
   "titre": "Questions-reponses sur la croyances des shiites",
   "qte": 0,
   "cover": "covers/s704491.jpg"
+ },
+ {
+  "n": 16,
+  "titre": "La sorcellerie - Danger-Prévention-Remèdes",
+  "qte": 0,
+  "cover": "covers/mumma002.jpg"
  }
 ]

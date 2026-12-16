@@ -1049,28 +1049,10 @@
   "cover": null
  },
  {
-  "n": 178,
-  "titre": "J'apprends mon hadith - apprendre à partager",
-  "qte": 0,
-  "cover": "covers/s702595.jpg"
- },
- {
-  "n": 179,
-  "titre": "J'apprends mon hadith - contrôler sa colère",
-  "qte": 0,
-  "cover": "covers/s702593.jpg"
- },
- {
   "n": 180,
   "titre": "J'apprends mon hadith - Dire la vérité",
   "qte": 0,
   "cover": "covers/s702589.jpg"
- },
- {
-  "n": 181,
-  "titre": "J'apprends mon hadith - etre patient",
-  "qte": 0,
-  "cover": "covers/s702591.jpg"
  },
  {
   "n": 182,
@@ -1292,12 +1274,6 @@
   "titre": "Le livre d'histoires du Prophète muhammad (cartonné) - tome 3 : la mission du Prophète à la mecque",
   "qte": 0,
   "cover": null
- },
- {
-  "n": 227,
-  "titre": "Le mariage islamique",
-  "qte": 0,
-  "cover": "covers/s698199.jpg"
  },
  {
   "n": 228,
@@ -1609,12 +1585,6 @@
  {
   "n": 294,
   "titre": "Riyad as-salihin - le jardin des vertueux",
-  "qte": 0,
-  "cover": "covers/s685935.jpg"
- },
- {
-  "n": 295,
-  "titre": "Riyâd As-Sâlihîn - Les Jardins des Vertueux - Authentification des hadiths par Cheikh Al-Albânî",
   "qte": 0,
   "cover": "covers/s690597.jpg"
  },

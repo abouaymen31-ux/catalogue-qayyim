@@ -744,12 +744,6 @@
   "cat": "Livres"
  },
  {
-  "slug": "institut-amana",
-  "nom": "Institut Amana",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
   "slug": "kawkab",
   "nom": "Kawkab",
   "rempli": true,
@@ -800,12 +794,6 @@
  {
   "slug": "autres",
   "nom": "Autres",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "portfolio",
-  "nom": "Portfolio",
   "rempli": true,
   "cat": "Livres"
  },
@@ -1494,12 +1482,6 @@
   "cat": "Livres"
  },
  {
-  "slug": "kanz",
-  "nom": "Kanz",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
   "slug": "karama-studio",
   "nom": "Karama Studio",
   "rempli": true,
@@ -1526,18 +1508,6 @@
  {
   "slug": "kitabi",
   "nom": "Kitabi",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "kitabookids",
-  "nom": "Kitabookids",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "kootoobi-jeunesse",
-  "nom": "Kootoobi Jeunesse",
   "rempli": true,
   "cat": "Livres"
  },
@@ -1760,12 +1730,6 @@
  {
   "slug": "tasnim-france",
   "nom": "Tasnim France",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "ummabooks",
-  "nom": "Ummabooks",
   "rempli": true,
   "cat": "Livres"
  },

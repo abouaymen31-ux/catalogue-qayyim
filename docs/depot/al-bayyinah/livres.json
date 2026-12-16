@@ -548,7 +548,7 @@
   "n": 91,
   "titre": "La citadelle du musulman - Sa'id Al-Qahtani",
   "qte": 0,
-  "cover": "covers/091.jpg"
+  "cover": "covers/130.jpg"
  },
  {
   "n": 92,
@@ -779,12 +779,6 @@
   "cover": "covers/129.jpg"
  },
  {
-  "n": 130,
-  "titre": "La Citadelle du Musulman",
-  "qte": 0,
-  "cover": "covers/130.jpg"
- },
- {
   "n": 131,
   "titre": "L'explication concise du poème \"Le cadeau des enfants - Tuhfat al atfal\" - Soulayman Al-Jamzoury",
   "qte": 0,
@@ -953,12 +947,6 @@
   "cover": null
  },
  {
-  "n": 175,
-  "titre": "L'histoire des maisons volées - un voyage inoubliable en palestine",
-  "qte": 0,
-  "cover": "covers/s705165.jpg"
- },
- {
   "n": 176,
   "titre": "L'Islam et le savoir",
   "qte": 0,
@@ -987,12 +975,6 @@
   "titre": "La place de l'Islam en France - Tome 2 - Entre Fantasmes et Réalités",
   "qte": 0,
   "cover": "covers/s697848.jpg"
- },
- {
-  "n": 186,
-  "titre": "La promise de jakarta - face à un leader de parti tout-puissant fâtima fait entendre sa voix",
-  "qte": 0,
-  "cover": null
  },
  {
   "n": 189,
@@ -1071,12 +1053,6 @@
   "titre": "Le précepte de marrakech",
   "qte": 0,
   "cover": null
- },
- {
-  "n": 209,
-  "titre": "Les concepts du Coran - tafsir thématique du Coran pour éclairer le monde actuel",
-  "qte": 0,
-  "cover": "covers/s700900.jpg"
  },
  {
   "n": 211,
@@ -1171,12 +1147,6 @@
  {
   "n": 234,
   "titre": "Sharh kitâb at-tawhid - résumé de l'explication du livre du monothéisme",
-  "qte": 0,
-  "cover": null
- },
- {
-  "n": 235,
-  "titre": "Une autre histoire de l'alliance abrahamique - quand la anisssance de jésus signe la fin des prophètes de la lignée d'israël et annonce muhammad",
   "qte": 0,
   "cover": null
  }

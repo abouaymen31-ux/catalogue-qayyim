@@ -7,20 +7,6 @@
   "pub": "J"
  },
  {
-  "n": 2,
-  "titre": "Mon livre des ablutions - version fille",
-  "qte": 0,
-  "cover": "covers/002.jpg",
-  "pub": "J"
- },
- {
-  "n": 3,
-  "titre": "Mon livre des ablutions - version garçon",
-  "qte": 0,
-  "cover": "covers/003.jpg",
-  "pub": "J"
- },
- {
   "n": 4,
   "titre": "Mon livre des ablutions - version garçon - 0",
   "qte": 0,
@@ -38,19 +24,13 @@
   "n": 6,
   "titre": "Mouslim quizz : 101 questions/réponses sur les prophétes",
   "qte": 0,
-  "cover": null
+  "cover": null,
+  "pub": "J"
  },
  {
   "n": 7,
   "titre": "Mouslim quizz pocket - 101 questions réponses sur la prière",
   "qte": 0,
   "cover": "covers/007.jpg"
- },
- {
-  "n": 8,
-  "titre": "Mouslim quizz: 101 questions/réponses sur le Prophète",
-  "qte": 0,
-  "cover": null,
-  "pub": "J"
  }
 ]

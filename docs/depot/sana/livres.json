@@ -161,7 +161,7 @@
   "n": 25,
   "titre": "Atlas du Coran - Personnages, Groupes Humaines, Lieux - Chawqi Abu Khalil",
   "qte": 0,
-  "cover": "covers/025.jpg"
+  "cover": "covers/s669347.jpg"
  },
  {
   "n": 26,
@@ -419,7 +419,7 @@
   "n": 65,
   "titre": "Voyage en compagnie des 114 sourates du Coran - Farid Ouyalize",
   "qte": 0,
-  "cover": "covers/065.jpg"
+  "cover": "covers/s706556.jpg"
  },
  {
   "n": 66,
@@ -661,12 +661,6 @@
   "cover": "covers/s686557.jpg"
  },
  {
-  "n": 107,
-  "titre": "Atlas du coran - Personnages, peuples et récits du texte sacré",
-  "qte": 0,
-  "cover": "covers/s669347.jpg"
- },
- {
   "n": 110,
   "titre": "Chapitre 'amma en arabe - et son sens rapproché en français",
   "qte": 0,
@@ -710,13 +704,6 @@
   "titre": "Invocations choisies",
   "qte": 0,
   "cover": "covers/s672514.jpg"
- },
- {
-  "n": 119,
-  "titre": "J'apprend l'arabe à mon enfant - Savoir lire et écrire",
-  "qte": 0,
-  "cover": "covers/s705787.jpg",
-  "pub": "J"
  },
  {
   "n": 120,
@@ -949,12 +936,6 @@
   "cover": "covers/s699171.jpg"
  },
  {
-  "n": 162,
-  "titre": "Les régles du Tajwid simplifiées - Niveau 1 : manuel d'apprentissage destiné aux élèves des écoles coraniques",
-  "qte": 0,
-  "cover": "covers/s698400.jpg"
- },
- {
   "n": 165,
   "titre": "Les secrets de la prière",
   "qte": 0,
@@ -996,11 +977,5 @@
   "titre": "Talbis iblis - Les rueses de satan",
   "qte": 0,
   "cover": "covers/s686335.jpg"
- },
- {
-  "n": 173,
-  "titre": "Voyage en compagnie des 114 sourates du coran - Présentation générale, spécificités, thèmes principaux et résumé de chaque sourate",
-  "qte": 0,
-  "cover": "covers/s706556.jpg"
  }
 ]

@@ -159,13 +159,13 @@
   "n": 27,
   "titre": "De l'indigence et du renoncement - al Ghazali",
   "qte": 0,
-  "cover": "covers/027.jpg"
+  "cover": "covers/s666620.jpg"
  },
  {
   "n": 28,
   "titre": "Le Livre du licite et de l'illicite - al Ghazali",
   "qte": 0,
-  "cover": "covers/028.jpg"
+  "cover": "covers/s659037.jpg"
  },
  {
   "n": 29,
@@ -261,7 +261,7 @@
   "n": 44,
   "titre": "Qu´est ce qu´une science utile ?",
   "qte": 0,
-  "cover": "covers/044.jpg"
+  "cover": "covers/s699009.jpg"
  },
  {
   "n": 45,
@@ -304,7 +304,8 @@
   "n": 51,
   "titre": "C’est quoi le Paradis ? - Irène Rekad",
   "qte": 0,
-  "cover": "covers/051.jpg"
+  "cover": "covers/051.jpg",
+  "pub": "J"
  },
  {
   "n": 52,
@@ -754,7 +755,7 @@
   "n": 125,
   "titre": "Le souffle de l’esprit - Sofiane Meziani",
   "qte": 0,
-  "cover": "covers/125.jpg"
+  "cover": "covers/s696578.jpg"
  },
  {
   "n": 126,
@@ -1066,7 +1067,7 @@
   "n": 177,
   "titre": "Les plus beaux noms d'Allah - al Ghazali",
   "qte": 0,
-  "cover": "covers/177.jpg"
+  "cover": "covers/s698419.jpg"
  },
  {
   "n": 178,
@@ -1132,7 +1133,8 @@
   "n": 188,
   "titre": "C’est quoi le hajj ? - Irène Rekad",
   "qte": 0,
-  "cover": "covers/188.jpg"
+  "cover": "covers/188.jpg",
+  "pub": "J"
  },
  {
   "n": 189,
@@ -1150,7 +1152,8 @@
   "n": 191,
   "titre": "C'est qui Amina et Halima ? - Irène Rekad",
   "qte": 0,
-  "cover": "covers/191.jpg"
+  "cover": "covers/191.jpg",
+  "pub": "J"
  },
  {
   "n": 192,
@@ -1319,7 +1322,8 @@
   "n": 219,
   "titre": "C’est quoi La Mecque ? - Irène Rekad",
   "qte": 0,
-  "cover": "covers/219.jpg"
+  "cover": "covers/219.jpg",
+  "pub": "J"
  },
  {
   "n": 220,
@@ -1723,13 +1727,6 @@
   "cover": "covers/s697909.jpg"
  },
  {
-  "n": 290,
-  "titre": "C'est qui Amina et Halima ? - La mère et la nourrice du Prophète (saw)",
-  "qte": 0,
-  "cover": "covers/s698637.jpg",
-  "pub": "J"
- },
- {
   "n": 291,
   "titre": "C'est qui Asma ? - Fille de Abu Bakr",
   "qte": 0,
@@ -1748,27 +1745,6 @@
   "titre": "C'est quoi al-Quds ?",
   "qte": 0,
   "cover": "covers/s701771.jpg",
-  "pub": "J"
- },
- {
-  "n": 300,
-  "titre": "C'est quoi la Mecque ?",
-  "qte": 0,
-  "cover": "covers/s700870.jpg",
-  "pub": "J"
- },
- {
-  "n": 303,
-  "titre": "C'est quoi le hajj ?",
-  "qte": 0,
-  "cover": "covers/s684564.jpg",
-  "pub": "J"
- },
- {
-  "n": 304,
-  "titre": "C'est quoi le paradis?",
-  "qte": 0,
-  "cover": "covers/s699003.jpg",
   "pub": "J"
  },
  {
@@ -1921,12 +1897,6 @@
   "titre": "Dala'il al khayrat - les voies du bonheur livre arabe",
   "qte": 0,
   "cover": null
- },
- {
-  "n": 335,
-  "titre": "De l'indigence et du renoncement - Kitâb al-faqr wa az-zuhd",
-  "qte": 0,
-  "cover": "covers/s666620.jpg"
  },
  {
   "n": 336,
@@ -3350,12 +3320,6 @@
   "cover": "covers/s659241.jpg"
  },
  {
-  "n": 609,
-  "titre": "La voie vers le paradis - extrait de Hadi al arwah ila bilad al-afrah",
-  "qte": 0,
-  "cover": "covers/s700687.jpg"
- },
- {
   "n": 610,
   "titre": "La Vérité et l'erreur : discours de l'ayatollah Ali Khamenei",
   "qte": 0,
@@ -3644,12 +3608,6 @@
   "titre": "Le Livre des prénoms arabes",
   "qte": 0,
   "cover": "covers/s659091.jpg"
- },
- {
-  "n": 669,
-  "titre": "Le livre du licite et de l'illicite - Kitâb al-halâl wa-l-harâm",
-  "qte": 0,
-  "cover": "covers/s659037.jpg"
  },
  {
   "n": 670,
@@ -4069,12 +4027,6 @@
   "cover": "covers/s688570.jpg"
  },
  {
-  "n": 745,
-  "titre": "Le Souffle de l'esprit",
-  "qte": 0,
-  "cover": "covers/s696578.jpg"
- },
- {
   "n": 746,
   "titre": "Le Soufisme : le voyage spirituel vers dieu",
   "qte": 0,
@@ -4426,12 +4378,6 @@
   "titre": "Les Perles des cantique, poèmes chantés andalous",
   "qte": 0,
   "cover": "covers/s689198.jpg"
- },
- {
-  "n": 812,
-  "titre": "Les plus Beaux Noms d'Allah - Al-maqṣad al-asnā fī sharḥ ma‘ānī asmā' Allāh al-ḥusnā",
-  "qte": 0,
-  "cover": "covers/s698419.jpg"
  },
  {
   "n": 813,
@@ -5020,12 +4966,6 @@
   "titre": "Qaf et les mystères du Coran glorieux",
   "qte": 0,
   "cover": "covers/s659242.jpg"
- },
- {
-  "n": 916,
-  "titre": "Qu'est-ce qu'une science utile ? - La quintessence du Soufisme - Khulâsat al-tasnîf fî al-tasawwuf",
-  "qte": 0,
-  "cover": "covers/s699009.jpg"
  },
  {
   "n": 917,

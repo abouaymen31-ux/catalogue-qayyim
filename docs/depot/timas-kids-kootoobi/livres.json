@@ -59,7 +59,7 @@
   "n": 9,
   "titre": "Rendre visite aux malades - J'apprends mon hadith",
   "qte": 0,
-  "cover": "covers/009.jpg",
+  "cover": "covers/mkoot001.jpg",
   "pub": "J"
  },
  {
@@ -108,7 +108,7 @@
   "n": 16,
   "titre": "Lina au zoo",
   "qte": 0,
-  "cover": "covers/016.jpg",
+  "cover": "covers/mkoot003.jpg",
   "pub": "J"
  },
  {
@@ -122,7 +122,7 @@
   "n": 18,
   "titre": "Lina : Le printemps",
   "qte": 0,
-  "cover": "covers/018.jpg",
+  "cover": "covers/mkoot004.jpg",
   "pub": "J"
  },
  {
@@ -130,6 +130,33 @@
   "titre": "Noah dans sa bulle",
   "qte": 0,
   "cover": "covers/019.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 21,
+  "titre": "Les 99 noms d'Allah",
+  "qte": 0,
+  "cover": "covers/mkoot002.jpg"
+ },
+ {
+  "n": 24,
+  "titre": "Lina - Mon anniversaire",
+  "qte": 0,
+  "cover": "covers/mkoot005.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 25,
+  "titre": "Lina - une amitié inattendue",
+  "qte": 0,
+  "cover": "covers/mkoot006.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 26,
+  "titre": "Noah dans sa bulle - Plus de 3ans",
+  "qte": 0,
+  "cover": "covers/mkoot007.jpg",
   "pub": "J"
  }
 ]

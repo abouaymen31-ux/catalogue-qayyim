@@ -19,12 +19,6 @@
   "cover": "covers/003.jpg"
  },
  {
-  "n": 4,
-  "titre": "Histoires des prophètes racontées par le Coran : ibrahim (sbdl) - tome 3",
-  "qte": 0,
-  "cover": "covers/004.jpg"
- },
- {
   "n": 5,
   "titre": "Histoires des prophètes racontées par le Coran : moussa (sbdl) - tome 6",
   "qte": 0,
@@ -53,21 +47,7 @@
   "n": 9,
   "titre": "J'apprends le Coran à mon enfant - T1 - Sourate Al-Fatiha et les neuf dernières Sourates",
   "qte": 0,
-  "cover": "covers/009.jpg",
-  "pub": "J"
- },
- {
-  "n": 10,
-  "titre": "J'apprends le Coran à mon enfant - tome 1",
-  "qte": 0,
   "cover": "covers/010.jpg",
-  "pub": "J"
- },
- {
-  "n": 11,
-  "titre": "Le coran expliqué à mon enfant - T10",
-  "qte": 0,
-  "cover": "covers/011.jpg",
   "pub": "J"
  },
  {
