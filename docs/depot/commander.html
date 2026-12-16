@@ -10,7 +10,7 @@
 <p class="sub" id="nb"></p><div id="g"></div>
 <p class="note noprint">Seuls les éditeurs qui ont déjà du stock au dépôt sont suivis ici. Le seuil d'alerte est mémorisé sur cet appareil.</p>
 </main>
-<script src="stats.js"></script>
+<script src="stats.js"></script><script src="nav.js"></script>
 <script>
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 let C=null,TXT="",PUB={};
@@ -23,7 +23,7 @@ function draw(){const sv=parseInt(sv_.value)||0,mode=m.value;Stats.setSeuil(sv);
   return `<h2>${esc(N[k])} <small style="color:var(--muted);font-weight:400">${by[k].length}</small> <button class="noprint" data-k="${esc(k)}" style="font-size:12px;padding:3px 10px;margin-left:8px">Copier</button></h2><div class="list">`+by[k].map(l=>{const s=Stats.of(l[0],l[1],l[3]);TXT+="- "+l[2]+" ("+l[3]+")\n";PUB[l[0]]+="- "+l[2]+" ("+l[3]+")\n";
    return `<a class="it" href="${href(l[0],l[2])}"><div>${esc(l[2])}${s&&s.tot?`<small>${esc(Stats.line(s))}</small>`:""}</div><span class="tag ${l[3]===0?"r":""}">${l[3]===0?"Rupture":l[3]+" en stock"}</span></a>`}).join("")+"</div>"}).join("")||'<div class="note">Rien à commander avec ces réglages.</div>';
  nb.textContent=n+" livre"+(n>1?"s":"")+" à commander"}
-const sv_=document.getElementById("sv");sv_.value=Stats.seuil();
+const sv_=document.getElementById("sv");sv_.value=Stats.seuil();{const pm=new URLSearchParams(location.search).get("m");if(pm)m.value=pm}
 Promise.all([fetch("catalogue.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()),Stats.load()]).then(([c])=>{C=c;maj.textContent=Stats.maj?"Quantités mises à jour le "+Stats.fr(Stats.maj):"";draw()});
 sv_.oninput=m.onchange=()=>C&&draw();
 g.onclick=async e=>{const b=e.target.closest('button[data-k]');if(!b)return;try{await navigator.clipboard.writeText(PUB[b.dataset.k]);b.textContent='Copié ✓'}catch(x){prompt('Copie la liste :',PUB[b.dataset.k])}setTimeout(()=>b.textContent='Copier',1800)};

@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>En stock – Dépôt de Colomiers</title><link rel="stylesheet" href="app.css"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icone-192.png"><meta name="theme-color" content="#b08d57">
+</head><body>
+<header><div class="w"><a class="back noprint" href="./">← Accueil</a><div class="eyebrow">Dépôt de Colomiers</div><h1>En stock</h1><p class="sub" id="maj"></p></div></header>
+<main class="w"><input type="search" id="q" placeholder="Filtrer…" aria-label="Filtrer"><p class="sub" id="nb"></p><div id="g"></div></main>
+<script src="stats.js"></script><script src="nav.js"></script>
+<script>
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const norm=s=>s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
+const href=(s,q)=>(s==="al-hadith"?"al-hadith/?q=":"editeur.html?e="+encodeURIComponent(s)+"&q=")+encodeURIComponent(q);
+const slug=s=>s==="al-hadith"?"al-hadith/":"editeur.html?e="+encodeURIComponent(s);
+let C=null;
+function draw(){const v=norm(q.value.trim()),N={};C.e.forEach(e=>N[e.s]=e.nom);const by={};let n=0,ex=0;
+ C.l.forEach(l=>{if((l[3]||0)>0&&norm(l[2]).includes(v)){(by[l[0]]=by[l[0]]||[]).push(l);n++;ex+=l[3]}});
+ nb.textContent=n+" titres · "+ex+" exemplaires";
+ g.innerHTML=Object.keys(by).sort((a,b)=>N[a].localeCompare(N[b],"fr")).map(k=>{by[k].sort((a,b)=>a[2].localeCompare(b[2],"fr"));
+  return `<h2><a href="${slug(k)}" style="color:inherit">${esc(N[k])}</a> <small style="color:var(--muted);font-weight:400">${by[k].length} titres · ${by[k].reduce((a,l)=>a+l[3],0)} ex.</small></h2><div class="list">`+by[k].map(l=>{const s=Stats.of(l[0],l[1],l[3]);return `<a class="it" href="${href(l[0],l[2])}"><div>${esc(l[2])}${s&&s.tot?`<small>${esc(Stats.line(s))}</small>`:""}</div><span class="tag ${l[3]<=Stats.seuil()?"r":""}">${l[3]}</span></a>`}).join("")+"</div>"}).join("")||'<div class="note">Aucun résultat.</div>'}
+Promise.all([fetch("catalogue.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()),Stats.load()]).then(([c])=>{C=c;maj.textContent=Stats.maj?"Quantités mises à jour le "+Stats.fr(Stats.maj):"";draw()});
+q.oninput=()=>C&&draw();
+</script></body></html>

@@ -10,7 +10,7 @@
 <div class="row noprint"><a class="btn p" href="commander.html">À commander</a><a class="btn" href="ventes.html">Ventes</a><button id="ex">Exporter tout (Excel)</button></div>
 <div class="grid" id="g"></div>
 </main>
-<script src="stats.js"></script>
+<script src="stats.js"></script><script src="nav.js"></script>
 <script>
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const norm=s=>s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
@@ -23,7 +23,7 @@ Promise.all([fetch("catalogue.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.
  const T={};c.l.forEach(l=>{if((l[3]||0)>0)T[l[0]]=1});
  const sv=Stats.seuil();let ex=0,bas=0,rup=0,tit=0;
  c.l.forEach(l=>{if(!T[l[0]])return;if((l[3]||0)>0){tit++;ex+=l[3];if(l[3]<=sv)bas++}else if(l[3]===0)rup++});
- st.innerHTML=`<div class="stat"><b>${tit}</b><span>titres en stock</span></div><div class="stat"><b>${ex}</b><span>exemplaires</span></div><div class="stat r"><b>${rup}</b><span>ruptures</span></div><div class="stat r"><b>${bas}</b><span>stock bas (≤ ${sv})</span></div><div class="stat"><b>${Object.keys(T).length}</b><span>éditeurs suivis</span></div>`;
+ st.innerHTML=`<a class="stat" href="stock.html"><b>${tit}</b><span>titres en stock</span></a><a class="stat" href="stock.html"><b>${ex}</b><span>exemplaires</span></a><a class="stat r" href="commander.html?m=1"><b>${rup}</b><span>ruptures</span></a><a class="stat r" href="commander.html?m=3"><b>${bas}</b><span>stock bas (≤ ${sv})</span></a><a class="stat" href="stock.html"><b>${Object.keys(T).length}</b><span>éditeurs suivis</span></a>`;
  const n={};c.e.forEach(e=>n[e.cat]=(n[e.cat]||0)+1);
  g.innerHTML=D.map(([k,t])=>`<a class="c" href="categorie.html?c=${k}"><b>${t}</b><span>${n[k]||0} ${k==="Livres"?"maisons d'édition":"marques"}</span></a>`).join("")});
 q.oninput=()=>{const v=norm(q.value.trim());if(v.length<2||!C){res.hidden=true;return}

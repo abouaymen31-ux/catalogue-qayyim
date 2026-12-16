@@ -47,5 +47,6 @@ fetch("editeurs.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(d
   fetch(e.slug+"/livres.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(L=>{e.s=L.filter(b=>(b.qte||0)>0).length;e.q=L.reduce((a,b)=>a+(b.qte||0),0);draw()})})});
 s.oninput=draw;
 </script>
+<script src="nav.js"></script>
 </body>
 </html>

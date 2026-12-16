@@ -55,9 +55,10 @@ footer{max-width:1100px;margin:0 auto;padding:0 16px 30px;color:var(--muted);fon
 <h1>Éditions Al Hadith</h1>
 <p class="sub">Livres disponibles et quantités en stock.</p>
 <div class="stats">
-<div class="stat"><b id="nt">–</b><span>titres au catalogue</span></div>
-<div class="stat"><b id="ns">–</b><span>titres en stock</span></div>
-<div class="stat"><b id="nq">–</b><span>exemplaires en stock</span></div>
+<div class="stat on" data-f="all"><b id="nt">–</b><span>titres au catalogue</span></div>
+<div class="stat" data-f="stock"><b id="ns">–</b><span>titres en stock</span></div>
+<div class="stat" data-f="stock"><b id="nq">–</b><span>exemplaires en stock</span></div>
+<div class="stat r" data-f="out" id="tr" hidden><b id="nr">–</b><span>ruptures</span></div>
 <div class="stat"><b id="mj">–</b><span>mise à jour</span></div>
 </div></div></header>
 <div class="w bar">
@@ -76,13 +77,13 @@ footer{max-width:1100px;margin:0 auto;padding:0 16px 30px;color:var(--muted);fon
 <script>
 const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const norm=s=>s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
-let L=[],VIS=[],TR=false,SV=3;
+let L=[],VIS=[],TR=false,SV=3,F=new URLSearchParams(location.search).get('f')||'all';
 const SLG="al-hadith";
 const ST=b=>{const x=Stats.of(SLG,b.n,b.qte);return x?`<div class="st">${esc(Stats.line(x))}</div>`:""};
 fetch("livres.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(d=>{L=d;
- TR=L.some(b=>(b.qte||0)>0);nt.textContent=L.length;ns.textContent=L.filter(b=>(b.qte||0)>0).length;nq.textContent=L.reduce((a,b)=>a+(b.qte||0),0);draw()});
+ TR=L.some(b=>(b.qte||0)>0);tr.hidden=!TR;nr.textContent=L.filter(b=>b.qte===0).length;nt.textContent=L.length;ns.textContent=L.filter(b=>(b.qte||0)>0).length;nq.textContent=L.reduce((a,b)=>a+(b.qte||0),0);draw()});
 function draw(){
- const q=norm(s.value.trim());let a=L.filter(b=>norm(b.titre).includes(q));
+ const q=norm(s.value.trim());let a=L.filter(b=>norm(b.titre).includes(q)&&(F==='all'||(F==='stock'?(b.qte||0)>0:b.qte===0)));document.querySelectorAll('.stat[data-f]').forEach(t=>t.classList.toggle('on',t.dataset.f===F));
  const k=o.value;a.sort((x,y)=>x.titre.localeCompare(y.titre,"fr"));
   if(k==="qd")a.sort((x,y)=>(y.qte||0)-(x.qte||0)||x.titre.localeCompare(y.titre,"fr"));
  if(k==="qa")a.sort((x,y)=>(x.qte||0)-(y.qte||0)||x.titre.localeCompare(y.titre,"fr"));
@@ -101,6 +102,7 @@ s.oninput=draw;o.onchange=draw;
 s.value=new URLSearchParams(location.search).get("q")||"";
 Stats.load("../").then(()=>{SV=Stats.seuil();mj.textContent=Stats.maj?Stats.fr(Stats.maj).slice(0,5):"–";draw()});
 pr.onclick=()=>print();
+document.querySelectorAll('.stat[data-f]').forEach(t=>t.onclick=()=>{F=t.dataset.f;draw();g.scrollIntoView({behavior:'smooth'})});
 ex.onclick=()=>{const r=[["Titre","Public","Quantité"]];L.slice().sort((a,b)=>a.titre.localeCompare(b.titre,"fr")).forEach(b=>r.push([b.titre,b.pub==="J"?"Jeunesse":"Adulte",b.qte==null?"":b.qte]));
  const t="\ufeff"+r.map(x=>x.map(c=>'"'+String(c).replace(/"/g,'""')+'"').join(";")).join("\r\n");const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([t],{type:"text/csv;charset=utf-8"}));a.download=(SLG||"export")+".csv";a.click()};
 const lb=document.getElementById("lb");
@@ -113,5 +115,6 @@ lb.onclick=()=>lb.classList.remove("on");
 document.addEventListener("keydown",e=>{if(e.key==="Escape")lb.classList.remove("on")});
 </script>
 <script>fetch("../editeurs.json").then(r=>r.json()).then(d=>{const sl=new URLSearchParams(location.search).get("e")||"al-hadith";const e=d.find(x=>x.slug===sl);if(e)bk.href="../categorie.html?c="+(e.cat||"Livres")})</script>
+<script src="../nav.js"></script>
 </body>
 </html>
