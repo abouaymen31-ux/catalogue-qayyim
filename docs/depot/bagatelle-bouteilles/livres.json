@@ -1,34 +1,34 @@
 [
  {
   "n": 1,
-  "titre": "Bouteille 5 L",
+  "titre": "Eau de Zamzam 5 L",
   "qte": 12,
   "cover": null,
   "unite": "cartons",
-  "note": "Produit à préciser"
+  "note": "Eau de Zamzam, en cartons"
  },
  {
   "n": 2,
-  "titre": "Bouteille 1 L",
+  "titre": "Eau de Zamzam 1 L",
   "qte": 17,
   "cover": null,
   "unite": "cartons",
-  "note": "Produit à préciser"
+  "note": "Eau de Zamzam, en cartons"
  },
  {
   "n": 3,
-  "titre": "Bouteille 0,5 L",
+  "titre": "Eau de Zamzam 0,5 L",
   "qte": 20,
   "cover": null,
   "unite": "cartons",
-  "note": "Produit à préciser"
+  "note": "Eau de Zamzam, en cartons"
  },
  {
   "n": 4,
-  "titre": "Bouteille 0,25 L",
+  "titre": "Eau de Zamzam 0,25 L",
   "qte": 24,
   "cover": null,
   "unite": "cartons",
-  "note": "Produit à préciser"
+  "note": "Eau de Zamzam, en cartons"
  }
 ]

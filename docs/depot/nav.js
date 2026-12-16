@@ -38,4 +38,4 @@ nav#tabs a.on{background:var(--g2)!important}
 document.head.appendChild(st);
 const n=document.createElement("nav");n.id="tabs";
 n.innerHTML=T.map(([h,i,l,t])=>`<a href="${base}${h||"./"}" class="${t(path)?"on":""}"><b>${i}</b>${l}</a>`).join("");
-document.body.appendChild(n);const hw=document.querySelector("header .w");if(hw){const i=document.createElement("img");i.className="logo";i.src=base+"logo.png";i.alt="Qayyim";hw.appendChild(i)}})();
+document.body.appendChild(n);if("serviceWorker" in navigator)navigator.serviceWorker.register(base+"sw.js").catch(()=>{});const hw=document.querySelector("header .w");if(hw){const i=document.createElement("img");i.className="logo";i.src=base+"logo.png";i.alt="Qayyim";hw.appendChild(i)}})();
