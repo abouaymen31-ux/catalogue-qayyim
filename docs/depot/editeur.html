@@ -86,11 +86,11 @@ fetch(B+"livres.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():[]
  TR=L.some(b=>(b.qte||0)>0);tr.hidden=!TR;nq.parentElement.hidden=L.some(b=>b.unite);nr.textContent=L.filter(b=>b.qte===0).length;nt.textContent=L.length;ns.textContent=L.filter(b=>(b.qte||0)>0).length;nq.textContent=L.reduce((a,b)=>a+(b.qte||0),0);draw()});
 function draw(){
  const q=norm(s.value.trim());let a=L.filter(b=>norm(b.titre).includes(q)&&(F==='all'||(F==='stock'?(b.qte||0)>0:b.qte===0)));document.querySelectorAll('.stat[data-f]').forEach(t=>t.classList.toggle('on',t.dataset.f===F));
- const k=o.value;a.sort((x,y)=>x.titre.localeCompare(y.titre,"fr"));
+ const k=o.value;a.sort((x,y)=>((x.o??999)-(y.o??999))||x.titre.localeCompare(y.titre,"fr"));
   if(k==="qd")a.sort((x,y)=>(y.qte||0)-(x.qte||0)||x.titre.localeCompare(y.titre,"fr"));
  if(k==="qa")a.sort((x,y)=>(x.qte||0)-(y.qte||0)||x.titre.localeCompare(y.titre,"fr"));
  const key=b=>b.serie||b.titre;const st={};a.forEach(b=>{if((b.qte||0)>0)st[key(b)]=1});
- if(k==="n")a.sort((x,y)=>(st[key(x)]?0:1)-(st[key(y)]?0:1)||key(x).localeCompare(key(y),"fr")||x.n-y.n);
+ if(k==="n")a.sort((x,y)=>(st[key(x)]?0:1)-(st[key(y)]?0:1)||((x.o??999)-(y.o??999))||key(x).localeCompare(key(y),"fr")||x.n-y.n);
  else a.sort((x,y)=>((x.qte||0)===0)-((y.qte||0)===0));
  const card=b=>{
   const ph=`<div class="ph">${esc(b.titre)}</div>`;
@@ -105,7 +105,7 @@ s.value=new URLSearchParams(location.search).get("q")||"";
 Stats.load("").then(()=>{SV=Stats.seuil();mj.textContent=Stats.maj?Stats.fr(Stats.maj).slice(0,5):"–";draw()});
 pr.onclick=()=>print();
 {const sh=document.createElement("button");sh.textContent="Partager";sh.className=pr.className;pr.after(sh);
- sh.onclick=()=>{const t=document.querySelector("h1").textContent,d=Stats.maj?" ("+Stats.fr(Stats.maj)+")":"";const A=L.filter(b=>(b.qte||0)>0).sort((a,b)=>a.titre.localeCompare(b.titre,"fr")),Z=L.filter(b=>b.qte===0).sort((a,b)=>a.titre.localeCompare(b.titre,"fr"));
+ sh.onclick=()=>{const t=document.querySelector("h1").textContent,d=Stats.maj?" ("+Stats.fr(Stats.maj)+")":"";const A=L.filter(b=>(b.qte||0)>0).sort((a,b)=>((a.o??999)-(b.o??999))||a.titre.localeCompare(b.titre,"fr")),Z=L.filter(b=>b.qte===0).sort((a,b)=>a.titre.localeCompare(b.titre,"fr"));
   const f=b=>"- "+b.titre+" : "+b.qte+(b.unite?" "+b.unite:"");let x=t+d+"\n\nEN STOCK\n"+(A.map(f).join("\n")||"-");if(Z.length)x+="\n\nRUPTURES\n"+Z.map(b=>"- "+b.titre).join("\n");Stats.share(t,x,sh,location.href)}}
 document.querySelectorAll('.stat[data-f]').forEach(t=>t.onclick=()=>{F=t.dataset.f;draw();g.scrollIntoView({behavior:'smooth'})});
 ex.onclick=()=>{const r=[["Titre","Public","Quantité"]];L.slice().sort((a,b)=>a.titre.localeCompare(b.titre,"fr")).forEach(b=>r.push([b.titre,b.pub==="J"?"Jeunesse":"Adulte",b.qte==null?"":b.qte]));

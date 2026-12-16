@@ -3,32 +3,36 @@
   "n": 1,
   "titre": "Eau de Zamzam 5 L",
   "qte": 12,
-  "cover": null,
+  "cover": "covers/z5.jpg",
   "unite": "cartons",
-  "note": "Eau de Zamzam, en cartons"
+  "note": "Eau de Zamzam, en cartons",
+  "o": 0
  },
  {
   "n": 2,
   "titre": "Eau de Zamzam 1 L",
   "qte": 17,
-  "cover": null,
+  "cover": "covers/z1.jpg",
   "unite": "cartons",
-  "note": "Eau de Zamzam, en cartons"
+  "note": "Eau de Zamzam, en cartons",
+  "o": 1
  },
  {
   "n": 3,
   "titre": "Eau de Zamzam 0,5 L",
   "qte": 20,
-  "cover": null,
+  "cover": "covers/z05.jpg",
   "unite": "cartons",
-  "note": "Eau de Zamzam, en cartons"
+  "note": "Eau de Zamzam, en cartons",
+  "o": 2
  },
  {
   "n": 4,
   "titre": "Eau de Zamzam 0,25 L",
   "qte": 24,
-  "cover": null,
+  "cover": "covers/z025.jpg",
   "unite": "cartons",
-  "note": "Eau de Zamzam, en cartons"
+  "note": "Eau de Zamzam, en cartons",
+  "o": 3
  }
 ]
