@@ -34,14 +34,14 @@ a.ed:active{transform:scale(.98)}
 <script>
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const norm=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
-const C=["Livres","Jeux","Parfums"].includes(new URLSearchParams(location.search).get("c"))?new URLSearchParams(location.search).get("c"):"Livres";
-t.textContent={Livres:"Maisons d'édition",Jeux:"Jeux",Parfums:"Parfums"}[C];document.title="Dépôt de Colomiers – "+t.textContent;
+const C=["Livres","Jeux","Parfums","Bagatelle"].includes(new URLSearchParams(location.search).get("c"))?new URLSearchParams(location.search).get("c"):"Livres";
+t.textContent={Livres:"Maisons d'édition",Jeux:"Jeux",Parfums:"Parfums",Bagatelle:"Dépôt de Bagatelle"}[C];document.title="Dépôt de Colomiers – "+t.textContent;
 let E=[];
 const href=e=>e.slug==="al-hadith"?"al-hadith/":"editeur.html?e="+encodeURIComponent(e.slug);
 function card(e){return `<a class="ed" href="${href(e)}"><b>${esc(e.nom)}</b><span>${e.s==null?"…":e.s>0?e.s+" titres en stock · "+e.q+" exemplaires":"Aucun stock pour l'instant"}</span></a>`}
 function draw(){const q=norm(s.value.trim());
  const a=E.filter(e=>norm(e.nom).includes(q)).sort((x,y)=>x.nom.localeCompare(y.nom,"fr")).sort((x,y)=>((y.q||0)>0)-((x.q||0)>0));
- const l=a.filter(e=>(e.cat||"Livres")===C);g.innerHTML=`<div class="grid">${l.map(card).join("")}</div>`;u.textContent=l.length+" "+(C==="Livres"?"maisons d'édition":C==="Jeux"?"marques de jeux":"marques de parfums")}
+ const l=a.filter(e=>(e.cat||"Livres")===C);g.innerHTML=`<div class="grid">${l.map(card).join("")}</div>`;u.textContent=l.length+" "+(C==="Livres"?"maisons d'édition":C==="Jeux"?"marques de jeux":C==="Bagatelle"?"rayons":"marques de parfums")}
 fetch("editeurs.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(d=>{E=d;draw();
  d.forEach(e=>{if(!e.rempli){e.s=0;e.q=0;return}
   fetch(e.slug+"/livres.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(L=>{e.s=L.filter(b=>(b.qte||0)>0).length;e.q=L.reduce((a,b)=>a+(b.qte||0),0);draw()})})});

@@ -14,7 +14,7 @@ for e in E:
     f=f"{D}/{e['slug']}/livres.json"
     if not os.path.exists(f): continue
     for b in json.load(open(f)):
-        rows.append([e["slug"],b["n"],b["titre"],b.get("qte"),1 if b.get("pub")=="J" else 0,(b.get("cover") or "")])
+        rows.append([e["slug"],b["n"],b["titre"],b.get("qte"),1 if b.get("pub")=="J" else 0,(b.get("cover") or ""),b.get("unite",""),b.get("note","")])
         if (b.get("qte") or 0)>0: q.setdefault(e["slug"],{})[str(b["n"])]=b["qte"]
 H=json.load(open(f"{D}/historique.json")) if os.path.exists(f"{D}/historique.json") else {"releves":[]}
 R=H["releves"]

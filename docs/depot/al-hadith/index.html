@@ -93,7 +93,7 @@ function draw(){
  const card=b=>{
   const ph=`<div class="ph">${esc(b.titre)}</div>`;
   const img=!b.cover?ph:`<img loading="lazy" referrerpolicy="no-referrer" src="${b.cover}" alt="Couverture : ${esc(b.titre)}" onerror="this.parentNode.innerHTML=this.dataset.ph" data-ph="${esc(ph)}">`;
-  return `<article class="card"><div class="cv">${img}</div><div class="info"><div class="t">${esc(b.titre)}</div>${b.qte==null?`<div class="q unk">Quantité à confirmer</div>`:b.qte===0?`<div class="q ${TR?"out":"zero"}">${TR?"Rupture":"0 en stock"}</div>`:`<div class="q${b.qte<=SV?" low":""}">${b.qte} en stock</div>`}${ST(b)}</div></article>`};
+  return `<article class="card"><div class="cv">${img}</div><div class="info"><div class="t">${esc(b.titre)}</div>${b.qte==null?`<div class="q unk">Quantité à confirmer</div>`:b.qte===0?`<div class="q ${TR?"out":"zero"}">${TR?"Rupture":"0 en stock"}</div>`:`<div class="q${b.qte<=SV?" low":""}">${b.qte} ${b.unite?b.unite+" en stock":"en stock"}</div>`}${b.note?`<div class="st">${esc(b.note)}</div>`:""}${ST(b)}</div></article>`};
  const hasJ=a.some(b=>b.pub==='J'),hasA=a.some(b=>b.pub!=='J'),split=L.some(b=>b.pub==='J')&&L.some(b=>b.pub!=='J');
  const G=split?[['Adulte',a.filter(b=>b.pub!=='J')],['Jeunesse',a.filter(b=>b.pub==='J')]].filter(x=>x[1].length):[['',a]];
  VIS=[].concat(...G.map(x=>x[1]));g.innerHTML=G.map(([h,l])=>(h?`<h2 class="sec">${h} <small>${l.length}</small></h2>`:'')+l.map(card).join('')).join('');

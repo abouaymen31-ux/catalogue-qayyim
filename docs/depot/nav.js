@@ -5,7 +5,7 @@ const st=document.createElement("style");st.textContent=`
 body{padding-bottom:92px}
 header{background:linear-gradient(180deg,rgba(176,141,87,.18),transparent)}
 .back{display:inline-flex!important;align-items:center;gap:6px;min-height:48px;padding:0 20px;margin-bottom:12px!important;border-radius:999px;background:var(--card);border:1px solid var(--line);box-shadow:0 2px 6px rgba(0,0,0,.08);font-size:16px!important;color:var(--ink)!important}
-.stat{border-radius:16px!important;box-shadow:0 1px 5px rgba(0,0,0,.07)}
+.stat{color:var(--ink)!important;border-radius:16px!important;box-shadow:0 1px 5px rgba(0,0,0,.07)}
 a.stat,.stat[data-f]{cursor:pointer;text-decoration:none;color:inherit;display:block;transition:transform .1s}
 a.stat:active,.stat[data-f]:active{transform:scale(.96)}
 .stat.on{outline:2px solid var(--gold)}

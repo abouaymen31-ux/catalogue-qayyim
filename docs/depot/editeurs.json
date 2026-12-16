@@ -1192,5 +1192,41 @@
   "nom": "Afnan",
   "cat": "Parfums",
   "rempli": true
+ },
+ {
+  "slug": "bagatelle-corans-rouges",
+  "nom": "Corans rouges Hafs / Warch",
+  "cat": "Bagatelle",
+  "rempli": true
+ },
+ {
+  "slug": "bagatelle-ennour",
+  "nom": "Ennour (Corans)",
+  "cat": "Bagatelle",
+  "rempli": true
+ },
+ {
+  "slug": "bagatelle-baynnah",
+  "nom": "Baynnah (Corans)",
+  "cat": "Bagatelle",
+  "rempli": true
+ },
+ {
+  "slug": "bagatelle-jeux",
+  "nom": "Jeux (Bagatelle)",
+  "cat": "Bagatelle",
+  "rempli": true
+ },
+ {
+  "slug": "bagatelle-bouteilles",
+  "nom": "Bouteilles (5 L à 0,25 L)",
+  "cat": "Bagatelle",
+  "rempli": true
+ },
+ {
+  "slug": "bagatelle-divers",
+  "nom": "Tapis, charbon et divers",
+  "cat": "Bagatelle",
+  "rempli": true
  }
 ]

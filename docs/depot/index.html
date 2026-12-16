@@ -2,7 +2,7 @@
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
 <title>Dépôt de Colomiers</title><link rel="stylesheet" href="app.css"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icone-192.png"><meta name="theme-color" content="#2f5d50">
 </head><body>
-<header><div class="w"><div class="eyebrow">Dépôt de Colomiers</div><h1>Inventaire</h1><p class="sub" id="maj"></p></div></header>
+<header><div class="w"><div class="eyebrow">Dépôts de Colomiers &amp; Bagatelle</div><h1>Inventaire</h1><p class="sub" id="maj"></p></div></header>
 <main class="w">
 <div class="stats" id="st"></div>
 <input type="search" id="q" placeholder="Rechercher un livre dans tout le dépôt…" aria-label="Rechercher">
@@ -14,7 +14,7 @@
 <script>
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const norm=s=>s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
-const D=[["Livres","Maisons d'édition"],["Jeux","Jeux"],["Parfums","Parfums"]];
+const D=[["Livres","Maisons d'édition"],["Jeux","Jeux"],["Parfums","Parfums"],["Bagatelle","Dépôt de Bagatelle"]];
 let C=null,N={},CAT={};
 const href=(s,q)=>(s==="al-hadith"?"al-hadith/?q=":"editeur.html?e="+encodeURIComponent(s)+"&q=")+encodeURIComponent(q||"");
 Promise.all([fetch("catalogue.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()),Stats.load()]).then(([c])=>{C=c;
@@ -22,13 +22,13 @@ Promise.all([fetch("catalogue.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.
  maj.textContent=Stats.maj?"Quantités mises à jour le "+Stats.fr(Stats.maj):"";
  const T={};c.l.forEach(l=>{if((l[3]||0)>0)T[l[0]]=1});
  const sv=Stats.seuil();let ex=0,bas=0,rup=0,tit=0;
- c.l.forEach(l=>{if(!T[l[0]])return;if((l[3]||0)>0){tit++;ex+=l[3];if(l[3]<=sv)bas++}else if(l[3]===0)rup++});
+ c.l.forEach(l=>{if(!T[l[0]])return;if((l[3]||0)>0){tit++;if(!l[6])ex+=l[3];if(l[3]<=sv)bas++}else if(l[3]===0)rup++});
  st.innerHTML=`<a class="stat" href="stock.html"><b>${tit}</b><span>titres en stock</span></a><a class="stat" href="stock.html"><b>${ex}</b><span>exemplaires</span></a><a class="stat r" href="commander.html?m=1"><b>${rup}</b><span>ruptures</span></a><a class="stat r" href="commander.html?m=3"><b>${bas}</b><span>stock bas (≤ ${sv})</span></a><a class="stat" href="stock.html"><b>${Object.keys(T).length}</b><span>éditeurs suivis</span></a>`;
  const n={};c.e.forEach(e=>n[e.cat]=(n[e.cat]||0)+1);
- g.innerHTML=D.map(([k,t])=>`<a class="c" href="categorie.html?c=${k}"><b>${t}</b><span>${n[k]||0} ${k==="Livres"?"maisons d'édition":"marques"}</span></a>`).join("")});
+ g.innerHTML=D.map(([k,t])=>`<a class="c" href="categorie.html?c=${k}"><b>${t}</b><span>${n[k]||0} ${k==="Livres"?"maisons d'édition":k==="Bagatelle"?"rayons":"marques"}</span></a>`).join("")});
 q.oninput=()=>{const v=norm(q.value.trim());if(v.length<2||!C){res.hidden=true;return}
  const a=C.l.filter(l=>norm(l[2]).includes(v)).sort((x,y)=>(y[3]||0)-(x[3]||0)).slice(0,60);
- res.hidden=false;res.innerHTML=a.length?a.map(l=>`<a class="it" href="${href(l[0],l[2])}">${Stats.th(l)}<div>${esc(l[2])}<small>${esc(N[l[0]]||l[0])}</small></div><span class="tag ${l[3]>0?"":"g"}">${l[3]==null?"?":l[3]+" en stock"}</span></a>`).join(""):'<div class="it">Aucun résultat</div>'};
+ res.hidden=false;res.innerHTML=a.length?a.map(l=>`<a class="it" href="${href(l[0],l[2])}">${Stats.th(l)}<div>${esc(l[2])}<small>${esc(N[l[0]]||l[0])}</small></div><span class="tag ${l[3]>0?"":"g"}">${Stats.qt(l)}</span></a>`).join(""):'<div class="it">Aucun résultat</div>'};
 ex.onclick=()=>{if(!C)return;const r=[["Éditeur","Catégorie","Titre","Public","Quantité"]];C.l.slice().sort((a,b)=>(N[a[0]]||"").localeCompare(N[b[0]]||"","fr")||a[2].localeCompare(b[2],"fr")).forEach(l=>r.push([N[l[0]],CAT[l[0]],l[2],l[4]?"Jeunesse":"Adulte",l[3]==null?"":l[3]]));
  const t="﻿"+r.map(x=>x.map(c=>'"'+String(c).replace(/"/g,'""')+'"').join(";")).join("\r\n");
  const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([t],{type:"text/csv;charset=utf-8"}));a.download="inventaire-depot-colomiers.csv";a.click()};
