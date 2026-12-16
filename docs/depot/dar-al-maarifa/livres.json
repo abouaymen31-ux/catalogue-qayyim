@@ -63,31 +63,31 @@
   "n": 11,
   "titre": "Coran tajwid (arabe) - index des mots du Coran (1)",
   "qte": 0,
-  "cover": "covers/011.jpg"
+  "cover": "covers/formats-index.jpg"
  },
  {
   "n": 12,
   "titre": "Coran tajwid (arabe) - index des mots du Coran (2)",
   "qte": 0,
-  "cover": "covers/012.jpg"
+  "cover": "covers/formats-index.jpg"
  },
  {
   "n": 13,
   "titre": "Coran tajwid (arabe) - index des mots du Coran (3)",
   "qte": 0,
-  "cover": "covers/013.jpg"
+  "cover": "covers/formats-index.jpg"
  },
  {
   "n": 14,
   "titre": "Coran tajwid (arabe) - index des mots du Coran (4)",
   "qte": 0,
-  "cover": "covers/014.jpg"
+  "cover": "covers/formats-index.jpg"
  },
  {
   "n": 15,
   "titre": "Coran tajwid (arabe) - index des mots du Coran (5)",
   "qte": 0,
-  "cover": "covers/015.jpg"
+  "cover": "covers/formats-index.jpg"
  },
  {
   "n": 16,
@@ -136,5 +136,17 @@
   "titre": "Coran al tajwid arabe français - souple - 17x13 cm",
   "qte": 0,
   "cover": "covers/023.jpg"
+ },
+ {
+  "n": 24,
+  "titre": "Juz Amma – Hafs",
+  "qte": 0,
+  "cover": null
+ },
+ {
+  "n": 25,
+  "titre": "Juz Amma – Warch",
+  "qte": 0,
+  "cover": null
  }
 ]
