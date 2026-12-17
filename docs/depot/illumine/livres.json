@@ -2,13 +2,13 @@
  {
   "n": 1,
   "titre": "L'observatrice",
-  "qte": 0,
+  "qte": 1,
   "cover": "covers/001.jpg"
  },
  {
   "n": 2,
   "titre": "L'observatrice - T2",
-  "qte": 0,
+  "qte": 2,
   "cover": "covers/002.jpg"
  }
 ]
