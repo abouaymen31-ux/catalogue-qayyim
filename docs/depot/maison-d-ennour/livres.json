@@ -32,13 +32,13 @@
  {
   "n": 6,
   "titre": "La citadelle du musulman grand format",
-  "qte": 0,
+  "qte": 12,
   "cover": "covers/006.jpg"
  },
  {
   "n": 7,
   "titre": "La nutrition en Islam",
-  "qte": 0,
+  "qte": 1,
   "cover": "covers/007.jpg"
  },
  {
@@ -128,7 +128,7 @@
  {
   "n": 22,
   "titre": "La Sîra du Prophète expliquée aux Jeunes - Pour une réforme de la jeunesse musulmane - Sofiane Meziani",
-  "qte": 0,
+  "qte": 7,
   "cover": "covers/022.jpg",
   "pub": "J"
  },
@@ -279,7 +279,7 @@
  {
   "n": 47,
   "titre": "Qu'est-ce qui se passe après la Mort ? - Shaykh Rafî'uddîn",
-  "qte": 0,
+  "qte": 6,
   "cover": "covers/047.jpg"
  },
  {
@@ -456,7 +456,7 @@
  {
   "n": 76,
   "titre": "Des hommes autour du Prophète - Khalid Muhammad Khalid",
-  "qte": 0,
+  "qte": 24,
   "cover": "covers/076.jpg"
  },
  {
@@ -915,7 +915,7 @@
  {
   "n": 152,
   "titre": "Abrégé de l'authentique de muslim 2 volumes (sahih muslim)",
-  "qte": 0,
+  "qte": 2,
   "cover": "covers/s697838.jpg"
  },
  {
@@ -1005,7 +1005,7 @@
  {
   "n": 169,
   "titre": "Aysar attafâsîr ( 3 volumes) commentaire du Coran",
-  "qte": 0,
+  "qte": 1,
   "cover": "covers/s690865.jpg"
  },
  {
@@ -1164,7 +1164,7 @@
  {
   "n": 203,
   "titre": "L'Abeégé de l'Authentique D'AL-BUKHÂRÎ - At-Tajrîd As-Sarîh",
-  "qte": 0,
+  "qte": 1,
   "cover": "covers/s674398.jpg"
  },
  {
@@ -1194,7 +1194,7 @@
  {
   "n": 208,
   "titre": "L'authentique de l'exègèse d'ibn kathir 1tome",
-  "qte": 0,
+  "qte": 4,
   "cover": "covers/s681368.jpg"
  },
  {
@@ -1344,13 +1344,13 @@
  {
   "n": 244,
   "titre": "LA VIE DE MUHAMMAD - Nouvelle édition revue et corigée",
-  "qte": 0,
+  "qte": 11,
   "cover": "covers/s690782.jpg"
  },
  {
   "n": 247,
   "titre": "La voie du musulman",
-  "qte": 0,
+  "qte": 4,
   "cover": "covers/s667613.jpg"
  },
  {
@@ -1475,13 +1475,13 @@
  {
   "n": 277,
   "titre": "le Rappel et l'invocation de Dieu (nouvelle édition) F Poche",
-  "qte": 0,
+  "qte": 17,
   "cover": "covers/s674645.jpg"
  },
  {
   "n": 279,
   "titre": "Le Sahih d'Al-Bukhari - 4 volumes",
-  "qte": 0,
+  "qte": 6,
   "cover": "covers/s697800.jpg"
  },
  {
@@ -1573,7 +1573,7 @@
  {
   "n": 300,
   "titre": "Les invocations exaucées",
-  "qte": 0,
+  "qte": 17,
   "cover": "covers/s668257.jpg"
  },
  {
