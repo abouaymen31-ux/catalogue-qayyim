@@ -1774,5 +1774,11 @@
   "nom": "Noor et Naïm (Hayate Haïfi)",
   "rempli": true,
   "cat": "Livres"
+ },
+ {
+  "slug": "librairie-al-maaref",
+  "nom": "Librairie Al-Maaref (Ar-Ryad)",
+  "rempli": true,
+  "cat": "Livres"
  }
 ]
