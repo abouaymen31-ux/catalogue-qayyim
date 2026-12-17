@@ -75,5 +75,19 @@
   "qte": 0,
   "cover": "covers/cqa00.jpg",
   "pub": "J"
+ },
+ {
+  "n": 12,
+  "titre": "Les noms d'Allah - tome 1",
+  "qte": 6,
+  "cover": null,
+  "pub": "J"
+ },
+ {
+  "n": 13,
+  "titre": "La confiance en Allah",
+  "qte": 2,
+  "cover": null,
+  "pub": "J"
  }
 ]
