@@ -135,7 +135,7 @@
  {
   "n": 23,
   "titre": "Muhammad l'Ultime Joyau de la Prophétie (Le Nectar Cacheté)",
-  "qte": 0,
+  "qte": 32,
   "cover": "covers/023.jpg"
  },
  {
@@ -309,7 +309,7 @@
  {
   "n": 52,
   "titre": "L'authentique de l'exégèse d'Ibn Kathîr (Sahîh Tafsîr Ibn Kathîr) - 4 volumes",
-  "qte": 0,
+  "qte": 3,
   "cover": "covers/052.jpg"
  },
  {
@@ -346,7 +346,7 @@
  {
   "n": 58,
   "titre": "Renouvelle Ta Vie - Muhammad Al-Ghazâlî",
-  "qte": 0,
+  "qte": 5,
   "cover": "covers/058.jpg"
  },
  {
@@ -855,7 +855,7 @@
  {
   "n": 142,
   "titre": "La Foi, Ses Fondements, Sa Réalité Et Ce Qui L'invalide",
-  "qte": 0,
+  "qte": 4,
   "cover": "covers/142.jpg"
  },
  {
@@ -1084,7 +1084,7 @@
  {
   "n": 190,
   "titre": "Guide du Pèlerin",
-  "qte": 0,
+  "qte": 13,
   "cover": null
  },
  {
@@ -1542,7 +1542,7 @@
  {
   "n": 294,
   "titre": "Les histoires des prophètes - grand format",
-  "qte": 0,
+  "qte": 20,
   "cover": "covers/s659587.jpg"
  },
  {
@@ -1655,7 +1655,7 @@
  {
   "n": 317,
   "titre": "Muhammad l'ultime joyau de la prophétie - Format poche",
-  "qte": 0,
+  "qte": 3,
   "cover": "covers/s689123.jpg"
  },
  {
@@ -1705,7 +1705,7 @@
  {
   "n": 330,
   "titre": "Riyâd as-sâlihîn - D'aprés An-Nawawî (fromat poche)",
-  "qte": 0,
+  "qte": 24,
   "cover": "covers/s666122.jpg"
  },
  {
@@ -1756,5 +1756,38 @@
   "titre": "Découverte des cinq piliers de l'Islam - Abderrazak Mahri",
   "qte": 26,
   "cover": "covers/dcp.jpg"
+ },
+ {
+  "n": 340,
+  "titre": "Juz 'Amma - format poche",
+  "qte": 30,
+  "cover": null
+ },
+ {
+  "n": 341,
+  "titre": "Riyâd as-sâlihîn - grand format",
+  "qte": 20,
+  "cover": null
+ },
+ {
+  "n": 342,
+  "titre": "Les histoires des prophètes - petit format - Noir",
+  "qte": 7,
+  "cover": null,
+  "serie": "Les histoires des prophètes - petit format"
+ },
+ {
+  "n": 343,
+  "titre": "Les histoires des prophètes - petit format - Bleu",
+  "qte": 12,
+  "cover": null,
+  "serie": "Les histoires des prophètes - petit format"
+ },
+ {
+  "n": 344,
+  "titre": "Les histoires des prophètes - petit format - Orange",
+  "qte": 42,
+  "cover": null,
+  "serie": "Les histoires des prophètes - petit format"
  }
 ]
