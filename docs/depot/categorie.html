@@ -16,7 +16,7 @@ header{padding:28px 0 8px}
 h1{margin:4px 0 0;font-size:clamp(24px,4vw,34px);line-height:1.1}
 .sub{color:var(--muted);margin:6px 0 0}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;padding:18px 0 40px}
-a.ed{display:flex;flex-direction:column;gap:6px;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:14px;padding:18px;color:inherit;text-decoration:none}
+a.ed{position:relative;display:flex;flex-direction:column;gap:6px;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:14px;padding:18px;color:inherit;text-decoration:none}
 a.ed:active{transform:scale(.98)}
 .ed b{font-size:18px}
 .ed span{color:var(--muted);font-size:13px}
@@ -26,7 +26,7 @@ a.ed.last{outline:3px solid var(--gold)}
 main.w{padding-right:30px}
 #az{position:fixed;right:0;top:70px;bottom:84px;width:28px;display:flex;flex-direction:column;justify-content:space-between;align-items:center;z-index:35;background:var(--card);border:1px solid var(--line);border-right:0;border-radius:14px 0 0 14px;padding:4px 0;touch-action:none;user-select:none;-webkit-user-select:none}
 #az a{font-size:12px;font-weight:700;color:var(--gold);text-decoration:none;width:28px;text-align:center;line-height:1;flex:1;display:flex;align-items:center;justify-content:center}
-</style>
+.ed .rm{position:absolute;top:6px;right:6px;width:34px;height:34px;border:1px solid var(--line);background:var(--card);color:#a33;border-radius:50%;font-size:16px;line-height:1}#dl{margin:10px 0 0}</style>
 </head>
 <body>
 <header><div class="w">
@@ -46,11 +46,12 @@ let E=[];
 const href=e=>e.slug==="al-hadith"?"al-hadith/":"editeur.html?e="+encodeURIComponent(e.slug);
 const KEY="cat-last-"+C;let restored=0,loading=1;
 history.scrollRestoration="manual";
-function card(e){return `<a class="ed" data-s="${esc(e.slug)}" href="${href(e)}"><b>${esc(e.nom)}</b><span>${e.s==null?"…":e.s>0?e.s+" titres en stock · "+e.q+" exemplaires":"Aucun stock pour l'instant"}</span></a>`}
+const LS=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))||d}catch(x){return d}},SS=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(x){}};
+function card(e){return `<a class="ed" data-s="${esc(e.slug)}" href="${href(e)}"><button type="button" class="rm" data-r="${esc(e.slug)}" aria-label="Supprimer">✕</button><b>${esc(e.nom)}</b><span>${e.s==null?"…":e.s>0?e.s+" titres en stock · "+e.q+" exemplaires":"Aucun stock pour l'instant"}</span></a>`}
 const L1=e=>{const c=norm(e.nom).replace(/[^a-z0-9]/g,"")[0]||"#";return /[a-z]/.test(c)?c.toUpperCase():"#"};
 function restore(force){if(s.value.trim())return;const k=localStorage.getItem(KEY);if(!k)return;const el=g.querySelector('[data-s="'+CSS.escape(k)+'"]');if(el){el.classList.add("last");if(force||!restored){el.scrollIntoView({block:"center"});restored=1}}}
 function draw(){const q=norm(s.value.trim());
- const a=E.filter(e=>norm(e.nom).includes(q)).sort((x,y)=>x.nom.localeCompare(y.nom,"fr"));
+ const D=LS("ed-del",[]);bar(D);const a=E.filter(e=>!D.includes(e.slug)&&norm(e.nom).includes(q)).sort((x,y)=>x.nom.localeCompare(y.nom,"fr"));
  const l=a.filter(e=>(e.cat||"Livres")===C);
  const st=l.filter(e=>(e.q||0)>0),rest=l.filter(e=>!((e.q||0)>0)),G={};
  rest.forEach(e=>(G[L1(e)]=G[L1(e)]||[]).push(e));
@@ -63,7 +64,12 @@ function draw(){const q=norm(s.value.trim());
  if(l.length>25&&!q){bar.hidden=false;bar.innerHTML=(st.length?'<a href="#L-stock" data-t="L-stock">★</a>':"")+ks.map(k=>`<a href="#L-${k==="#"?"z":k}" data-t="L-${k==="#"?"z":k}">${k}</a>`).join("")}else bar.hidden=true;
  u.textContent=l.length+" "+(C==="Livres"?"maisons d'édition":C==="Jeux"?"marques de jeux":C==="Bagatelle"?"rayons":"marques de parfums");
  restore(0)}
-g.addEventListener("click",ev=>{const a=ev.target.closest("a.ed");if(a)localStorage.setItem(KEY,a.dataset.s)});
+function bar(D){let el=document.getElementById("dl");if(!el){el=document.createElement("p");el.id="dl";el.className="sub";g.before(el)}
+ el.innerHTML=D.length?`${D.length} supprimée${D.length>1?"s":""} sur cet appareil · <a href="#" id="rs">Restaurer</a> · <a href="#" id="cp">Copier la liste</a>`:"";
+ const r=document.getElementById("rs");if(r)r.onclick=e=>{e.preventDefault();if(confirm("Restaurer les "+D.length+" maisons supprimées ?")){SS("ed-del",[]);draw()}};
+ const c=document.getElementById("cp");if(c)c.onclick=e=>{e.preventDefault();const t=E.filter(x=>D.includes(x.slug)).map(x=>x.slug+" "+x.nom).join("\n");(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>alert("Liste copiée"),()=>prompt("Copie la liste :",t))}}
+g.addEventListener("click",ev=>{const rm=ev.target.closest(".rm");if(rm){ev.preventDefault();ev.stopPropagation();const e=E.find(x=>x.slug===rm.dataset.r);if(e&&confirm("Supprimer « "+e.nom+" » de la liste ?")){const D=LS("ed-del",[]);D.push(e.slug);SS("ed-del",D);draw()}return}
+ const a=ev.target.closest("a.ed");if(a)localStorage.setItem(KEY,a.dataset.s)});
 const az=document.getElementById("az");
 function jump(x,y){const el=document.elementFromPoint(x,y);const a=el&&el.closest&&el.closest("#az a");if(a){const t=document.getElementById(a.dataset.t);if(t)t.scrollIntoView({block:"start"})}}
 az.addEventListener("click",ev=>{ev.preventDefault();jump(ev.clientX,ev.clientY)});
@@ -72,7 +78,7 @@ az.addEventListener("touchstart",ev=>{const t=ev.touches[0];jump(t.clientX,t.cli
 fetch("editeurs.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(d=>{E=d;draw();
  let n=d.length;const done=()=>{if(--n<=0){loading=0;draw();restore(1)}};
  d.forEach(e=>{if(!e.rempli){e.s=0;e.q=0;done();return}
-  fetch(e.slug+"/livres.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(L=>{e.s=L.filter(b=>(b.qte||0)>0).length;e.q=L.reduce((a,b)=>a+(b.qte||0),0);done()}).catch(done)})});
+  fetch(e.slug+"/livres.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(L=>{const Dl=LS("del-"+e.slug,[]),Q=LS("qte-"+e.slug,{});L=L.filter(b=>!Dl.includes(b.n)).map(b=>Q[b.n]!=null?{...b,qte:Q[b.n]}:b);e.s=L.filter(b=>(b.qte||0)>0).length;e.q=L.reduce((a,b)=>a+(b.qte||0),0);done()}).catch(done)})});
 s.oninput=draw;
 </script>
 <script src="nav.js"></script>
