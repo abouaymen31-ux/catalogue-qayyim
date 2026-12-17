@@ -1780,5 +1780,11 @@
   "nom": "Librairie Al-Maaref (Ar-Ryad)",
   "rempli": true,
   "cat": "Livres"
+ },
+ {
+  "slug": "dar-el-ilm-lil-malayin",
+  "nom": "Dar El-Ilm Lil Malayin",
+  "rempli": true,
+  "cat": "Livres"
  }
 ]
