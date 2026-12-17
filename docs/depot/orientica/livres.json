@@ -405,7 +405,8 @@
   "titre": "Le grand livre du bon comportement du petit Musulman (Collection \"J'apprends mon hadith\")",
   "qte": 0,
   "cover": "covers/069.jpg",
-  "pub": "J"
+  "pub": "J",
+  "serie": "j apprends mon hadith"
  },
  {
   "n": 70,
@@ -425,35 +426,40 @@
   "titre": "Yoûssoûf & Ya‘qoûb - Histoires des Prophètes pour les petits",
   "qte": 0,
   "cover": "covers/072.jpg",
-  "pub": "J"
+  "pub": "J",
+  "serie": "histoires des prophetes pour les petits"
  },
  {
   "n": 73,
   "titre": "Ayyoûb & ‘Uzayr - Histoires des Prophètes pour les Petits",
   "qte": 0,
   "cover": "covers/073.jpg",
-  "pub": "J"
+  "pub": "J",
+  "serie": "histoires des prophetes pour les petits"
  },
  {
   "n": 74,
   "titre": "Le prophète 'Issâ fils de Maryam - Histoires des Prophètes pour les Petits",
   "qte": 0,
   "cover": "covers/074.jpg",
-  "pub": "J"
+  "pub": "J",
+  "serie": "histoires des prophetes pour les petits"
  },
  {
   "n": 75,
   "titre": "Le prophète Mouhammad ﷺ - Les Histoires des Prophètes pour les petits",
   "qte": 0,
   "cover": "covers/075.jpg",
-  "pub": "J"
+  "pub": "J",
+  "serie": "histoires des prophetes pour les petits"
  },
  {
   "n": 76,
   "titre": "Le prophète Adam - Histoires des Prophètes pour les petits",
   "qte": 0,
   "cover": "covers/076.jpg",
-  "pub": "J"
+  "pub": "J",
+  "serie": "histoires des prophetes pour les petits"
  },
  {
   "n": 77,
@@ -467,14 +473,16 @@
   "titre": "Ibrâhîm & Ismâ'îl - Histoires des prophètes pour les petits",
   "qte": 0,
   "cover": "covers/079.jpg",
-  "pub": "J"
+  "pub": "J",
+  "serie": "histoires des prophetes pour les petits"
  },
  {
   "n": 80,
   "titre": "Ibrâhîm et les idoles - Histoires des Prophètes pour les petits",
   "qte": 0,
   "cover": "covers/080.jpg",
-  "pub": "J"
+  "pub": "J",
+  "serie": "histoires des prophetes pour les petits"
  },
  {
   "n": 81,
@@ -488,42 +496,48 @@
   "titre": "Moûssâ et son peuple - Histoires des Prophètes pour les petits",
   "qte": 0,
   "cover": "covers/082.jpg",
-  "pub": "J"
+  "pub": "J",
+  "serie": "histoires des prophetes pour les petits"
  },
  {
   "n": 83,
   "titre": "Le Prophète Noûh - Histoires des Prophètes pour les petits",
   "qte": 0,
   "cover": "covers/083.jpg",
-  "pub": "J"
+  "pub": "J",
+  "serie": "histoires des prophetes pour les petits"
  },
  {
   "n": 85,
   "titre": "Moûssâ et son frère Hâroûn - Histoires des Prophètes pour les petits",
   "qte": 0,
   "cover": "covers/085.jpg",
-  "pub": "J"
+  "pub": "J",
+  "serie": "histoires des prophetes pour les petits"
  },
  {
   "n": 86,
   "titre": "Moûssâ chez Pharaon - Histoires des Prophètes pour les petits",
   "qte": 0,
   "cover": "covers/086.jpg",
-  "pub": "J"
+  "pub": "J",
+  "serie": "histoires des prophetes pour les petits"
  },
  {
   "n": 87,
   "titre": "Le prophète Yoûnus - Histoires des Prophètes pour les petits",
   "qte": 0,
   "cover": "covers/087.jpg",
-  "pub": "J"
+  "pub": "J",
+  "serie": "histoires des prophetes pour les petits"
  },
  {
   "n": 88,
   "titre": "Le Prophète Soulaymân - Histoires des Prophètes pour les petits",
   "qte": 0,
   "cover": "covers/088.jpg",
-  "pub": "J"
+  "pub": "J",
+  "serie": "histoires des prophetes pour les petits"
  },
  {
   "n": 89,
@@ -1029,38 +1043,44 @@
   "n": 177,
   "titre": "J'apprends mon hadith - aimer sourire",
   "qte": 0,
-  "cover": null
+  "cover": null,
+  "serie": "j apprends mon hadith"
  },
  {
   "n": 180,
   "titre": "J'apprends mon hadith - Dire la vérité",
   "qte": 0,
-  "cover": "covers/s702589.jpg"
+  "cover": "covers/s702589.jpg",
+  "serie": "j apprends mon hadith"
  },
  {
   "n": 182,
   "titre": "J'apprends mon hadith - l'importance de la propreté",
   "qte": 0,
-  "cover": null
+  "cover": null,
+  "serie": "j apprends mon hadith"
  },
  {
   "n": 183,
   "titre": "J'apprends mon hadith - offrir des cadeaux",
   "qte": 0,
-  "cover": "covers/s702587.jpg"
+  "cover": "covers/s702587.jpg",
+  "serie": "j apprends mon hadith"
  },
  {
   "n": 184,
   "titre": "J'apprends mon Hadith - Rendre visite aux malades",
   "qte": 0,
   "cover": "covers/s715072.jpg",
-  "pub": "J"
+  "pub": "J",
+  "serie": "j apprends mon hadith"
  },
  {
   "n": 185,
   "titre": "J'apprends mon hadith - s'empresser d'aider les autres",
   "qte": 0,
-  "cover": "covers/s702588.jpg"
+  "cover": "covers/s702588.jpg",
+  "serie": "j apprends mon hadith"
  },
  {
   "n": 186,
@@ -1606,18 +1626,21 @@
   "n": 302,
   "titre": "J'apprends mon hadith - apprendre à partager",
   "qte": 0,
-  "cover": "covers/s702595.jpg"
+  "cover": "covers/s702595.jpg",
+  "serie": "j apprends mon hadith"
  },
  {
   "n": 303,
   "titre": "J'apprends mon hadith - contrôler sa colère",
   "qte": 0,
-  "cover": "covers/s702593.jpg"
+  "cover": "covers/s702593.jpg",
+  "serie": "j apprends mon hadith"
  },
  {
   "n": 304,
   "titre": "J'apprends mon hadith - etre patient",
   "qte": 0,
-  "cover": "covers/s702591.jpg"
+  "cover": "covers/s702591.jpg",
+  "serie": "j apprends mon hadith"
  }
 ]

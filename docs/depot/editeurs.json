@@ -984,12 +984,6 @@
   "cat": "Livres"
  },
  {
-  "slug": "timas-kids-kootoobi",
-  "nom": "Timas Kids / Kootoobi",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
   "slug": "zeino",
   "nom": "Zeino",
   "rempli": true,
@@ -1796,6 +1790,18 @@
  {
   "slug": "institut-amana",
   "nom": "Institut Amana",
+  "rempli": true,
+  "cat": "Livres"
+ },
+ {
+  "slug": "timas-kids",
+  "nom": "Timas Kids",
+  "rempli": true,
+  "cat": "Livres"
+ },
+ {
+  "slug": "kootoobi-jeunesse",
+  "nom": "Kootoobi Jeunesse",
   "rempli": true,
   "cat": "Livres"
  }

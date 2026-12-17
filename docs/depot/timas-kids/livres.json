@@ -1,0 +1,42 @@
+[
+ {
+  "n": 1,
+  "titre": "Le Prophète Adam - Les Histoires des Prophètes",
+  "qte": 0,
+  "cover": "covers/001.jpg",
+  "pub": "J",
+  "serie": "histoires des prophetes"
+ },
+ {
+  "n": 2,
+  "titre": "Le Prophète Ibrahim - Les Histoires des Prophètes",
+  "qte": 0,
+  "cover": "covers/002.jpg",
+  "pub": "J",
+  "serie": "histoires des prophetes"
+ },
+ {
+  "n": 3,
+  "titre": "Le Prophète Moussa - Les Histoires des Prophètes",
+  "qte": 0,
+  "cover": "covers/003.jpg",
+  "pub": "J",
+  "serie": "histoires des prophetes"
+ },
+ {
+  "n": 4,
+  "titre": "Le Prophète Issa - Les Histoires des Prophètes",
+  "qte": 0,
+  "cover": "covers/004.jpg",
+  "pub": "J",
+  "serie": "histoires des prophetes"
+ },
+ {
+  "n": 5,
+  "titre": "Le Prophète Mohamed - Les Histoires des Prophètes",
+  "qte": 0,
+  "cover": "covers/005.jpg",
+  "pub": "J",
+  "serie": "histoires des prophetes"
+ }
+]

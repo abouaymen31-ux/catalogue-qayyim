@@ -89,30 +89,35 @@
   "n": 18,
   "titre": "Les 'Abdullah (4) - Héros de l'Islam - Les compagnons du prophète",
   "qte": 0,
-  "cover": "covers/s702309.jpg"
+  "cover": "covers/s702309.jpg",
+  "serie": "heros de l islam"
  },
  {
   "n": 19,
   "titre": "Les Aws - Héros de l'Islam - Les compagnons du prophète",
   "qte": 0,
-  "cover": "covers/s702311.jpg"
+  "cover": "covers/s702311.jpg",
+  "serie": "heros de l islam"
  },
  {
   "n": 20,
   "titre": "Les esclaves affranchis - Héros de l'Islam - Les compagnons du prophète",
   "qte": 0,
-  "cover": "covers/s702310.jpg"
+  "cover": "covers/s702310.jpg",
+  "serie": "heros de l islam"
  },
  {
   "n": 21,
   "titre": "Les grands Mouhajirouns (3) - Héros de l'Islam - Les compagnons du prophète",
   "qte": 0,
-  "cover": "covers/s702308.jpg"
+  "cover": "covers/s702308.jpg",
+  "serie": "heros de l islam"
  },
  {
   "n": 22,
   "titre": "Les promis au Paradis (2) - Héros de l'Islam - Les compagnons du prophète",
   "qte": 0,
-  "cover": "covers/s702307.jpg"
+  "cover": "covers/s702307.jpg",
+  "serie": "heros de l islam"
  }
 ]
