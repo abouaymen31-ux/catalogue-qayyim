@@ -75,7 +75,8 @@ function bookHits(q,D){if(!CAT){if(!loadedCat){loadedCat=1;fetch("catalogue.json
   out.push({s:sl,t:l[2],nom:n,q:Qo[sl][l[1]]!=null?Qo[sl][l[1]]:(l[3]||0)})}
  return out.sort((x,y)=>(y.q>0)-(x.q>0)||x.t.localeCompare(y.t,"fr"))}
 function dbar(D){let el=document.getElementById("dl");if(!el){el=document.createElement("p");el.id="dl";el.className="sub";g.before(el)}
- el.innerHTML=D.length?`${D.length} supprimée${D.length>1?"s":""} sur cet appareil · <a href="#" id="rs">Restaurer</a> · <a href="#" id="cp">Copier la liste</a>`:"";
+ el.innerHTML=D.length?`${D.length} supprimée${D.length>1?"s":""} sur cet appareil · <a href="#" id="rs">Tout restaurer</a> · <a href="#" id="cp">Copier la liste</a><br>${D.map(sl=>{const e=E.find(x=>x.slug===sl);return e?`<a href="#" class="r1" data-u="${esc(sl)}">↺ ${esc(e.nom)}</a>`:""}).join(" · ")}`:"";
+ el.querySelectorAll(".r1").forEach(a=>a.onclick=ev=>{ev.preventDefault();SS("ed-del",LS("ed-del",[]).filter(x=>x!==a.dataset.u));draw()});
  const r=document.getElementById("rs");if(r)r.onclick=e=>{e.preventDefault();if(confirm("Restaurer les "+D.length+" maisons supprimées ?")){SS("ed-del",[]);draw()}};
  const c=document.getElementById("cp");if(c)c.onclick=e=>{e.preventDefault();const t=E.filter(x=>D.includes(x.slug)).map(x=>x.slug+" "+x.nom).join("\n");(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>alert("Liste copiée"),()=>prompt("Copie la liste :",t))}}
 g.addEventListener("click",ev=>{const rm=ev.target.closest(".rm");if(rm){ev.preventDefault();ev.stopPropagation();const e=E.find(x=>x.slug===rm.dataset.r);if(e&&confirm("Supprimer « "+e.nom+" » de la liste ?")){const D=LS("ed-del",[]);D.push(e.slug);SS("ed-del",D);draw()}return}
