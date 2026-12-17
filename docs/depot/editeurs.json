@@ -1218,12 +1218,6 @@
   "cat": "Livres"
  },
  {
-  "slug": "marsam",
-  "nom": "Marsam",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
   "slug": "tajawuz",
   "nom": "Tajawuz",
   "rempli": true,
@@ -1436,12 +1430,6 @@
  {
   "slug": "granada-editions",
   "nom": "Granada Éditions",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "hachette-antoine",
-  "nom": "Hachette Antoine",
   "rempli": true,
   "cat": "Livres"
  },
