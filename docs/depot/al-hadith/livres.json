@@ -14,7 +14,7 @@
  {
   "n": 3,
   "titre": "Allah t'éprouve parce qu'il t'aime",
-  "qte": 3,
+  "qte": 0,
   "cover": "covers/03.jpg"
  },
  {
@@ -176,7 +176,7 @@
  {
   "n": 30,
   "titre": "Traitement et guérison de la sorcellerie",
-  "qte": 8,
+  "qte": 0,
   "cover": "covers/30.jpg"
  },
  {
@@ -2177,5 +2177,11 @@
   "qte": 13,
   "cover": null,
   "serie": "120 invocations protectrices - couleurs"
+ },
+ {
+  "n": 400,
+  "titre": "La voie du jeune musulman – volume 1",
+  "qte": 0,
+  "cover": null
  }
 ]
