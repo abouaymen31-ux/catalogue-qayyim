@@ -104,13 +104,13 @@
  {
   "n": 16,
   "titre": "L'arabe entre tes mains - Niveau 3 tome 1",
-  "qte": 0,
+  "qte": 2,
   "cover": "covers/016.jpg"
  },
  {
   "n": 17,
   "titre": "L'arabe entre tes mains - Niveau 1 tome 1",
-  "qte": 0,
+  "qte": 10,
   "cover": "covers/afa11.jpg"
  },
  {
@@ -122,7 +122,7 @@
  {
   "n": 19,
   "titre": "L'arabe entre tes mains - Niveau 2 tome 1",
-  "qte": 0,
+  "qte": 3,
   "cover": "covers/afa21.jpg"
  },
  {
