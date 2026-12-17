@@ -26,7 +26,7 @@
  {
   "n": 5,
   "titre": "Comment se consoler face à l'épreuve ?",
-  "qte": 30,
+  "qte": 41,
   "cover": "covers/05.jpg"
  },
  {
@@ -38,13 +38,13 @@
  {
   "n": 7,
   "titre": "Ces femmes musulmanes qui ont marqué l'histoire",
-  "qte": 12,
+  "qte": 11,
   "cover": "covers/07.jpg"
  },
  {
   "n": 8,
   "titre": "Cinquante conseils pour un mariage épanoui",
-  "qte": 10,
+  "qte": 11,
   "cover": "covers/08.jpg"
  },
  {
@@ -56,13 +56,13 @@
  {
   "n": 10,
   "titre": "La confiance en Allah",
-  "qte": 21,
+  "qte": 19,
   "cover": "covers/10.jpg"
  },
  {
   "n": 11,
   "titre": "La description des prières du Prophète",
-  "qte": 13,
+  "qte": 37,
   "cover": "covers/11.jpg"
  },
  {
@@ -92,7 +92,7 @@
  {
   "n": 16,
   "titre": "L'amour en islam",
-  "qte": 14,
+  "qte": 13,
   "cover": "covers/16.jpg"
  },
  {
@@ -116,7 +116,7 @@
  {
   "n": 20,
   "titre": "Les maladies de l'âme",
-  "qte": 4,
+  "qte": 5,
   "cover": "covers/20.jpg"
  },
  {
@@ -134,7 +134,7 @@
  {
   "n": 23,
   "titre": "L'islam pour les débutants",
-  "qte": 20,
+  "qte": 30,
   "cover": "covers/23.jpg"
  },
  {
@@ -146,13 +146,13 @@
  {
   "n": 25,
   "titre": "Ne désespère pas",
-  "qte": 6,
+  "qte": 8,
   "cover": "covers/25.jpg"
  },
  {
   "n": 26,
   "titre": "Pour toi sœur musulmane",
-  "qte": 16,
+  "qte": 18,
   "cover": "covers/26.jpg"
  },
  {
@@ -188,14 +188,14 @@
  {
   "n": 32,
   "titre": "Tome de Médine – volume 1",
-  "qte": 0,
+  "qte": 36,
   "cover": "covers/032.jpg",
   "serie": "Tome de Médine"
  },
  {
   "n": 33,
   "titre": "Tome de Médine – volume 2",
-  "qte": 0,
+  "qte": 3,
   "cover": "covers/033.jpg",
   "serie": "Tome de Médine"
  },
@@ -522,7 +522,7 @@
  {
   "n": 83,
   "titre": "Recueil de fatwas concernant les femmes",
-  "qte": 0,
+  "qte": 19,
   "cover": "covers/083.jpg"
  },
  {
@@ -672,14 +672,14 @@
  {
   "n": 107,
   "titre": "Arc-en-ciel – Manuel d'enseignement des bases de l'islam – volume 5",
-  "qte": 0,
+  "qte": 6,
   "cover": "covers/107.jpg",
   "serie": "Arc-en-ciel"
  },
  {
   "n": 108,
   "titre": "Arc-en-ciel – Manuel d'enseignement des bases de l'islam – volume 6",
-  "qte": 0,
+  "qte": 3,
   "cover": "covers/108.jpg",
   "serie": "Arc-en-ciel"
  },
@@ -693,7 +693,7 @@
  {
   "n": 110,
   "titre": "10 prétextes pour ne pas porter le hijab",
-  "qte": 0,
+  "qte": 46,
   "cover": "covers/110.jpg"
  },
  {
@@ -747,7 +747,7 @@
  {
   "n": 119,
   "titre": "Elle & Lui – Se comprendre pour s'aimer",
-  "qte": 0,
+  "qte": 3,
   "cover": "covers/119.jpg"
  },
  {
@@ -798,7 +798,7 @@
  {
   "n": 127,
   "titre": "L'Islam : principes essentiels – Valeurs de l'Islam",
-  "qte": 0,
+  "qte": 23,
   "cover": "covers/127.jpg",
   "serie": "valeurs de l islam"
  },
@@ -819,7 +819,7 @@
  {
   "n": 130,
   "titre": "Muhammad : le dernier Messager – Valeurs de l'Islam",
-  "qte": 0,
+  "qte": 20,
   "cover": "covers/130.jpg",
   "serie": "valeurs de l islam"
  },
@@ -960,7 +960,7 @@
  {
   "n": 153,
   "titre": "Chère sœur, ne sois pas triste",
-  "qte": 0,
+  "qte": 63,
   "cover": "covers/153.jpg"
  },
  {
@@ -1299,7 +1299,7 @@
  {
   "n": 208,
   "titre": "L'espoir face aux épreuves",
-  "qte": 0,
+  "qte": 11,
   "cover": "covers/208.jpg"
  },
  {
@@ -2058,5 +2058,124 @@
   "titre": "Les fondements de la réforme",
   "qte": 0,
   "cover": "covers/s698736.jpg"
+ },
+ {
+  "n": 383,
+  "titre": "Juz 'Amma petit format poche - Blanc",
+  "qte": 120,
+  "cover": null,
+  "serie": "Juz 'Amma petit format poche"
+ },
+ {
+  "n": 384,
+  "titre": "Juz 'Amma petit format poche - Rose",
+  "qte": 125,
+  "cover": null,
+  "serie": "Juz 'Amma petit format poche"
+ },
+ {
+  "n": 385,
+  "titre": "Juz 'Amma petit format poche - Noir",
+  "qte": 40,
+  "cover": null,
+  "serie": "Juz 'Amma petit format poche"
+ },
+ {
+  "n": 386,
+  "titre": "Juz 'Amma petit format poche - Crème",
+  "qte": 80,
+  "cover": null,
+  "serie": "Juz 'Amma petit format poche"
+ },
+ {
+  "n": 387,
+  "titre": "Juz 'Amma petit format poche - Rose pâle",
+  "qte": 90,
+  "cover": null,
+  "serie": "Juz 'Amma petit format poche"
+ },
+ {
+  "n": 388,
+  "titre": "99 noms d'Allah - Vert très clair",
+  "qte": 27,
+  "cover": null,
+  "serie": "99 noms d'Allah - couleurs"
+ },
+ {
+  "n": 389,
+  "titre": "99 noms d'Allah - Vert pastel",
+  "qte": 68,
+  "cover": null,
+  "serie": "99 noms d'Allah - couleurs"
+ },
+ {
+  "n": 390,
+  "titre": "99 noms d'Allah - Gris clair",
+  "qte": 93,
+  "cover": null,
+  "serie": "99 noms d'Allah - couleurs"
+ },
+ {
+  "n": 391,
+  "titre": "99 noms d'Allah - Orange",
+  "qte": 55,
+  "cover": null,
+  "serie": "99 noms d'Allah - couleurs"
+ },
+ {
+  "n": 392,
+  "titre": "99 noms d'Allah - Caramel",
+  "qte": 45,
+  "cover": null,
+  "serie": "99 noms d'Allah - couleurs"
+ },
+ {
+  "n": 393,
+  "titre": "99 noms d'Allah - Crème",
+  "qte": 40,
+  "cover": null,
+  "serie": "99 noms d'Allah - couleurs"
+ },
+ {
+  "n": 394,
+  "titre": "99 noms d'Allah - Blanc",
+  "qte": 91,
+  "cover": null,
+  "serie": "99 noms d'Allah - couleurs"
+ },
+ {
+  "n": 395,
+  "titre": "99 noms d'Allah - Rose pâle",
+  "qte": 110,
+  "cover": null,
+  "serie": "99 noms d'Allah - couleurs"
+ },
+ {
+  "n": 396,
+  "titre": "99 noms d'Allah - Noir",
+  "qte": 180,
+  "cover": null,
+  "serie": "99 noms d'Allah - couleurs"
+ },
+ {
+  "n": 397,
+  "titre": "120 invocations protectrices - Rose",
+  "qte": 20,
+  "cover": null,
+  "serie": "120 invocations protectrices - couleurs"
+ },
+ {
+  "n": 398,
+  "titre": "120 invocations protectrices - Blanc",
+  "qte": 10,
+  "cover": null,
+  "serie": "120 invocations protectrices - couleurs"
+ },
+ {
+  "n": 399,
+  "titre": "120 invocations protectrices - Noir",
+  "qte": 13,
+  "cover": null,
+  "serie": "120 invocations protectrices - couleurs"
  }
 ]
