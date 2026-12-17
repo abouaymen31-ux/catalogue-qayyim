@@ -836,7 +836,7 @@
   "n": 140,
   "titre": "3 livres dans la croyance",
   "qte": 0,
-  "cover": null
+  "cover": "covers/ai140.jpg"
  },
  {
   "n": 141,
@@ -914,7 +914,7 @@
   "n": 158,
   "titre": "Ensemble d'épîtres sur le tawhîd (majmou' at-tawhîd)",
   "qte": 0,
-  "cover": null
+  "cover": "covers/ai158.jpg"
  },
  {
   "n": 163,
@@ -926,7 +926,7 @@
   "n": 164,
   "titre": "Explication des Trois Fondements (Hâshiyatou Thalâthah Al-Ousûl)",
   "qte": 0,
-  "cover": null
+  "cover": "covers/ai164.jpg"
  },
  {
   "n": 170,
@@ -998,7 +998,7 @@
   "n": 192,
   "titre": "La vie du Prophète - (mokhtassar)",
   "qte": 0,
-  "cover": null
+  "cover": "covers/ai192.jpg"
  },
  {
   "n": 193,
@@ -1022,7 +1022,7 @@
   "n": 202,
   "titre": "Le phénomène coranique",
   "qte": 0,
-  "cover": null
+  "cover": "covers/ai202.jpg"
  },
  {
   "n": 203,
@@ -1040,13 +1040,13 @@
   "n": 205,
   "titre": "Le précepte de marrakech",
   "qte": 0,
-  "cover": null
+  "cover": "covers/ai205.jpg"
  },
  {
   "n": 211,
   "titre": "Les invocations du matin et du soir",
   "qte": 0,
-  "cover": null
+  "cover": "covers/ai211.jpg"
  },
  {
   "n": 212,
@@ -1076,13 +1076,13 @@
   "n": 218,
   "titre": "Les sahâbiyyât un exemple à suivre",
   "qte": 0,
-  "cover": null
+  "cover": "covers/ai218.jpg"
  },
  {
   "n": 219,
   "titre": "Les signes de l'heure",
   "qte": 0,
-  "cover": null
+  "cover": "covers/ai219.jpg"
  },
  {
   "n": 222,

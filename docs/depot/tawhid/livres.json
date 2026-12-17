@@ -1015,7 +1015,7 @@
   "n": 167,
   "titre": "Comment choisir un prenom en islam",
   "qte": 0,
-  "cover": null
+  "cover": "covers/ai167.jpg"
  },
  {
   "n": 169,
@@ -1353,13 +1353,13 @@
   "n": 248,
   "titre": "Les noms divins",
   "qte": 0,
-  "cover": null
+  "cover": "covers/ai248.jpg"
  },
  {
   "n": 249,
   "titre": "Les Parents du Prophète",
   "qte": 0,
-  "cover": null
+  "cover": "covers/ai249.jpg"
  },
  {
   "n": 253,
@@ -1429,14 +1429,14 @@
   "n": 266,
   "titre": "Petits mots de l'Islam - tome 1",
   "qte": 0,
-  "cover": null,
+  "cover": "covers/ai266.jpg",
   "pub": "J"
  },
  {
   "n": 267,
   "titre": "Pourquoi donner",
   "qte": 0,
-  "cover": null
+  "cover": "covers/ai267.jpg"
  },
  {
   "n": 268,
