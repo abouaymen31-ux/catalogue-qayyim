@@ -1762,5 +1762,11 @@
   "nom": "Toyor El Jannah",
   "rempli": true,
   "cat": "Livres"
+ },
+ {
+  "slug": "muslim-style",
+  "nom": "Muslim Style",
+  "rempli": true,
+  "cat": "Livres"
  }
 ]
