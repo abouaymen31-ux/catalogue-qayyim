@@ -1786,5 +1786,11 @@
   "nom": "Dar El-Ilm Lil Malayin",
   "rempli": true,
   "cat": "Livres"
+ },
+ {
+  "slug": "coran",
+  "nom": "Coran",
+  "rempli": true,
+  "cat": "Livres"
  }
 ]
