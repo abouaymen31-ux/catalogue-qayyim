@@ -2,13 +2,13 @@
  {
   "n": 1,
   "titre": "Apprendre l'arabe - Premier niveau",
-  "qte": 0,
+  "qte": 7,
   "cover": "covers/001.jpg"
  },
  {
   "n": 2,
   "titre": "Apprendre l'Arabe Second Niveau",
-  "qte": 0,
+  "qte": 3,
   "cover": "covers/002.jpg"
  },
  {
@@ -22,5 +22,11 @@
   "titre": "Education Islamique 2ème Niveau",
   "qte": 0,
   "cover": "covers/004.jpg"
+ },
+ {
+  "n": 5,
+  "titre": "Apprendre l'arabe - Niveau préparatoire",
+  "qte": 19,
+  "cover": "covers/005.jpg"
  }
 ]
