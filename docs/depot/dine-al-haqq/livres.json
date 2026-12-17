@@ -97,7 +97,7 @@
  },
  {
   "n": 17,
-  "titre": "Conseils et fatwas spécifiques à la femme musulmane - Salih Al-Fawzan",
+  "titre": "Conseils et fatwas spécifiques à la femme musulmane - Salih Al-Fawzan - Noir",
   "qte": 0,
   "cover": "covers/017.jpg"
  },
@@ -361,5 +361,11 @@
   "qte": 0,
   "cover": "covers/s704885.jpg",
   "pub": "J"
+ },
+ {
+  "n": 76,
+  "titre": "Conseils et fatwas spécifiques à la femme musulmane - Salih Al-Fawzan - Violet",
+  "qte": 26,
+  "cover": "covers/076.jpg"
  }
 ]
