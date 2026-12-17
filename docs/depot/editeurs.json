@@ -534,12 +534,6 @@
   "cat": "Livres"
  },
  {
-  "slug": "dervy-livres",
-  "nom": "Dervy Livres",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
   "slug": "kitabook-kids",
   "nom": "Kitabook Kids",
   "rempli": true,
@@ -1302,12 +1296,6 @@
   "cat": "Livres"
  },
  {
-  "slug": "casbah",
-  "nom": "Casbah",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
   "slug": "cerii",
   "nom": "Cerii",
   "rempli": true,
@@ -1482,12 +1470,6 @@
   "cat": "Livres"
  },
  {
-  "slug": "kaza",
-  "nom": "Kaza",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
   "slug": "kitabi",
   "nom": "Kitabi",
   "rempli": true,
@@ -1496,12 +1478,6 @@
  {
   "slug": "lala-mo",
   "nom": "Lala + Mo",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "le-lac-aux-fees",
-  "nom": "Le Lac aux Fées",
   "rempli": true,
   "cat": "Livres"
  },
@@ -1730,18 +1706,6 @@
  {
   "slug": "wijabi",
   "nom": "Wijabi",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "yanbow-al-kitab",
-  "nom": "Yanbow Al-Kitab",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "yomad",
-  "nom": "Yomad",
   "rempli": true,
   "cat": "Livres"
  },
