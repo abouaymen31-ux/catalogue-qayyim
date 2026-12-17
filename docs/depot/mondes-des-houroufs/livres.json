@@ -30,7 +30,8 @@
   "n": 5,
   "titre": "Mon calendrier défi des Houroufs - 28 jours pour apprendre l'alphabet arabe",
   "qte": 0,
-  "cover": "covers/005.jpg"
+  "cover": "covers/005.jpg",
+  "serie": "28 jours alphabet arabe"
  },
  {
   "n": 6,
@@ -43,13 +44,15 @@
   "n": 7,
   "titre": "Mon méga cahier de jeux - orange - 28 jours pour apprendre l'alphabet arabe",
   "qte": 0,
-  "cover": "covers/007.jpg"
+  "cover": "covers/007.jpg",
+  "serie": "28 jours alphabet arabe"
  },
  {
   "n": 8,
   "titre": "Mon méga cahier de jeux - rose - 28 jours pour apprendre l'alphabet arabe",
   "qte": 0,
-  "cover": "covers/008.jpg"
+  "cover": "covers/008.jpg",
+  "serie": "28 jours alphabet arabe"
  },
  {
   "n": 9,

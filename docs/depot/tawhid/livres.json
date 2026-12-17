@@ -221,25 +221,29 @@
   "n": 37,
   "titre": "Les Finalités Suprêmes de la Finance Islamique (4) - ‘Alî Muhyî Ad-Dîn Al-Qaradaghi - Collection CILE",
   "qte": 0,
-  "cover": "covers/037.jpg"
+  "cover": "covers/037.jpg",
+  "serie": "collection cile"
  },
  {
   "n": 38,
   "titre": "L'Environnement, l'Homme et l'Éthique Islamique (7) - Syed Nomanul Haq & Ibrahim Özdemir - Collection CILE",
   "qte": 0,
-  "cover": "covers/038.jpg"
+  "cover": "covers/038.jpg",
+  "serie": "collection cile"
  },
  {
   "n": 39,
   "titre": "Enseignement et Éthique Islamique (9) - Khalid As-Samadi & Khalid Hanafi - Collection CILE",
   "qte": 0,
-  "cover": "covers/039.jpg"
+  "cover": "covers/039.jpg",
+  "serie": "collection cile"
  },
  {
   "n": 40,
   "titre": "Shari'a et Défis Environnementaux Contemporains (10) - Al-Qaradaghi, Gottwald & Schatzschneider - Collection CILE",
   "qte": 0,
-  "cover": "covers/040.jpg"
+  "cover": "covers/040.jpg",
+  "serie": "collection cile"
  },
  {
   "n": 41,
@@ -785,19 +789,22 @@
   "n": 128,
   "titre": "Finance & Ethique Islamique (3) - Muhammad Fadel - Collection CILE",
   "qte": 0,
-  "cover": "covers/128.jpg"
+  "cover": "covers/128.jpg",
+  "serie": "collection cile"
  },
  {
   "n": 129,
   "titre": "L'Homme, la Psychologie et la Morale Islamique (5) - Ma'moun Moubayyed & Saadeddine El Othmani - Collection CILE",
   "qte": 0,
-  "cover": "covers/129.jpg"
+  "cover": "covers/129.jpg",
+  "serie": "collection cile"
  },
  {
   "n": 130,
   "titre": "Psychologie et Éthique Islamique (6) - Malik Badri & Colleen Ward - Collection CILE",
   "qte": 0,
-  "cover": "covers/130.jpg"
+  "cover": "covers/130.jpg",
+  "serie": "collection cile"
  },
  {
   "n": 131,

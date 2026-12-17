@@ -807,7 +807,8 @@
   "titre": "Le bon comportement - L'histoire du petit hicham et de son ami le perroquet",
   "qte": 0,
   "cover": "covers/s706887.jpg",
-  "pub": "J"
+  "pub": "J",
+  "serie": "petit hicham"
  },
  {
   "n": 138,
@@ -907,7 +908,8 @@
   "titre": "Les bonnes manieres du petit musulman (tome 2) - l'histoire du petit hicham et de son ami le perroquet",
   "qte": 0,
   "cover": "covers/s681391.jpg",
-  "pub": "J"
+  "pub": "J",
+  "serie": "petit hicham"
  },
  {
   "n": 157,
@@ -927,7 +929,8 @@
   "titre": "Les invocations du petit musulman - t1 - l'histoire du petit hicham et de son ami le perroquet",
   "qte": 0,
   "cover": "covers/s681392.jpg",
-  "pub": "J"
+  "pub": "J",
+  "serie": "petit hicham"
  },
  {
   "n": 161,
