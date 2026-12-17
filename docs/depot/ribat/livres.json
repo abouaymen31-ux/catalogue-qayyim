@@ -32,7 +32,7 @@
  {
   "n": 6,
   "titre": "La petite histoire des Andalous - Ribât",
-  "qte": 0,
+  "qte": 2,
   "cover": "covers/s705000.jpg",
   "pub": "J"
  },
@@ -270,5 +270,17 @@
   "titre": "Une brève histoire de la syrie - de la conquête musulmane à la révolution (634-2024)",
   "qte": 0,
   "cover": "covers/s705156.jpg"
+ },
+ {
+  "n": 53,
+  "titre": "Histoire des Croisades (Tome II) - S.E Djazairi",
+  "qte": 0,
+  "cover": "covers/rb53.jpg"
+ },
+ {
+  "n": 54,
+  "titre": "Histoire des Califes Omeyyades - Jalâl Ad-Dîn As-Suyûtî",
+  "qte": 0,
+  "cover": "covers/rb54.jpg"
  }
 ]
