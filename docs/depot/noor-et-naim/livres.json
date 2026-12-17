@@ -1,0 +1,26 @@
+[
+ {
+  "n": 1,
+  "titre": "Noor et Naïm à la quête du Mont d'Or - Tome 1 - Hayate Haïfi",
+  "qte": 4,
+  "cover": "covers/001.jpg",
+  "pub": "J",
+  "serie": "noor et naim"
+ },
+ {
+  "n": 2,
+  "titre": "Noor et Naïm et le Diadème de rosée - Tome 2 - Hayate Haïfi",
+  "qte": 5,
+  "cover": "covers/002.jpg",
+  "pub": "J",
+  "serie": "noor et naim"
+ },
+ {
+  "n": 3,
+  "titre": "Noor et Naïm et le coffre aux secrets - Hayate Haïfi",
+  "qte": 0,
+  "cover": "covers/003.jpg",
+  "pub": "J",
+  "serie": "noor et naim"
+ }
+]
