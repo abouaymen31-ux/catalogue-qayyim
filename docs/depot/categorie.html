@@ -51,7 +51,7 @@ function card(e){return `<a class="ed" data-s="${esc(e.slug)}" href="${href(e)}"
 const L1=e=>{const c=norm(e.nom).replace(/[^a-z0-9]/g,"")[0]||"#";return /[a-z]/.test(c)?c.toUpperCase():"#"};
 function restore(force){if(s.value.trim())return;const k=localStorage.getItem(KEY);if(!k)return;const el=g.querySelector('[data-s="'+CSS.escape(k)+'"]');if(el){el.classList.add("last");if(force||!restored){el.scrollIntoView({block:"center"});restored=1}}}
 function draw(){const q=norm(s.value.trim());
- const D=LS("ed-del",[]);bar(D);const a=E.filter(e=>!D.includes(e.slug)&&norm(e.nom).includes(q)).sort((x,y)=>x.nom.localeCompare(y.nom,"fr"));
+ const D=LS("ed-del",[]);dbar(D);const a=E.filter(e=>!D.includes(e.slug)&&norm(e.nom).includes(q)).sort((x,y)=>x.nom.localeCompare(y.nom,"fr"));
  const l=a.filter(e=>(e.cat||"Livres")===C);
  const st=l.filter(e=>(e.q||0)>0),rest=l.filter(e=>!((e.q||0)>0)),G={};
  rest.forEach(e=>(G[L1(e)]=G[L1(e)]||[]).push(e));
@@ -64,7 +64,7 @@ function draw(){const q=norm(s.value.trim());
  if(l.length>25&&!q){bar.hidden=false;bar.innerHTML=(st.length?'<a href="#L-stock" data-t="L-stock">★</a>':"")+ks.map(k=>`<a href="#L-${k==="#"?"z":k}" data-t="L-${k==="#"?"z":k}">${k}</a>`).join("")}else bar.hidden=true;
  u.textContent=l.length+" "+(C==="Livres"?"maisons d'édition":C==="Jeux"?"marques de jeux":C==="Bagatelle"?"rayons":"marques de parfums");
  restore(0)}
-function bar(D){let el=document.getElementById("dl");if(!el){el=document.createElement("p");el.id="dl";el.className="sub";g.before(el)}
+function dbar(D){let el=document.getElementById("dl");if(!el){el=document.createElement("p");el.id="dl";el.className="sub";g.before(el)}
  el.innerHTML=D.length?`${D.length} supprimée${D.length>1?"s":""} sur cet appareil · <a href="#" id="rs">Restaurer</a> · <a href="#" id="cp">Copier la liste</a>`:"";
  const r=document.getElementById("rs");if(r)r.onclick=e=>{e.preventDefault();if(confirm("Restaurer les "+D.length+" maisons supprimées ?")){SS("ed-del",[]);draw()}};
  const c=document.getElementById("cp");if(c)c.onclick=e=>{e.preventDefault();const t=E.filter(x=>D.includes(x.slug)).map(x=>x.slug+" "+x.nom).join("\n");(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>alert("Liste copiée"),()=>prompt("Copie la liste :",t))}}
