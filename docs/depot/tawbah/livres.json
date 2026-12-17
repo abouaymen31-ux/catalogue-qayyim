@@ -2,7 +2,7 @@
  {
   "n": 1,
   "titre": "Sahih Al-Adhkar le rappel authentique",
-  "qte": 0,
+  "qte": 15,
   "cover": "covers/001.jpg"
  },
  {
@@ -14,13 +14,13 @@
  {
   "n": 3,
   "titre": "Les maladies du cœur - Ibn Taymiyyah",
-  "qte": 0,
+  "qte": 1,
   "cover": "covers/003.jpg"
  },
  {
   "n": 4,
   "titre": "La Hijama : Fondements - Techniques Conseils - Dr Ait M'hammed",
-  "qte": 0,
+  "qte": 17,
   "cover": "covers/004.jpg"
  },
  {
@@ -32,7 +32,7 @@
  {
   "n": 6,
   "titre": "Les secrets de la prière - Ibn Qayyim",
-  "qte": 0,
+  "qte": 6,
   "cover": "covers/006.jpg"
  },
  {
@@ -50,49 +50,49 @@
  {
   "n": 9,
   "titre": "Les maladies psychologiques : Définition - Prévention - Remède - M'hammed Moloud",
-  "qte": 0,
+  "qte": 21,
   "cover": "covers/009.jpg"
  },
  {
   "n": 10,
   "titre": "Les méditations d'Ibn Al-Qayyim (Al-Fawâ'id)",
-  "qte": 0,
+  "qte": 28,
   "cover": "covers/010.jpg"
  },
  {
   "n": 11,
   "titre": "Leçons de Tawhid - Al-Qawl Al-Mufîd - Shaykh Muhammad Al-Wusâbî",
-  "qte": 0,
+  "qte": 37,
   "cover": "covers/011.jpg"
  },
  {
   "n": 12,
   "titre": "L'authentique de la médecine prophétique - Ibn Al-Qayyim",
-  "qte": 0,
+  "qte": 15,
   "cover": "covers/012.jpg"
  },
  {
   "n": 13,
   "titre": "L’interprétation des rêves - Règles importantes, erreurs courantes - Ahmad An-Nâsîr",
-  "qte": 0,
+  "qte": 6,
   "cover": "covers/013.jpg"
  },
  {
   "n": 14,
   "titre": "Ainsi était Muhammad le messager d'Allah - Imâm Abû Îsâ At-Tirmidhi",
-  "qte": 0,
+  "qte": 22,
   "cover": "covers/014.jpg"
  },
  {
   "n": 15,
   "titre": "L'Esprit de l'Âme - Al-Ghazalî - Ibn Al-Jawzî - Ibn Qudâmah",
-  "qte": 0,
+  "qte": 22,
   "cover": "covers/015.jpg"
  },
  {
   "n": 16,
   "titre": "Ainsi étaient nos pieux prédécesseurs - Nabil Aliouane",
-  "qte": 0,
+  "qte": 28,
   "cover": "covers/016.jpg"
  },
  {
@@ -104,7 +104,7 @@
  {
   "n": 18,
   "titre": "Péchés et guérison - Ibn Al-Qayyim Al-Jawziyya",
-  "qte": 0,
+  "qte": 19,
   "cover": "covers/s683622.jpg"
  },
  {
@@ -116,13 +116,13 @@
  {
   "n": 20,
   "titre": "Comment mémoriser le Coran ? Méthodes, Conseils & Programmes - Dr Nabil Aliouane",
-  "qte": 0,
+  "qte": 2,
   "cover": "covers/020.jpg"
  },
  {
   "n": 21,
   "titre": "L'authentique de l'exégèse d'ibn Kathîr (Sahîh Tafsîr ibn Kathîr) - 5 Volumes",
-  "qte": 0,
+  "qte": 4,
   "cover": "covers/021.jpg"
  },
  {
@@ -134,31 +134,31 @@
  {
   "n": 23,
   "titre": "L'Islam est la sunna, la sunna est l'Islam - Imam Al-barbaharî",
-  "qte": 0,
+  "qte": 2,
   "cover": "covers/023.jpg"
  },
  {
   "n": 24,
   "titre": "Les intrigues du diable - Ibn Qayyim Al-Jawziyya (1292-1350)",
-  "qte": 0,
+  "qte": 24,
   "cover": "covers/024.jpg"
  },
  {
   "n": 25,
   "titre": "Les pensées précieuses - ibn al Jawzi",
-  "qte": 0,
+  "qte": 22,
   "cover": "covers/025.jpg"
  },
  {
   "n": 26,
   "titre": "La prière pourquoi - abd ar-Ra'uf al-Hannawi",
-  "qte": 0,
+  "qte": 18,
   "cover": "covers/026.jpg"
  },
  {
   "n": 27,
   "titre": "Abrégé de l'exégèse d'Ibn Kathir - 2 volumes",
-  "qte": 0,
+  "qte": 2,
   "cover": "covers/027.jpg"
  },
  {
@@ -188,7 +188,7 @@
  {
   "n": 32,
   "titre": "Prophète - Récit : Découvrir. Comprendre. Aimer - souple - Nabil Aliouane (1)",
-  "qte": 0,
+  "qte": 10,
   "cover": "covers/032.jpg"
  },
  {
@@ -200,7 +200,7 @@
  {
   "n": 34,
   "titre": "Patience et reconnaissance - Ibn Al-Qayyim",
-  "qte": 0,
+  "qte": 41,
   "cover": "covers/034.jpg"
  },
  {
@@ -238,5 +238,17 @@
   "titre": "Prophète : récit - découvrir, comprendre, aime ( rigide )",
   "qte": 0,
   "cover": "covers/s706593.jpg"
+ },
+ {
+  "n": 55,
+  "titre": "Appeler à Allah",
+  "qte": 3,
+  "cover": null
+ },
+ {
+  "n": 56,
+  "titre": "Petit Sahih al-Adhkar",
+  "qte": 0,
+  "cover": null
  }
 ]
