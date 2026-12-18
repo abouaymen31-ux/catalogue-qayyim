@@ -2,7 +2,7 @@
  {
   "n": 1,
   "titre": "Extraits de la vie des compagnons - volume 1",
-  "qte": 0,
+  "qte": 2,
   "cover": "covers/001.jpg"
  },
  {
@@ -63,19 +63,19 @@
  {
   "n": 11,
   "titre": "L’inimitié de Satan - cheikh Raslan",
-  "qte": 0,
+  "qte": 9,
   "cover": "covers/011.jpg"
  },
  {
   "n": 12,
   "titre": "L'importance de la parole en Islam - Cheikh Raslan",
-  "qte": 0,
+  "qte": 2,
   "cover": "covers/012.jpg"
  },
  {
   "n": 13,
   "titre": "L’éducation des enfants - cheikh Raslan",
-  "qte": 0,
+  "qte": 26,
   "cover": "covers/013.jpg",
   "pub": "J"
  },
@@ -88,7 +88,7 @@
  {
   "n": 15,
   "titre": "L’islam honore la femme – Cheikh Raslan",
-  "qte": 0,
+  "qte": 11,
   "cover": "covers/s701896.jpg"
  },
  {
@@ -118,7 +118,7 @@
  {
   "n": 20,
   "titre": "Les méfaits du divorce - Cheikh Raslan",
-  "qte": 0,
+  "qte": 13,
   "cover": "covers/020.jpg"
  },
  {
@@ -227,7 +227,7 @@
  {
   "n": 38,
   "titre": "Rouqyah – Remèdes et traitements en Islam – Cheikh Ibn Baz",
-  "qte": 0,
+  "qte": 4,
   "cover": "covers/s707454.jpg"
  },
  {
@@ -257,7 +257,7 @@
  {
   "n": 43,
   "titre": "Et lorsque je suis malade, c’est Lui qui me guérit – Cheikh Raslan",
-  "qte": 0,
+  "qte": 3,
   "cover": "covers/043.jpg"
  },
  {
@@ -323,7 +323,7 @@
  {
   "n": 54,
   "titre": "Extraits de la vie des Sahabiyyates - Abd Ar-Rahman Ra'fat Al-Basha",
-  "qte": 0,
+  "qte": 6,
   "cover": "covers/054.jpg"
  },
  {
@@ -470,5 +470,26 @@
   "titre": "Stickers XXL - Ablutions",
   "qte": 0,
   "cover": null
+ },
+ {
+  "n": 97,
+  "titre": "Le livre du Tawhid - Blanc",
+  "qte": 3,
+  "cover": null,
+  "serie": "Le livre du Tawhid - couleurs"
+ },
+ {
+  "n": 98,
+  "titre": "Le livre du Tawhid - Noir",
+  "qte": 3,
+  "cover": null,
+  "serie": "Le livre du Tawhid - couleurs"
+ },
+ {
+  "n": 99,
+  "titre": "Le livre du Tawhid - Rose",
+  "qte": 0,
+  "cover": null,
+  "serie": "Le livre du Tawhid - couleurs"
  }
 ]
