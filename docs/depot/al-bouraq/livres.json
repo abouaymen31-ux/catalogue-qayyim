@@ -2901,7 +2901,7 @@
  {
   "n": 539,
   "titre": "L'Océan - في المحيط - bilingue",
-  "qte": 0,
+  "qte": 12,
   "cover": "covers/s701489.jpg",
   "pub": "J"
  },
@@ -3046,7 +3046,7 @@
  {
   "n": 569,
   "titre": "La Jungle - في الغابة - bilingue",
-  "qte": 0,
+  "qte": 12,
   "cover": "covers/s701488.jpg",
   "pub": "J"
  },
@@ -4261,7 +4261,7 @@
  {
   "n": 807,
   "titre": "Les moyens de transports - وسائل النقل - bilingue",
-  "qte": 0,
+  "qte": 12,
   "cover": "covers/s701490.jpg",
   "pub": "J"
  },
@@ -4464,7 +4464,7 @@
  {
   "n": 851,
   "titre": "Ma premiere prière - صلاتي - bilingue",
-  "qte": 0,
+  "qte": 141,
   "cover": "covers/s701491.jpg",
   "pub": "J"
  },
@@ -4521,7 +4521,7 @@
  {
   "n": 861,
   "titre": "Mes premières invocations bilingue",
-  "qte": 0,
+  "qte": 11,
   "cover": "covers/s701494.jpg",
   "pub": "J"
  },
@@ -4580,7 +4580,7 @@
  {
   "n": 870,
   "titre": "Mon premier jour d'école - يوم في مدرستي - bilingue",
-  "qte": 0,
+  "qte": 17,
   "cover": "covers/s701493.jpg",
   "pub": "J"
  },
@@ -5293,14 +5293,14 @@
  {
   "n": 997,
   "titre": "Venez à la prière - حيّ على الصلاة - bilingue fille",
-  "qte": 0,
+  "qte": 26,
   "cover": "covers/s706236.jpg",
   "pub": "J"
  },
  {
   "n": 998,
   "titre": "Venez à la prière - حيّ على الصلاة - bilingue garçon",
-  "qte": 0,
+  "qte": 38,
   "cover": "covers/s706235.jpg",
   "pub": "J"
  },
