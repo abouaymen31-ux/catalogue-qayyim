@@ -46,7 +46,7 @@
  {
   "n": 8,
   "titre": "La Voie du petit Musulman",
-  "qte": 0,
+  "qte": 2,
   "cover": "covers/008.jpg",
   "pub": "J"
  },
@@ -59,63 +59,63 @@
  {
   "n": 10,
   "titre": "Histoires des Prophètes racontées par Le Coran : Adam - Idrîs - Nûh - Tome 1",
-  "qte": 0,
+  "qte": 10,
   "cover": "covers/010.jpg",
   "pub": "J"
  },
  {
   "n": 11,
   "titre": "Histoires des Prophètes racontées par Le Coran : Houd - Salih - Loth - Tome 2",
-  "qte": 0,
+  "qte": 13,
   "cover": "covers/011.jpg",
   "pub": "J"
  },
  {
   "n": 12,
   "titre": "Histoires des Prophètes racontées par Le Coran : Ibrahîm - Tome 3",
-  "qte": 0,
+  "qte": 11,
   "cover": "covers/012.jpg",
   "pub": "J"
  },
  {
   "n": 13,
   "titre": "Histoires des Prophètes racontées par Le Coran : Youcef - Tome 4",
-  "qte": 0,
+  "qte": 8,
   "cover": "covers/013.jpg",
   "pub": "J"
  },
  {
   "n": 14,
   "titre": "Histoires des Prophètes racontées par Le Coran : Ya'qoub - Shou'ayb - Ayoub - Tome 5",
-  "qte": 0,
+  "qte": 5,
   "cover": "covers/014.jpg",
   "pub": "J"
  },
  {
   "n": 15,
   "titre": "Histoires des Prophètes racontées par Le Coran : Moussa - Tome 6",
-  "qte": 0,
+  "qte": 10,
   "cover": "covers/015.jpg",
   "pub": "J"
  },
  {
   "n": 16,
   "titre": "Histoires des Prophètes racontées par Le Coran : Dâwud - Sulaymân - Yunus - Tome 7",
-  "qte": 0,
+  "qte": 7,
   "cover": "covers/016.jpg",
   "pub": "J"
  },
  {
   "n": 17,
   "titre": "Histoires des Prophètes racontées par Le Coran : Zakarya - Yahya - Issa - Tome 8",
-  "qte": 0,
+  "qte": 9,
   "cover": "covers/017.jpg",
   "pub": "J"
  },
  {
   "n": 18,
   "titre": "Histoires des Prophètes racontées par Le Coran : Muhammad - Tome 9",
-  "qte": 0,
+  "qte": 17,
   "cover": "covers/018.jpg",
   "pub": "J"
  },
@@ -128,19 +128,19 @@
  {
   "n": 20,
   "titre": "Le Tajwid simplifié - Lecture Hafs - Farid Ouyalize",
-  "qte": 0,
+  "qte": 31,
   "cover": "covers/020.jpg"
  },
  {
   "n": 21,
   "titre": "Taysîr Al Karîm Ar-Rahmâne - (Exégèse du Coran) Tafsîr Sheikh As-Sa'di - 2 Volumes",
-  "qte": 0,
+  "qte": 4,
   "cover": "covers/021.jpg"
  },
  {
   "n": 22,
   "titre": "Le Tajwid simplifié (Cahier d'exercices) - Niveau 1 & 2 - Farid Ouyalize",
-  "qte": 0,
+  "qte": 14,
   "cover": "covers/022.jpg"
  },
  {
@@ -153,7 +153,7 @@
  {
   "n": 24,
   "titre": "99 Noms d'Allah pour aller au Paradis - Amine Rahali",
-  "qte": 0,
+  "qte": 27,
   "cover": "covers/024.jpg",
   "pub": "J"
  },
@@ -179,7 +179,7 @@
  {
   "n": 28,
   "titre": "Al Mouqaddimah Al Jazariyyah de Ibn Al-Jazari - Méthode apprentissage du Tajwīd",
-  "qte": 0,
+  "qte": 7,
   "cover": "covers/s684454.jpg"
  },
  {
@@ -197,56 +197,56 @@
  {
   "n": 31,
   "titre": "Le Coran expliqué à mon enfant Tome 6",
-  "qte": 0,
+  "qte": 2,
   "cover": "covers/031.jpg",
   "pub": "J"
  },
  {
   "n": 32,
   "titre": "Le Coran Expliqué à Mon Enfant - Tome 1 - PIXELGRAF",
-  "qte": 0,
+  "qte": 14,
   "cover": "covers/032.jpg",
   "pub": "J"
  },
  {
   "n": 33,
   "titre": "Le Coran Expliqué à Mon Enfant - Tome 2 - PIXELGRAF",
-  "qte": 0,
+  "qte": 11,
   "cover": "covers/033.jpg",
   "pub": "J"
  },
  {
   "n": 34,
   "titre": "Le Coran Expliqué à Mon Enfant - Tome 3 - PIXELGRAF",
-  "qte": 0,
+  "qte": 8,
   "cover": "covers/034.jpg",
   "pub": "J"
  },
  {
   "n": 35,
   "titre": "Le Coran Expliqué à Mon Enfant - Tome 4 - PIXELGRAF",
-  "qte": 0,
+  "qte": 2,
   "cover": "covers/035.jpg",
   "pub": "J"
  },
  {
   "n": 36,
   "titre": "Le Coran Expliqué à Mon Enfant - Tome 5 - PIXELGRAF",
-  "qte": 0,
+  "qte": 5,
   "cover": "covers/036.jpg",
   "pub": "J"
  },
  {
   "n": 37,
   "titre": "Le Coran Expliqué À Mon Enfant (Tome 9) - Pixelgraf : Sûrat \"Al-Qalam\", \"Al Mulk\", \"Ayatu-L-Kursiy\"",
-  "qte": 0,
+  "qte": 5,
   "cover": "covers/037.jpg",
   "pub": "J"
  },
  {
   "n": 38,
   "titre": "Le Coran Expliqué À Mon Enfant (Tome 8) - Pixelgraf : De Sûrat \"Nûh\" Jusqu'à Sûrat \"Al-Hâqqa\"",
-  "qte": 0,
+  "qte": 4,
   "cover": "covers/038.jpg",
   "pub": "J"
  },
@@ -295,7 +295,7 @@
  {
   "n": 46,
   "titre": "Maman, Dis-moi Pourquoi ? Les Grandes questions des enfants et des ados sur la religion l'Islam et la foi",
-  "qte": 0,
+  "qte": 33,
   "cover": "covers/046.jpg",
   "pub": "J"
  },
@@ -309,7 +309,7 @@
  {
   "n": 48,
   "titre": "Le Coran expliqué à mon enfant (Tome 10) - Pixelgraf : Al Kahf",
-  "qte": 0,
+  "qte": 3,
   "cover": "covers/048.jpg",
   "pub": "J"
  },
@@ -366,7 +366,7 @@
  {
   "n": 57,
   "titre": "Le grand livre des invocations",
-  "qte": 0,
+  "qte": 13,
   "cover": "covers/057.jpg"
  },
  {
@@ -392,14 +392,14 @@
  {
   "n": 61,
   "titre": "Les aventures des héros mouslims - l'écologie au coeur du Coran et de la Sunna",
-  "qte": 0,
+  "qte": 21,
   "cover": "covers/061.jpg",
   "pub": "J"
  },
  {
   "n": 62,
   "titre": "Allah M'aime - Kudret Eren Yavuz",
-  "qte": 0,
+  "qte": 30,
   "cover": "covers/062.jpg",
   "pub": "J"
  },
@@ -418,7 +418,7 @@
  {
   "n": 65,
   "titre": "Voyage en compagnie des 114 sourates du Coran - Farid Ouyalize",
-  "qte": 0,
+  "qte": 17,
   "cover": "covers/s706556.jpg"
  },
  {
@@ -448,7 +448,7 @@
  {
   "n": 70,
   "titre": "Le manuel complet et illustré de la prière - Mahboubi Moussaoui",
-  "qte": 0,
+  "qte": 10,
   "cover": "covers/070.jpg"
  },
  {
@@ -479,7 +479,7 @@
  {
   "n": 75,
   "titre": "Le Coran expliqué à mon enfant Tome 7",
-  "qte": 0,
+  "qte": 3,
   "cover": "covers/075.jpg",
   "pub": "J"
  },
@@ -618,7 +618,7 @@
  {
   "n": 98,
   "titre": "365 jours avec le Prophète",
-  "qte": 0,
+  "qte": 5,
   "cover": "covers/s706557.jpg",
   "pub": "J"
  },
@@ -682,7 +682,7 @@
  {
   "n": 115,
   "titre": "Huiles et plantes médicinales - Minéreaux - Eaux - Essences - Savons",
-  "qte": 0,
+  "qte": 24,
   "cover": "covers/s691259.jpg"
  },
  {
@@ -714,8 +714,9 @@
  {
   "n": 121,
   "titre": "J'apprends à faire ma prière (Pour fille)",
-  "qte": 0,
-  "cover": "covers/s684466.jpg"
+  "qte": 13,
+  "cover": "covers/s684466.jpg",
+  "unite": "cartons"
  },
  {
   "n": 122,
@@ -774,7 +775,7 @@
  {
   "n": 132,
   "titre": "La clef du paradis",
-  "qte": 0,
+  "qte": 20,
   "cover": "covers/s687520.jpg"
  },
  {
@@ -786,7 +787,7 @@
  {
   "n": 134,
   "titre": "La Grande Course vers le Paradis",
-  "qte": 0,
+  "qte": 19,
   "cover": "covers/s691119.jpg",
   "pub": "J"
  },
@@ -893,7 +894,7 @@
  {
   "n": 154,
   "titre": "Les 5 piliers de l'Islam - livre de puzzle magnétique",
-  "qte": 0,
+  "qte": 5,
   "cover": "covers/s704619.jpg",
   "pub": "J"
  },
@@ -947,7 +948,7 @@
  {
   "n": 166,
   "titre": "Les secrets scientifiques du coran",
-  "qte": 0,
+  "qte": 2,
   "cover": "covers/s706558.jpg"
  },
  {
@@ -987,5 +988,63 @@
   "qte": 0,
   "cover": "covers/s705787.jpg",
   "pub": "J"
+ },
+ {
+  "n": 174,
+  "titre": "Ar-Ruqya pour enfants",
+  "qte": 23,
+  "cover": null
+ },
+ {
+  "n": 175,
+  "titre": "La citadelle du petit musulman",
+  "qte": 34,
+  "cover": null
+ },
+ {
+  "n": 176,
+  "titre": "Apprendre l'arabe - Oiseau",
+  "qte": 10,
+  "cover": null
+ },
+ {
+  "n": 177,
+  "titre": "À la découverte de la prière",
+  "qte": 32,
+  "cover": null
+ },
+ {
+  "n": 178,
+  "titre": "J'apprends à faire ma prière (Pour garçon)",
+  "qte": 3,
+  "cover": null,
+  "unite": "cartons"
+ },
+ {
+  "n": 179,
+  "titre": "Retour à l'essentiel",
+  "qte": 2,
+  "cover": null
+ },
+ {
+  "n": 180,
+  "titre": "Calendrier 365 rappels du Coran - Grand - Noir",
+  "qte": 6,
+  "cover": null,
+  "serie": "Calendrier 365 rappels du Coran"
+ },
+ {
+  "n": 181,
+  "titre": "Calendrier 365 rappels du Coran - Grand - Blanc cassé",
+  "qte": 16,
+  "cover": null,
+  "serie": "Calendrier 365 rappels du Coran"
+ },
+ {
+  "n": 182,
+  "titre": "Calendrier 365 rappels du Coran - Grand - Rose",
+  "qte": 10,
+  "cover": null,
+  "serie": "Calendrier 365 rappels du Coran"
  }
 ]
