@@ -2063,7 +2063,7 @@
   "n": 383,
   "titre": "Juz 'Amma petit format poche - Blanc",
   "qte": 120,
-  "cover": null,
+  "cover": "covers/383.jpg",
   "serie": "Juz 'Amma petit format poche"
  },
  {
@@ -2077,21 +2077,21 @@
   "n": 385,
   "titre": "Juz 'Amma petit format poche - Noir",
   "qte": 40,
-  "cover": null,
+  "cover": "covers/385.jpg",
   "serie": "Juz 'Amma petit format poche"
  },
  {
   "n": 386,
   "titre": "Juz 'Amma petit format poche - Crème",
   "qte": 80,
-  "cover": null,
+  "cover": "covers/386.jpg",
   "serie": "Juz 'Amma petit format poche"
  },
  {
   "n": 387,
   "titre": "Juz 'Amma petit format poche - Rose pâle",
   "qte": 90,
-  "cover": null,
+  "cover": "covers/387.jpg",
   "serie": "Juz 'Amma petit format poche"
  },
  {
