@@ -16,7 +16,7 @@
  {
   "n": 4,
   "titre": "Mon livre des Invocations - Version Garçon",
-  "qte": 0,
+  "qte": 36,
   "cover": "covers/004.jpg",
   "pub": "J"
  },
@@ -37,7 +37,7 @@
  {
   "n": 7,
   "titre": "Je n'adore qu'Allah",
-  "qte": 0,
+  "qte": 13,
   "cover": "covers/007.jpg",
   "pub": "J"
  },
@@ -65,7 +65,7 @@
  {
   "n": 11,
   "titre": "J'apprends à dire BISMILLAH",
-  "qte": 0,
+  "qte": 3,
   "cover": "covers/011.jpg",
   "pub": "J"
  },
@@ -114,7 +114,7 @@
  {
   "n": 18,
   "titre": "L'histoire de Abou Bakr 7/12 ans",
-  "qte": 0,
+  "qte": 12,
   "cover": "covers/018.jpg",
   "pub": "J"
  },
@@ -142,7 +142,7 @@
  {
   "n": 23,
   "titre": "L'histoire d'Abou Bakr 3/6 ans",
-  "qte": 0,
+  "qte": 1,
   "cover": "covers/023.jpg",
   "pub": "J"
  },
@@ -163,21 +163,21 @@
  {
   "n": 26,
   "titre": "L'histoire de Othman Ibn Affan - 7-12 ANS",
-  "qte": 0,
+  "qte": 2,
   "cover": "covers/026.jpg",
   "pub": "J"
  },
  {
   "n": 27,
   "titre": "L'histoire de Othman Ibn Affan - 3-6 ANS",
-  "qte": 0,
+  "qte": 1,
   "cover": "covers/027.jpg",
   "pub": "J"
  },
  {
   "n": 28,
   "titre": "J'apprends à dire Al Hamdulillah",
-  "qte": 0,
+  "qte": 2,
   "cover": "covers/028.jpg",
   "pub": "J"
  },
@@ -303,7 +303,7 @@
  {
   "n": 50,
   "titre": "La biographie de 'Aicha la mère des croyants",
-  "qte": 0,
+  "qte": 23,
   "cover": "covers/050.jpg",
   "pub": "J"
  },
@@ -499,5 +499,11 @@
   "qte": 0,
   "cover": "covers/s704105.jpg",
   "pub": "J"
+ },
+ {
+  "n": 84,
+  "titre": "Zaineb et le Coran",
+  "qte": 2,
+  "cover": null
  }
 ]
