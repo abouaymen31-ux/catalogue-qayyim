@@ -8,7 +8,7 @@
  {
   "n": 2,
   "titre": "Tafsir Sourate Al-Fatiha - Tiré des grands exégètes du Coran",
-  "qte": 0,
+  "qte": 1,
   "cover": "covers/002.jpg"
  },
  {
@@ -20,7 +20,7 @@
  {
   "n": 4,
   "titre": "La piété envers les parents - ibn al Jawzi",
-  "qte": 0,
+  "qte": 7,
   "cover": "covers/004.jpg"
  },
  {
@@ -44,7 +44,7 @@
  {
   "n": 8,
   "titre": "Le Livre de la Vertu - ibn Hazm",
-  "qte": 0,
+  "qte": 14,
   "cover": "covers/008.jpg"
  },
  {
@@ -56,7 +56,7 @@
  {
   "n": 10,
   "titre": "Le Droit Chemin - Ibn Taymiyyah",
-  "qte": 0,
+  "qte": 16,
   "cover": "covers/010.jpg"
  },
  {
@@ -86,7 +86,7 @@
  {
   "n": 15,
   "titre": "Allah l'Unique - ibn Baz",
-  "qte": 0,
+  "qte": 5,
   "cover": "covers/015.jpg"
  },
  {
@@ -104,13 +104,13 @@
  {
   "n": 18,
   "titre": "L'attestation de Foi - Ibn Baz & Abderrazzaq al-'Abbad",
-  "qte": 0,
+  "qte": 11,
   "cover": "covers/018.jpg"
  },
  {
   "n": 19,
   "titre": "Les grandes femmes de l'Islam - volume 1 - Al-Dhahabi",
-  "qte": 0,
+  "qte": 10,
   "cover": "covers/019.jpg"
  },
  {
@@ -164,7 +164,7 @@
  {
   "n": 28,
   "titre": "La Résurrection - Ibn Kathir",
-  "qte": 0,
+  "qte": 15,
   "cover": "covers/028.jpg"
  },
  {
