@@ -99,7 +99,7 @@
  {
   "n": 15,
   "titre": "Mari et femme : droits et devoirs",
-  "qte": 12,
+  "qte": 8,
   "cover": "covers/015.jpg"
  },
  {
@@ -111,7 +111,7 @@
  {
   "n": 17,
   "titre": "Conseils pour patienter face au mal des gens",
-  "qte": 0,
+  "qte": 6,
   "cover": "covers/017.jpg"
  },
  {
@@ -165,7 +165,7 @@
  {
   "n": 26,
   "titre": "Le voile de la femme musulmane",
-  "qte": 0,
+  "qte": 7,
   "cover": "covers/026.jpg"
  },
  {
@@ -201,7 +201,7 @@
  {
   "n": 32,
   "titre": "Hajj et Umra",
-  "qte": 0,
+  "qte": 2,
   "cover": "covers/032.jpg"
  },
  {
@@ -243,13 +243,13 @@
  {
   "n": 40,
   "titre": "10 causes de purification de l'âme",
-  "qte": null,
+  "qte": 0,
   "cover": "covers/040.jpg"
  },
  {
   "n": 41,
   "titre": "10 droits approuvés par l'islam",
-  "qte": null,
+  "qte": 0,
   "cover": "covers/041.jpg"
  },
  {
@@ -325,7 +325,7 @@
  {
   "n": 53,
   "titre": "Invocations authentiques – fille (enfants)",
-  "qte": 84,
+  "qte": 65,
   "cover": "covers/053.jpg",
   "serie": "Invocations authentiques",
   "pub": "J"
@@ -333,7 +333,7 @@
  {
   "n": 54,
   "titre": "Invocations authentiques – garçon (enfants)",
-  "qte": 36,
+  "qte": 18,
   "cover": "covers/054.jpg",
   "serie": "Invocations authentiques",
   "pub": "J"
@@ -546,7 +546,7 @@
  {
   "n": 91,
   "titre": "20 précieuses leçons concernant les règles des plus beaux noms d'Allah",
-  "qte": 0,
+  "qte": 3,
   "cover": "covers/091.jpg"
  },
  {
