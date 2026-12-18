@@ -40,8 +40,8 @@ main.w{padding-right:30px}
 <script>
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const norm=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
-const C=["Livres","Jeux","Parfums","Bagatelle"].includes(new URLSearchParams(location.search).get("c"))?new URLSearchParams(location.search).get("c"):"Livres";
-t.textContent={Livres:"Maisons d'édition",Jeux:"Jeux",Parfums:"Parfums",Bagatelle:"Dépôt de Bagatelle"}[C];document.title="Dépôt de Colomiers – "+t.textContent;
+const C=["Livres","Jeux","Parfums","Bagatelle","Bazar"].includes(new URLSearchParams(location.search).get("c"))?new URLSearchParams(location.search).get("c"):"Livres";
+t.textContent={Livres:"Maisons d'édition",Jeux:"Jeux",Parfums:"Parfums",Bagatelle:"Dépôt de Bagatelle",Bazar:"Bazar"}[C];document.title="Dépôt de Colomiers – "+t.textContent;
 let E=[];
 const href=e=>e.slug==="al-hadith"?"al-hadith/":"editeur.html?e="+encodeURIComponent(e.slug);
 const KEY="cat-last-"+C;let restored=0,loading=1;
@@ -65,7 +65,7 @@ function draw(){const q=norm(s.value.trim());
  g.innerHTML=h;
  const bar=document.getElementById("az");
  if(l.length>25&&!q){bar.hidden=false;bar.innerHTML=(st.length?'<a href="#L-stock" data-t="L-stock">★</a>':"")+ks.map(k=>`<a href="#L-${k==="#"?"z":k}" data-t="L-${k==="#"?"z":k}">${k}</a>`).join("")}else bar.hidden=true;
- u.textContent=l.length+" "+(C==="Livres"?"maisons d'édition":C==="Jeux"?"marques de jeux":C==="Bagatelle"?"rayons":"marques de parfums");
+ u.textContent=l.length+" "+(C==="Livres"?"maisons d'édition":C==="Jeux"?"marques de jeux":(C==="Bagatelle"||C==="Bazar")?"rayons":"marques de parfums");
  restore(0)}
 let CAT=null,loadedCat=0;
 function bookHits(q,D){if(!CAT){if(!loadedCat){loadedCat=1;fetch("catalogue.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(c=>{CAT=c;draw()}).catch(()=>{})}return[]}

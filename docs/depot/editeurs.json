@@ -1792,5 +1792,11 @@
   "nom": "Coran",
   "rempli": true,
   "cat": "Livres"
+ },
+ {
+  "slug": "bazar-colomiers",
+  "nom": "Bazar (tapis, dentifrice, miswak)",
+  "cat": "Bazar",
+  "rempli": true
  }
 ]
