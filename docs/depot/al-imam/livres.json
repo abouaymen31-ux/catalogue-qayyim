@@ -8,19 +8,19 @@
  {
   "n": 2,
   "titre": "Aisha",
-  "qte": 12,
+  "qte": 13,
   "cover": "covers/002.jpg"
  },
  {
   "n": 3,
   "titre": "Hafsa",
-  "qte": 9,
+  "qte": 11,
   "cover": "covers/003.jpg"
  },
  {
   "n": 4,
   "titre": "L'amour",
-  "qte": 8,
+  "qte": 6,
   "cover": "covers/004.jpg"
  },
  {
@@ -32,7 +32,7 @@
  {
   "n": 6,
   "titre": "Ma dernière prière",
-  "qte": 15,
+  "qte": 13,
   "cover": "covers/006.jpg"
  },
  {
@@ -83,7 +83,7 @@
  {
   "n": 14,
   "titre": "Aisha pour fille",
-  "qte": 0,
+  "qte": 2,
   "cover": "covers/014.jpg"
  },
  {
