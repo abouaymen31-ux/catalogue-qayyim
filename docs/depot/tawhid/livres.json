@@ -26,13 +26,13 @@
  {
   "n": 5,
   "titre": "Le guide du Hajj et de la Umra",
-  "qte": 0,
+  "qte": 33,
   "cover": "covers/005.jpg"
  },
  {
   "n": 6,
   "titre": "Sami apprend à dire - Salam Alaykoum",
-  "qte": 0,
+  "qte": 47,
   "cover": "covers/006.jpg"
  },
  {
@@ -45,7 +45,7 @@
  {
   "n": 8,
   "titre": "Sami apprend à dire - InchAllah",
-  "qte": 0,
+  "qte": 34,
   "cover": "covers/008.jpg"
  },
  {
@@ -126,7 +126,7 @@
  {
   "n": 21,
   "titre": "La Umra pas à pas - Guide pratique - Musapha Brahami",
-  "qte": 0,
+  "qte": 8,
   "cover": "covers/021.jpg"
  },
  {
@@ -138,20 +138,20 @@
  {
   "n": 24,
   "titre": "Ma petite ardoise des lettres arabes",
-  "qte": 0,
+  "qte": 13,
   "cover": "covers/024.jpg"
  },
  {
   "n": 25,
   "titre": "Le Coran expliqué aux enfants - Juz 'Amma",
-  "qte": 0,
+  "qte": 38,
   "cover": "covers/025.jpg",
   "pub": "J"
  },
  {
   "n": 26,
   "titre": "Les compagnons racontés aux enfants",
-  "qte": 0,
+  "qte": 16,
   "cover": "covers/026.jpg",
   "pub": "J"
  },
@@ -164,14 +164,14 @@
  {
   "n": 28,
   "titre": "Les Animaux du Coran racontés au Enfants",
-  "qte": 0,
+  "qte": 15,
   "cover": "covers/028.jpg",
   "pub": "J"
  },
  {
   "n": 29,
   "titre": "Le Prophète raconté aux enfants",
-  "qte": 0,
+  "qte": 17,
   "cover": "covers/029.jpg",
   "pub": "J"
  },
@@ -196,7 +196,7 @@
  {
   "n": 33,
   "titre": "Pourquoi prier ? - Mostafa Brahami",
-  "qte": 0,
+  "qte": 9,
   "cover": "covers/033.jpg"
  },
  {
@@ -254,7 +254,7 @@
  {
   "n": 42,
   "titre": "Les Prophètes Racontés aux Enfants (Adam, Noûh, Sâlih, Ibrahîm, etc...) - Siham Andalouci",
-  "qte": 0,
+  "qte": 5,
   "cover": "covers/042.jpg",
   "pub": "J"
  },
@@ -267,7 +267,7 @@
  {
   "n": 44,
   "titre": "Comment faire la Prière - Pour adolescents & adultes - Mostafa Suhayl Brahami",
-  "qte": 0,
+  "qte": 189,
   "cover": "covers/044.jpg"
  },
  {
@@ -386,7 +386,7 @@
  {
   "n": 63,
   "titre": "Le laurier de l'exégèse coranique - Tafsir du Coran - Mohamed Benchili - 3 tomes",
-  "qte": 0,
+  "qte": 1,
   "cover": "covers/063.jpg"
  },
  {
@@ -422,7 +422,7 @@
  {
   "n": 69,
   "titre": "La maladie, la mort et l'accompagnement en islam : spiritualité, éthique, pratique - Mostafa Brahami",
-  "qte": 0,
+  "qte": 2,
   "cover": "covers/069.jpg"
  },
  {
@@ -845,14 +845,14 @@
  {
   "n": 137,
   "titre": "Sami apprend à dire Bismillah",
-  "qte": 0,
+  "qte": 43,
   "cover": "covers/137.jpg",
   "pub": "J"
  },
  {
   "n": 138,
   "titre": "Sami apprend à dire Hamdoulillah",
-  "qte": 0,
+  "qte": 34,
   "cover": "covers/138.jpg"
  },
  {
@@ -896,7 +896,7 @@
  {
   "n": 145,
   "titre": "Le livre de la Prière - Les règles de la prière en Islam - Fiqh as-salat - Mostafa Brahami",
-  "qte": 0,
+  "qte": 34,
   "cover": "covers/145.jpg"
  },
  {
@@ -1340,7 +1340,7 @@
  {
   "n": 246,
   "titre": "Les jardins des vertueux - D'aprés l'authentification des habiths du sheikh al-Albani",
-  "qte": 0,
+  "qte": 1,
   "cover": "covers/s666284.jpg"
  },
  {
@@ -1493,5 +1493,11 @@
   "titre": "Traduction et commentaires Juz' Amma",
   "qte": 0,
   "cover": "covers/s666246.jpg"
+ },
+ {
+  "n": 282,
+  "titre": "Le guide du Hajj et de la Umra - arabe",
+  "qte": 19,
+  "cover": null
  }
 ]
