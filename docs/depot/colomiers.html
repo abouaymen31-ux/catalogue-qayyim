@@ -30,7 +30,7 @@ Promise.all([fetch("catalogue.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.
 q.oninput=()=>{const v=norm(q.value.trim());if(v.length<2||!C){res.hidden=true;return}
  const a=C.l.filter(l=>norm(l[2]).includes(v)).sort((x,y)=>(y[3]||0)-(x[3]||0)).slice(0,60);
  res.hidden=false;res.innerHTML=a.length?a.map(l=>`<a class="it" href="${href(l[0],l[2])}">${Stats.th(l)}<div>${esc(l[2])}<small>${esc(N[l[0]]||l[0])}</small></div><span class="tag ${l[3]>0?"":"g"}">${Stats.qt(l)}</span></a>`).join(""):'<div class="it">Aucun résultat</div>'};
-ex.onclick=()=>{if(!C)return;const r=[["Éditeur","Catégorie","Titre","Public","Quantité"]];C.l.slice().sort((a,b)=>(N[a[0]]||"").localeCompare(N[b[0]]||"","fr")||a[2].localeCompare(b[2],"fr")).forEach(l=>r.push([N[l[0]],CAT[l[0]],l[2],l[4]?"Jeunesse":"Adulte",l[3]==null?"":l[3]]));
+ex.onclick=()=>{if(!C)return;const r=[["Éditeur","Catégorie","Titre","Public","Quantité"]];C.l.slice().sort((a,b)=>Stats.az(N[a[0]]||"",N[b[0]]||"")||Stats.az(a[2],b[2])).forEach(l=>r.push([N[l[0]],CAT[l[0]],l[2],l[4]?"Jeunesse":"Adulte",l[3]==null?"":l[3]]));
  const t="﻿"+r.map(x=>x.map(c=>'"'+String(c).replace(/"/g,'""')+'"').join(";")).join("\r\n");
  const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([t],{type:"text/csv;charset=utf-8"}));a.download="inventaire-depot-colomiers.csv";a.click()};
 </script></body></html>
