@@ -3,13 +3,15 @@
   "n": 1,
   "titre": "Le grand livre de la vie du prophète Muhammad",
   "qte": 6,
-  "cover": "covers/001.jpg"
+  "cover": "covers/001.jpg",
+  "pub": "J"
  },
  {
   "n": 2,
   "titre": "40 Hadiths... 40 Histoires...",
   "qte": 13,
-  "cover": "covers/002.jpg"
+  "cover": "covers/002.jpg",
+  "pub": "J"
  },
  {
   "n": 3,
@@ -97,7 +99,8 @@
   "n": 17,
   "titre": "Histoires Coraniques à lire au moment du coucher - Histoires réconfortantes à lire et à partager - Saniyasnain Khan - Gooword",
   "qte": 24,
-  "cover": "covers/017.jpg"
+  "cover": "covers/017.jpg",
+  "pub": "J"
  },
  {
   "n": 19,
@@ -168,7 +171,8 @@
   "n": 29,
   "titre": "Cinq minutes pour un récit coranique (Livre avec pages cartonnées)",
   "qte": 4,
-  "cover": "covers/s704433.jpg"
+  "cover": "covers/s704433.jpg",
+  "pub": "J"
  },
  {
   "n": 30,
@@ -653,7 +657,8 @@
   "n": 106,
   "titre": "Parle-moi d'Allah : 10 récits illustrés pour découvrir Allah et Ses bienfaits",
   "qte": 6,
-  "cover": "covers/106.jpg"
+  "cover": "covers/106.jpg",
+  "pub": "J"
  },
  {
   "n": 107,
@@ -729,7 +734,8 @@
   "n": 118,
   "titre": "Histoires pour dormir - La Vie du Prophète Muhammad - Saniyasnain Khan",
   "qte": 6,
-  "cover": "covers/118.jpg"
+  "cover": "covers/118.jpg",
+  "pub": "J"
  },
  {
   "n": 119,
@@ -766,7 +772,8 @@
   "n": 124,
   "titre": "Les 365 histoires du Prophète Muhammad - Saniyasnain Khan - Gooword",
   "qte": 16,
-  "cover": "covers/s698200.jpg"
+  "cover": "covers/s698200.jpg",
+  "pub": "J"
  },
  {
   "n": 125,
@@ -1250,7 +1257,8 @@
   "n": 222,
   "titre": "Le grand livre des mères des croyants",
   "qte": 5,
-  "cover": "covers/s706876.jpg"
+  "cover": "covers/s706876.jpg",
+  "pub": "J"
  },
  {
   "n": 224,
@@ -1647,7 +1655,8 @@
   "n": 305,
   "titre": "40 Hadiths... 40 Histoires... - souple",
   "qte": 13,
-  "cover": "covers/305.jpg"
+  "cover": "covers/305.jpg",
+  "pub": "J"
  },
  {
   "n": 306,
