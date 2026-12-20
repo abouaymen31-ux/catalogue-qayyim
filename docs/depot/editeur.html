@@ -47,7 +47,7 @@ footer{max-width:1100px;margin:0 auto;padding:0 16px 30px;color:var(--muted);fon
 .sec{grid-column:1/-1;margin:18px 0 0;font-size:1.15rem;border-bottom:1px solid var(--line);padding-bottom:6px}.sec small{color:var(--muted);font-weight:400;font-size:.8em}
 .bar button{flex:0 0 auto}button{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;cursor:pointer}.q.out{background:var(--warn-soft);color:var(--warn)}.st{font-size:12px;color:var(--muted)}@media print{.bar,.back,.lb{display:none!important}body{background:#fff}.grid{grid-template-columns:repeat(5,1fr)}.card{break-inside:avoid}}
 </style>
-<style>.ro .ctl,.ro #dl{display:none!important}.ctl{display:flex;gap:6px;align-items:center;margin-top:8px;flex-wrap:wrap}.ctl button{min-width:38px;height:36px;border:1px solid #d9cfb8;background:#fff;border-radius:8px;font-size:18px}.ctl input{width:56px;height:36px;text-align:center;border:1px solid #d9cfb8;border-radius:8px;font-size:16px}.ctl .x{font-size:13px;color:#a33;margin-left:auto;padding:0 10px}</style><style>.seg{grid-column:1/-1;display:flex;gap:10px}.seg button{flex:1;font-weight:700;font-size:17px!important;border-radius:16px;padding:12px 8px}.seg button small{font-weight:500;opacity:.7;font-size:.85em}.seg button.on{background:var(--g2,#356456);color:#fff;border-color:transparent}</style></head>
+<style>.ro .ctl,.ro #dl{display:none!important}.ctl{display:flex;gap:6px;align-items:center;margin-top:8px;flex-wrap:wrap}.ctl button{min-width:38px;height:36px;border:1px solid #d9cfb8;background:#fff;border-radius:8px;font-size:18px}.ctl input{width:56px;height:36px;text-align:center;border:1px solid #d9cfb8;border-radius:8px;font-size:16px}.ctl .x{font-size:13px;color:#a33;margin-left:auto;padding:0 10px}.ctl .mv{font-size:13px;font-weight:600;padding:0 12px;margin-left:auto;height:36px;border:1px solid #d9cfb8;background:#fff;border-radius:8px}.ctl .mv+.x{margin-left:0}</style><style>.seg{grid-column:1/-1;display:flex;gap:10px}.seg button{flex:1;font-weight:700;font-size:17px!important;border-radius:16px;padding:12px 8px}.seg button small{font-weight:500;opacity:.7;font-size:.85em}.seg button.on{background:var(--g2,#356456);color:#fff;border-color:transparent}</style></head>
 <body>
 <header><div class="w">
 <a class="back" href="./" id="bk">← Retour</a>
@@ -86,14 +86,18 @@ const SL=new URLSearchParams(location.search).get("e")||"",B=encodeURIComponent(
 fetch("editeurs.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(E=>{const x=E.find(e=>e.slug===SL);nom.textContent=x?x.nom:"Maison d'édition";if(x&&x.cat==="Bagatelle"){document.querySelector(".eyebrow").textContent="Dépôt de Bagatelle";document.querySelector("header .sub").textContent="Produits et quantités en stock."}document.title=nom.textContent+" – Stock dépôt de Colomiers"});
 const qh=b=>b.qte==null?`<div class="q unk">Quantité à confirmer</div>`:b.qte===0?`<div class="q ${TR?"out":"zero"}">${TR?"Rupture":"0 en stock"}</div>`:`<div class="q${b.qte<=SV?" low":""}">${b.qte} ${b.unite?b.unite+" en stock":"en stock"}</div>`;
 const LS=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}},SS=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
-const KD="del-"+SL,KQ="qte-"+SL;let RAW=[];
+const KD="del-"+SL,KQ="qte-"+SL,KP="cat-"+SL;let RAW=[];
 function counts(){nr.textContent=L.filter(b=>b.qte===0).length;nt.textContent=L.length;ns.textContent=L.filter(b=>(b.qte||0)>0).length;nq.textContent=L.reduce((a,b)=>a+(b.qte||0),0)}
 function bar(){if(V)return;const D=LS(KD,[]);let el=document.getElementById("dl");if(!el){el=document.createElement("p");el.id="dl";el.className="sub noprint";g.before(el)}
  el.innerHTML=D.length?`${D.length} supprimé${D.length>1?"s":""} sur cet appareil · <a href="#" id="rs">Restaurer</a> · <a href="#" id="cp">Copier la liste</a>`:"";
  const r=document.getElementById("rs");if(r)r.onclick=e=>{e.preventDefault();if(confirm("Restaurer les "+D.length+" livres supprimés ?")){SS(KD,[]);load()}};
  const c=document.getElementById("cp");if(c)c.onclick=e=>{e.preventDefault();const t=RAW.filter(b=>D.includes(b.n)).map(b=>b.n+" "+b.titre).join("\n");(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>alert("Liste copiée"),()=>prompt("Copie la liste :",t))}}
-function load(){const D=V?NL("x").map(Number):LS(KD,[]),Q=V?Object.fromEntries(NL("m").map(z=>z.split(":").map(Number))):LS(KQ,{});L=RAW.filter(b=>!D.includes(b.n)).map(b=>Q[b.n]!=null?{...b,qte:Q[b.n]}:b);
- TR=L.some(b=>(b.qte||0)>0);tr.hidden=!TR;nq.parentElement.hidden=L.some(b=>b.unite);counts();bar();draw()}
+function pbar(){if(V)return;const P=LS(KP,{}),k=Object.keys(P).filter(n=>RAW.some(b=>b.n==n));let el=document.getElementById("pl");if(!el){el=document.createElement("p");el.id="pl";el.className="sub noprint";g.before(el)}
+ el.innerHTML=k.length?`${k.length} livre${k.length>1?"s":""} déplacé${k.length>1?"s":""} sur cet appareil · <a href="#" id="rp">Tout remettre</a> · <a href="#" id="cc">Copier la liste</a>`:"";
+ const r=document.getElementById("rp");if(r)r.onclick=e=>{e.preventDefault();if(confirm("Remettre les "+k.length+" livres à leur place d'origine ?")){SS(KP,{});load()}};
+ const c=document.getElementById("cc");if(c)c.onclick=e=>{e.preventDefault();const t=RAW.filter(b=>k.includes(String(b.n))).map(b=>(P[b.n]==="J"?"→ Jeunesse : ":"→ Adulte : ")+b.n+" "+b.titre).join("\n");(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>alert("Liste copiée"),()=>prompt("Copie la liste :",t))}}
+function load(){const P=V?Object.fromEntries(NL("c").map(z=>z.split(":"))):LS(KP,{}),D=V?NL("x").map(Number):LS(KD,[]),Q=V?Object.fromEntries(NL("m").map(z=>z.split(":").map(Number))):LS(KQ,{});L=RAW.filter(b=>!D.includes(b.n)).map(b=>{const x=Q[b.n]!=null?{...b,qte:Q[b.n]}:b,c=P[b.n];return c?{...x,pub:c==="J"?"J":""}:x});
+ TR=L.some(b=>(b.qte||0)>0);tr.hidden=!TR;nq.parentElement.hidden=L.some(b=>b.unite);counts();bar();pbar();draw()}
 fetch(B+"livres.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():[]).catch(()=>[]).then(d=>{RAW=d.map(b=>b.cover&&!/^https?:/.test(b.cover)?{...b,cover:B+b.cover}:b);load()});
 function draw(){
  const q=norm(s.value.trim());let a=L.filter(b=>norm(b.titre).includes(q)&&(F==='all'||(F==='stock'?(b.qte||0)>0:b.qte===0)));document.querySelectorAll('.stat[data-f]').forEach(t=>t.classList.toggle('on',t.dataset.f===F));
@@ -106,7 +110,7 @@ function draw(){
  const card=b=>{
   const ph=`<div class="ph">${esc(b.titre)}</div>`;
   const img=!b.cover?ph:`<img loading="lazy" referrerpolicy="no-referrer" src="${b.cover}" alt="Couverture : ${esc(b.titre)}" onerror="this.parentNode.innerHTML=this.dataset.ph" data-ph="${esc(ph)}">`;
-  return `<article class="card" data-n="${b.n}"><div class="cv">${img}</div><div class="info"><div class="t">${esc(b.titre)}</div>${qh(b)}${b.note?`<div class="st">${esc(b.note)}</div>`:""}${ST(b)}<div class="ctl noprint"><button type="button" data-a="m" aria-label="Moins">−</button><input type="number" inputmode="numeric" min="0" value="${b.qte==null?"":b.qte}" aria-label="Quantité"><button type="button" data-a="p" aria-label="Plus">+</button><button type="button" class="x" data-a="d">Supprimer</button></div></div></article>`};
+  return `<article class="card" data-n="${b.n}"><div class="cv">${img}</div><div class="info"><div class="t">${esc(b.titre)}</div>${qh(b)}${b.note?`<div class="st">${esc(b.note)}</div>`:""}${ST(b)}<div class="ctl noprint"><button type="button" data-a="m" aria-label="Moins">−</button><input type="number" inputmode="numeric" min="0" value="${b.qte==null?"":b.qte}" aria-label="Quantité"><button type="button" data-a="p" aria-label="Plus">+</button><button type="button" class="mv" data-a="c">${b.pub==="J"?"→ Adulte":"→ Jeunesse"}</button><button type="button" class="x" data-a="d">Supprimer</button></div></div></article>`};
  const hasJ=a.some(b=>b.pub==='J'),hasA=a.some(b=>b.pub!=='J'),split=L.some(b=>b.pub==='J')&&L.some(b=>b.pub!=='J');
  if(split){const G=[['Adulte',a.filter(b=>b.pub!=='J')],['Jeunesse',a.filter(b=>b.pub==='J')]],cur=G.find(x=>x[0]===TAB&&x[1].length)||G.find(x=>x[1].length)||G[0];
   VIS=cur[1];g.innerHTML=`<div class="seg noprint">${G.map(([h,l])=>`<button type="button" data-t="${h}" class="${h===cur[0]?"on":""}">${h} <small>${l.length}</small></button>`).join("")}</div>`+cur[1].map(card).join("")}
@@ -118,7 +122,7 @@ Stats.load("").then(()=>{SV=Stats.seuil();mj.textContent=Stats.maj?Stats.fr(Stat
 pr.onclick=()=>print();
 {const mk=(t,c)=>{const b=document.createElement("button");b.textContent=t;b.className=pr.className;c.after(b);return b};
  const sh=mk("Partager",pr),sl=mk("Liste en texte",sh);
- const lnk=()=>V?location.href:(()=>{const D=LS(KD,[]),Q=LS(KQ,{}),m=Object.keys(Q).filter(n=>!D.includes(+n)&&RAW.some(b=>b.n==n)).map(n=>n+":"+Q[n]).join(",");return Stats.pageUrl(SL,{x:D.join(","),m})})();
+ const lnk=()=>V?location.href:(()=>{const D=LS(KD,[]),Q=LS(KQ,{}),m=Object.keys(Q).filter(n=>!D.includes(+n)&&RAW.some(b=>b.n==n)).map(n=>n+":"+Q[n]).join(","),PP=LS(KP,{}),c=Object.keys(PP).filter(n=>RAW.some(b=>b.n==n)).map(n=>n+":"+PP[n]).join(",");return Stats.pageUrl(SL,{x:D.join(","),m,c})})();
  sh.onclick=()=>{const t=document.querySelector("h1").textContent,d=Stats.maj?" (mis à jour le "+Stats.fr(Stats.maj).slice(0,5)+")":"",ex=nq.parentElement.hidden?"":" · "+nq.textContent+" exemplaires";
   Stats.share(t,"📚 "+t+" – "+document.querySelector(".eyebrow").textContent+"\n"+ns.textContent+" titres en stock"+ex+d,sh,lnk())};
  sl.onclick=()=>{const t=document.querySelector("h1").textContent,d=Stats.maj?" ("+Stats.fr(Stats.maj)+")":"";const A=L.filter(b=>(b.qte||0)>0).sort((a,b)=>((a.o??999)-(b.o??999))||a.titre.localeCompare(b.titre,"fr",{numeric:true})),Z=L.filter(b=>b.qte===0).sort((a,b)=>a.titre.localeCompare(b.titre,"fr",{numeric:true}));
@@ -132,6 +136,7 @@ function setQ(c,v){const n=+c.dataset.n,b=L.find(x=>x.n===n);if(!b)return;v=Math
 g.addEventListener("change",ev=>{const i=ev.target.closest(".ctl input");if(i)setQ(i.closest(".card"),i.value)});
 g.addEventListener("click",ev=>{const tb=ev.target.closest(".seg button");if(tb){TAB=tb.dataset.t;draw();return}const bt=ev.target.closest(".ctl button"),inp=ev.target.closest(".ctl input");if(inp)return;
  if(bt){const c=bt.closest(".card"),n=+c.dataset.n,b=L.find(x=>x.n===n),a=bt.dataset.a;
+  if(a==="c"){const P=LS(KP,{});P[n]=b.pub==="J"?"A":"J";SS(KP,P);const y=scrollY;load();scrollTo(0,y);return}
   if(a==="d"){if(confirm("Supprimer « "+b.titre+" » de cette liste ?")){const D=LS(KD,[]);D.push(n);SS(KD,D);L=L.filter(x=>x.n!==n);VIS=VIS.filter(x=>x.n!==n);c.remove();counts();bar()}}
   else setQ(c,(b.qte||0)+(a==="p"?1:-1));return}
  const c=ev.target.closest(".card");if(!c)return;
