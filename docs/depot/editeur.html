@@ -47,7 +47,7 @@ footer{max-width:1100px;margin:0 auto;padding:0 16px 30px;color:var(--muted);fon
 .sec{grid-column:1/-1;margin:18px 0 0;font-size:1.15rem;border-bottom:1px solid var(--line);padding-bottom:6px}.sec small{color:var(--muted);font-weight:400;font-size:.8em}
 .bar button{flex:0 0 auto}button{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;cursor:pointer}.q.out{background:var(--warn-soft);color:var(--warn)}.st{font-size:12px;color:var(--muted)}@media print{.bar,.back,.lb{display:none!important}body{background:#fff}.grid{grid-template-columns:repeat(5,1fr)}.card{break-inside:avoid}}
 </style>
-<style>.ro .ctl,.ro #dl{display:none!important}.ctl{display:flex;gap:6px;align-items:center;margin-top:8px;flex-wrap:wrap}.ctl button{min-width:38px;height:36px;border:1px solid #d9cfb8;background:#fff;border-radius:8px;font-size:18px}.ctl input{width:56px;height:36px;text-align:center;border:1px solid #d9cfb8;border-radius:8px;font-size:16px}.ctl .x{font-size:13px;color:#a33;margin-left:auto;padding:0 10px}</style></head>
+<style>.ro .ctl,.ro #dl{display:none!important}.ctl{display:flex;gap:6px;align-items:center;margin-top:8px;flex-wrap:wrap}.ctl button{min-width:38px;height:36px;border:1px solid #d9cfb8;background:#fff;border-radius:8px;font-size:18px}.ctl input{width:56px;height:36px;text-align:center;border:1px solid #d9cfb8;border-radius:8px;font-size:16px}.ctl .x{font-size:13px;color:#a33;margin-left:auto;padding:0 10px}</style><style>.seg{grid-column:1/-1;display:flex;gap:10px}.seg button{flex:1;font-weight:700;font-size:17px!important;border-radius:16px;padding:12px 8px}.seg button small{font-weight:500;opacity:.7;font-size:.85em}.seg button.on{background:var(--g2,#356456);color:#fff;border-color:transparent}</style></head>
 <body>
 <header><div class="w">
 <a class="back" href="./" id="bk">← Retour</a>
@@ -77,7 +77,7 @@ footer{max-width:1100px;margin:0 auto;padding:0 16px 30px;color:var(--muted);fon
 <script>
 const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const norm=s=>s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
-let L=[],VIS=[],TR=false,SV=3,F=new URLSearchParams(location.search).get('f')||'all';
+let TAB="Adulte",L=[],VIS=[],TR=false,SV=3,F=new URLSearchParams(location.search).get('f')||'all';
 const SLG=new URLSearchParams(location.search).get("e")||"";
 const QP=new URLSearchParams(location.search),V=QP.get("v")==="1";if(V)document.documentElement.classList.add("ro");
 const NL=k=>(QP.get(k)||"").split(",").filter(Boolean);
@@ -108,8 +108,9 @@ function draw(){
   const img=!b.cover?ph:`<img loading="lazy" referrerpolicy="no-referrer" src="${b.cover}" alt="Couverture : ${esc(b.titre)}" onerror="this.parentNode.innerHTML=this.dataset.ph" data-ph="${esc(ph)}">`;
   return `<article class="card" data-n="${b.n}"><div class="cv">${img}</div><div class="info"><div class="t">${esc(b.titre)}</div>${qh(b)}${b.note?`<div class="st">${esc(b.note)}</div>`:""}${ST(b)}<div class="ctl noprint"><button type="button" data-a="m" aria-label="Moins">−</button><input type="number" inputmode="numeric" min="0" value="${b.qte==null?"":b.qte}" aria-label="Quantité"><button type="button" data-a="p" aria-label="Plus">+</button><button type="button" class="x" data-a="d">Supprimer</button></div></div></article>`};
  const hasJ=a.some(b=>b.pub==='J'),hasA=a.some(b=>b.pub!=='J'),split=L.some(b=>b.pub==='J')&&L.some(b=>b.pub!=='J');
- const G=split?[['Adulte',a.filter(b=>b.pub!=='J')],['Jeunesse',a.filter(b=>b.pub==='J')]].filter(x=>x[1].length):[['',a]];
- VIS=[].concat(...G.map(x=>x[1]));g.innerHTML=G.map(([h,l])=>(h?`<h2 class="sec">${h} <small>${l.length}</small></h2>`:'')+l.map(card).join('')).join('');
+ if(split){const G=[['Adulte',a.filter(b=>b.pub!=='J')],['Jeunesse',a.filter(b=>b.pub==='J')]],cur=G.find(x=>x[0]===TAB&&x[1].length)||G.find(x=>x[1].length)||G[0];
+  VIS=cur[1];g.innerHTML=`<div class="seg noprint">${G.map(([h,l])=>`<button type="button" data-t="${h}" class="${h===cur[0]?"on":""}">${h} <small>${l.length}</small></button>`).join("")}</div>`+cur[1].map(card).join("")}
+ else{VIS=a;g.innerHTML=a.map(card).join("")}
  e.hidden=a.length>0}
 s.oninput=draw;o.onchange=draw;
 s.value=new URLSearchParams(location.search).get("q")||"";
@@ -129,7 +130,7 @@ const lb=document.getElementById("lb");
 function setQ(c,v){const n=+c.dataset.n,b=L.find(x=>x.n===n);if(!b)return;v=Math.max(0,Math.floor(+v)||0);b.qte=v;const Q=LS(KQ,{});Q[n]=v;SS(KQ,Q);
  c.querySelector(".q").outerHTML=qh(b);c.querySelector("input").value=v;counts()}
 g.addEventListener("change",ev=>{const i=ev.target.closest(".ctl input");if(i)setQ(i.closest(".card"),i.value)});
-g.addEventListener("click",ev=>{const bt=ev.target.closest(".ctl button"),inp=ev.target.closest(".ctl input");if(inp)return;
+g.addEventListener("click",ev=>{const tb=ev.target.closest(".seg button");if(tb){TAB=tb.dataset.t;draw();return}const bt=ev.target.closest(".ctl button"),inp=ev.target.closest(".ctl input");if(inp)return;
  if(bt){const c=bt.closest(".card"),n=+c.dataset.n,b=L.find(x=>x.n===n),a=bt.dataset.a;
   if(a==="d"){if(confirm("Supprimer « "+b.titre+" » de cette liste ?")){const D=LS(KD,[]);D.push(n);SS(KD,D);L=L.filter(x=>x.n!==n);VIS=VIS.filter(x=>x.n!==n);c.remove();counts();bar()}}
   else setQ(c,(b.qte||0)+(a==="p"?1:-1));return}

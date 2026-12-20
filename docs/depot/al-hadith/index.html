@@ -47,7 +47,7 @@ footer{max-width:1100px;margin:0 auto;padding:0 16px 30px;color:var(--muted);fon
 .sec{grid-column:1/-1;margin:18px 0 0;font-size:1.15rem;border-bottom:1px solid var(--line);padding-bottom:6px}.sec small{color:var(--muted);font-weight:400;font-size:.8em}
 .bar button{flex:0 0 auto}button{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;cursor:pointer}.q.out{background:var(--warn-soft);color:var(--warn)}.st{font-size:12px;color:var(--muted)}@media print{.bar,.back,.lb{display:none!important}body{background:#fff}.grid{grid-template-columns:repeat(5,1fr)}.card{break-inside:avoid}}
 </style>
-</head>
+<style>.seg{grid-column:1/-1;display:flex;gap:10px}.seg button{flex:1;font-weight:700;font-size:17px!important;border-radius:16px;padding:12px 8px}.seg button small{font-weight:500;opacity:.7;font-size:.85em}.seg button.on{background:var(--g2,#356456);color:#fff;border-color:transparent}</style></head>
 <body>
 <header><div class="w">
 <a class="back" href="../" id="bk">← Retour</a>
@@ -77,7 +77,7 @@ footer{max-width:1100px;margin:0 auto;padding:0 16px 30px;color:var(--muted);fon
 <script>
 const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const norm=s=>s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
-let L=[],VIS=[],TR=false,SV=3,F=new URLSearchParams(location.search).get('f')||'all';
+let TAB="Adulte",L=[],VIS=[],TR=false,SV=3,F=new URLSearchParams(location.search).get('f')||'all';
 const SLG="al-hadith";
 const ST=b=>{const x=Stats.of(SLG,b.n,b.qte);return x?`<div class="st">${esc(Stats.line(x))}</div>`:""};
 fetch("livres.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(d=>{L=d;
@@ -95,8 +95,9 @@ function draw(){
   const img=!b.cover?ph:`<img loading="lazy" referrerpolicy="no-referrer" src="${b.cover}" alt="Couverture : ${esc(b.titre)}" onerror="this.parentNode.innerHTML=this.dataset.ph" data-ph="${esc(ph)}">`;
   return `<article class="card"><div class="cv">${img}</div><div class="info"><div class="t">${esc(b.titre)}</div>${b.qte==null?`<div class="q unk">Quantité à confirmer</div>`:b.qte===0?`<div class="q ${TR?"out":"zero"}">${TR?"Rupture":"0 en stock"}</div>`:`<div class="q${b.qte<=SV?" low":""}">${b.qte} ${b.unite?b.unite+" en stock":"en stock"}</div>`}${b.note?`<div class="st">${esc(b.note)}</div>`:""}${ST(b)}</div></article>`};
  const hasJ=a.some(b=>b.pub==='J'),hasA=a.some(b=>b.pub!=='J'),split=L.some(b=>b.pub==='J')&&L.some(b=>b.pub!=='J');
- const G=split?[['Adulte',a.filter(b=>b.pub!=='J')],['Jeunesse',a.filter(b=>b.pub==='J')]].filter(x=>x[1].length):[['',a]];
- VIS=[].concat(...G.map(x=>x[1]));g.innerHTML=G.map(([h,l])=>(h?`<h2 class="sec">${h} <small>${l.length}</small></h2>`:'')+l.map(card).join('')).join('');
+ if(split){const G=[['Adulte',a.filter(b=>b.pub!=='J')],['Jeunesse',a.filter(b=>b.pub==='J')]],cur=G.find(x=>x[0]===TAB&&x[1].length)||G.find(x=>x[1].length)||G[0];
+  VIS=cur[1];g.innerHTML=`<div class="seg noprint">${G.map(([h,l])=>`<button type="button" data-t="${h}" class="${h===cur[0]?"on":""}">${h} <small>${l.length}</small></button>`).join("")}</div>`+cur[1].map(card).join("")}
+ else{VIS=a;g.innerHTML=a.map(card).join("")}
  e.hidden=a.length>0}
 s.oninput=draw;o.onchange=draw;
 s.value=new URLSearchParams(location.search).get("q")||"";
@@ -113,7 +114,7 @@ document.querySelectorAll('.stat[data-f]').forEach(t=>t.onclick=()=>{F=t.dataset
 ex.onclick=()=>{const r=[["Titre","Public","Quantité"]];L.slice().sort((a,b)=>a.titre.localeCompare(b.titre,"fr",{numeric:true})).forEach(b=>r.push([b.titre,b.pub==="J"?"Jeunesse":"Adulte",b.qte==null?"":b.qte]));
  const t="\ufeff"+r.map(x=>x.map(c=>'"'+String(c).replace(/"/g,'""')+'"').join(";")).join("\r\n");const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([t],{type:"text/csv;charset=utf-8"}));a.download=(SLG||"export")+".csv";a.click()};
 const lb=document.getElementById("lb");
-g.addEventListener("click",ev=>{const c=ev.target.closest(".card");if(!c)return;
+g.addEventListener("click",ev=>{const tb=ev.target.closest(".seg button");if(tb){TAB=tb.dataset.t;draw();return}const c=ev.target.closest(".card");if(!c)return;
  const i=[...g.querySelectorAll('.card')].indexOf(c),b=VIS[i];if(!b)return;
  const q=b.qte==null?"Quantité à confirmer":b.qte===0?"0 en stock":b.qte+" en stock";
  lb.innerHTML=(b.cover?`<img referrerpolicy="no-referrer" src="${esc(b.cover)}" alt="">`:`<div class="ph">${esc(b.titre)}</div>`)+`<p>${esc(b.titre)}<small>${q}</small></p>`;
