@@ -1,7 +1,7 @@
 [
  {
   "n": 1,
-  "titre": "Coran Al Tajwid - Juz Amma : arabe français phonétique",
+  "titre": "Juz Amma 17x24 - arabe français phonétique - souple - Hafs",
   "qte": 0,
   "cover": "covers/u03.jpg"
  },
@@ -13,7 +13,7 @@
  },
  {
   "n": 3,
-  "titre": "Juz Tabarak",
+  "titre": "Juz Tabarak 17x24 - arabe - Hafs",
   "qte": 0,
   "cover": "covers/u04.jpg"
  },
@@ -43,7 +43,7 @@
  },
  {
   "n": 8,
-  "titre": "Coran tajwid - roubou Yassin - Hafs",
+  "titre": "Rubu' (quart) Yassine 17x24 - arabe - Hafs",
   "qte": 0,
   "cover": "covers/u06.jpg"
  },
@@ -140,7 +140,7 @@
  },
  {
   "n": 24,
-  "titre": "Juz Amma – Hafs",
+  "titre": "Juz Amma 17x24 - arabe - souple - Hafs",
   "qte": 0,
   "cover": "covers/u01.jpg"
  },
@@ -158,19 +158,19 @@
  },
  {
   "n": 27,
-  "titre": "Coran tajwid - Juz Qad Sami' - Hafs",
+  "titre": "Juz Qad Sami' 17x24 - arabe - Hafs",
   "qte": 0,
   "cover": "covers/u05.jpg"
  },
  {
   "n": 28,
-  "titre": "Sourate Al Baqara avec Tajwid - grosse écriture (Al-Mousse')",
+  "titre": "Sourate Al Baqara 17x24 - arabe - Hafs - grande écriture",
   "qte": 0,
   "cover": "covers/u07.jpg"
  },
  {
   "n": 29,
-  "titre": "Sourate Al Baqara avec Tajwid - écriture simple (Al-Wadih)",
+  "titre": "Sourate Al Baqara 17x24 - arabe - Hafs - écriture normale",
   "qte": 0,
   "cover": "covers/u08.jpg"
  },
