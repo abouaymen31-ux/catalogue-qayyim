@@ -670,7 +670,9 @@
   "n": 113,
   "titre": "Histoire des prophètes racontées par Le Coran - T4 - Youssouf",
   "qte": 0,
-  "cover": "covers/s698361.jpg"
+  "cover": "covers/s698361.jpg",
+  "serie": "histoires des prophetes racontees par le coran",
+  "pub": "J"
  },
  {
   "n": 114,
@@ -893,9 +895,9 @@
  },
  {
   "n": 154,
-  "titre": "Les 5 piliers de l'Islam - livre de puzzle magnétique",
+  "titre": "Les cinq piliers de l'islam",
   "qte": 5,
-  "cover": "covers/s704619.jpg",
+  "cover": "covers/154.jpg",
   "pub": "J"
  },
  {
@@ -1017,7 +1019,7 @@
   "n": 178,
   "titre": "J'apprends à faire ma prière (Pour garçon)",
   "qte": 3,
-  "cover": null,
+  "cover": "covers/178.jpg",
   "unite": "cartons"
  },
  {

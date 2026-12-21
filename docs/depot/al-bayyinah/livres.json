@@ -702,7 +702,7 @@
  },
  {
   "n": 117,
-  "titre": "Ce qui se vit ici-bas n'y reste pas - Hafida Aglaw",
+  "titre": "Ce qui se vit là-bas n'y reste pas - Hafida Aglaw",
   "qte": 0,
   "cover": "covers/117.jpg"
  },
@@ -1164,5 +1164,11 @@
   "titre": "Abrégé de l'authentique d'Al-Boukhari",
   "qte": 0,
   "cover": null
+ },
+ {
+  "n": 240,
+  "titre": "L'Islam, le message suprême - ses sources, ses finalités, ce à quoi il appelle - Vincent Souleymane",
+  "qte": 0,
+  "cover": "covers/240.jpg"
  }
 ]
