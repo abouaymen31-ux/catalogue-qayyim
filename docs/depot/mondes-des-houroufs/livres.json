@@ -87,5 +87,19 @@
   "qte": 0,
   "cover": "covers/013.jpg",
   "pub": "J"
+ },
+ {
+  "n": 14,
+  "titre": "Jeu de 7 familles houroufs",
+  "qte": 0,
+  "cover": "covers/014.jpg",
+  "pub": "J"
+ },
+ {
+  "n": 15,
+  "titre": "Les houroufs en boite",
+  "qte": 0,
+  "cover": "covers/015.jpg",
+  "pub": "J"
  }
 ]

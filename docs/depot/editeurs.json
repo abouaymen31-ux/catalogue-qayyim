@@ -601,7 +601,7 @@
  },
  {
   "slug": "mondes-des-houroufs",
-  "nom": "Mondes des Houroufs",
+  "nom": "Le Monde des Houroufs",
   "rempli": true,
   "cat": "Livres"
  },
@@ -834,12 +834,6 @@
  {
   "slug": "learning-roots",
   "nom": "Learning Roots",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "editions-nour",
-  "nom": "Éditions Nour",
   "rempli": true,
   "cat": "Livres"
  },
@@ -1660,12 +1654,6 @@
  {
   "slug": "soeurise",
   "nom": "Soeurise",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "sonia-tireche",
-  "nom": "Le Monde des Houroufs",
   "rempli": true,
   "cat": "Livres"
  },
