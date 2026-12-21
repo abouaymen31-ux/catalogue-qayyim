@@ -601,7 +601,7 @@
  },
  {
   "slug": "mondes-des-houroufs",
-  "nom": "Mondes des Houroufs",
+  "nom": "Le Monde des Houroufs",
   "rempli": true,
   "cat": "Livres"
  },
@@ -1660,12 +1660,6 @@
  {
   "slug": "soeurise",
   "nom": "Soeurise",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "sonia-tireche",
-  "nom": "Le Monde des Houroufs",
   "rempli": true,
   "cat": "Livres"
  },
