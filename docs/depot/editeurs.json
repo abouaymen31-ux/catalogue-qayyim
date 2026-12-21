@@ -838,12 +838,6 @@
   "cat": "Livres"
  },
  {
-  "slug": "editions-nour",
-  "nom": "Éditions Nour",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
   "slug": "al-hilal",
   "nom": "Al-Hilal",
   "rempli": true,
