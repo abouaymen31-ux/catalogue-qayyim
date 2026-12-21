@@ -819,7 +819,11 @@
   "slug": "dar-al-maarifa",
   "nom": "Dar Al Maarifa",
   "rempli": true,
-  "cat": "Livres"
+  "cat": "Livres",
+  "onglets": [
+   "Souple",
+   "Dur"
+  ]
  },
  {
   "slug": "tk-edition",
@@ -1515,7 +1519,11 @@
   "slug": "maarefah",
   "nom": "Maarefah",
   "rempli": true,
-  "cat": "Livres"
+  "cat": "Livres",
+  "onglets": [
+   "Souple",
+   "Dur"
+  ]
  },
  {
   "slug": "maison-du-planner",

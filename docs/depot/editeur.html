@@ -77,13 +77,13 @@ footer{max-width:1100px;margin:0 auto;padding:0 16px 30px;color:var(--muted);fon
 <script>
 const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const norm=s=>s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
-let TAB="Adulte",L=[],VIS=[],TR=false,SV=3,F=new URLSearchParams(location.search).get('f')||'all';
+let TL=["Adulte","Jeunesse"],ONG=false,TAB="Adulte",L=[],VIS=[],TR=false,SV=3,F=new URLSearchParams(location.search).get('f')||'all';
 const SLG=new URLSearchParams(location.search).get("e")||"";
 const QP=new URLSearchParams(location.search),V=QP.get("v")==="1";if(V)document.documentElement.classList.add("ro");
 const NL=k=>(QP.get(k)||"").split(",").filter(Boolean);
 const ST=b=>{const x=Stats.of(SLG,b.n,b.qte);return x?`<div class="st">${esc(Stats.line(x))}</div>`:""};
 const SL=new URLSearchParams(location.search).get("e")||"",B=encodeURIComponent(SL)+"/";
-fetch("editeurs.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(E=>{const x=E.find(e=>e.slug===SL);nom.textContent=x?x.nom:"Maison d'édition";if(x&&x.cat==="Bagatelle"){document.querySelector(".eyebrow").textContent="Dépôt de Bagatelle";document.querySelector("header .sub").textContent="Produits et quantités en stock."}document.title=nom.textContent+" – Stock dépôt de Colomiers"});
+fetch("editeurs.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(E=>{const x=E.find(e=>e.slug===SL);nom.textContent=x?x.nom:"Maison d'édition";if(x&&Array.isArray(x.onglets)&&x.onglets.length===2){TL=x.onglets;ONG=true;TAB=TL[0];draw()}if(x&&x.cat==="Bagatelle"){document.querySelector(".eyebrow").textContent="Dépôt de Bagatelle";document.querySelector("header .sub").textContent="Produits et quantités en stock."}document.title=nom.textContent+" – Stock dépôt de Colomiers"});
 const qh=b=>b.qte==null?`<div class="q unk">Quantité à confirmer</div>`:b.qte===0?`<div class="q ${TR?"out":"zero"}">${TR?"Rupture":"0 en stock"}</div>`:`<div class="q${b.qte<=SV?" low":""}">${b.qte} ${b.unite?b.unite+" en stock":"en stock"}</div>`;
 const LS=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}},SS=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
 const KD="del-"+SL,KQ="qte-"+SL,KP="cat-"+SL;let RAW=[];
@@ -95,7 +95,7 @@ function bar(){if(V)return;const D=LS(KD,[]);let el=document.getElementById("dl"
 function pbar(){if(V)return;const P=LS(KP,{}),k=Object.keys(P).filter(n=>RAW.some(b=>b.n==n));let el=document.getElementById("pl");if(!el){el=document.createElement("p");el.id="pl";el.className="sub noprint";g.before(el)}
  el.innerHTML=k.length?`${k.length} livre${k.length>1?"s":""} déplacé${k.length>1?"s":""} sur cet appareil · <a href="#" id="rp">Tout remettre</a> · <a href="#" id="cc">Copier la liste</a>`:"";
  const r=document.getElementById("rp");if(r)r.onclick=e=>{e.preventDefault();if(confirm("Remettre les "+k.length+" livres à leur place d'origine ?")){SS(KP,{});load()}};
- const c=document.getElementById("cc");if(c)c.onclick=e=>{e.preventDefault();const t=RAW.filter(b=>k.includes(String(b.n))).map(b=>(P[b.n]==="J"?"→ Jeunesse : ":"→ Adulte : ")+b.n+" "+b.titre).join("\n");(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>alert("Liste copiée"),()=>prompt("Copie la liste :",t))}}
+ const c=document.getElementById("cc");if(c)c.onclick=e=>{e.preventDefault();const t=RAW.filter(b=>k.includes(String(b.n))).map(b=>(P[b.n]==="J"?"→ "+TL[1]+" : ":"→ "+TL[0]+" : ")+b.n+" "+b.titre).join("\n");(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>alert("Liste copiée"),()=>prompt("Copie la liste :",t))}}
 function load(){const P=V?Object.fromEntries(NL("c").map(z=>z.split(":"))):LS(KP,{}),D=V?NL("x").map(Number):LS(KD,[]),Q=V?Object.fromEntries(NL("m").map(z=>z.split(":").map(Number))):LS(KQ,{});L=RAW.filter(b=>!D.includes(b.n)).map(b=>{const x=Q[b.n]!=null?{...b,qte:Q[b.n]}:b,c=P[b.n];return c?{...x,pub:c==="J"?"J":""}:x});
  TR=L.some(b=>(b.qte||0)>0);tr.hidden=!TR;nq.parentElement.hidden=L.some(b=>b.unite);counts();bar();pbar();draw()}
 fetch(B+"livres.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():[]).catch(()=>[]).then(d=>{RAW=d.map(b=>b.cover&&!/^https?:/.test(b.cover)?{...b,cover:B+b.cover}:b);load()});
@@ -110,9 +110,9 @@ function draw(){
  const card=b=>{
   const ph=`<div class="ph">${esc(b.titre)}</div>`;
   const img=!b.cover?ph:`<img loading="lazy" referrerpolicy="no-referrer" src="${b.cover}" alt="Couverture : ${esc(b.titre)}" onerror="this.parentNode.innerHTML=this.dataset.ph" data-ph="${esc(ph)}">`;
-  return `<article class="card" data-n="${b.n}"><div class="cv">${img}</div><div class="info"><div class="t">${esc(b.titre)}</div>${qh(b)}${b.note?`<div class="st">${esc(b.note)}</div>`:""}${ST(b)}<div class="ctl noprint"><button type="button" data-a="m" aria-label="Moins">−</button><input type="number" inputmode="numeric" min="0" value="${b.qte==null?"":b.qte}" aria-label="Quantité"><button type="button" data-a="p" aria-label="Plus">+</button><button type="button" class="mv" data-a="c">${b.pub==="J"?"→ Adulte":"→ Jeunesse"}</button><button type="button" class="x" data-a="d">Supprimer</button></div></div></article>`};
- const hasJ=a.some(b=>b.pub==='J'),hasA=a.some(b=>b.pub!=='J'),split=L.some(b=>b.pub==='J')&&L.some(b=>b.pub!=='J');
- if(split){const G=[['Adulte',a.filter(b=>b.pub!=='J')],['Jeunesse',a.filter(b=>b.pub==='J')]],cur=G.find(x=>x[0]===TAB&&x[1].length)||G.find(x=>x[1].length)||G[0];
+  return `<article class="card" data-n="${b.n}"><div class="cv">${img}</div><div class="info"><div class="t">${esc(b.titre)}</div>${qh(b)}${b.note?`<div class="st">${esc(b.note)}</div>`:""}${ST(b)}<div class="ctl noprint"><button type="button" data-a="m" aria-label="Moins">−</button><input type="number" inputmode="numeric" min="0" value="${b.qte==null?"":b.qte}" aria-label="Quantité"><button type="button" data-a="p" aria-label="Plus">+</button><button type="button" class="mv" data-a="c">${b.pub==="J"?"→ "+TL[0]:"→ "+TL[1]}</button><button type="button" class="x" data-a="d">Supprimer</button></div></div></article>`};
+ const hasJ=a.some(b=>b.pub==='J'),hasA=a.some(b=>b.pub!=='J'),split=ONG||(L.some(b=>b.pub==='J')&&L.some(b=>b.pub!=='J'));
+ if(split){const G=[[TL[0],a.filter(b=>b.pub!=='J')],[TL[1],a.filter(b=>b.pub==='J')]],cur=G.find(x=>x[0]===TAB&&(ONG||x[1].length))||G.find(x=>x[1].length)||G[0];
   VIS=cur[1];g.innerHTML=`<div class="seg noprint">${G.map(([h,l])=>`<button type="button" data-t="${h}" class="${h===cur[0]?"on":""}">${h} <small>${l.length}</small></button>`).join("")}</div>`+cur[1].map(card).join("")}
  else{VIS=a;g.innerHTML=a.map(card).join("")}
  e.hidden=a.length>0}
@@ -128,7 +128,7 @@ pr.onclick=()=>print();
  sl.onclick=()=>{const t=document.querySelector("h1").textContent,d=Stats.maj?" ("+Stats.fr(Stats.maj)+")":"";const A=L.filter(b=>(b.qte||0)>0).sort((a,b)=>((a.o??999)-(b.o??999))||Stats.az(a.titre,b.titre)),Z=L.filter(b=>b.qte===0).sort((a,b)=>Stats.az(a.titre,b.titre));
   const f=b=>"- "+b.titre+" : "+b.qte+(b.unite?" "+b.unite:"");let x=t+d+"\n\nEN STOCK\n"+(A.map(f).join("\n")||"-");if(Z.length)x+="\n\nRUPTURES\n"+Z.map(b=>"- "+b.titre).join("\n");Stats.share(t,x,sl,lnk())}}
 document.querySelectorAll('.stat[data-f]').forEach(t=>t.onclick=()=>{F=t.dataset.f;draw();g.scrollIntoView({behavior:'smooth'})});
-ex.onclick=()=>{const r=[["Titre","Public","Quantité"]];L.slice().sort((a,b)=>Stats.az(a.titre,b.titre)).forEach(b=>r.push([b.titre,b.pub==="J"?"Jeunesse":"Adulte",b.qte==null?"":b.qte]));
+ex.onclick=()=>{const r=[["Titre",ONG?"Type":"Public","Quantité"]];L.slice().sort((a,b)=>Stats.az(a.titre,b.titre)).forEach(b=>r.push([b.titre,b.pub==="J"?TL[1]:TL[0],b.qte==null?"":b.qte]));
  const t="\ufeff"+r.map(x=>x.map(c=>'"'+String(c).replace(/"/g,'""')+'"').join(";")).join("\r\n");const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([t],{type:"text/csv;charset=utf-8"}));a.download=(SLG||"export")+".csv";a.click()};
 const lb=document.getElementById("lb");
 function setQ(c,v){const n=+c.dataset.n,b=L.find(x=>x.n===n);if(!b)return;v=Math.max(0,Math.floor(+v)||0);b.qte=v;const Q=LS(KQ,{});Q[n]=v;SS(KQ,Q);
