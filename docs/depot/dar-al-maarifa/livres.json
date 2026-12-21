@@ -2,8 +2,9 @@
  {
   "n": 1,
   "titre": "Juz Amma 17x24 - arabe français phonétique - souple - Hafs",
-  "qte": 0,
-  "cover": "covers/u03.jpg"
+  "qte": 10,
+  "cover": "covers/u03.jpg",
+  "unite": "cartons de 60"
  },
  {
   "n": 2,
@@ -14,7 +15,7 @@
  {
   "n": 3,
   "titre": "Juz Tabarak 17x24 - arabe - Hafs",
-  "qte": 0,
+  "qte": 300,
   "cover": "covers/u04.jpg"
  },
  {
@@ -38,14 +39,15 @@
  {
   "n": 7,
   "titre": "Coran Al-Tajwid : Chapitre 'Amma en arabe et son sens rapproché en français",
-  "qte": 0,
+  "qte": 14,
   "cover": "covers/u10.jpg"
  },
  {
   "n": 8,
   "titre": "Rubu' (quart) Yassine 17x24 - arabe - Hafs",
-  "qte": 0,
-  "cover": "covers/u06.jpg"
+  "qte": 12,
+  "cover": "covers/u06.jpg",
+  "unite": "cartons de 15"
  },
  {
   "n": 9,
@@ -92,7 +94,7 @@
  {
   "n": 16,
   "titre": "Coran tajwid warch - arabe 17x24",
-  "qte": 0,
+  "qte": 52,
   "cover": "covers/016.jpg"
  },
  {
@@ -104,7 +106,7 @@
  {
   "n": 18,
   "titre": "Coran Al Tajwid arabe français phonétique - rigide - Traduction Muhammad Hamidullah - 17x24 cm",
-  "qte": 0,
+  "qte": 44,
   "cover": "covers/018.jpg",
   "pub": "J"
  },
@@ -141,8 +143,9 @@
  {
   "n": 24,
   "titre": "Juz Amma 17x24 - arabe - souple - Hafs",
-  "qte": 0,
-  "cover": "covers/u01.jpg"
+  "qte": 5,
+  "cover": "covers/u01.jpg",
+  "unite": "cartons de 45"
  },
  {
   "n": 25,
@@ -153,13 +156,13 @@
  {
   "n": 26,
   "titre": "Coran tajwid - roubou Yassin - arabe français avec transversion",
-  "qte": 0,
+  "qte": 4,
   "cover": "covers/u02.jpg"
  },
  {
   "n": 27,
   "titre": "Juz Qad Sami' 17x24 - arabe - Hafs",
-  "qte": 0,
+  "qte": 110,
   "cover": "covers/u05.jpg"
  },
  {
@@ -177,7 +180,7 @@
  {
   "n": 30,
   "titre": "Coran Al-Tajwid : Chapitre Tabarak en arabe et son sens rapproché en français",
-  "qte": 0,
+  "qte": 15,
   "cover": "covers/u09.jpg"
  },
  {
@@ -202,6 +205,102 @@
   "n": 34,
   "titre": "Tradition et identité",
   "qte": 0,
+  "cover": null
+ },
+ {
+  "n": 35,
+  "titre": "Coran tajwid 35x25 - Warch - très grand",
+  "qte": 8,
+  "cover": null
+ },
+ {
+  "n": 36,
+  "titre": "Coran tajwid 35x25 - Hafs - très grand",
+  "qte": 12,
+  "cover": null
+ },
+ {
+  "n": 37,
+  "titre": "Coran tajwid 25x17 - Hafs - grand",
+  "qte": 41,
+  "cover": null
+ },
+ {
+  "n": 38,
+  "titre": "Coran tajwid 21x14 - Warch - moyen",
+  "qte": 32,
+  "cover": null
+ },
+ {
+  "n": 39,
+  "titre": "Coran tajwid 21x14 - Hafs - moyen",
+  "qte": 96,
+  "cover": null
+ },
+ {
+  "n": 40,
+  "titre": "Coran tajwid 17x12 - Hafs - petit",
+  "qte": 0,
+  "cover": null
+ },
+ {
+  "n": 41,
+  "titre": "Coran tajwid 14x10 - Hafs - très petit",
+  "qte": 86,
+  "cover": null
+ },
+ {
+  "n": 42,
+  "titre": "Coran tajwid 25x17 - français arabe",
+  "qte": 36,
+  "cover": null
+ },
+ {
+  "n": 43,
+  "titre": "Coran arabe simple - Warch - très grand",
+  "qte": 10,
+  "cover": null
+ },
+ {
+  "n": 44,
+  "titre": "Coran arabe simple - Hafs - très grand",
+  "qte": null,
+  "cover": null
+ },
+ {
+  "n": 45,
+  "titre": "Coran arabe simple - Warch - grand",
+  "qte": null,
+  "cover": null
+ },
+ {
+  "n": 46,
+  "titre": "Coran arabe simple - Hafs - grand",
+  "qte": null,
+  "cover": null
+ },
+ {
+  "n": 47,
+  "titre": "Coran arabe simple - Warch - moyen",
+  "qte": 4,
+  "cover": null
+ },
+ {
+  "n": 48,
+  "titre": "Coran arabe simple - Hafs - moyen",
+  "qte": null,
+  "cover": null
+ },
+ {
+  "n": 49,
+  "titre": "Coran arabe simple - Warch - petit (même que ceux à 14,90 €)",
+  "qte": 0,
+  "cover": null
+ },
+ {
+  "n": 50,
+  "titre": "Coran arabe simple - Hafs - petit",
+  "qte": 10,
   "cover": null
  }
 ]
