@@ -842,7 +842,7 @@
   "n": 141,
   "titre": "50 questions & réponses concernant la croyance",
   "qte": 0,
-  "cover": null
+  "cover": "covers/c141.jpg"
  },
  {
   "n": 142,
@@ -1142,21 +1142,28 @@
   "n": 236,
   "titre": "La citadelle du musulman - Rose",
   "qte": 40,
-  "cover": null,
+  "cover": "covers/c236.jpg",
   "serie": "La citadelle du musulman - couleurs"
  },
  {
   "n": 237,
   "titre": "La citadelle du musulman - Bleu",
   "qte": 70,
-  "cover": null,
+  "cover": "covers/c237.jpg",
   "serie": "La citadelle du musulman - couleurs"
  },
  {
   "n": 238,
   "titre": "La citadelle du musulman - Blanc",
   "qte": 50,
-  "cover": null,
+  "cover": "covers/c238.jpg",
+  "serie": "La citadelle du musulman - couleurs"
+ },
+ {
+  "n": 241,
+  "titre": "La citadelle du musulman - Noir",
+  "qte": 0,
+  "cover": "covers/c241.jpg",
   "serie": "La citadelle du musulman - couleurs"
  },
  {
