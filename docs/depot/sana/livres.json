@@ -3,7 +3,7 @@
   "n": 1,
   "titre": "Les quarante hadiths de L'Imam An-Nawawi 1233-1277 (arabes et traduit en français)",
   "qte": 0,
-  "cover": "covers/001.jpg"
+  "cover": "covers/s699171.jpg"
  },
  {
   "n": 2,
@@ -141,14 +141,7 @@
   "n": 22,
   "titre": "Le Tajwid simplifié (Cahier d'exercices) - Niveau 1 & 2 - Farid Ouyalize",
   "qte": 14,
-  "cover": "covers/022.jpg"
- },
- {
-  "n": 23,
-  "titre": "La Clef du Paradis - Je découvre la Foi et le Tawhid en 13 étapes",
-  "qte": 0,
-  "cover": "covers/023.jpg",
-  "pub": "J"
+  "cover": "covers/s686064.jpg"
  },
  {
   "n": 24,
@@ -535,7 +528,7 @@
   "n": 84,
   "titre": "Le Coran - traduit et annoté par Abdallah Penot - couv daim cartonné - gris",
   "qte": 0,
-  "cover": "covers/084.jpg"
+  "cover": "covers/s710116.jpg"
  },
  {
   "n": 85,
@@ -548,12 +541,6 @@
   "titre": "Le Coran - traduit et annoté par Abdallah Penot - couv daim cartonné - turquoise",
   "qte": 0,
   "cover": "covers/086.jpg"
- },
- {
-  "n": 87,
-  "titre": "Le Coran - Traduit par Abdallah Penot - couverture daim souple - Turquoise (2)",
-  "qte": 0,
-  "cover": "covers/087.jpg"
  },
  {
   "n": 88,
@@ -649,12 +636,6 @@
   "cover": "covers/s684369.jpg"
  },
  {
-  "n": 104,
-  "titre": "At-tajwid al-moussawar",
-  "qte": 0,
-  "cover": "covers/s675129.jpg"
- },
- {
   "n": 105,
   "titre": "At-tajwid al-moussawar (version français -arabe) en 2 volumes + cd-rom arabe",
   "qte": 0,
@@ -665,21 +646,6 @@
   "titre": "Chapitre 'amma en arabe - et son sens rapproché en français",
   "qte": 0,
   "cover": "covers/s700795.jpg"
- },
- {
-  "n": 113,
-  "titre": "Histoire des prophètes racontées par Le Coran - T4 - Youssouf",
-  "qte": 0,
-  "cover": "covers/s698361.jpg",
-  "serie": "histoires des prophetes racontees par le coran",
-  "pub": "J"
- },
- {
-  "n": 114,
-  "titre": "Histoires Des Prophètes Racontées Par Le Coran - T9 - Muhammad - Le bien-aimé d'Allah",
-  "qte": 0,
-  "cover": "covers/s698025.jpg",
-  "pub": "J"
  },
  {
   "n": 115,
@@ -776,9 +742,10 @@
  },
  {
   "n": 132,
-  "titre": "La clef du paradis",
+  "titre": "La Clef du Paradis - Je découvre la Foi et le Tawhid en 13 étapes",
   "qte": 20,
-  "cover": "covers/s687520.jpg"
+  "cover": "covers/s687520.jpg",
+  "pub": "J"
  },
  {
   "n": 133,
@@ -839,12 +806,6 @@
   "cover": "covers/s706709.jpg"
  },
  {
-  "n": 143,
-  "titre": "Le Coran - Traduit et annoté par Abdallah Penot - Gris - Français / Arabe",
-  "qte": 0,
-  "cover": "covers/s710116.jpg"
- },
- {
   "n": 144,
   "titre": "Le guide des oeuvres pieuses",
   "qte": 0,
@@ -885,13 +846,6 @@
   "titre": "Le Siwak, solution naturelle pour une hygiène bucco-dentaire",
   "qte": 0,
   "cover": "covers/s683651.jpg"
- },
- {
-  "n": 152,
-  "titre": "Le Tajwid - T1 - Expliqué aux enfants",
-  "qte": 0,
-  "cover": "covers/s686063.jpg",
-  "pub": "J"
  },
  {
   "n": 154,
@@ -936,12 +890,6 @@
   "serie": "petit hicham"
  },
  {
-  "n": 161,
-  "titre": "Les quarante hadiths",
-  "qte": 0,
-  "cover": "covers/s699171.jpg"
- },
- {
   "n": 165,
   "titre": "Les secrets de la prière",
   "qte": 0,
@@ -971,12 +919,6 @@
   "titre": "Sourate al kahf du noble Coran rose/ violet (poche)",
   "qte": 0,
   "cover": "covers/s705155.jpg"
- },
- {
-  "n": 171,
-  "titre": "Tajwid simplifié - Cahier d'exercices - Lecture Hafs",
-  "qte": 0,
-  "cover": "covers/s686064.jpg"
  },
  {
   "n": 172,

@@ -3,7 +3,7 @@
   "n": 1,
   "titre": "Extraits de la vie des compagnons - volume 1",
   "qte": 2,
-  "cover": "covers/001.jpg"
+  "cover": "covers/s701139.jpg"
  },
  {
   "n": 2,
@@ -58,7 +58,7 @@
   "n": 10,
   "titre": "Le Bon Comportement - Mohammed Said Raslan",
   "qte": 0,
-  "cover": "covers/010.jpg"
+  "cover": "covers/s701157.jpg"
  },
  {
   "n": 11,
@@ -70,20 +70,20 @@
   "n": 12,
   "titre": "L'importance de la parole en Islam - Cheikh Raslan",
   "qte": 2,
-  "cover": "covers/012.jpg"
+  "cover": "covers/s702145.jpg"
  },
  {
   "n": 13,
   "titre": "L’éducation des enfants - cheikh Raslan",
   "qte": 26,
-  "cover": "covers/013.jpg",
+  "cover": "covers/s701150.jpg",
   "pub": "J"
  },
  {
   "n": 14,
   "titre": "La responsabilité sociale et humaine du musulman – Cheikh Raslan",
   "qte": 0,
-  "cover": "covers/014.jpg"
+  "cover": "covers/s702572.jpg"
  },
  {
   "n": 15,
@@ -95,7 +95,7 @@
   "n": 16,
   "titre": "L’épreuve du bien et du mal – Cheikh Raslan",
   "qte": 0,
-  "cover": "covers/016.jpg"
+  "cover": "covers/s701889.jpg"
  },
  {
   "n": 17,
@@ -107,13 +107,13 @@
   "n": 18,
   "titre": "L’attestation de foi et les annulatifs de l’islam – Cheikh Raslan",
   "qte": 0,
-  "cover": "covers/018.jpg"
+  "cover": "covers/s704322.jpg"
  },
  {
   "n": 19,
   "titre": "Ne t'afflige pas - Cheikh Raslan",
   "qte": 0,
-  "cover": "covers/019.jpg"
+  "cover": "covers/s704323.jpg"
  },
  {
   "n": 20,
@@ -125,7 +125,7 @@
   "n": 21,
   "titre": "La pudeur - Cheikh Raslan",
   "qte": 0,
-  "cover": "covers/021.jpg"
+  "cover": "covers/s704325.jpg"
  },
  {
   "n": 22,
@@ -137,7 +137,7 @@
   "n": 23,
   "titre": "La valeur de la sounnah en islam (vol 2) - Cheikh Raslan",
   "qte": 0,
-  "cover": "covers/023.jpg"
+  "cover": "covers/s705113.jpg"
  },
  {
   "n": 24,
@@ -149,7 +149,7 @@
   "n": 25,
   "titre": "Bienfaisance envers les parents en islam - Cheikh Raslan",
   "qte": 0,
-  "cover": "covers/025.jpg"
+  "cover": "covers/s705859.jpg"
  },
  {
   "n": 26,
@@ -197,7 +197,7 @@
   "n": 33,
   "titre": "La citadelle du musulman (Arabe / Français) - Bleu",
   "qte": 0,
-  "cover": "covers/033.jpg"
+  "cover": "covers/s704318.jpg"
  },
  {
   "n": 34,
@@ -246,13 +246,13 @@
   "n": 41,
   "titre": "Biographie des 4 Califes - volume 1 Abu Bakr – Imam Jalâl Ad-Dîn As-Suyûtî",
   "qte": 0,
-  "cover": "covers/041.jpg"
+  "cover": "covers/s707455.jpg"
  },
  {
   "n": 42,
   "titre": "Biographie des 4 Califes - volume 2 Umar, Uthman et Ali – Imam Jalâl Ad-Dîn As-Suyûtî",
   "qte": 0,
-  "cover": "covers/042.jpg"
+  "cover": "covers/s707450.jpg"
  },
  {
   "n": 43,
@@ -327,100 +327,16 @@
   "cover": "covers/054.jpg"
  },
  {
-  "n": 57,
-  "titre": "Biographie des 4 califes - Abou bakr as siddiq",
-  "qte": 0,
-  "cover": "covers/s707455.jpg"
- },
- {
-  "n": 58,
-  "titre": "Biographie des 4 califes - T2 - Umar, Uthman & Ali",
-  "qte": 0,
-  "cover": "covers/s707450.jpg"
- },
- {
-  "n": 60,
-  "titre": "Extraits de la vie des compagnons",
-  "qte": 0,
-  "cover": "covers/s701139.jpg"
- },
- {
-  "n": 62,
-  "titre": "L'attestation de foi et les annulatifs de l'Islam - bilingue (français/ arabe)",
-  "qte": 0,
-  "cover": "covers/s704322.jpg"
- },
- {
-  "n": 64,
-  "titre": "L'importance de la parole en Islam - bilingue (français/ arabe)",
-  "qte": 0,
-  "cover": "covers/s702145.jpg"
- },
- {
-  "n": 68,
-  "titre": "L'éducation des enfants selon la méthodologie prophétique et leurs droits en Islam",
-  "qte": 0,
-  "cover": "covers/s701150.jpg"
- },
- {
-  "n": 69,
-  "titre": "L'épreuve du bien et du mal - bilingue (français/ arabe)",
-  "qte": 0,
-  "cover": "covers/s701889.jpg"
- },
- {
-  "n": 70,
-  "titre": "La bienfaisance envers les parents et les personnes âgées",
-  "qte": 0,
-  "cover": "covers/s705859.jpg"
- },
- {
-  "n": 72,
-  "titre": "La citadelle du musulman - invocations tirées du Coran et de la sunna. (bleu)",
-  "qte": 0,
-  "cover": "covers/s704318.jpg"
- },
- {
   "n": 73,
   "titre": "La croyance authentique sous forme de questions/ réponses (beige)",
   "qte": 0,
   "cover": "covers/s702559.jpg"
  },
  {
-  "n": 75,
-  "titre": "La pudeur - bilingue (français/ arabe)",
-  "qte": 0,
-  "cover": "covers/s704325.jpg"
- },
- {
-  "n": 76,
-  "titre": "La responsabilité sociale et humaine du musulman - bilingue (franiaçs/ arabe)",
-  "qte": 0,
-  "cover": "covers/s702572.jpg"
- },
- {
-  "n": 77,
-  "titre": "La sounnah - définition importance et réponses aux ambiguïtés (volume 1)",
-  "qte": 0,
-  "cover": null
- },
- {
-  "n": 78,
-  "titre": "La valeur de la sounnah en Islam (volume 2)",
-  "qte": 0,
-  "cover": "covers/s705113.jpg"
- },
- {
   "n": 79,
   "titre": "La vie de mouhammad ﷺ à la lumière des deux recueils authentiques - rachid maach",
   "qte": 0,
   "cover": "covers/s704324.jpg"
- },
- {
-  "n": 80,
-  "titre": "Le bon comportement - bilingue (arabe/ français)",
-  "qte": 0,
-  "cover": "covers/s701157.jpg"
  },
  {
   "n": 83,
@@ -440,12 +356,6 @@
   "qte": 0,
   "cover": "covers/s701903.jpg",
   "pub": "J"
- },
- {
-  "n": 90,
-  "titre": "Ne t'afflige pas ! - bilingue (français/ arabe)",
-  "qte": 0,
-  "cover": "covers/s704323.jpg"
  },
  {
   "n": 91,

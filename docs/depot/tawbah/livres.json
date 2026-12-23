@@ -9,7 +9,7 @@
   "n": 2,
   "titre": "Boulough Al-Maram (3 volumes) - Ibn Hajar Al-Asqalanî",
   "qte": 0,
-  "cover": "covers/002.jpg"
+  "cover": "covers/s698454.jpg"
  },
  {
   "n": 3,
@@ -163,7 +163,7 @@
  },
  {
   "n": 28,
-  "titre": "Le Coran - exclusivement en français - format normal (1)",
+  "titre": "Le Coran - exclusivement en français - format normal",
   "qte": 84,
   "cover": "covers/028.jpg"
  },
@@ -174,12 +174,6 @@
   "cover": "covers/029.jpg"
  },
  {
-  "n": 30,
-  "titre": "Le Coran - exclusivement en français - format normal (2)",
-  "qte": 0,
-  "cover": "covers/030.jpg"
- },
- {
   "n": 31,
   "titre": "Tout savoir sur le hajj & la omra",
   "qte": 0,
@@ -187,27 +181,15 @@
  },
  {
   "n": 32,
-  "titre": "Prophète - Récit : Découvrir. Comprendre. Aimer - souple - Nabil Aliouane (1)",
+  "titre": "Prophète - Récit : Découvrir. Comprendre. Aimer - souple - Nabil Aliouane",
   "qte": 10,
   "cover": "covers/032.jpg"
- },
- {
-  "n": 33,
-  "titre": "Prophète - Récit : Découvrir. Comprendre. Aimer - souple - Nabil Aliouane (2)",
-  "qte": 0,
-  "cover": "covers/033.jpg"
  },
  {
   "n": 34,
   "titre": "Patience et reconnaissance - Ibn Al-Qayyim",
   "qte": 41,
   "cover": "covers/034.jpg"
- },
- {
-  "n": 38,
-  "titre": "Commentaire de boulough al marâm - 3 volumes",
-  "qte": 0,
-  "cover": "covers/s698454.jpg"
  },
  {
   "n": 39,
@@ -220,12 +202,6 @@
   "titre": "Le Coran (14x20) - traduction du sens de ses versets",
   "qte": 0,
   "cover": "covers/s704479.jpg"
- },
- {
-  "n": 48,
-  "titre": "Les intrigues du diable",
-  "qte": 0,
-  "cover": "covers/s700905.jpg"
  },
  {
   "n": 51,

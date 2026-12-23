@@ -82,7 +82,7 @@
   "n": 14,
   "titre": "Dictionnaire des prénoms Arabes",
   "qte": 0,
-  "cover": "covers/022.jpg"
+  "cover": "covers/s659306.jpg"
  },
  {
   "n": 15,
@@ -115,7 +115,8 @@
   "n": 19,
   "titre": "Le Prophète Moussa",
   "qte": 0,
-  "cover": "covers/019.jpg"
+  "cover": "covers/s666289.jpg",
+  "pub": "J"
  },
  {
   "n": 20,
@@ -399,7 +400,7 @@
   "n": 65,
   "titre": "Quarante hadiths Nawawî An-Nawawi, Mostafa Brahami",
   "qte": 0,
-  "cover": "covers/065.jpg"
+  "cover": "covers/s663468.jpg"
  },
  {
   "n": 66,
@@ -429,7 +430,7 @@
   "n": 70,
   "titre": "La protection contre Satan - Mohamed Benchili",
   "qte": 0,
-  "cover": "covers/070.jpg"
+  "cover": "covers/s666249.jpg"
  },
  {
   "n": 71,
@@ -463,15 +464,17 @@
  },
  {
   "n": 76,
-  "titre": "Volume 1",
+  "titre": "Petits mots de l'Islam - tome 1",
   "qte": 0,
-  "cover": "covers/076.jpg"
+  "cover": "covers/076.jpg",
+  "pub": "J"
  },
  {
   "n": 77,
-  "titre": "volume 5",
+  "titre": "Petits mots de l'Islam - tome 5 - A'oûdhou bi-llâh ! Hasbiya-llâh !",
   "qte": 0,
-  "cover": "covers/077.jpg"
+  "cover": "covers/077.jpg",
+  "pub": "J"
  },
  {
   "n": 78,
@@ -484,7 +487,7 @@
   "n": 79,
   "titre": "Collection j'apprends ma religion 09 Merci Allah",
   "qte": 0,
-  "cover": "covers/079.jpg",
+  "cover": "covers/s681638.jpg",
   "pub": "J"
  },
  {
@@ -505,7 +508,7 @@
   "n": 82,
   "titre": "Le paradis qu'Allah m'a réservé - Collection j'apprends ma religion (5)",
   "qte": 0,
-  "cover": "covers/082.jpg",
+  "cover": "covers/s681631.jpg",
   "pub": "J"
  },
  {
@@ -526,7 +529,7 @@
   "n": 85,
   "titre": "Je veux ressembler au Prophète - Collection j'apprends ma religion (2)",
   "qte": 0,
-  "cover": "covers/085.jpg",
+  "cover": "covers/s681632.jpg",
   "pub": "J"
  },
  {
@@ -552,13 +555,13 @@
   "n": 89,
   "titre": "Pourquoi donner ? Relation Islam-argent, Spiritualité, éthique et finalités du don en Islam - Mostafa Brahami",
   "qte": 0,
-  "cover": "covers/089.jpg"
+  "cover": "covers/ai267.jpg"
  },
  {
   "n": 90,
   "titre": "Pourquoi jeûner ? Relation Islam-argent, Spiritualité, éthique et finalités du jeûne en Islam - Mostafa Brahami",
   "qte": 0,
-  "cover": "covers/090.jpg"
+  "cover": "covers/s701667.jpg"
  },
  {
   "n": 91,
@@ -813,12 +816,6 @@
   "cover": "covers/131.jpg"
  },
  {
-  "n": 132,
-  "titre": "Le Noble Coran Marron + QR Codes (Audio) en Arabe et Français",
-  "qte": 0,
-  "cover": "covers/132.jpg"
- },
- {
   "n": 133,
   "titre": "Le Noble Coran Gris + QR Codes (Audio) en Arabe et Français",
   "qte": 0,
@@ -883,14 +880,14 @@
   "n": 143,
   "titre": "Les plus beaux noms d'Allah - Collection j'apprends ma religion (6)",
   "qte": 0,
-  "cover": "covers/143.jpg",
+  "cover": "covers/s681629.jpg",
   "pub": "J"
  },
  {
   "n": 144,
   "titre": "Allah est mon créateur - Collection j'apprends ma religion (1)",
   "qte": 0,
-  "cover": "covers/144.jpg",
+  "cover": "covers/s681633.jpg",
   "pub": "J"
  },
  {
@@ -952,12 +949,6 @@
   "titre": "40 Hadiths nawawi",
   "qte": 0,
   "cover": "covers/s699201.jpg"
- },
- {
-  "n": 156,
-  "titre": "Al Isti'adha La protection contre Satan",
-  "qte": 0,
-  "cover": "covers/s666249.jpg"
  },
  {
   "n": 158,
@@ -1116,32 +1107,6 @@
   "cover": "covers/s681643.jpg"
  },
  {
-  "n": 191,
-  "titre": "J'apprends ma religion - T1 - Allah est mon créateur - (3-5 ans)",
-  "qte": 0,
-  "cover": "covers/s681633.jpg",
-  "pub": "J"
- },
- {
-  "n": 192,
-  "titre": "J'apprends ma religion - T2 - Je veux ressembler au prophete (bsl)",
-  "qte": 0,
-  "cover": "covers/s681632.jpg"
- },
- {
-  "n": 193,
-  "titre": "J'apprends ma religion - T6 - Les plus beaux noms d'Allah - (3-5 ans)",
-  "qte": 0,
-  "cover": "covers/s681629.jpg",
-  "pub": "J"
- },
- {
-  "n": 194,
-  "titre": "J'apprends ma religion - T9 - Merci Allah !",
-  "qte": 0,
-  "cover": "covers/s681638.jpg"
- },
- {
   "n": 195,
   "titre": "J'apprends que Allah est celui qui donne la paix avec Sinan le saumon",
   "qte": 0,
@@ -1203,12 +1168,6 @@
   "cover": "covers/s681760.jpg"
  },
  {
-  "n": 208,
-  "titre": "La Fatwa",
-  "qte": 0,
-  "cover": null
- },
- {
   "n": 209,
   "titre": "la foi, la voie et la resistance",
   "qte": 0,
@@ -1225,12 +1184,6 @@
   "titre": "Le Coran - nouvelle traduction française du sens de ses versets (bleu foncé)",
   "qte": 0,
   "cover": "covers/s705692.jpg"
- },
- {
-  "n": 220,
-  "titre": "Le dictionnaire des prenoms arabes (4700) - guide pratique des parents musulmans",
-  "qte": 0,
-  "cover": "covers/s659306.jpg"
  },
  {
   "n": 224,
@@ -1279,13 +1232,6 @@
   "titre": "Le Noble Coran luxe Doré",
   "qte": 0,
   "cover": "covers/s666267.jpg"
- },
- {
-  "n": 234,
-  "titre": "Le paradis - Qu'Allah m'a réservé",
-  "qte": 0,
-  "cover": "covers/s681631.jpg",
-  "pub": "J"
  },
  {
   "n": 236,
@@ -1368,13 +1314,6 @@
   "cover": "covers/s689098.jpg"
  },
  {
-  "n": 255,
-  "titre": "Moussa",
-  "qte": 0,
-  "cover": "covers/s666289.jpg",
-  "pub": "J"
- },
- {
   "n": 258,
   "titre": "Musulmans d'occident",
   "qte": 0,
@@ -1417,38 +1356,6 @@
   "titre": "Petits mots de l'islam (4) Al-hamdoulillâh ! Bismillah !",
   "qte": 0,
   "cover": "covers/s689094.jpg"
- },
- {
-  "n": 265,
-  "titre": "Petits mots de l'islam (5) A'oûdhou bi-llâh ! Hasbiya-llâh !",
-  "qte": 0,
-  "cover": null,
-  "pub": "J"
- },
- {
-  "n": 266,
-  "titre": "Petits mots de l'Islam - tome 1",
-  "qte": 0,
-  "cover": "covers/ai266.jpg",
-  "pub": "J"
- },
- {
-  "n": 267,
-  "titre": "Pourquoi donner",
-  "qte": 0,
-  "cover": "covers/ai267.jpg"
- },
- {
-  "n": 268,
-  "titre": "Pourquoi jeuner",
-  "qte": 0,
-  "cover": "covers/s701667.jpg"
- },
- {
-  "n": 270,
-  "titre": "quarante hadith nawaai",
-  "qte": 0,
-  "cover": "covers/s663468.jpg"
  },
  {
   "n": 271,

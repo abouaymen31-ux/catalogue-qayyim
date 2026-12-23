@@ -323,7 +323,8 @@
   "n": 54,
   "titre": "Le Prophète Ibrâhîm en quête d'Allah (Livre avec pages cartonnées)",
   "qte": 0,
-  "cover": "covers/054.jpg"
+  "cover": "covers/054.jpg",
+  "pub": "J"
  },
  {
   "n": 55,
@@ -723,7 +724,8 @@
   "n": 117,
   "titre": "Khadîja - L'épouse du Prophète Muhammad - Saniyasnain Khan",
   "qte": 0,
-  "cover": "covers/117.jpg"
+  "cover": "covers/117.jpg",
+  "pub": "J"
  },
  {
   "n": 118,
@@ -792,12 +794,6 @@
   "titre": "101 Témoignages sur le Prophète de l'Islam",
   "qte": 0,
   "cover": "covers/s686833.jpg"
- },
- {
-  "n": 129,
-  "titre": "40 Hadiths... 40 Histoires remplacée par 9782356351364",
-  "qte": 0,
-  "cover": null
  },
  {
   "n": 131,
@@ -903,23 +899,10 @@
   "pub": "J"
  },
  {
-  "n": 153,
-  "titre": "Coloriage princesses pour filles - Biligue (fr-ar)",
-  "qte": 0,
-  "cover": "covers/s686231.jpg",
-  "pub": "J"
- },
- {
   "n": 154,
   "titre": "Connais-tu le Prophète Muhammad (saw)",
   "qte": 0,
   "cover": "covers/s685944.jpg"
- },
- {
-  "n": 155,
-  "titre": "Copie : la citadelle du musulman (noir) - invocations selon le Coran et la sunna (français - arabe - phonétique)",
-  "qte": 0,
-  "cover": null
  },
  {
   "n": 156,
@@ -1098,12 +1081,6 @@
   "n": 188,
   "titre": "Jeu apprendre l'alphabet arabe - apprendre l'alphabet arabe en s'amusant",
   "qte": 0,
-  "cover": null
- },
- {
-  "n": 189,
-  "titre": "Jeu de l'alphabet arabe",
-  "qte": 0,
   "cover": "covers/s706620.jpg",
   "pub": "J"
  },
@@ -1132,13 +1109,6 @@
   "titre": "Joue et apprend avec al-mu'allim",
   "qte": 0,
   "cover": "covers/s706042.jpg",
-  "pub": "J"
- },
- {
-  "n": 194,
-  "titre": "Khadîja - l'épouse du Prophète muhammad (saw)",
-  "qte": 0,
-  "cover": "covers/s690613.jpg",
   "pub": "J"
  },
  {
@@ -1192,12 +1162,6 @@
   "cover": null
  },
  {
-  "n": 209,
-  "titre": "L'Islam en chiffres,",
-  "qte": 0,
-  "cover": null
- },
- {
   "n": 210,
   "titre": "L'éducation des endants en islam - A la lumière du Coran et de la Sunna",
   "qte": 0,
@@ -1226,13 +1190,6 @@
   "titre": "La Hijama, - Une thérapie ancestrale miraculeuse",
   "qte": 0,
   "cover": "covers/s685930.jpg"
- },
- {
-  "n": 215,
-  "titre": "La Jeunesse du Prophète Mouhammad (Saw)",
-  "qte": 0,
-  "cover": "covers/s701650.jpg",
-  "pub": "J"
  },
  {
   "n": 218,
@@ -1288,20 +1245,6 @@
   "titre": "Le portable du petit musulman",
   "qte": 0,
   "cover": "covers/s706879.jpg",
-  "pub": "J"
- },
- {
-  "n": 232,
-  "titre": "Le premier coran de mon bébé",
-  "qte": 0,
-  "cover": "covers/s698225.jpg",
-  "pub": "J"
- },
- {
-  "n": 233,
-  "titre": "Le prohpète Ibrâhim en quête d'Allah",
-  "qte": 0,
-  "cover": "covers/s698223.jpg",
   "pub": "J"
  },
  {

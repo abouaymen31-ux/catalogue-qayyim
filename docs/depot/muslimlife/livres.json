@@ -153,19 +153,19 @@
   "n": 26,
   "titre": "Le Paradis - Ibn Kathir",
   "qte": 0,
-  "cover": "covers/026.jpg"
+  "cover": "covers/s704065.jpg"
  },
  {
   "n": 27,
   "titre": "L'enfer - Ibn Kathir",
   "qte": 20,
-  "cover": "covers/027.jpg"
+  "cover": "covers/s704066.jpg"
  },
  {
   "n": 28,
   "titre": "La Résurrection - Ibn Kathir",
   "qte": 15,
-  "cover": "covers/028.jpg"
+  "cover": "covers/s704148.jpg"
  },
  {
   "n": 29,
@@ -183,7 +183,7 @@
   "n": 31,
   "titre": "La patience - Ibn al-Qayyim",
   "qte": 0,
-  "cover": "covers/031.jpg"
+  "cover": "covers/s706313.jpg"
  },
  {
   "n": 32,
@@ -282,33 +282,9 @@
   "cover": "covers/s708348.jpg"
  },
  {
-  "n": 54,
-  "titre": "L'enfer",
-  "qte": 0,
-  "cover": "covers/s704066.jpg"
- },
- {
-  "n": 59,
-  "titre": "La patience",
-  "qte": 0,
-  "cover": "covers/s706313.jpg"
- },
- {
   "n": 61,
   "titre": "La reconnaissance envers Allah",
   "qte": 0,
   "cover": "covers/s708202.jpg"
- },
- {
-  "n": 62,
-  "titre": "La résurrection",
-  "qte": 0,
-  "cover": "covers/s704148.jpg"
- },
- {
-  "n": 75,
-  "titre": "Le paradis",
-  "qte": 0,
-  "cover": "covers/s704065.jpg"
  }
 ]

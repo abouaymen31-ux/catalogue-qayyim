@@ -57,7 +57,7 @@
   "n": 10,
   "titre": "Le roman réformiste musulman d'expression française en Algérie (1919-1939) - Nadhim Chaouche",
   "qte": 0,
-  "cover": "covers/010.jpg"
+  "cover": "covers/s698647.jpg"
  },
  {
   "n": 11,
@@ -153,7 +153,7 @@
   "n": 26,
   "titre": "L'islam au secours de l'homme moderne : tome n°1 - Thomas Sibille",
   "qte": 0,
-  "cover": "covers/026.jpg"
+  "cover": "covers/s699121.jpg"
  },
  {
   "n": 27,
@@ -249,7 +249,7 @@
   "n": 42,
   "titre": "Premier colloque méditerranéen de Florence 3-6 octobre 1958",
   "qte": 0,
-  "cover": "covers/042.jpg"
+  "cover": "covers/s700125.jpg"
  },
  {
   "n": 43,
@@ -417,7 +417,7 @@
   "n": 70,
   "titre": "La France et ses musulmans : un siècle de politique musulmane (1895 - 2005) - Sadek Sellam",
   "qte": 0,
-  "cover": "covers/070.jpg"
+  "cover": "covers/s700853.jpg"
  },
  {
   "n": 71,
@@ -651,7 +651,7 @@
   "n": 109,
   "titre": "Notes diplomatiques : recueil d'articles et de discours - Ahmed Taleb Ibrahimi",
   "qte": 0,
-  "cover": "covers/109.jpg"
+  "cover": "covers/s704651.jpg"
  },
  {
   "n": 110,
@@ -946,7 +946,7 @@
   "n": 158,
   "titre": "Ibn Fadlan - Voyage fascinant aux confins du monde",
   "qte": 0,
-  "cover": "covers/158.jpg"
+  "cover": "covers/s701120.jpg"
  },
  {
   "n": 159,
@@ -973,12 +973,6 @@
   "cover": "covers/s698580.jpg"
  },
  {
-  "n": 170,
-  "titre": "Colonisabilité",
-  "qte": 0,
-  "cover": "covers/s701813.jpg"
- },
- {
   "n": 171,
   "titre": "Comprendre facilement le fiqh et usûl al-fiqh",
   "qte": 0,
@@ -989,24 +983,6 @@
   "titre": "Etude sur le celibat musulman : vers un celibat force pour tous",
   "qte": 0,
   "cover": null
- },
- {
-  "n": 176,
-  "titre": "Ibn fadlan - voyage au bout du monde (éditions bilingue)",
-  "qte": 0,
-  "cover": "covers/s701120.jpg"
- },
- {
-  "n": 183,
-  "titre": "L'Islam au secours de l'homme moderne",
-  "qte": 0,
-  "cover": "covers/s699121.jpg"
- },
- {
-  "n": 190,
-  "titre": "La france et ses musulmans",
-  "qte": 0,
-  "cover": "covers/s700853.jpg"
  },
  {
   "n": 192,
@@ -1021,18 +997,6 @@
   "cover": "covers/s700495.jpg"
  },
  {
-  "n": 204,
-  "titre": "Le roman réformiste musulman d'expression française en Algérie dans l'entre-deux guerres (1919-1939)",
-  "qte": 0,
-  "cover": "covers/s698647.jpg"
- },
- {
-  "n": 206,
-  "titre": "Le sullam",
-  "qte": 0,
-  "cover": "covers/s700672.jpg"
- },
- {
   "n": 208,
   "titre": "Les Cles du Coran : Shaykh Taha Jabir Al Alwani",
   "qte": 0,
@@ -1043,36 +1007,6 @@
   "titre": "Les vertus de l'Islam - approches méthodologiques version bilingue approches méthodologiques version bilingue - approches méthodologiques version bilingue",
   "qte": 0,
   "cover": "covers/s700271.jpg"
- },
- {
-  "n": 216,
-  "titre": "Méditations",
-  "qte": 0,
-  "cover": null
- },
- {
-  "n": 218,
-  "titre": "Mémoires d'un algérien (T.2) - La passion de bâtir (1965-1978)",
-  "qte": 0,
-  "cover": "covers/s701599.jpg"
- },
- {
-  "n": 219,
-  "titre": "Mémoires d'un algérien - t1 - rêves et épreuves (1932 - 1965)",
-  "qte": 0,
-  "cover": "covers/s700730.jpg"
- },
- {
-  "n": 220,
-  "titre": "Notes diplomatiques : recueil d'articles et de discours (1982-1988)",
-  "qte": 0,
-  "cover": "covers/s704651.jpg"
- },
- {
-  "n": 222,
-  "titre": "Premier colloque méditerranéen de florence",
-  "qte": 0,
-  "cover": "covers/s700125.jpg"
  },
  {
   "n": 225,
