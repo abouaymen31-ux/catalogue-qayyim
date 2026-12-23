@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Réception marchandise</title>
+<style>
+:root{--bg:#f7f5ef;--card:#fff;--ink:#171717;--muted:#6b665c;--line:#ddd6c6;--ok:#2f5d50;--no:#a33a2a;color-scheme:light}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding-bottom:150px}
+.w{max-width:720px;margin:0 auto;padding:0 14px}
+h1{font-size:24px;margin:16px 0 10px}
+button,input,select{font:inherit;color:inherit}
+button{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:10px 14px;font-weight:600;cursor:pointer}
+.tabs{position:sticky;top:0;z-index:2;background:var(--bg);padding:8px 0;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.tabs button[aria-selected=true]{background:var(--ok);border-color:var(--ok);color:#fff}
+.tabs button.no[aria-selected=true]{background:var(--no);border-color:var(--no)}
+.add{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0 14px}
+.add button{padding:14px}
+.item{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;margin-bottom:10px}
+.item.ref{border-color:var(--no)}
+.top{display:flex;gap:10px}
+.photo{width:84px;height:84px;flex:none;border-radius:10px;border:1px solid var(--line);object-fit:cover;background:#eee;display:flex;align-items:center;justify-content:center;font-size:13px;color:var(--muted);padding:0;overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:contain;background:#fff}
+input,select{border:1px solid var(--line);border-radius:10px;padding:10px;background:#fff;width:100%;min-width:0}
+.name{flex:1;min-width:0;align-self:center}
+.nums{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:10px;align-items:end}
+label{font-size:12px;color:var(--muted);display:block}
+.line{font-weight:700;font-size:18px;text-align:right;padding:9px 0;font-variant-numeric:tabular-nums}
+.acts{display:flex;justify-content:space-between;gap:8px;margin-top:10px;align-items:center}
+.acts .no{color:var(--no);border-color:var(--no)}
+.acts .del{border:0;background:none;color:var(--muted);font-weight:400}
+.why{font-size:13px;font-weight:700;color:var(--no);margin-top:8px}
+.empty{text-align:center;color:var(--muted);padding:30px 0}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.dock{position:fixed;left:0;right:0;bottom:0;background:#111;color:#fff;padding:10px 0 calc(10px + env(safe-area-inset-bottom,0px));z-index:3}
+.tot{display:flex;justify-content:space-between;gap:10px;font-variant-numeric:tabular-nums}
+.tot b{font-size:22px}
+.tot.r{color:#f0a595;font-size:14px;margin-top:2px}
+dialog{border:0;border-radius:16px;padding:18px;width:min(340px,92vw)}
+dialog::backdrop{background:rgba(0,0,0,.45)}
+dialog h2{margin:0 0 10px;font-size:19px}
+dialog .row{display:grid;gap:8px;margin-top:14px;grid-template-columns:1fr 1fr}
+dialog .danger{background:var(--no);border-color:var(--no);color:#fff}
+@media print{
+  .tabs,.add,.tools,.acts,dialog{display:none!important}
+  body{background:#fff;padding:0;font-size:12px}
+  .item{break-inside:avoid;padding:6px}
+  .photo{width:56px;height:56px}
+  input,select{border:0;padding:0}
+  .dock{position:static;background:#fff;color:#000}.tot.r{color:#000}
+}
+</style>
+</head>
+<body>
+<main class="w">
+  <h1>Réception marchandise</h1>
+  <div class="tabs" role="tablist">
+    <button role="tab" id="t-ok">Inventaire</button>
+    <button role="tab" id="t-no" class="no">Refusé</button>
+  </div>
+  <div class="add" id="add">
+    <button id="add-photo">📷 Photo</button>
+    <button id="add-empty">+ Article</button>
+  </div>
+  <div id="list"></div>
+  <div class="tools">
+    <button id="csv">Télécharger pour Excel</button>
+    <button id="print">Imprimer / PDF (onglet affiché)</button>
+    <button id="reset">Tout effacer</button>
+  </div>
+</main>
+<div class="dock"><div class="w">
+  <div class="tot"><span>Inventaire : <b id="q-ok">0</b> pièces</span><b id="v-ok">0,00 €</b></div>
+  <div class="tot r"><span>Refusé : <span id="q-no">0</span> pièces</span><span id="v-no">0,00 €</span></div>
+</div></div>
+<input type="file" id="file" accept="image/*" hidden>
+
+<dialog id="dlg">
+  <form method="dialog">
+    <h2>Refuser cet article</h2>
+    <label>Motif<select id="motif"><option>Prix refusé</option><option>Quantité refusée</option><option>Produit refusé</option></select></label>
+    <label id="nb-wrap">Combien de pièces refusées ?<input id="nb" inputmode="numeric"></label>
+    <div class="row"><button value="">Annuler</button><button value="ok" class="danger">Refuser</button></div>
+  </form>
+</dialog>
+
+<script>
+"use strict";
+const $ = s => document.querySelector(s);
+const eur = c => (c / 100).toLocaleString("fr-FR", {minimumFractionDigits: 2, maximumFractionDigits: 2}) + " €";
+const cents = s => { const n = parseFloat(String(s).replace(/\s/g, "").replace(",", ".")); return n >= 0 ? Math.round(n * 100) : 0; };
+const int = s => Math.max(0, parseInt(String(s).replace(/\D/g, ""), 10) || 0);
+const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
+
+/* Tout reste sur l'appareil, dans IndexedDB (assez grand pour les photos). */
+let db, items = [], tab = "ok";
+const open = () => new Promise((ok, ko) => {
+  const r = indexedDB.open("qayyim-reception", 1);
+  r.onupgradeneeded = () => r.result.createObjectStore("items", {keyPath: "id"});
+  r.onsuccess = () => ok(r.result); r.onerror = () => ko(r.error);
+});
+let warned = false;
+function write(fn) {
+  const fail = () => { if (!warned) { warned = true; alert("Attention : l'enregistrement ne marche pas sur ce navigateur. Exportez avant de fermer."); } };
+  if (!db) return fail();
+  const tx = db.transaction("items", "readwrite"); fn(tx.objectStore("items")); tx.onerror = tx.onabort = fail;
+}
+const save = it => write(s => s.put(it));
+const remove = it => { items = items.filter(x => x !== it); write(s => s.delete(it.id)); };
+
+function el(tag, props, ...kids) { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; }
+
+let photoTarget = null;
+function pickPhoto(it) { photoTarget = it; $("#file").value = ""; $("#file").click(); }
+function shrink(file) {
+  return new Promise((ok, ko) => {
+    const url = URL.createObjectURL(file), img = new Image();
+    img.onload = () => {
+      const k = Math.min(1, 900 / Math.max(img.width, img.height)), c = document.createElement("canvas");
+      c.width = Math.round(img.width * k); c.height = Math.round(img.height * k);
+      c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+      URL.revokeObjectURL(url); ok(c.toDataURL("image/jpeg", .75));
+    };
+    img.onerror = () => { URL.revokeObjectURL(url); ko(); };
+    img.src = url;
+  });
+}
+$("#file").onchange = async () => {
+  const f = $("#file").files[0]; if (!f) return;
+  let data; try { data = await shrink(f); } catch (e) { return alert("Photo illisible."); }
+  const it = photoTarget || create();
+  it.photo = data; save(it); render();
+};
+function create() { const it = {id: uid(), at: Date.now(), name: "", price: "", qty: "", refused: false, motif: ""}; items.unshift(it); save(it); return it; }
+
+function card(it) {
+  const line = el("div", {className: "line"});
+  const paintLine = () => line.textContent = eur(int(it.qty) * cents(it.price));
+  const field = (key, props) => el("input", {...props, value: it[key], oninput(e) { it[key] = e.target.value; save(it); paintLine(); totals(); }});
+  const photo = el("button", {type: "button", className: "photo", onclick: () => pickPhoto(it)}, it.photo ? el("img", {src: it.photo, alt: "Photo"}) : "📷 Photo");
+  paintLine();
+  const box = el("div", {className: "item" + (it.refused ? " ref" : "")},
+    el("div", {className: "top"}, photo, el("div", {className: "name"}, field("name", {placeholder: "Nom de l'article", ariaLabel: "Nom"}))),
+    el("div", {className: "nums"},
+      el("label", {}, "Quantité", field("qty", {inputMode: "numeric", placeholder: "0"})),
+      el("label", {}, "Prix unité (€)", field("price", {inputMode: "decimal", placeholder: "0,00"})),
+      line));
+  if (it.refused) box.append(el("div", {className: "why", textContent: it.motif}));
+  box.append(el("div", {className: "acts"},
+    it.refused ? el("button", {textContent: "↩ Remettre à l'inventaire", onclick() { it.refused = false; it.motif = ""; save(it); render(); }})
+               : el("button", {textContent: "Refuser", className: "no", onclick: () => refuse(it)}),
+    el("button", {textContent: "Supprimer", className: "del", onclick() { if (confirm("Supprimer cet article ?")) { remove(it); render(); } }})));
+  return box;
+}
+
+function refuse(it) {
+  const d = $("#dlg"), total = int(it.qty);
+  $("#motif").selectedIndex = 0; $("#nb").value = total; $("#nb-wrap").hidden = total < 2;
+  d.returnValue = "";
+  d.onclose = () => {
+    if (d.returnValue !== "ok") return;
+    const n = total < 2 ? total : Math.min(total, int($("#nb").value));
+    if (total >= 2 && !n) return;
+    let target = it;
+    if (n < total) {          /* refus partiel : la ligne est coupée en deux */
+      target = {...it, id: uid(), qty: String(n)};
+      it.qty = String(total - n); save(it);
+      items.splice(items.indexOf(it) + 1, 0, target);
+    }
+    target.refused = true; target.motif = $("#motif").value; save(target); render();
+  };
+  d.showModal();
+}
+
+function totals() {
+  for (const [k, ref] of [["ok", false], ["no", true]]) {
+    const l = items.filter(i => i.refused === ref);
+    $("#q-" + k).textContent = l.reduce((s, i) => s + int(i.qty), 0).toLocaleString("fr-FR");
+    $("#v-" + k).textContent = eur(l.reduce((s, i) => s + int(i.qty) * cents(i.price), 0));
+  }
+}
+function render() {
+  const list = items.filter(i => i.refused === (tab === "no"));
+  $("#t-ok").textContent = "Inventaire (" + items.filter(i => !i.refused).length + ")";
+  $("#t-no").textContent = "Refusé (" + items.filter(i => i.refused).length + ")";
+  $("#t-ok").ariaSelected = tab === "ok"; $("#t-no").ariaSelected = tab === "no";
+  $("#add").hidden = tab !== "ok";
+  $("#list").replaceChildren(...(list.length ? list.map(card) : [el("p", {className: "empty", textContent: tab === "ok" ? "Aucun article. Prenez une photo ou ajoutez un article." : "Rien de refusé."})]));
+  totals();
+}
+
+function exportCsv() {
+  const cell = v => { v = String(v); if (/^[=+\-@]/.test(v)) v = "'" + v; return /[";\n\r]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; };
+  const num = c => (c / 100).toFixed(2).replace(".", ",");
+  const lines = [["Statut", "Motif", "Article", "Quantité", "Prix unité (€)", "Total (€)"]];
+  for (const ref of [false, true]) {
+    const l = items.filter(i => i.refused === ref);
+    for (const i of l) lines.push([ref ? "Refusé" : "Accepté", i.motif, i.name, int(i.qty), num(cents(i.price)), num(int(i.qty) * cents(i.price))]);
+    lines.push([ref ? "TOTAL REFUSÉ" : "TOTAL ACCEPTÉ", "", "", l.reduce((s, i) => s + int(i.qty), 0), "", num(l.reduce((s, i) => s + int(i.qty) * cents(i.price), 0))]);
+  }
+  const a = el("a", {href: URL.createObjectURL(new Blob(["﻿" + lines.map(l => l.map(cell).join(";")).join("\r\n")], {type: "text/csv;charset=utf-8"})), download: "reception-" + new Date().toISOString().slice(0, 10) + ".csv"});
+  document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+}
+
+$("#t-ok").onclick = () => { tab = "ok"; render(); };
+$("#t-no").onclick = () => { tab = "no"; render(); };
+$("#add-photo").onclick = () => pickPhoto(null);
+$("#add-empty").onclick = () => { create(); render(); };
+$("#csv").onclick = exportCsv;
+$("#print").onclick = () => print();
+$("#reset").onclick = () => { if (confirm("Effacer TOUT l'inventaire et les refusés ? Impossible à annuler.")) { items = []; write(s => s.clear()); render(); } };
+
+(async () => {
+  try {
+    db = await open();
+    items = await new Promise((ok, ko) => { const r = db.transaction("items").objectStore("items").getAll(); r.onsuccess = () => ok(r.result); r.onerror = () => ko(r.error); });
+    items.sort((a, b) => b.at - a.at);
+  } catch (e) { db = null; }
+  render();
+})();
+</script>
+</body>
+</html>
