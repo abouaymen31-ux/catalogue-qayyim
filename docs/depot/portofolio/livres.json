@@ -3,7 +3,7 @@
   "n": 1,
   "titre": "Mon Livre de Prière (Version Fille) - Version Africaine",
   "qte": 0,
-  "cover": "covers/ceasy22.jpg",
+  "cover": "covers/p001.jpg",
   "pub": "J"
  },
  {
@@ -22,7 +22,7 @@
  },
  {
   "n": 5,
-  "titre": "Mon cahier d'écriture Portofolio",
+  "titre": "Mon cahier d'écriture Portfolio",
   "qte": 0,
   "cover": "covers/ceasy24.jpg",
   "pub": "J"
@@ -126,5 +126,12 @@
   "titre": "Mon cahier d'écriture Arabe - (éditions portfolio)",
   "qte": 0,
   "cover": "covers/mports704863.jpg"
+ },
+ {
+  "n": 22,
+  "titre": "Mon Livre de Prière (Version Fille) - Version Europe",
+  "qte": 0,
+  "cover": "covers/ceasy22.jpg",
+  "pub": "J"
  }
 ]
