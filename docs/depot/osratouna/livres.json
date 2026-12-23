@@ -28,13 +28,15 @@
   "n": 5,
   "titre": "Jeu de société Al Masjid (À partir de 7 ans)",
   "qte": 0,
-  "cover": "covers/005.jpg"
+  "cover": "covers/005.jpg",
+  "pub": "J"
  },
  {
   "n": 6,
   "titre": "Deen Challenge - Jeu éducatif (500 questions)",
   "qte": 0,
-  "cover": "covers/006.jpg"
+  "cover": "covers/006.jpg",
+  "pub": "J"
  },
  {
   "n": 7,
@@ -59,20 +61,6 @@
   "titre": "Ma première histoire du Prophète Muhammad",
   "qte": 0,
   "cover": "covers/010.jpg",
-  "pub": "J"
- },
- {
-  "n": 11,
-  "titre": "Al masjid - Jeu de société",
-  "qte": 0,
-  "cover": "covers/s691289.jpg",
-  "pub": "J"
- },
- {
-  "n": 12,
-  "titre": "Deen challenge",
-  "qte": 0,
-  "cover": "covers/s701884.jpg",
   "pub": "J"
  },
  {
@@ -108,13 +96,6 @@
   "titre": "Les fruits et légumes en arabe - puzzle duo (boîte métallique)",
   "qte": 0,
   "cover": "covers/s705085.jpg",
-  "pub": "J"
- },
- {
-  "n": 18,
-  "titre": "Les Prophètes - Le jeu",
-  "qte": 0,
-  "cover": "covers/s702136.jpg",
   "pub": "J"
  },
  {

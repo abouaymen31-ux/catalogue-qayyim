@@ -3,7 +3,7 @@
   "n": 1,
   "titre": "Le testament - Abderrazak Mahri",
   "qte": 0,
-  "cover": "covers/001.jpg"
+  "cover": "covers/s683300.jpg"
  },
  {
   "n": 2,
@@ -105,7 +105,7 @@
   "n": 18,
   "titre": "Les 40 Rabbannâ (Invocations)",
   "qte": 0,
-  "cover": "covers/018.jpg"
+  "cover": "covers/ai285.jpg"
  },
  {
   "n": 19,
@@ -250,7 +250,7 @@
   "n": 42,
   "titre": "Fiqh As-Sîra - La Biographie du Prophète Muhammad - Muhammad Al-Ghazâlî",
   "qte": 0,
-  "cover": "covers/042.jpg"
+  "cover": "covers/s663144.jpg"
  },
  {
   "n": 43,
@@ -268,7 +268,7 @@
   "n": 45,
   "titre": "Fiqh Comparé des Quatre Écoles du Droit Musulman (Al-'îbâdât) - Corentin Pabiot",
   "qte": 0,
-  "cover": "covers/045.jpg"
+  "cover": "covers/s697840.jpg"
  },
  {
   "n": 46,
@@ -353,7 +353,8 @@
   "n": 59,
   "titre": "Le prophète Muhammad - Tome 1, de l'année de l'éléphant à l'an 2 de l'hégire - Mehmet Dogru",
   "qte": 0,
-  "cover": "covers/059.jpg"
+  "cover": "covers/s698456.jpg",
+  "pub": "J"
  },
  {
   "n": 60,
@@ -511,7 +512,7 @@
   "n": 85,
   "titre": "A la découverte des savants musulmans (1) - Abderrazak Mahri",
   "qte": 0,
-  "cover": "covers/085.jpg"
+  "cover": "covers/s700936.jpg"
  },
  {
   "n": 86,
@@ -523,7 +524,7 @@
   "n": 87,
   "titre": "Les quatre califes bien-guidés - Abderrazak Mahri",
   "qte": 0,
-  "cover": "covers/107.jpg"
+  "cover": "covers/s700814.jpg"
  },
  {
   "n": 88,
@@ -1070,18 +1071,6 @@
   "cover": "covers/s671563.jpg"
  },
  {
-  "n": 188,
-  "titre": "Fiqh assîra : la biographie du Prophète",
-  "qte": 0,
-  "cover": "covers/s663144.jpg"
- },
- {
-  "n": 189,
-  "titre": "Fiqh comparé des quatres ecoles de droit musulman les pratiques cultuelles ibadat",
-  "qte": 0,
-  "cover": "covers/s697840.jpg"
- },
- {
   "n": 190,
   "titre": "Guide du Pèlerin",
   "qte": 13,
@@ -1447,13 +1436,6 @@
   "cover": "covers/s658975.jpg"
  },
  {
-  "n": 272,
-  "titre": "Le Prophète muhammad de l'année de l'éléphant à l'an 2 de l'hégire",
-  "qte": 0,
-  "cover": "covers/s698456.jpg",
-  "pub": "J"
- },
- {
   "n": 273,
   "titre": "Le Prophète muhammad de la bat - tome 2",
   "qte": 0,
@@ -1503,22 +1485,10 @@
   "cover": "covers/s681181.jpg"
  },
  {
-  "n": 283,
-  "titre": "Le testament",
-  "qte": 0,
-  "cover": "covers/s683300.jpg"
- },
- {
   "n": 284,
   "titre": "le Voyage nocturne et l'ascension du Prophète nouvelle édition revue et corrigée 2011",
   "qte": 0,
   "cover": "covers/s690220.jpg"
- },
- {
-  "n": 285,
-  "titre": "Les 40 Rabbanâ",
-  "qte": 0,
-  "cover": "covers/ai285.jpg"
  },
  {
   "n": 287,
@@ -1627,12 +1597,6 @@
   "titre": "Les Quarantes hadîth sur les mérites du Coran 8*10 cm",
   "qte": 0,
   "cover": "covers/s697805.jpg"
- },
- {
-  "n": 310,
-  "titre": "Les quatre califes bien guidŽs",
-  "qte": 0,
-  "cover": "covers/s700814.jpg"
  },
  {
   "n": 311,
@@ -1744,12 +1708,6 @@
   "titre": "Vision musulmane de l'Homme et de l'Univers",
   "qte": 0,
   "cover": null
- },
- {
-  "n": 338,
-  "titre": "À la découverte des savants musulmans",
-  "qte": 0,
-  "cover": "covers/s700936.jpg"
  },
  {
   "n": 339,

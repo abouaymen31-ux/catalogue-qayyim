@@ -73,7 +73,7 @@
   "n": 11,
   "titre": "Les leçons importantes - Tome 11 : La croyance d'Ibn Zayd Al-Qayrawani (Al-Fawzân)",
   "qte": 3,
-  "cover": "covers/011.jpg",
+  "cover": "covers/s704993.jpg",
   "serie": "Les leçons importantes"
  },
  {
@@ -223,12 +223,6 @@
   "cover": "covers/036.jpg"
  },
  {
-  "n": 37,
-  "titre": "La vertu de l'islam",
-  "qte": 0,
-  "cover": "covers/037.jpg"
- },
- {
   "n": 38,
   "titre": "10 causes d'épanouissement de la poitrine",
   "qte": 0,
@@ -238,7 +232,7 @@
   "n": 39,
   "titre": "10 causes de protection contre la sorcellerie",
   "qte": 3,
-  "cover": "covers/039.jpg"
+  "cover": "covers/s704992.jpg"
  },
  {
   "n": 40,
@@ -625,7 +619,7 @@
   "n": 107,
   "titre": "Tafsir Juz Amma (marron) - As-Sa'di",
   "qte": 0,
-  "cover": "covers/107.jpg"
+  "cover": "covers/s701443.jpg"
  },
  {
   "n": 108,
@@ -752,7 +746,7 @@
   "n": 134,
   "titre": "10 œuvres à la récompense continue après la mort - Al-Badr",
   "qte": 0,
-  "cover": "covers/134.jpg"
+  "cover": "covers/s704636.jpg"
  },
  {
   "n": 135,
@@ -828,40 +822,10 @@
   "cover": "covers/146.jpg"
  },
  {
-  "n": 148,
-  "titre": "Al-wassitiyya",
-  "qte": 0,
-  "cover": "covers/s701322.jpg"
- },
- {
-  "n": 151,
-  "titre": "Commentaire de L'épitre: KACHF ACH-CHUBUHAT - Kachf ach-Chubuhat",
-  "qte": 0,
-  "cover": "covers/s701325.jpg"
- },
- {
-  "n": 153,
-  "titre": "Commentaire du poeme al-ha'iyah",
-  "qte": 0,
-  "cover": "covers/s701318.jpg"
- },
- {
   "n": 154,
   "titre": "Commentaires sur l'introduction de Al-Fatwa Al-hamawiyyah",
   "qte": 0,
   "cover": "covers/s706564.jpg"
- },
- {
-  "n": 155,
-  "titre": "Dix actes récompensés après la mort",
-  "qte": 0,
-  "cover": "covers/s704636.jpg"
- },
- {
-  "n": 156,
-  "titre": "Dix causes de protection contre la sorcellerie et le mauvais œil",
-  "qte": 0,
-  "cover": "covers/s704992.jpg"
  },
  {
   "n": 157,
@@ -876,22 +840,10 @@
   "cover": "covers/s704541.jpg"
  },
  {
-  "n": 159,
-  "titre": "Explication de la croyance d'ibn zayd al-qayrawani",
-  "qte": 0,
-  "cover": "covers/s704993.jpg"
- },
- {
   "n": 162,
   "titre": "Explication du livre de la foi de l'authentique d'al-bukhari",
   "qte": 0,
   "cover": "covers/s704994.jpg"
- },
- {
-  "n": 163,
-  "titre": "Explication du poème al-miyyah",
-  "qte": 0,
-  "cover": null
  },
  {
   "n": 165,
@@ -959,11 +911,5 @@
   "titre": "Moi, la jeune musulmane",
   "qte": 0,
   "cover": "covers/s704991.jpg"
- },
- {
-  "n": 197,
-  "titre": "Tafsir juz amma",
-  "qte": 0,
-  "cover": "covers/s701443.jpg"
  }
 ]

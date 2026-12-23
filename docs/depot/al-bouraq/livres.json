@@ -123,7 +123,7 @@
   "n": 21,
   "titre": "L'Imâm An-Nawawî - Le Revificateur de la Religion",
   "qte": 0,
-  "cover": "covers/021.jpg"
+  "cover": "covers/s691175.jpg"
  },
  {
   "n": 22,
@@ -201,7 +201,7 @@
   "n": 34,
   "titre": "Livre des bons rapports sociaux - al Ghazali",
   "qte": 0,
-  "cover": "covers/034.jpg"
+  "cover": "covers/s667139.jpg"
  },
  {
   "n": 35,
@@ -243,13 +243,13 @@
   "n": 41,
   "titre": "Ibn Badis : réformateur et résistant - Achour Najib",
   "qte": 0,
-  "cover": "covers/041.jpg"
+  "cover": "covers/s697203.jpg"
  },
  {
   "n": 42,
   "titre": "L'épître des oiseaux - al Ghazali",
   "qte": 0,
-  "cover": "covers/042.jpg"
+  "cover": "covers/s696566.jpg"
  },
  {
   "n": 43,
@@ -502,7 +502,7 @@
   "n": 83,
   "titre": "Les conseils précieux tirés des Hadîths Qudsi - poche - al-Ghazâlî",
   "qte": 0,
-  "cover": "covers/083.jpg"
+  "cover": "covers/s700877.jpg"
  },
  {
   "n": 84,
@@ -581,7 +581,7 @@
   "n": 96,
   "titre": "Auditions spirituelles et extase - Al-Ghazâlî",
   "qte": 0,
-  "cover": "covers/096.jpg"
+  "cover": "covers/s675525.jpg"
  },
  {
   "n": 97,
@@ -659,7 +659,7 @@
   "n": 109,
   "titre": "Abû Hamîd Al-Ghazâlî - Sur les traces d'un penseur hors du commun - Lyess Chacal",
   "qte": 0,
-  "cover": "covers/109.jpg"
+  "cover": "covers/s689186.jpg"
  },
  {
   "n": 110,
@@ -911,7 +911,7 @@
   "n": 151,
   "titre": "Arabe Coranique - Méthode d'arabe basée sur le Coran - Niveau débutant A1 - Idrîs de Vos",
   "qte": 0,
-  "cover": "covers/151.jpg"
+  "cover": "covers/s697672.jpg"
  },
  {
   "n": 152,
@@ -1189,7 +1189,8 @@
   "n": 198,
   "titre": "Khadija : l'épouse du Prophète - Irène Rekad",
   "qte": 0,
-  "cover": "covers/198.jpg"
+  "cover": "covers/s699004.jpg",
+  "pub": "J"
  },
  {
   "n": 199,
@@ -1353,7 +1354,7 @@
   "n": 226,
   "titre": "La délivrance de l'erreur - poche - Al-Ghazâlî",
   "qte": 0,
-  "cover": "covers/226.jpg"
+  "cover": "covers/s700874.jpg"
  },
  {
   "n": 227,
@@ -1655,12 +1656,6 @@
   "cover": "covers/s704830.jpg"
  },
  {
-  "n": 282,
-  "titre": "Arabe Coranique Tome 1 - niveau débutant A1 - méthode d'arabe basée sur le Coran",
-  "qte": 0,
-  "cover": "covers/s697672.jpg"
- },
- {
   "n": 283,
   "titre": "Arabe Coranique Tome 3 - méthode d'arabe basée sur le Coran",
   "qte": 0,
@@ -1671,12 +1666,6 @@
   "titre": "Au-delà de nos étoiles - correspondance Massignon - Monteil (1938 - 1962)",
   "qte": 0,
   "cover": "covers/s705890.jpg"
- },
- {
-  "n": 285,
-  "titre": "Auditions spirituelles et extase -Kitâb âdâb al-samâ‘ wa al-wajd",
-  "qte": 0,
-  "cover": "covers/s675525.jpg"
  },
  {
   "n": 286,
@@ -1701,13 +1690,6 @@
   "titre": "C'est qui Asma ? - Fille de Abu Bakr",
   "qte": 0,
   "cover": "covers/s700341.jpg",
-  "pub": "J"
- },
- {
-  "n": 294,
-  "titre": "C'est qui Khadija? - Epouse du Prophète (saw)",
-  "qte": 0,
-  "cover": "covers/s699004.jpg",
   "pub": "J"
  },
  {
@@ -2465,12 +2447,6 @@
   "cover": "covers/s662942.jpg"
  },
  {
-  "n": 455,
-  "titre": "Je veux connaître - Abu Hamid al-Ghazali, sur les traces d'un penseur hors du commun",
-  "qte": 0,
-  "cover": "covers/s689186.jpg"
- },
- {
   "n": 456,
   "titre": "Je veux connaître - Abû Madyan",
   "qte": 0,
@@ -2501,12 +2477,6 @@
   "cover": "covers/s696574.jpg"
  },
  {
-  "n": 462,
-  "titre": "Je veux connaître - Ibn Badis : réFormateur et résistant",
-  "qte": 0,
-  "cover": "covers/s697203.jpg"
- },
- {
   "n": 463,
   "titre": "Je veux connaître - Ibn Rochd",
   "qte": 0,
@@ -2523,12 +2493,6 @@
   "titre": "Je veux connaître - Khadija, la première musulmane",
   "qte": 0,
   "cover": "covers/s699904.jpg"
- },
- {
-  "n": 466,
-  "titre": "Je veux connaître - l'imam an-Nawawî - Le revivificateur de la religion",
-  "qte": 0,
-  "cover": "covers/s691175.jpg"
  },
  {
   "n": 467,
@@ -2930,12 +2894,6 @@
   "cover": "covers/s697667.jpg"
  },
  {
-  "n": 546,
-  "titre": "L'épître de l'oiseau- Risâlat at-Tayr - رسالة الطير - bilingue",
-  "qte": 0,
-  "cover": "covers/s696566.jpg"
- },
- {
   "n": 547,
   "titre": "La Bataille de poitiers -732 - n'a jamais eu lieu",
   "qte": 0,
@@ -2994,12 +2952,6 @@
   "titre": "La Dualité masculin-féminin vers une universalisation de l'être humain",
   "qte": 0,
   "cover": "covers/s689181.jpg"
- },
- {
-  "n": 559,
-  "titre": "La Délivrance de l'erreur (Poche) - texte bilingue",
-  "qte": 0,
-  "cover": "covers/s700874.jpg"
  },
  {
   "n": 561,
@@ -3478,12 +3430,6 @@
   "cover": "covers/s684618.jpg"
  },
  {
-  "n": 661,
-  "titre": "Le livre des bons rapports sociaux -Kitâb âdâb al-ulfa wa-l-ukhuwwa wa-l-suhba wa-l-mu‘âshara ma‘a asnâf al-khalq",
-  "qte": 0,
-  "cover": "covers/s667139.jpg"
- },
- {
   "n": 664,
   "titre": "Le Livre des Haltes - Tome III - de 67 à 99 - Kitâb al-Mawâqif",
   "qte": 0,
@@ -3730,12 +3676,6 @@
   "titre": "Le Saint Coran - arabe ohtmani - (14x20 cm) - aléatoire",
   "qte": 0,
   "cover": "covers/s659250.jpg"
- },
- {
-  "n": 711,
-  "titre": "Le Saint Coran - bilingue (ar-fr) - Essai de traduction du Coran Maurice Gloton",
-  "qte": 0,
-  "cover": "covers/s679273.jpg"
  },
  {
   "n": 712,
@@ -4106,12 +4046,6 @@
   "titre": "Les Concepts religieux et sociaux",
   "qte": 0,
   "cover": null
- },
- {
-  "n": 777,
-  "titre": "Les Conseils précieux inspirés des hadîths qudsî - المواعظ في الأحاديث القدسية - bilingue - poche",
-  "qte": 0,
-  "cover": "covers/s700877.jpg"
  },
  {
   "n": 778,
@@ -5091,12 +5025,6 @@
   "titre": "Soupes et potages",
   "qte": 0,
   "cover": "covers/s667034.jpg"
- },
- {
-  "n": 966,
-  "titre": "Sourates salvatrices - et d'autres versets protecteurs",
-  "qte": 0,
-  "cover": "covers/s701484.jpg"
  },
  {
   "n": 967,

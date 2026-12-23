@@ -40,7 +40,7 @@
   "n": 7,
   "titre": "Les Séparatistes - Lyess Chacal",
   "qte": 0,
-  "cover": "covers/007.jpg"
+  "cover": "covers/ai47.jpg"
  },
  {
   "n": 8,
@@ -258,18 +258,6 @@
   "cover": "covers/s707447.jpg"
  },
  {
-  "n": 47,
-  "titre": "Les separatistes",
-  "qte": 0,
-  "cover": "covers/ai47.jpg"
- },
- {
-  "n": 48,
-  "titre": "Les éprouvés",
-  "qte": 0,
-  "cover": "covers/s700148.jpg"
- },
- {
   "n": 51,
   "titre": "Plaire aux autres plutôt qu'a dieu",
   "qte": 0,
@@ -287,11 +275,5 @@
   "titre": "Vices de l'âme 2 : l'ostentation",
   "qte": 0,
   "cover": "covers/s690933.jpg"
- },
- {
-  "n": 56,
-  "titre": "Vices de l'âme 4 : Se laisser duper par l'ici-bas et par le Diable",
-  "qte": 0,
-  "cover": null
  }
 ]

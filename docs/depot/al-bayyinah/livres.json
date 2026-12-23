@@ -212,12 +212,6 @@
   "cover": "covers/035.jpg"
  },
  {
-  "n": 36,
-  "titre": "La servitude plénière envers Allah (Al-'Ubudiyya)",
-  "qte": 0,
-  "cover": "covers/036.jpg"
- },
- {
   "n": 37,
   "titre": "Ibn Badis - Quand la plume soumet les canons - Héros de l'Islam (3)",
   "qte": 0,
@@ -977,14 +971,8 @@
   "cover": "covers/s697848.jpg"
  },
  {
-  "n": 189,
-  "titre": "La sahifa",
-  "qte": 0,
-  "cover": "covers/s700861.jpg"
- },
- {
   "n": 190,
-  "titre": "La servitude",
+  "titre": "La servitude plénière envers Allah (Al-'Ubudiyya)",
   "qte": 14,
   "cover": "covers/s697851.jpg"
  },
@@ -1083,12 +1071,6 @@
   "titre": "Les signes de l'heure",
   "qte": 0,
   "cover": "covers/ai219.jpg"
- },
- {
-  "n": 222,
-  "titre": "Mohamed al bachir al ibrahimi",
-  "qte": 0,
-  "cover": null
  },
  {
   "n": 223,

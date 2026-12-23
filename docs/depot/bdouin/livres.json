@@ -131,7 +131,7 @@
   "n": 18,
   "titre": "L'agence règle tout - Tome 4",
   "qte": 0,
-  "cover": "covers/018.jpg",
+  "cover": "covers/s704415.jpg",
   "serie": "L'agence règle tout",
   "pub": "J"
  },
@@ -139,7 +139,7 @@
   "n": 19,
   "titre": "L'agence règle tout - Tome 5",
   "qte": 0,
-  "cover": "covers/019.jpg",
+  "cover": "covers/s708422.jpg",
   "serie": "L'agence règle tout",
   "pub": "J"
  },
@@ -147,7 +147,7 @@
   "n": 20,
   "titre": "L'agence règle tout - Tome 6",
   "qte": 0,
-  "cover": "covers/020.jpg",
+  "cover": "covers/s708423.jpg",
   "serie": "L'agence règle tout",
   "pub": "J"
  },
@@ -203,7 +203,7 @@
   "n": 27,
   "titre": "WLD BNT - Tome 1 : Walad 3.0 (manga)",
   "qte": 9,
-  "cover": "covers/027.jpg",
+  "cover": "covers/s701809.jpg",
   "serie": "WLD BNT",
   "pub": "J"
  },
@@ -211,7 +211,7 @@
   "n": 28,
   "titre": "WLD BNT - Tome 2 : La révolte des bannis",
   "qte": 10,
-  "cover": "covers/028.jpg",
+  "cover": "covers/s707175.jpg",
   "serie": "WLD BNT",
   "pub": "J"
  },
@@ -368,18 +368,6 @@
   "pub": "J"
  },
  {
-  "n": 49,
-  "titre": "Awlad School - T1 - J'apprends à m'exprimer en langue arabe avec awlad school",
-  "qte": 0,
-  "cover": "covers/s701938.jpg"
- },
- {
-  "n": 50,
-  "titre": "Awlad School - T2 - J'apprends à m'exprimer en arabe",
-  "qte": 0,
-  "cover": "covers/s701806.jpg"
- },
- {
   "n": 51,
   "titre": "Cahier d'écriture arabe - Awla",
   "qte": 0,
@@ -402,13 +390,6 @@
   "titre": "Darsschool livret 4",
   "qte": 0,
   "cover": null
- },
- {
-  "n": 60,
-  "titre": "Famille foulane - T.6 Les 30 défis de Walad",
-  "qte": 0,
-  "cover": "covers/s701233.jpg",
-  "pub": "J"
  },
  {
   "n": 63,
@@ -447,45 +428,11 @@
   "cover": "covers/s708638.jpg"
  },
  {
-  "n": 72,
-  "titre": "L'Agence règle tout - T4 - L'islamophobe",
-  "qte": 0,
-  "cover": "covers/s704415.jpg",
-  "pub": "J"
- },
- {
-  "n": 73,
-  "titre": "L'Agence règle tout - T5 - Dans le noir...",
-  "qte": 0,
-  "cover": "covers/s708422.jpg",
-  "pub": "J"
- },
- {
-  "n": 74,
-  "titre": "L'Agence règle tout - T6 - La malbouffe",
-  "qte": 0,
-  "cover": "covers/s708423.jpg",
-  "pub": "J"
- },
- {
   "n": 76,
   "titre": "La prière - Éveil à l'islam pour les petits - Fille",
   "qte": 0,
   "cover": "covers/s710292.jpg",
   "pub": "J"
- },
- {
-  "n": 77,
-  "titre": "Mini guide illustré: La salat et les ablutions (version fille)",
-  "qte": 0,
-  "cover": "covers/s702774.jpg",
-  "pub": "J"
- },
- {
-  "n": 78,
-  "titre": "Muslim Show - Le Collector",
-  "qte": 0,
-  "cover": "covers/s701808.jpg"
  },
  {
   "n": 79,
@@ -552,17 +499,5 @@
   "titre": "The Foulane Family - T2 - Camping (almost) wild",
   "qte": 0,
   "cover": "covers/s708633.jpg"
- },
- {
-  "n": 89,
-  "titre": "Wld bnt - 1",
-  "qte": 0,
-  "cover": "covers/s701809.jpg"
- },
- {
-  "n": 90,
-  "titre": "Wld bnt - t2",
-  "qte": 0,
-  "cover": "covers/s707175.jpg"
  }
 ]
