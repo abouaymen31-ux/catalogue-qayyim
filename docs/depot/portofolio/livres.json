@@ -1,26 +1,5 @@
 [
  {
-  "n": 1,
-  "titre": "Mon Livre de Prière (Version Fille) - Version Africaine",
-  "qte": 0,
-  "cover": "covers/p001.jpg",
-  "pub": "J"
- },
- {
-  "n": 2,
-  "titre": "Mon Livre de Prière (Version Garçon) - Version Africain",
-  "qte": 0,
-  "cover": "covers/ceasy21.jpg",
-  "pub": "J"
- },
- {
-  "n": 4,
-  "titre": "Mon Livre de Prière (Version Garçon) - Version Europe",
-  "qte": 0,
-  "cover": "covers/ceasy23.jpg",
-  "pub": "J"
- },
- {
   "n": 5,
   "titre": "Mon cahier d'écriture Portfolio",
   "qte": 0,
@@ -64,28 +43,30 @@
  },
  {
   "n": 11,
-  "titre": "Apprends la prière avec Anas - version africain",
+  "titre": "Apprends la prière avec Anas (garçon) - Version Africaine",
   "qte": 0,
   "cover": "covers/mports704559.jpg",
   "pub": "J"
  },
  {
   "n": 12,
-  "titre": "Apprends la prière avec Anas - Version caucasien",
+  "titre": "Apprends la prière avec Anas (garçon) - Version Europe",
   "qte": 0,
-  "cover": "covers/mport002.jpg"
+  "cover": "covers/ceasy23.jpg",
+  "pub": "J"
  },
  {
   "n": 13,
-  "titre": "Apprends la prière avec Assia - version caucasienne",
+  "titre": "Apprends la prière avec Assia (fille) - Version Europe",
   "qte": 0,
-  "cover": "covers/mport003.jpg"
+  "cover": "covers/ceasy22.jpg",
+  "pub": "J"
  },
  {
   "n": 14,
-  "titre": "Apprends la prière avec Assia - Version africaine",
+  "titre": "Apprends la prière avec Assia (fille) - Version Africaine",
   "qte": 0,
-  "cover": "covers/mport004.jpg",
+  "cover": "covers/p001.jpg",
   "pub": "J"
  },
  {
@@ -100,13 +81,6 @@
   "titre": "Mon cahier d'écriture - J'apprend les lettres arabes",
   "qte": 0,
   "cover": "covers/mport008.jpg",
-  "pub": "J"
- },
- {
-  "n": 22,
-  "titre": "Mon Livre de Prière (Version Fille) - Version Europe",
-  "qte": 0,
-  "cover": "covers/ceasy22.jpg",
   "pub": "J"
  }
 ]
