@@ -682,9 +682,9 @@
  {
   "n": 121,
   "titre": "J'apprends à faire ma prière (Pour fille)",
-  "qte": 13,
+  "qte": 1300,
   "cover": "covers/s684466.jpg",
-  "unite": "cartons"
+  "note": "13 cartons de 100"
  },
  {
   "n": 122,
@@ -960,9 +960,9 @@
  {
   "n": 178,
   "titre": "J'apprends à faire ma prière (Pour garçon)",
-  "qte": 3,
+  "qte": 300,
   "cover": "covers/178.jpg",
-  "unite": "cartons"
+  "note": "3 cartons de 100"
  },
  {
   "n": 179,
