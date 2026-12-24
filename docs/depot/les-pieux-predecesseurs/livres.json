@@ -385,14 +385,14 @@
   "n": 97,
   "titre": "Le livre du Tawhid - Blanc",
   "qte": 3,
-  "cover": null,
+  "cover": "covers/097.jpg",
   "serie": "Le livre du Tawhid - couleurs"
  },
  {
   "n": 98,
   "titre": "Le livre du Tawhid - Noir",
   "qte": 3,
-  "cover": null,
+  "cover": "covers/098.jpg",
   "serie": "Le livre du Tawhid - couleurs"
  },
  {
