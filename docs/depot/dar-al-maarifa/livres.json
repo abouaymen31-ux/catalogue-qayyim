@@ -2,9 +2,9 @@
  {
   "n": 1,
   "titre": "Juz Amma 17x24 - arabe français phonétique - souple - Hafs",
-  "qte": 10,
+  "qte": 600,
   "cover": "covers/u03.jpg",
-  "unite": "cartons de 60"
+  "note": "10 cartons de 60"
  },
  {
   "n": 2,
@@ -45,9 +45,9 @@
  {
   "n": 8,
   "titre": "Rubu' (quart) Yassine 17x24 - arabe - Hafs",
-  "qte": 12,
+  "qte": 180,
   "cover": "covers/u06.jpg",
-  "unite": "cartons de 15"
+  "note": "12 cartons de 15"
  },
  {
   "n": 9,
@@ -144,9 +144,9 @@
  {
   "n": 24,
   "titre": "Juz Amma 17x24 - arabe - souple - Hafs",
-  "qte": 5,
+  "qte": 225,
   "cover": "covers/u01.jpg",
-  "unite": "cartons de 45"
+  "note": "5 cartons de 45"
  },
  {
   "n": 25,
