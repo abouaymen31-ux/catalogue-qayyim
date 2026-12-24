@@ -56,7 +56,7 @@
  {
   "n": 10,
   "titre": "La confiance en Allah",
-  "qte": 19,
+  "qte": 15,
   "cover": "covers/10.jpg"
  },
  {
@@ -86,7 +86,7 @@
  {
   "n": 15,
   "titre": "Le tawhid, tout savoir sur le dogme du monothéisme",
-  "qte": 10,
+  "qte": 8,
   "cover": "covers/15.jpg"
  },
  {
@@ -110,13 +110,13 @@
  {
   "n": 19,
   "titre": "Les grands signes de l'heure",
-  "qte": 15,
+  "qte": 10,
   "cover": "covers/19.jpg"
  },
  {
   "n": 20,
   "titre": "Les maladies de l'âme",
-  "qte": 5,
+  "qte": 2,
   "cover": "covers/20.jpg"
  },
  {
@@ -170,7 +170,7 @@
  {
   "n": 29,
   "titre": "Les signes de la fin des temps",
-  "qte": 20,
+  "qte": 18,
   "cover": "covers/29.jpg"
  },
  {
