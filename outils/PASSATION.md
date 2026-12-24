@@ -30,7 +30,7 @@ Abou envoie : photo + éditeur + quantité (parfois sans éditeur).
 
 ## Points ouverts connus
 - ~391 titres sans couverture (source vérifiée par éditeur requise).
-- 4 paires de doublons « à trancher » ; boutons +/- et ✕ absents de la page Al Hadith.
+- 4 paires de doublons « à trancher ». Al Hadith utilise la page commune `editeur.html` (`al-hadith/` redirige).
 - Doublons laissés à 0 : La Madrassah n13/n14/n17 ; MuslimCity Yâ-Sîn n58 ; Maison de la Sagesse n9.
 - Muslim Style : calendriers « 355 » (saisi tel quel, peut-être 365). Al-Maaref : vendu sous Sana chez Al-Imen.
 - Univers du Savoir : quantités Éducation islamique (n3/n4) non données.
