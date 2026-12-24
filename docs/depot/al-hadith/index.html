@@ -3,126 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex"><link rel="manifest" href="../manifest.webmanifest"><link rel="apple-touch-icon" href="../icone-192.png"><meta name="theme-color" content="#2f5d50">
+<meta name="robots" content="noindex">
 <title>Éditions Al Hadith – Stock dépôt de Colomiers</title>
-<style>
-:root{--paper:#fffcf5;--card:#fff;--ink:#141414;--muted:#6b6457;--line:#ebe1cb;--gold:#b08d57;--warn:#9b3a2a;--warn-soft:#fbeae5;--ok:#3d6b3a;--ok-soft:#e9f2e7}
-@media (prefers-color-scheme:dark){:root{--paper:#121110;--card:#1c1a17;--ink:#f5efe2;--muted:#a79e8c;--line:#37322a;--gold:#e3c996;--warn:#e8806c;--warn-soft:#33201b;--ok:#9cc797;--ok-soft:#1e2a1c}}
-*{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-header{border-bottom:3px solid var(--gold);padding:22px 16px 16px}
-.w{max-width:1100px;margin:0 auto}
-.eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--gold)}
-h1{margin:4px 0 0;font-size:clamp(24px,4vw,34px);line-height:1.1}
-.sub{color:var(--muted);margin:6px 0 0}
-.stats{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 0}
-.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 14px}
-.stat b{display:block;font-size:22px;font-variant-numeric:tabular-nums}
-.stat span{font-size:12px;color:var(--muted)}
-.bar{display:flex;gap:10px;flex-wrap:wrap;padding:14px 16px}
-input,select{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px}
-input{flex:1;min-width:200px}
-main{padding:0 16px 40px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
-.cv{aspect-ratio:3/4;background:var(--line);display:flex;align-items:center;justify-content:center}
-.cv img{width:100%;height:100%;object-fit:contain;background:#fff}
-.ph{width:100%;height:100%;display:flex;align-items:center;justify-content:center;text-align:center;padding:14px;font-weight:700;font-size:15px;line-height:1.25;color:var(--ink);background:linear-gradient(160deg,var(--card),var(--line));border-bottom:4px solid var(--gold)}
-.info{padding:10px 12px 12px;display:flex;flex-direction:column;gap:8px;flex:1;justify-content:space-between}
-.t{font-weight:600;font-size:14px;line-height:1.3}
-.q{align-self:flex-start;border-radius:999px;padding:3px 10px;font-weight:700;font-size:13px;background:var(--ok-soft);color:var(--ok)}
-.q.zero{background:var(--line);color:var(--muted);font-weight:600}
-.q.unk{background:var(--line);color:var(--muted)}
-.q.low{background:var(--warn-soft);color:var(--warn)}
-.none{color:var(--muted);padding:30px 0;text-align:center}
-.back{display:inline-block;margin-bottom:10px;color:var(--gold);text-decoration:none;font-weight:600;font-size:14px}
-.cv{cursor:zoom-in}
-.lb{position:fixed;inset:0;background:rgba(0,0,0,.82);display:none;align-items:center;justify-content:center;flex-direction:column;gap:12px;padding:20px;z-index:9;cursor:zoom-out}
-.lb.on{display:flex}
-.lb img{max-width:min(92vw,520px);max-height:74vh;border-radius:10px;background:#fff;box-shadow:0 12px 40px rgba(0,0,0,.5)}
-.lb .ph{width:min(80vw,320px);aspect-ratio:3/4;border-radius:10px}
-.lb p{margin:0;color:#fff;text-align:center;font-weight:600;max-width:520px}
-.lb small{display:block;font-weight:500;opacity:.8;margin-top:4px}
-footer{max-width:1100px;margin:0 auto;padding:0 16px 30px;color:var(--muted);font-size:13px}
-.sec{grid-column:1/-1;margin:18px 0 0;font-size:1.15rem;border-bottom:1px solid var(--line);padding-bottom:6px}.sec small{color:var(--muted);font-weight:400;font-size:.8em}
-.bar button{flex:0 0 auto}button{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;cursor:pointer}.q.out{background:var(--warn-soft);color:var(--warn)}.st{font-size:12px;color:var(--muted)}@media print{.bar,.back,.lb{display:none!important}body{background:#fff}.grid{grid-template-columns:repeat(5,1fr)}.card{break-inside:avoid}}
-</style>
-<style>.seg{grid-column:1/-1;display:flex;gap:10px}.seg button{flex:1;font-weight:700;font-size:17px!important;border-radius:16px;padding:12px 8px}.seg button small{font-weight:500;opacity:.7;font-size:.85em}.seg button.on{background:var(--g2,#356456);color:#fff;border-color:transparent}</style></head>
-<body>
-<header><div class="w">
-<a class="back" href="../" id="bk">← Retour</a>
-<div class="eyebrow">Dépôt de Colomiers</div>
-<h1>Éditions Al Hadith</h1>
-<p class="sub">Livres disponibles et quantités en stock.</p>
-<div class="stats">
-<div class="stat on" data-f="all"><b id="nt">–</b><span>titres au catalogue</span></div>
-<div class="stat" data-f="stock"><b id="ns">–</b><span>titres en stock</span></div>
-<div class="stat" data-f="stock"><b id="nq">–</b><span>exemplaires en stock</span></div>
-<div class="stat r" data-f="out" id="tr" hidden><b id="nr">–</b><span>ruptures</span></div>
-<div class="stat"><b id="mj">–</b><span>mise à jour</span></div>
-</div></div></header>
-<div class="w bar">
-<input id="s" type="search" placeholder="Rechercher un titre…" aria-label="Rechercher un titre">
-<select id="o" aria-label="Trier">
-<option value="n">Titre A → Z</option>
-<option value="qd">Quantité ↓</option>
-<option value="qa">Quantité ↑</option>
-</select>
-<button id="ex">Exporter (Excel)</button><button id="pr">Imprimer</button>
-</div>
-<main class="w"><div class="grid" id="g"></div><div class="none" id="e" hidden>Aucun livre trouvé.</div></main>
-<div class="lb" id="lb" role="dialog" aria-label="Couverture"></div>
-<footer>Stock du dépôt de Colomiers au 15/12/2026.</footer>
-<script src="../stats.js"></script>
 <script>
-const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const norm=s=>s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
-let TAB="Adulte",L=[],VIS=[],TR=false,SV=3,F=new URLSearchParams(location.search).get('f')||'all';
-const SLG="al-hadith";
-const ST=b=>{const x=Stats.of(SLG,b.n,b.qte);return x?`<div class="st">${esc(Stats.line(x))}</div>`:""};
-fetch("livres.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(d=>{L=d;
- TR=L.some(b=>(b.qte||0)>0);tr.hidden=!TR;nr.textContent=L.filter(b=>b.qte===0).length;nt.textContent=L.length;ns.textContent=L.filter(b=>(b.qte||0)>0).length;nq.textContent=L.reduce((a,b)=>a+(b.qte||0),0);draw()});
-function draw(){
- const q=norm(s.value.trim());let a=L.filter(b=>norm(b.titre).includes(q)&&(F==='all'||(F==='stock'?(b.qte||0)>0:b.qte===0)));document.querySelectorAll('.stat[data-f]').forEach(t=>t.classList.toggle('on',t.dataset.f===F));
- const k=o.value;a.sort((x,y)=>Stats.az(x.titre,y.titre));
-  if(k==="qd")a.sort((x,y)=>(y.qte||0)-(x.qte||0)||Stats.az(x.titre,y.titre));
- if(k==="qa")a.sort((x,y)=>(x.qte||0)-(y.qte||0)||Stats.az(x.titre,y.titre));
- const base=b=>b.titre.split(/\s[-–—:]\s|:\s/)[0].toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/\([^)]*\)/g," ").replace(/\b(tome|tomes|t|vol|volume|niveau|niv)\s*\d+\b/g," ").replace(/[’']/g," ").replace(/^(le|la|les|l|un|une|des|du|de|al|el)\s+/,"").replace(/\s+/g," ").trim()||b.titre;const key=b=>b.serie||base(b);const st={};a.forEach(b=>{if((b.qte||0)>0)st[key(b)]=1});const nt=b=>b.titre.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[’']/g," ").replace(/["“”«»]/g,"").replace(/[.,;:!?()\[\]–—\-]/g," ").replace(/\s+/g," ").trim();const CMP=(x,y)=>x.localeCompare(y,"fr",{numeric:true});const gm={};a.forEach(b=>{const k=key(b),t=nt(b);if(gm[k]==null||CMP(t,gm[k])<0)gm[k]=t});
- if(k==="n")a.sort((x,y)=>(st[key(x)]?0:1)-(st[key(y)]?0:1)||((x.o??999)-(y.o??999))||CMP(gm[key(x)],gm[key(y)])||CMP(key(x),key(y))||CMP(nt(x),nt(y))||x.n-y.n);
- else a.sort((x,y)=>((x.qte||0)===0)-((y.qte||0)===0));
- const card=b=>{
-  const ph=`<div class="ph">${esc(b.titre)}</div>`;
-  const img=!b.cover?ph:`<img loading="lazy" referrerpolicy="no-referrer" src="${b.cover}" alt="Couverture : ${esc(b.titre)}" onerror="this.parentNode.innerHTML=this.dataset.ph" data-ph="${esc(ph)}">`;
-  return `<article class="card"><div class="cv">${img}</div><div class="info"><div class="t">${esc(b.titre)}</div>${b.qte==null?`<div class="q unk">Quantité à confirmer</div>`:b.qte===0?`<div class="q ${TR?"out":"zero"}">${TR?"Rupture":"0 en stock"}</div>`:`<div class="q${b.qte<=SV?" low":""}">${b.qte} ${b.unite?b.unite+" en stock":"en stock"}</div>`}${b.note?`<div class="st">${esc(b.note)}</div>`:""}${ST(b)}</div></article>`};
- const hasJ=a.some(b=>b.pub==='J'),hasA=a.some(b=>b.pub!=='J'),split=L.some(b=>b.pub==='J')&&L.some(b=>b.pub!=='J');
- if(split){const G=[['Adulte',a.filter(b=>b.pub!=='J')],['Jeunesse',a.filter(b=>b.pub==='J')]],cur=G.find(x=>x[0]===TAB&&x[1].length)||G.find(x=>x[1].length)||G[0];
-  VIS=cur[1];g.innerHTML=`<div class="seg noprint">${G.map(([h,l])=>`<button type="button" data-t="${h}" class="${h===cur[0]?"on":""}">${h} <small>${l.length}</small></button>`).join("")}</div>`+cur[1].map(card).join("")}
- else{VIS=a;g.innerHTML=a.map(card).join("")}
- e.hidden=a.length>0}
-s.oninput=draw;o.onchange=draw;
-s.value=new URLSearchParams(location.search).get("q")||"";
-Stats.load("../").then(()=>{SV=Stats.seuil();mj.textContent=Stats.maj?Stats.fr(Stats.maj).slice(0,5):"–";draw()});
-pr.onclick=()=>print();
-{const mk=(t,c)=>{const b=document.createElement("button");b.textContent=t;b.className=pr.className;c.after(b);return b};
- const sh=mk("Partager",pr),sl=mk("Liste en texte",sh);
- const lnk=()=>Stats.pageUrl("al-hadith");
- sh.onclick=()=>{const t=document.querySelector("h1").textContent,d=Stats.maj?" (mis à jour le "+Stats.fr(Stats.maj).slice(0,5)+")":"",ex=nq.parentElement.hidden?"":" · "+nq.textContent+" exemplaires";
-  Stats.share(t,"📚 "+t+" – "+document.querySelector(".eyebrow").textContent+"\n"+ns.textContent+" titres en stock"+ex+d,sh,lnk())};
- sl.onclick=()=>{const t=document.querySelector("h1").textContent,d=Stats.maj?" ("+Stats.fr(Stats.maj)+")":"";const A=L.filter(b=>(b.qte||0)>0).sort((a,b)=>Stats.az(a.titre,b.titre)),Z=L.filter(b=>b.qte===0).sort((a,b)=>Stats.az(a.titre,b.titre));
-  const f=b=>"- "+b.titre+" : "+b.qte+(b.unite?" "+b.unite:"");let x=t+d+"\n\nEN STOCK\n"+(A.map(f).join("\n")||"-");if(Z.length)x+="\n\nRUPTURES\n"+Z.map(b=>"- "+b.titre).join("\n");Stats.share(t,x,sl,lnk())}}
-document.querySelectorAll('.stat[data-f]').forEach(t=>t.onclick=()=>{F=t.dataset.f;draw();g.scrollIntoView({behavior:'smooth'})});
-ex.onclick=()=>{const r=[["Titre","Public","Quantité"]];L.slice().sort((a,b)=>Stats.az(a.titre,b.titre)).forEach(b=>r.push([b.titre,b.pub==="J"?"Jeunesse":"Adulte",b.qte==null?"":b.qte]));
- const t="\ufeff"+r.map(x=>x.map(c=>'"'+String(c).replace(/"/g,'""')+'"').join(";")).join("\r\n");const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([t],{type:"text/csv;charset=utf-8"}));a.download=(SLG||"export")+".csv";a.click()};
-const lb=document.getElementById("lb");
-g.addEventListener("click",ev=>{const tb=ev.target.closest(".seg button");if(tb){TAB=tb.dataset.t;draw();return}const c=ev.target.closest(".card");if(!c)return;
- const i=[...g.querySelectorAll('.card')].indexOf(c),b=VIS[i];if(!b)return;
- const q=b.qte==null?"Quantité à confirmer":b.qte===0?"0 en stock":b.qte+" en stock";
- lb.innerHTML=(b.cover?`<img referrerpolicy="no-referrer" src="${esc(b.cover)}" alt="">`:`<div class="ph">${esc(b.titre)}</div>`)+`<p>${esc(b.titre)}<small>${q}</small></p>`;
- lb.classList.add("on")});
-lb.onclick=()=>lb.classList.remove("on");
-document.addEventListener("keydown",e=>{if(e.key==="Escape")lb.classList.remove("on")});
+// Al Hadith utilise la page commune des éditeurs (boutons − / +, Supprimer).
+// Cette adresse reste valable pour les anciens liens : on garde leurs paramètres (q, f, v…).
+{const p=new URLSearchParams(location.search);p.set("e","al-hadith");location.replace("../editeur.html?"+p)}
 </script>
-<script>fetch("../editeurs.json").then(r=>r.json()).then(d=>{const sl=new URLSearchParams(location.search).get("e")||"al-hadith";const e=d.find(x=>x.slug===sl);if(e)bk.href="../categorie.html?c="+(e.cat||"Livres")})</script>
-<script src="../nav.js"></script>
-</body>
+</head>
+<body><a href="../editeur.html?e=al-hadith">Ouvrir les livres Al Hadith</a></body>
 </html>
