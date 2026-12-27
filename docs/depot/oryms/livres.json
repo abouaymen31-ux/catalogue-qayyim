@@ -6,12 +6,6 @@
   "cover": "covers/s690066.jpg"
  },
  {
-  "n": 2,
-  "titre": "L'Ostentation - Tome 2 - Spiritualité Musulmane - Lyess Chacal",
-  "qte": 0,
-  "cover": "covers/002.jpg"
- },
- {
   "n": 3,
   "titre": "Plaire aux autres plutôt qu'à Dieu - Tome 3 - Spiritualité Musulmane - Lyess Chacal",
   "qte": 0,
@@ -228,18 +222,6 @@
   "cover": null
  },
  {
-  "n": 40,
-  "titre": "L'orgeuil et l'admiration de soi - selon al ghazâlî",
-  "qte": 0,
-  "cover": "covers/s690932.jpg"
- },
- {
-  "n": 42,
-  "titre": "L'ostentation - selon al ghazâlî",
-  "qte": 0,
-  "cover": "covers/s698885.jpg"
- },
- {
   "n": 44,
   "titre": "L'éducation spirituelle à l'ère du numérique",
   "qte": 0,
@@ -269,11 +251,5 @@
   "qte": 0,
   "cover": "covers/s701259.jpg",
   "pub": "J"
- },
- {
-  "n": 55,
-  "titre": "Vices de l'âme 2 : l'ostentation",
-  "qte": 0,
-  "cover": "covers/s690933.jpg"
  }
 ]

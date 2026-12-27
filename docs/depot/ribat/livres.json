@@ -61,12 +61,6 @@
   "cover": "covers/010.jpg"
  },
  {
-  "n": 11,
-  "titre": "Le feu et la foi - Issa Meyer",
-  "qte": 0,
-  "cover": "covers/011.jpg"
- },
- {
   "n": 12,
   "titre": "Le livre de la prière - Ibn Juzayy",
   "qte": 0,
@@ -107,12 +101,6 @@
   "titre": "Une brève histoire du Maghreb islamique",
   "qte": 0,
   "cover": "covers/018.jpg"
- },
- {
-  "n": 19,
-  "titre": "Une brève histoire de la Syrie - Issa Meyer",
-  "qte": 0,
-  "cover": "covers/019.jpg"
  },
  {
   "n": 20,

@@ -48,12 +48,6 @@
   "cover": "covers/008.jpg"
  },
  {
-  "n": 9,
-  "titre": "Les miracles de la Prophétie",
-  "qte": 0,
-  "cover": "covers/009.jpg"
- },
- {
   "n": 10,
   "titre": "L'Histoire des Califes et les erreurs d'orientalistes Français - Abderahîm At-Tawîl",
   "qte": 0,
@@ -64,11 +58,5 @@
   "titre": "Le guide de La Mecque et Médine",
   "qte": 0,
   "cover": "covers/011.jpg"
- },
- {
-  "n": 13,
-  "titre": "En 704",
-  "qte": 0,
-  "cover": "covers/s704049.jpg"
  }
 ]

@@ -1,11 +1,5 @@
 [
  {
-  "n": 1,
-  "titre": "12 crayons de couleur",
-  "qte": 0,
-  "cover": "covers/001.jpg"
- },
- {
   "n": 2,
   "titre": "123 ahadith en or",
   "qte": 0,
@@ -77,13 +71,6 @@
   "titre": "Boîte de conservation bismillah - rose",
   "qte": 0,
   "cover": "covers/013.jpg"
- },
- {
-  "n": 14,
-  "titre": "Boîte de tissu arabe pour bébé",
-  "qte": 0,
-  "cover": "covers/014.jpg",
-  "pub": "J"
  },
  {
   "n": 15,
@@ -440,12 +427,6 @@
   "titre": "Quran clé usb - rectangle gris",
   "qte": 0,
   "cover": "covers/070.jpg"
- },
- {
-  "n": 71,
-  "titre": "Sac a dos rugtas - rose",
-  "qte": 0,
-  "cover": "covers/071.jpg"
  },
  {
   "n": 72,
