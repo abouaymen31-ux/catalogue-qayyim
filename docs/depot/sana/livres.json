@@ -108,7 +108,7 @@
  {
   "n": 17,
   "titre": "Histoires des Prophètes racontées par Le Coran : Zakarya - Yahya - Issa - Tome 8",
-  "qte": 9,
+  "qte": 12,
   "cover": "covers/017.jpg",
   "pub": "J"
  },
@@ -218,7 +218,7 @@
  {
   "n": 35,
   "titre": "Le Coran Expliqué à Mon Enfant - Tome 4 - PIXELGRAF",
-  "qte": 2,
+  "qte": 6,
   "cover": "covers/035.jpg",
   "pub": "J"
  },
@@ -302,7 +302,7 @@
  {
   "n": 48,
   "titre": "Le Coran expliqué à mon enfant (Tome 10) - Pixelgraf : Al Kahf",
-  "qte": 3,
+  "qte": 4,
   "cover": "covers/048.jpg",
   "pub": "J"
  },
@@ -452,9 +452,10 @@
  },
  {
   "n": 72,
-  "titre": "At-Tajwid Al-Moussawar - QR code - Toutes les règles de Tajwîd (1 Volume)",
-  "qte": 0,
-  "cover": "covers/072.jpg"
+  "titre": "At-Tajwid Al-Moussawar - Français-Arabe - QR code (1 volume)",
+  "qte": 15,
+  "cover": "covers/072-photo.jpg",
+  "serie": "At-Tajwid Al-Moussawar"
  },
  {
   "n": 73,
@@ -1005,5 +1006,12 @@
   "qte": 0,
   "cover": "covers/185.jpg",
   "serie": "Calendrier 99 noms d'Allah"
+ },
+ {
+  "n": 186,
+  "titre": "At-Tajwid Al-Moussawar - Arabe - QR code (1 volume)",
+  "qte": 4,
+  "cover": "covers/186.jpg",
+  "serie": "At-Tajwid Al-Moussawar"
  }
 ]
