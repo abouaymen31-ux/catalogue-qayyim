@@ -592,5 +592,23 @@
   "qte": 20,
   "cover": null,
   "serie": "La citadelle du musulman - couleurs"
+ },
+ {
+  "n": 122,
+  "titre": "L'invocation exaucée - Noir - arabe, français, phonétique",
+  "qte": 40,
+  "cover": "covers/122.jpg"
+ },
+ {
+  "n": 123,
+  "titre": "L'invocation exaucée - Rose - arabe, français, phonétique",
+  "qte": 40,
+  "cover": "covers/123.jpg"
+ },
+ {
+  "n": 124,
+  "titre": "L'invocation exaucée - Blanc - arabe, français, phonétique",
+  "qte": 40,
+  "cover": "covers/124.jpg"
  }
 ]
