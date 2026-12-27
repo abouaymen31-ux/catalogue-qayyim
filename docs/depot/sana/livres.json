@@ -562,41 +562,6 @@
   "cover": "covers/090.jpg"
  },
  {
-  "n": 92,
-  "titre": "Pack Histoires des Prophètes racontées par le Coran - 9 livres",
-  "qte": 0,
-  "cover": null,
-  "pub": "J"
- },
- {
-  "n": 93,
-  "titre": "Pack Le Tajwid expliqué aux enfants - tomes 1 & 2 - Farid Ouyalize",
-  "qte": 0,
-  "cover": "covers/a93.jpg",
-  "pub": "J"
- },
- {
-  "n": 94,
-  "titre": "Le voyage vers le Paradis : une trilogie pour les enfants musulmans - Pack (3 livres)",
-  "qte": 0,
-  "cover": null,
-  "pub": "J"
- },
- {
-  "n": 95,
-  "titre": "Pack collection Merci Allah : livres d'éveil spirituel pour enfants (0-5 ans)",
-  "qte": 0,
-  "cover": null,
-  "pub": "J"
- },
- {
-  "n": 96,
-  "titre": "Pack (10 livres) Le Coran expliqué à mon enfant - Pixelgraf",
-  "qte": 0,
-  "cover": null,
-  "pub": "J"
- },
- {
   "n": 98,
   "titre": "365 jours avec le Prophète",
   "qte": 5,
@@ -761,12 +726,6 @@
   "cover": null
  },
  {
-  "n": 136,
-  "titre": "LA VIE DU PETIT MUSULMAN - FAMILLE MUSULMANE - rappels religieux-coloriages-jeux",
-  "qte": 0,
-  "cover": "covers/s706544.jpg"
- },
- {
   "n": 137,
   "titre": "Le bon comportement - L'histoire du petit hicham et de son ami le perroquet",
   "qte": 0,
@@ -900,13 +859,6 @@
   "titre": "Mes mots arabes",
   "qte": 0,
   "cover": "covers/s662178.jpg"
- },
- {
-  "n": 169,
-  "titre": "Sanjûb et la noisette et d'autres histoires",
-  "qte": 0,
-  "cover": "covers/s686320.jpg",
-  "pub": "J"
  },
  {
   "n": 170,

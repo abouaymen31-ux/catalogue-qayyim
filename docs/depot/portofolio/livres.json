@@ -1,12 +1,5 @@
 [
  {
-  "n": 5,
-  "titre": "Mon cahier d'écriture Portfolio",
-  "qte": 0,
-  "cover": "covers/mports704863.jpg",
-  "pub": "J"
- },
- {
   "n": 6,
   "titre": "Mon Cahier d'activités pour tout-petits Vol 1",
   "qte": 0,
@@ -35,13 +28,6 @@
   "pub": "J"
  },
  {
-  "n": 10,
-  "titre": "Mon livre de coloriage Oumma design",
-  "qte": 0,
-  "cover": "covers/ceasy31.jpg",
-  "pub": "J"
- },
- {
   "n": 11,
   "titre": "Apprends la prière avec Anas (garçon) - Version Africaine",
   "qte": 0,
@@ -67,20 +53,6 @@
   "titre": "Apprends la prière avec Assia (fille) - Version Africaine",
   "qte": 0,
   "cover": "covers/p001.jpg",
-  "pub": "J"
- },
- {
-  "n": 17,
-  "titre": "Mon Cahier d'Activités pour les tout-petits - Dès 3 ans",
-  "qte": 0,
-  "cover": "covers/mport007.jpg",
-  "pub": "J"
- },
- {
-  "n": 18,
-  "titre": "Mon cahier d'écriture - J'apprend les lettres arabes",
-  "qte": 0,
-  "cover": "covers/mport008.jpg",
   "pub": "J"
  }
 ]

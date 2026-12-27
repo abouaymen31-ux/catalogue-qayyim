@@ -7,12 +7,6 @@
   "note": "10 cartons de 60"
  },
  {
-  "n": 2,
-  "titre": "Juz Amma",
-  "qte": 0,
-  "cover": "covers/u01.jpg"
- },
- {
   "n": 3,
   "titre": "Juz Tabarak 17x24 - arabe - Hafs",
   "qte": 300,
@@ -189,24 +183,6 @@
   "titre": "Juz Amma simple sans tajwid - grosse écriture",
   "qte": 0,
   "cover": "covers/u11.jpg"
- },
- {
-  "n": 32,
-  "titre": "L'opium de l'humanité modernité et aliénation",
-  "qte": 0,
-  "cover": null
- },
- {
-  "n": 33,
-  "titre": "lumieres de la certitude",
-  "qte": 0,
-  "cover": null
- },
- {
-  "n": 34,
-  "titre": "Tradition et identité",
-  "qte": 0,
-  "cover": null
  },
  {
   "n": 35,
