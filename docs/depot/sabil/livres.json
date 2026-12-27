@@ -1,11 +1,5 @@
 [
  {
-  "n": 1,
-  "titre": "Apprentissage de la langue arabe vol 02",
-  "qte": 0,
-  "cover": "covers/001.jpg"
- },
- {
   "n": 2,
   "titre": "Le guide des oeuvres pieuses",
   "qte": 0,
@@ -109,7 +103,7 @@
  },
  {
   "n": 19,
-  "titre": "Aprentissage de la langue arabe - Volume 2 - Méthode SABIL",
+  "titre": "Apprentissage de la langue arabe - Volume 2 - Méthode SABIL",
   "qte": 0,
   "cover": "covers/s708317.jpg"
  },
