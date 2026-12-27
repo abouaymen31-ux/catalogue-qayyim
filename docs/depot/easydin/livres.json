@@ -1,21 +1,5 @@
 [
  {
-  "n": 1,
-  "titre": "J'aime ma Oummi - tome 2",
-  "qte": 0,
-  "cover": "covers/001.jpg",
-  "pub": "J",
-  "serie": "easydin collection tomes"
- },
- {
-  "n": 2,
-  "titre": "Qui est mon Seigneur ? - tome 3",
-  "qte": 0,
-  "cover": "covers/002.jpg",
-  "pub": "J",
-  "serie": "easydin collection tomes"
- },
- {
   "n": 3,
   "titre": "Quelle est ma religion ?",
   "qte": 0,
@@ -27,14 +11,6 @@
   "titre": "Qui est mon Prophète ? - tome 4",
   "qte": 0,
   "cover": "covers/004.jpg",
-  "pub": "J",
-  "serie": "easydin collection tomes"
- },
- {
-  "n": 5,
-  "titre": "La course aux hassanates - tome 7",
-  "qte": 0,
-  "cover": "covers/005.jpg",
   "pub": "J",
   "serie": "easydin collection tomes"
  },
@@ -80,14 +56,6 @@
   "qte": 0,
   "cover": "covers/011.jpg",
   "pub": "J"
- },
- {
-  "n": 12,
-  "titre": "Adam et Aicha au zoo - tome 1",
-  "qte": 0,
-  "cover": "covers/012.jpg",
-  "pub": "J",
-  "serie": "easydin collection tomes"
  },
  {
   "n": 13,

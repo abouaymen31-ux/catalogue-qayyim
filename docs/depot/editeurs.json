@@ -78,12 +78,6 @@
   "cat": "Livres"
  },
  {
-  "slug": "le-relais",
-  "nom": "Le Relais",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
   "slug": "dar-al-muslim",
   "nom": "Dar Al Muslim",
   "rempli": true,
@@ -138,18 +132,6 @@
   "cat": "Livres"
  },
  {
-  "slug": "al-baida",
-  "nom": "Al Baida",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "muwahhid-publications",
-  "nom": "Muwahhid Publications",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
   "slug": "islam-chroniques",
   "nom": "Islam chroniques",
   "rempli": true,
@@ -168,12 +150,6 @@
   "cat": "Livres"
  },
  {
-  "slug": "pocket-agora",
-  "nom": "Pocket Agora",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
   "slug": "editions-iqra",
   "nom": "Éditions Iqra",
   "rempli": true,
@@ -186,12 +162,6 @@
   "cat": "Livres"
  },
  {
-  "slug": "creadif-livres",
-  "nom": "Créadif Livres",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
   "slug": "arrissala",
   "nom": "Arrissala",
   "rempli": true,
@@ -200,18 +170,6 @@
  {
   "slug": "el-bab",
   "nom": "El Bab",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "al-bustane",
-  "nom": "Al-Bustane",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "le-savoir",
-  "nom": "Le Savoir",
   "rempli": true,
   "cat": "Livres"
  },
@@ -312,12 +270,6 @@
   "cat": "Livres"
  },
  {
-  "slug": "tasnim",
-  "nom": "Tasnîm",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
   "slug": "oryms",
   "nom": "Oryms",
   "rempli": true,
@@ -336,12 +288,6 @@
   "cat": "Livres"
  },
  {
-  "slug": "geuthner",
-  "nom": "Geuthner",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
   "slug": "muslimcity",
   "nom": "MuslimCity",
   "rempli": true,
@@ -352,12 +298,6 @@
   "nom": "Dar Al-Firdaws",
   "cat": "Livres",
   "rempli": true
- },
- {
-  "slug": "al-albani",
-  "nom": "Al-Albani",
-  "rempli": true,
-  "cat": "Livres"
  },
  {
   "slug": "muslimlife",
@@ -414,26 +354,8 @@
   "cat": "Livres"
  },
  {
-  "slug": "les-gens-du-hadith",
-  "nom": "Les Gens du Hadith",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "sira",
-  "nom": "Sira",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
   "slug": "editions-des-savants",
   "nom": "Éditions des savants",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "revelations",
-  "nom": "Révélations",
   "rempli": true,
   "cat": "Livres"
  },
@@ -444,32 +366,8 @@
   "cat": "Livres"
  },
  {
-  "slug": "aya-horizons",
-  "nom": "Aya Horizons",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "les-points-sur-les-i",
-  "nom": "Les Points sur les i",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
   "slug": "al-haramayn",
   "nom": "Al-Haramayn",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "petit-alim",
-  "nom": "Petit 'alim",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "bachari",
-  "nom": "Bachari",
   "rempli": true,
   "cat": "Livres"
  },
@@ -486,62 +384,14 @@
   "cat": "Livres"
  },
  {
-  "slug": "rimes",
-  "nom": "Rimes",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "sabil-al-haqq",
-  "nom": "Sabil Al Haqq",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "alem-el-afkar",
-  "nom": "Alem El Afkar",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "sagesse-d-orient",
-  "nom": "Sagesse d'Orient",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
   "slug": "voie-de-lumiere",
   "nom": "Voie de Lumière",
   "rempli": true,
   "cat": "Livres"
  },
  {
-  "slug": "renaissance-arabe",
-  "nom": "Renaissance Arabe",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "islam-actuel",
-  "nom": "Islam actuel",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "tilawa",
-  "nom": "Tilawa",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
   "slug": "kitabook-kids",
   "nom": "Kitabook Kids",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "kanz-publishers-institut-shafi-i",
-  "nom": "Kanz Publishers / Institut Shafi'i",
   "rempli": true,
   "cat": "Livres"
  },
@@ -558,38 +408,8 @@
   "cat": "Livres"
  },
  {
-  "slug": "autopublie",
-  "nom": "Autopublié",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "el-imane",
-  "nom": "El Imane",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "alcazar",
-  "nom": "Alcazar",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "graines-de-lumiere",
-  "nom": "Graines de Lumière",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
   "slug": "islam-patrimoine",
   "nom": "Islam Patrimoine",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "asalet",
-  "nom": "Asalet",
   "rempli": true,
   "cat": "Livres"
  },
@@ -606,30 +426,6 @@
   "cat": "Livres"
  },
  {
-  "slug": "e-arabic",
-  "nom": "E-arabic",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "irada-ihsan",
-  "nom": "Irada & Ihsan",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "dar-ibn-qoudamah",
-  "nom": "Dar ibn Qoudamah",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "al-forqane",
-  "nom": "Al-Forqane",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
   "slug": "al-fajr",
   "nom": "Al Fajr",
   "rempli": true,
@@ -638,18 +434,6 @@
  {
   "slug": "editions-at-tawil",
   "nom": "Éditions At-Tawil",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "ummaty",
-  "nom": "Ummaty",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "positivekitab",
-  "nom": "PositiveKitab",
   "rempli": true,
   "cat": "Livres"
  },
@@ -666,32 +450,8 @@
   "cat": "Livres"
  },
  {
-  "slug": "mm",
-  "nom": "MM+",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "said-nusri",
-  "nom": "Said Nusri",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
   "slug": "an-najm",
   "nom": "An Najm",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "qalby",
-  "nom": "Qalby",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "doa",
-  "nom": "Doa",
   "rempli": true,
   "cat": "Livres"
  },
@@ -714,38 +474,14 @@
   "cat": "Livres"
  },
  {
-  "slug": "al-wahyan",
-  "nom": "Al Wahyan",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
   "slug": "les-pieux-predecesseurs",
   "nom": "Les Pieux Prédécesseurs",
   "rempli": true,
   "cat": "Livres"
  },
  {
-  "slug": "un-monde-a-nous",
-  "nom": "Un monde à nous",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
   "slug": "al-iqraiyyah",
   "nom": "Al-Iqraiyyah",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "kawkab",
-  "nom": "Kawkab",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "vivre-le-coran",
-  "nom": "Vivre le Coran",
   "rempli": true,
   "cat": "Livres"
  },
@@ -762,32 +498,8 @@
   "cat": "Livres"
  },
  {
-  "slug": "ibn-daud",
-  "nom": "Ibn Daud",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "bebe-ali",
-  "nom": "Bébé Ali",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
   "slug": "akhawates",
   "nom": "Akhawates",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "fenetres",
-  "nom": "Fenêtres",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "autres",
-  "nom": "Autres",
   "rempli": true,
   "cat": "Livres"
  },
@@ -800,12 +512,6 @@
  {
   "slug": "istiqama",
   "nom": "Istiqama",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "nos-petits-bouts",
-  "nom": "Nos Petits Bouts",
   "rempli": true,
   "cat": "Livres"
  },
@@ -826,12 +532,6 @@
   ]
  },
  {
-  "slug": "tk-edition",
-  "nom": "TK édition",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
   "slug": "learning-roots",
   "nom": "Learning Roots",
   "rempli": true,
@@ -850,28 +550,10 @@
   "cat": "Livres"
  },
  {
-  "slug": "al-moudawana",
-  "nom": "Al Moudawana",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
   "slug": "misericordia",
   "nom": "Misericordia",
   "cat": "Livres",
   "rempli": true
- },
- {
-  "slug": "bolide",
-  "nom": "Bolide",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "idrak",
-  "nom": "Idrak",
-  "rempli": true,
-  "cat": "Livres"
  },
  {
   "slug": "editions-atfal-story",
@@ -904,26 +586,8 @@
   "rempli": true
  },
  {
-  "slug": "inarabook",
-  "nom": "Inarabook",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "alqosbah",
-  "nom": "AlQosbah",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
   "slug": "nour-editions",
   "nom": "Nour éditions",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "momkin",
-  "nom": "Momkin",
   "rempli": true,
   "cat": "Livres"
  },
@@ -940,20 +604,8 @@
   "cat": "Livres"
  },
  {
-  "slug": "sentier-du-salut",
-  "nom": "Sentier du Salut",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
   "slug": "islam-way",
   "nom": "Islam Way",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "tareq-said",
-  "nom": "Tareq Said",
   "rempli": true,
   "cat": "Livres"
  },
@@ -972,12 +624,6 @@
  {
   "slug": "hedilina",
   "nom": "Hedilina",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "zeino",
-  "nom": "Zeino",
   "rempli": true,
   "cat": "Livres"
  },
@@ -1216,20 +862,8 @@
   "cat": "Livres"
  },
  {
-  "slug": "umfrance",
-  "nom": "Umfrance",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
   "slug": "akhira",
   "nom": "Akhira",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "al-biruni",
-  "nom": "Al-Biruni",
   "rempli": true,
   "cat": "Livres"
  },
@@ -1240,38 +874,8 @@
   "cat": "Livres"
  },
  {
-  "slug": "anka-elevation",
-  "nom": "Anka Élévation",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
   "slug": "arqam",
   "nom": "Arqam",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "as-sabr",
-  "nom": "As-Sabr",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "aya-editions",
-  "nom": "Aya Éditions",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "balkis-p",
-  "nom": "Balkis P",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "baraka-eveil",
-  "nom": "Baraka Éveil",
   "rempli": true,
   "cat": "Livres"
  },
@@ -1284,24 +888,6 @@
  {
   "slug": "betterkids-books",
   "nom": "BetterKids Books",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "carnet-c-ur",
-  "nom": "Carnet Cœur",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "cerii",
-  "nom": "Cerii",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "consomouslim",
-  "nom": "Consomouslim",
   "rempli": true,
   "cat": "Livres"
  },
@@ -1324,18 +910,6 @@
   "cat": "Livres"
  },
  {
-  "slug": "dar-al-sunna",
-  "nom": "Dar Al-Sunna",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "dar-najd",
-  "nom": "Dar Najd",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
   "slug": "dinapy",
   "nom": "Dinapy",
   "rempli": true,
@@ -1344,24 +918,6 @@
  {
   "slug": "al-ikhlass",
   "nom": "Al Ikhlass",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "el-bahja",
-  "nom": "El Bahja",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "editions-lanterne",
-  "nom": "Éditions Lanterne",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "editions-mbm",
-  "nom": "Éditions MBM",
   "rempli": true,
   "cat": "Livres"
  },
@@ -1384,50 +940,14 @@
   "cat": "Livres"
  },
  {
-  "slug": "l-essor-de-l-ame",
-  "nom": "L'Essor de l'Âme",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
   "slug": "famille-musulmane",
   "nom": "Famille Musulmane",
   "rempli": true,
   "cat": "Livres"
  },
  {
-  "slug": "femmeuses",
-  "nom": "Femmeuses",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "ghayma",
-  "nom": "Ghayma",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "goodword-books",
-  "nom": "Goodword Books",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "granada-editions",
-  "nom": "Granada Éditions",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
   "slug": "hadieth-benelux",
   "nom": "Hadieth Benelux",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "hayrat",
-  "nom": "Hayrat",
   "rempli": true,
   "cat": "Livres"
  },
@@ -1468,48 +988,6 @@
   "cat": "Livres"
  },
  {
-  "slug": "kitabi",
-  "nom": "Kitabi",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "lala-mo",
-  "nom": "Lala + Mo",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "les-editions-alif",
-  "nom": "Les Éditions Alif",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "les-s-urs-abaa",
-  "nom": "Les Sœurs Abaa",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "lina-an-noura",
-  "nom": "Lina an Noura",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "little-moominin",
-  "nom": "Little Moominin",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "lym",
-  "nom": "Lym",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
   "slug": "maarefah",
   "nom": "Maarefah",
   "rempli": true,
@@ -1526,62 +1004,14 @@
   "cat": "Jeux"
  },
  {
-  "slug": "maison-houdnah",
-  "nom": "Maison Houdnah",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "matiere-grise",
-  "nom": "Matière grise",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
   "slug": "minhaj-an-nubuwwah",
   "nom": "Minhaj an-Nubuwwah",
   "rempli": true,
   "cat": "Livres"
  },
  {
-  "slug": "my-coon-family",
-  "nom": "My Coon Family",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
   "slug": "my-dine-box",
   "nom": "My Dine Box",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "my-little-deen",
-  "nom": "My Little Deen",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "note-ton-ilm",
-  "nom": "Note ton 'ilm",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "nour-al-islam",
-  "nom": "Nour Al Islam",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "o-maila",
-  "nom": "O'maïla",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "philippe-jolly",
-  "nom": "Philippe Jolly",
   "rempli": true,
   "cat": "Livres"
  },
@@ -1604,50 +1034,14 @@
   "cat": "Livres"
  },
  {
-  "slug": "quitaf",
-  "nom": "Quitaf",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "rassayel",
-  "nom": "Rassayel",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
   "slug": "safiya",
   "nom": "Safiya",
   "rempli": true,
   "cat": "Livres"
  },
  {
-  "slug": "sanad-press",
-  "nom": "Sanad Press",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
   "slug": "saphir-bridge",
   "nom": "Saphir Bridge",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "sarah-m",
-  "nom": "Sarah M",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "shabab",
-  "nom": "Shabab",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "shiyo",
-  "nom": "Shiyo",
   "rempli": true,
   "cat": "Livres"
  },
@@ -1664,12 +1058,6 @@
   "cat": "Jeux"
  },
  {
-  "slug": "story-slamy",
-  "nom": "Story Slamy",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
   "slug": "ta-lim-games",
   "nom": "Ta'lim Games",
   "rempli": true,
@@ -1678,12 +1066,6 @@
  {
   "slug": "librairie-taous",
   "nom": "Librairie Taous",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "tasnim-france",
-  "nom": "Tasnim France",
   "rempli": true,
   "cat": "Livres"
  },
@@ -1706,44 +1088,14 @@
   "cat": "Livres"
  },
  {
-  "slug": "yuzaki",
-  "nom": "Yüzaki",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "zourriyyati",
-  "nom": "Zourriyyatî",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
   "slug": "alif-story",
   "nom": "Alif Story",
   "rempli": true,
   "cat": "Jeux"
  },
  {
-  "slug": "jsf-editions",
-  "nom": "JSF Éditions",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "ma-petite-lumiere",
-  "nom": "Ma Petite Lumière",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
   "slug": "institut-amana",
   "nom": "Institut Amana",
-  "rempli": true,
-  "cat": "Livres"
- },
- {
-  "slug": "timas-kids",
-  "nom": "Timas Kids",
   "rempli": true,
   "cat": "Livres"
  },
