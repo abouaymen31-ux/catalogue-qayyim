@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#2f5d50">
+<title>Mes suppressions</title>
+<style>
+:root{--paper:#fffcf5;--card:#fff;--ink:#141414;--muted:#6b6457;--line:#ebe1cb;--gold:#b08d57;--ok:#3d6b3a}
+@media (prefers-color-scheme:dark){:root{--paper:#121110;--card:#1c1a17;--ink:#f5efe2;--muted:#a79e8c;--line:#37322a;--gold:#e3c996;--ok:#9cc797}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{border-bottom:3px solid var(--gold);padding:22px 16px 16px}
+main,header>div{max-width:760px;margin:0 auto}
+main{padding:16px}
+h1{margin:0 0 6px;font-size:26px}
+p{margin:6px 0;color:var(--muted)}
+button{font:inherit;font-weight:600;min-height:48px;padding:0 18px;border-radius:10px;border:2px solid var(--ok);background:var(--ok);color:#fff;width:100%;margin:8px 0}
+button.sec{background:none;color:var(--ink);border-color:var(--line)}
+h2{font-size:17px;margin:18px 0 4px}
+ul{margin:0;padding-left:20px}
+li{margin:2px 0}
+#msg{font-weight:600;color:var(--ok);min-height:1.4em}
+</style>
+</head>
+<body>
+<header><div><h1>Mes suppressions</h1><p>Les livres et les maisons que tu as supprimés sur ce téléphone. Touche « Copier » puis colle le texte à Claude : il les retirera pour de bon de l'appli.</p></div></header>
+<main>
+<p id="nb">Chargement…</p>
+<button id="cp" type="button">Copier la liste</button>
+<p id="msg"></p>
+<div id="ls"></div>
+<button id="clr" class="sec" type="button">Une fois retirés par Claude : vider la liste de ce téléphone</button>
+</main>
+<script>
+{
+const $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const get=k=>{try{return JSON.parse(localStorage.getItem(k))||[]}catch(e){return[]}};
+const keys=()=>{const k=[];try{for(let i=0;i<localStorage.length;i++){const x=localStorage.key(i);if(/^del-/.test(x))k.push(x)}}catch(e){}return k};
+let out={};
+fetch("catalogue.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(C=>{
+ const nom={},tit={};C.e.forEach(e=>nom[e.s]=e.nom);C.l.forEach(l=>tit[l[0]+"|"+l[1]]=l[2]);
+ const ed=get("ed-del");out={editeurs:ed,livres:{}};let n=0,h="";
+ if(ed.length)h+="<h2>Maisons supprimées ("+ed.length+")</h2><ul>"+ed.map(s=>"<li>"+esc(nom[s]||s)+"</li>").join("")+"</ul>";
+ keys().sort().forEach(k=>{const s=k.slice(4),L=get(k).filter(x=>tit[s+"|"+x]!=null);if(!L.length)return;out.livres[s]=L;n+=L.length;
+  h+="<h2>"+esc(nom[s]||s)+" ("+L.length+")</h2><ul>"+L.map(x=>"<li>"+esc(tit[s+"|"+x])+"</li>").join("")+"</ul>"});
+ $("nb").textContent=n+" livre"+(n>1?"s":"")+" et "+ed.length+" maison"+(ed.length>1?"s":"")+" supprimés sur ce téléphone.";
+ $("ls").innerHTML=h||"<p>Rien de supprimé sur ce téléphone.</p>";
+}).catch(()=>{$("nb").textContent="Impossible de charger le catalogue. Vérifie la connexion et recharge la page."});
+$("cp").addEventListener("click",()=>{const t="SUPPRESSIONS "+JSON.stringify(out);
+ navigator.clipboard.writeText(t).then(()=>{$("msg").textContent="Copié. Colle-le maintenant dans le fil avec Claude."},()=>{$("msg").textContent="Copie refusée : appuie longuement sur le texte ci-dessous pour le copier.";$("ls").insertAdjacentHTML("afterbegin","<p style='user-select:all;word-break:break-all'>"+esc(t)+"</p>")})});
+$("clr").addEventListener("click",()=>{if(!confirm("Vider la liste de ce téléphone ? À faire seulement quand Claude a retiré ces livres de l'appli."))return;
+ try{keys().forEach(k=>localStorage.removeItem(k));localStorage.removeItem("ed-del")}catch(e){}location.reload()});
+}
+</script>
+</body>
+</html>
