@@ -6,20 +6,28 @@
 <meta name="robots" content="noindex">
 <title>Inventaire session marché</title>
 <style>
-:root{--bg:#f7f5ef;--card:#fff;--ink:#171717;--muted:#6b665c;--line:#ddd6c6;--ok:#2f5d50;--no:#a33a2a;color-scheme:light}
+:root{--bg:#f7f5ef;--card:#fff;--ink:#171717;--muted:#6b665c;--line:#ddd6c6;--ok:#2f5d50;--no:#a33a2a;--wip:#8a5a00;color-scheme:light}
 *{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding-bottom:150px}
 .w{max-width:720px;margin:0 auto;padding:0 14px}
 h1{font-size:24px;margin:16px 0 10px}
 button,input,select{font:inherit;color:inherit}
 button{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:10px 14px;font-weight:600;cursor:pointer}
-.tabs{position:sticky;top:0;z-index:2;background:var(--bg);padding:8px 0;display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.tabs button[aria-selected=true]{background:var(--ok);border-color:var(--ok);color:#fff}
+.tabs{position:sticky;top:0;z-index:2;background:var(--bg);padding:8px 0;display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.tabs button{padding:8px 2px;font-size:15px;line-height:1.25}
+.tabs button span{display:block;font-size:13px;font-weight:500;opacity:.8}
+.tabs button[aria-selected=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.tabs button.wip[aria-selected=true]{background:var(--wip);border-color:var(--wip)}
+.tabs button.ok[aria-selected=true]{background:var(--ok);border-color:var(--ok)}
 .tabs button.no[aria-selected=true]{background:var(--no);border-color:var(--no)}
 .add{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0 14px}
 .add button{padding:14px}
 .item{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;margin-bottom:10px}
-.item.ref{border-color:var(--no)}
+.item{border-left-width:6px}
+.item.wip{border-left-color:var(--wip)}
+.item.ok{border-left-color:var(--ok)}
+.item.no{border-color:var(--no)}
+.when{font-size:13px;color:var(--muted);margin-bottom:8px}
 .top{display:flex;gap:10px}
 .photo{width:84px;height:84px;flex:none;border-radius:10px;border:1px solid var(--line);object-fit:cover;background:#eee;display:flex;align-items:center;justify-content:center;font-size:13px;color:var(--muted);padding:0;overflow:hidden}
 .photo img{width:100%;height:100%;object-fit:contain;background:#fff}
@@ -29,8 +37,12 @@ input,select{border:1px solid var(--line);border-radius:10px;padding:10px;backgr
 label{font-size:12px;color:var(--muted);display:block}
 .line{font-weight:700;font-size:18px;text-align:right;padding:9px 0;font-variant-numeric:tabular-nums}
 .acts{display:flex;justify-content:space-between;gap:8px;margin-top:10px;align-items:center}
-.acts .no{color:var(--no);border-color:var(--no)}
-.acts .del{border:0;background:none;color:var(--muted);font-weight:400}
+.state{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;flex:1}
+.state button{padding:10px 0;font-size:14px;white-space:nowrap}
+.state .wip[aria-pressed=true]{background:var(--wip);border-color:var(--wip);color:#fff}
+.state .ok[aria-pressed=true]{background:var(--ok);border-color:var(--ok);color:#fff}
+.state .no[aria-pressed=true]{background:var(--no);border-color:var(--no);color:#fff}
+.acts .del{padding:10px 4px;font-size:14px;border:0;background:none;color:var(--muted);font-weight:400}
 .why{font-size:13px;font-weight:700;color:var(--no);margin-top:8px}
 .empty{text-align:center;color:var(--muted);padding:30px 0}
 .tools{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
@@ -57,8 +69,10 @@ dialog .danger{background:var(--no);border-color:var(--no);color:#fff}
 <main class="w">
   <h1>Inventaire session marché</h1>
   <div class="tabs" role="tablist">
-    <button role="tab" id="t-ok">Inventaire</button>
-    <button role="tab" id="t-no" class="no">Refusé</button>
+    <button role="tab" id="t-all">Arrivées<span></span></button>
+    <button role="tab" id="t-wip" class="wip">En cours<span></span></button>
+    <button role="tab" id="t-ok" class="ok">Fait<span></span></button>
+    <button role="tab" id="t-no" class="no">Refusé<span></span></button>
   </div>
   <div class="add" id="add">
     <button id="add-photo">📷 Photo</button>
@@ -95,7 +109,11 @@ const int = s => Math.max(0, parseInt(String(s).replace(/\D/g, ""), 10) || 0);
 const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
 
 /* Tout reste sur l'appareil, dans IndexedDB (assez grand pour les photos). */
-let db, items = [], tab = "ok";
+let db, items = [], tab = "all";
+/* Un article est en cours tant qu'il n'est ni fait ni refusé. */
+const STATES = {wip: "En cours", ok: "Fait", no: "Refusé"};
+const stateOf = it => it.refused ? "no" : it.done ? "ok" : "wip";
+const arrival = it => { const d = new Date(it.at); return d.toLocaleDateString("fr-FR") + " à " + d.toLocaleTimeString("fr-FR", {hour: "2-digit", minute: "2-digit"}); };
 const open = () => new Promise((ok, ko) => {
   const r = indexedDB.open("qayyim-reception", 1);
   r.onupgradeneeded = () => r.result.createObjectStore("items", {keyPath: "id"});
@@ -133,7 +151,7 @@ $("#file").onchange = async () => {
   const it = photoTarget || create();
   it.photo = data; save(it); render();
 };
-function create() { const it = {id: uid(), at: Date.now(), name: "", price: "", qty: "", refused: false, motif: ""}; items.unshift(it); save(it); return it; }
+function create() { const it = {id: uid(), at: Date.now(), name: "", price: "", qty: "", refused: false, done: false, motif: ""}; items.unshift(it); save(it); return it; }
 
 function card(it) {
   const line = el("div", {className: "line"});
@@ -141,7 +159,8 @@ function card(it) {
   const field = (key, props) => el("input", {...props, value: it[key], oninput(e) { it[key] = e.target.value; save(it); paintLine(); totals(); }});
   const photo = el("button", {type: "button", className: "photo", onclick: () => pickPhoto(it)}, it.photo ? el("img", {src: it.photo, alt: "Photo"}) : "📷 Photo");
   paintLine();
-  const box = el("div", {className: "item" + (it.refused ? " ref" : "")},
+  const box = el("div", {className: "item " + stateOf(it)},
+    el("div", {className: "when", textContent: "Arrivé le " + arrival(it) + " · " + STATES[stateOf(it)]}),
     el("div", {className: "top"}, photo, el("div", {className: "name"}, field("name", {placeholder: "Nom de l'article", ariaLabel: "Nom"}))),
     el("div", {className: "nums"},
       el("label", {}, "Quantité", field("qty", {inputMode: "numeric", placeholder: "0"})),
@@ -149,10 +168,16 @@ function card(it) {
       line));
   if (it.refused) box.append(el("div", {className: "why", textContent: it.motif}));
   box.append(el("div", {className: "acts"},
-    it.refused ? el("button", {textContent: "↩ Remettre à l'inventaire", onclick() { it.refused = false; it.motif = ""; save(it); render(); }})
-               : el("button", {textContent: "Refuser", className: "no", onclick: () => refuse(it)}),
+    el("div", {className: "state"}, ...Object.keys(STATES).map(k =>
+      el("button", {type: "button", className: k, textContent: STATES[k], ariaPressed: String(k === stateOf(it)), onclick: () => setState(it, k)}))),
     el("button", {textContent: "Supprimer", className: "del", onclick() { if (confirm("Supprimer cet article ?")) { remove(it); render(); } }})));
   return box;
+}
+
+function setState(it, k) {
+  if (k === stateOf(it)) return;
+  if (k === "no") return refuse(it);
+  it.refused = false; it.motif = ""; it.done = k === "ok"; save(it); render();
 }
 
 function refuse(it) {
@@ -169,7 +194,7 @@ function refuse(it) {
       it.qty = String(total - n); save(it);
       items.splice(items.indexOf(it) + 1, 0, target);
     }
-    target.refused = true; target.motif = $("#motif").value; save(target); render();
+    target.refused = true; target.done = false; target.motif = $("#motif").value; save(target); render();
   };
   d.showModal();
 }
@@ -182,30 +207,31 @@ function totals() {
   }
 }
 function render() {
-  const list = items.filter(i => i.refused === (tab === "no"));
-  $("#t-ok").textContent = "Inventaire (" + items.filter(i => !i.refused).length + ")";
-  $("#t-no").textContent = "Refusé (" + items.filter(i => i.refused).length + ")";
-  $("#t-ok").ariaSelected = tab === "ok"; $("#t-no").ariaSelected = tab === "no";
-  $("#add").hidden = tab !== "ok";
-  $("#list").replaceChildren(...(list.length ? list.map(card) : [el("p", {className: "empty", textContent: tab === "ok" ? "Aucun article. Prenez une photo ou ajoutez un article." : "Rien de refusé."})]));
+  const list = items.filter(i => tab === "all" || stateOf(i) === tab);
+  for (const k of ["all", ...Object.keys(STATES)]) {
+    const b = $("#t-" + k);
+    b.querySelector("span").textContent = k === "all" ? items.length : items.filter(i => stateOf(i) === k).length;
+    b.ariaSelected = String(tab === k);
+  }
+  $("#add").hidden = tab !== "all" && tab !== "wip";
+  $("#list").replaceChildren(...(list.length ? list.map(card) : [el("p", {className: "empty", textContent: {all: "Aucun article. Prenez une photo ou ajoutez un article.", wip: "Rien en cours.", ok: "Rien de fait.", no: "Rien de refusé."}[tab]})]));
   totals();
 }
 
 function exportCsv() {
   const cell = v => { v = String(v); if (/^[=+\-@]/.test(v)) v = "'" + v; return /[";\n\r]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; };
   const num = c => (c / 100).toFixed(2).replace(".", ",");
-  const lines = [["Statut", "Motif", "Article", "Quantité", "Prix unité (€)", "Total (€)"]];
+  const lines = [["Statut", "Motif", "Article", "Quantité", "Prix unité (€)", "Total (€)", "Arrivée"]];
   for (const ref of [false, true]) {
     const l = items.filter(i => i.refused === ref);
-    for (const i of l) lines.push([ref ? "Refusé" : "Accepté", i.motif, i.name, int(i.qty), num(cents(i.price)), num(int(i.qty) * cents(i.price))]);
+    for (const i of l) lines.push([STATES[stateOf(i)], i.motif, i.name, int(i.qty), num(cents(i.price)), num(int(i.qty) * cents(i.price)), arrival(i)]);
     lines.push([ref ? "TOTAL REFUSÉ" : "TOTAL ACCEPTÉ", "", "", l.reduce((s, i) => s + int(i.qty), 0), "", num(l.reduce((s, i) => s + int(i.qty) * cents(i.price), 0))]);
   }
   const a = el("a", {href: URL.createObjectURL(new Blob(["﻿" + lines.map(l => l.map(cell).join(";")).join("\r\n")], {type: "text/csv;charset=utf-8"})), download: "inventaire-session-marche-" + new Date().toISOString().slice(0, 10) + ".csv"});
   document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 2000);
 }
 
-$("#t-ok").onclick = () => { tab = "ok"; render(); };
-$("#t-no").onclick = () => { tab = "no"; render(); };
+for (const k of ["all", ...Object.keys(STATES)]) $("#t-" + k).onclick = () => { tab = k; render(); };
 $("#add-photo").onclick = () => pickPhoto(null);
 $("#add-empty").onclick = () => { create(); render(); };
 $("#csv").onclick = exportCsv;
