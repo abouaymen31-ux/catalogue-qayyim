@@ -1194,6 +1194,90 @@
     "qte": 0,
     "cover": "covers/s659710.jpg"
    }
+  ],
+  "al-bayyinah": [
+   {
+    "n": 156,
+    "titre": "De la critique de l'orientalisme à la critique de la modernité",
+    "qte": 0,
+    "cover": null
+   },
+   {
+    "n": 170,
+    "titre": "Islam et sciences humaines",
+    "qte": 0,
+    "cover": null
+   },
+   {
+    "n": 171,
+    "titre": "L'art de méditer sur le Coran",
+    "qte": 0,
+    "cover": null
+   },
+   {
+    "n": 205,
+    "titre": "Le précepte de marrakech",
+    "qte": 0,
+    "cover": null
+   }
+  ],
+  "al-bouraq": [
+   {
+    "n": 208,
+    "titre": "Le Saint Coran et sa traduction en Soninké - Diakho Muhammad",
+    "qte": 0,
+    "cover": null
+   },
+   {
+    "n": 238,
+    "titre": "30 histoires du Ramadan",
+    "qte": 0,
+    "cover": "covers/s663669.jpg",
+    "pub": "J"
+   },
+   {
+    "n": 310,
+    "titre": "Chapitre Amma - Arc-en-ciel : arabe-phonétique-soninké-français-anglais",
+    "qte": 0,
+    "cover": "covers/s691319.jpg"
+   },
+   {
+    "n": 672,
+    "titre": "Le Livre du Savoir et de la Sagesse",
+    "qte": 0,
+    "cover": null
+   }
+  ],
+  "al-imam": [
+   {
+    "n": 77,
+    "titre": "Pour un amour eternel - ici bas et dans l'au-delà",
+    "qte": 0,
+    "cover": "covers/s699381.jpg"
+   }
+  ],
+  "dine-al-haqq": [
+   {
+    "n": 22,
+    "titre": "Mon livre des ablutions - version fille - Al Ikhlas",
+    "qte": 0,
+    "cover": "covers/022.jpg",
+    "pub": "J"
+   },
+   {
+    "n": 24,
+    "titre": "Mon Livre des ablutions (Version Garçon)",
+    "qte": 0,
+    "cover": "covers/ceasy30.jpg",
+    "pub": "J"
+   },
+   {
+    "n": 75,
+    "titre": "Mon livre de coloriage - T1",
+    "qte": 0,
+    "cover": "covers/s704885.jpg",
+    "pub": "J"
+   }
   ]
  }
 }

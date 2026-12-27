@@ -120,24 +120,10 @@
   "cover": "covers/021.jpg"
  },
  {
-  "n": 22,
-  "titre": "Mon livre des ablutions - version fille - Al Ikhlas",
-  "qte": 0,
-  "cover": "covers/022.jpg",
-  "pub": "J"
- },
- {
   "n": 23,
   "titre": "Un guide complet pour le nouveau musulman",
   "qte": 0,
   "cover": "covers/023.jpg"
- },
- {
-  "n": 24,
-  "titre": "Mon Livre des ablutions (Version Garçon)",
-  "qte": 0,
-  "cover": "covers/ceasy30.jpg",
-  "pub": "J"
  },
  {
   "n": 25,
@@ -330,13 +316,6 @@
   "titre": "Le rôle de la femme dans l'éducation du foyer",
   "qte": 6,
   "cover": "covers/s701309.jpg"
- },
- {
-  "n": 75,
-  "titre": "Mon livre de coloriage - T1",
-  "qte": 0,
-  "cover": "covers/s704885.jpg",
-  "pub": "J"
  },
  {
   "n": 76,
