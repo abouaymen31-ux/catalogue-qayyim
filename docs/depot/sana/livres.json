@@ -968,21 +968,42 @@
   "n": 180,
   "titre": "Calendrier 365 rappels du Coran - Grand - Noir",
   "qte": 6,
-  "cover": null,
+  "cover": "covers/180.jpg",
   "serie": "Calendrier 365 rappels du Coran"
  },
  {
   "n": 181,
   "titre": "Calendrier 365 rappels du Coran - Grand - Blanc cassé",
   "qte": 16,
-  "cover": null,
+  "cover": "covers/181.jpg",
   "serie": "Calendrier 365 rappels du Coran"
  },
  {
   "n": 182,
   "titre": "Calendrier 365 rappels du Coran - Grand - Rose",
   "qte": 10,
-  "cover": null,
+  "cover": "covers/182.jpg",
   "serie": "Calendrier 365 rappels du Coran"
+ },
+ {
+  "n": 183,
+  "titre": "Calendrier 99 noms d'Allah - Noir",
+  "qte": 0,
+  "cover": "covers/183.jpg",
+  "serie": "Calendrier 99 noms d'Allah"
+ },
+ {
+  "n": 184,
+  "titre": "Calendrier 99 noms d'Allah - Blanc cassé",
+  "qte": 0,
+  "cover": "covers/184.jpg",
+  "serie": "Calendrier 99 noms d'Allah"
+ },
+ {
+  "n": 185,
+  "titre": "Calendrier 99 noms d'Allah - Rose",
+  "qte": 0,
+  "cover": "covers/185.jpg",
+  "serie": "Calendrier 99 noms d'Allah"
  }
 ]
