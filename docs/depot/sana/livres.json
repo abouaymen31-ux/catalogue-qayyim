@@ -452,9 +452,10 @@
  },
  {
   "n": 72,
-  "titre": "At-Tajwid Al-Moussawar - QR code - Toutes les règles de Tajwîd (1 Volume)",
-  "qte": 0,
-  "cover": "covers/072.jpg"
+  "titre": "At-Tajwid Al-Moussawar - Français-Arabe - QR code (1 volume)",
+  "qte": 15,
+  "cover": "covers/072-photo.jpg",
+  "serie": "At-Tajwid Al-Moussawar"
  },
  {
   "n": 73,
@@ -1005,5 +1006,12 @@
   "qte": 0,
   "cover": "covers/185.jpg",
   "serie": "Calendrier 99 noms d'Allah"
+ },
+ {
+  "n": 186,
+  "titre": "At-Tajwid Al-Moussawar - Arabe - QR code (1 volume)",
+  "qte": 4,
+  "cover": "covers/186.jpg",
+  "serie": "At-Tajwid Al-Moussawar"
  }
 ]
