@@ -561,13 +561,6 @@
   "cover": "covers/090.jpg"
  },
  {
-  "n": 91,
-  "titre": "Apprendre l’Arabe : Méthode intensive pour les francophones",
-  "qte": 0,
-  "cover": "covers/091.jpg",
-  "pub": "J"
- },
- {
   "n": 92,
   "titre": "Pack Histoires des Prophètes racontées par le Coran - 9 livres",
   "qte": 0,
@@ -947,9 +940,10 @@
  },
  {
   "n": 176,
-  "titre": "Apprendre l'arabe - Oiseau",
+  "titre": "Apprendre l'arabe : Méthode intensive pour les francophones",
   "qte": 10,
-  "cover": null
+  "cover": "covers/176.jpg",
+  "pub": "J"
  },
  {
   "n": 177,
