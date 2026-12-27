@@ -892,7 +892,15 @@
     "cover": "covers/s673471.jpg"
    }
   ],
-  "karama-studio": [],
+  "karama-studio": [
+   {
+    "n": 1,
+    "titre": "Hidaya (volume 1) wira and the spiritual world",
+    "qte": 0,
+    "cover": "covers/im001.jpg",
+    "pub": "J"
+   }
+  ],
   "misericordia": [
    {
     "n": 3,
