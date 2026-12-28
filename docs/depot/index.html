@@ -4,9 +4,9 @@
 </head><body>
 <header><div class="w"><div class="eyebrow">Qayyim</div><h1>Inventaire</h1><p class="sub" id="maj">Choisis un dépôt</p></div></header>
 <main class="w"><div class="grid" id="g" style="grid-template-columns:1fr"></div></main>
-<script src="stats.js"></script><script src="nav.js"></script>
+<script src="stats.js"></script><script src="live.js"></script><script src="nav.js"></script>
 <script>
-fetch("catalogue.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(c=>{
+Live.catalogue(c=>{
  const D=[["Dépôt de Colomiers","colomiers.html",l=>!Stats.isB(l[0])],["Dépôt de Bagatelle","bagatelle.html",l=>Stats.isB(l[0])]];
  g.innerHTML=D.map(([t,h,f])=>{const L=c.l.filter(f),s=L.filter(l=>(l[3]||0)>0).length;
   return `<a class="c" href="${h}" style="padding:26px 22px"><b style="font-size:24px">${t}</b><span>${s} articles en stock</span></a>`}).join("")});

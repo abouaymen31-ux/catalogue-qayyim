@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex"><meta name="theme-color" content="#2f5d50">
-<title>Mes quantités</title>
+<title>Mes anciennes saisies</title>
 <style>
 :root{--paper:#fffcf5;--card:#fff;--ink:#141414;--muted:#6b6457;--line:#ebe1cb;--gold:#b08d57;--ok:#3d6b3a}
 @media (prefers-color-scheme:dark){:root{--paper:#121110;--card:#1c1a17;--ink:#f5efe2;--muted:#a79e8c;--line:#37322a;--gold:#e3c996;--ok:#9cc797}}
@@ -23,42 +23,63 @@ h2{font-size:17px;margin:18px 0 4px}
 ul{margin:0;padding-left:20px}
 li{margin:2px 0}
 #msg{font-weight:600;color:var(--ok);min-height:1.4em}
+.q{list-style:none;padding:0}label{cursor:pointer}input[type=checkbox]{width:22px;height:22px;vertical-align:middle}
 </style>
 </head>
 <body>
-<header><div><h1>Mes quantités</h1><p>Les quantités que tu as changées avec − et + sur cet appareil. Touche « Copier » puis colle le texte à Claude : il les mettra dans l'appli pour tous tes appareils. Rien n'est effacé sans ton accord.</p></div></header>
+<header><div><h1>Mes anciennes saisies</h1><p>Avant le stock en direct, ce que tu changeais restait sur chaque appareil. Vérifie ici ce qui n'est pas encore parti, puis envoie-le pour tous tes appareils.</p></div></header>
 <main>
 <p id="nb">Chargement…</p>
-<button id="cp" type="button" disabled>Copier la liste</button>
-<p id="msg" role="status"></p>
 <div id="ls"></div>
-<button id="clr" class="sec" type="button" hidden></button>
+<button id="ok" type="button" hidden>Envoyer en direct</button>
+<p id="msg" role="status"></p>
+<p><a href="./">← Retour à l'appli</a></p>
 </main>
+<script src="live.js"></script>
 <script>
 {
 const $=i=>document.getElementById(i);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const read=(p,d)=>{const o={};try{Object.keys(localStorage).filter(k=>k.startsWith(p)).sort().forEach(k=>{let v;try{v=JSON.parse(localStorage.getItem(k))}catch(e){}if(v&&Object.keys(v).length)o[k.slice(p.length)]=v})}catch(e){}return o};
-const out={appareil:/Android/i.test(navigator.userAgent)?"Android":/iPhone|iPad/i.test(navigator.userAgent)?"iPhone":/Mac/i.test(navigator.userAgent)?"Mac":"autre",quantites:read("qte-"),supprimes:read("del-")};
-const Q=out.quantites,total=Object.values(Q).reduce((a,o)=>a+Object.keys(o).length,0),s=total>1?"s":"";
-let faits=[];
-const show=(C,F)=>{
- // Chiffre déjà repris par Claude : même livre ET même valeur. Tout autre chiffre reste sur l'appareil.
- faits=[];if(C)Object.keys(Q).forEach(k=>Object.keys(Q[k]).forEach(n=>{if(F[k]&&[].concat(F[k][n]).includes(Q[k][n]))faits.push([k,n])}));
- const fait=(k,n)=>faits.some(x=>x[0]===k&&x[1]===n);
- const nom={},liv={};if(C){C.e.forEach(e=>nom[e.s]=e.nom);C.l.forEach(l=>liv[l[0]+"|"+l[1]]=l)}
- $("ls").innerHTML=Object.keys(Q).map(k=>"<h2>"+esc(nom[k]||k)+"</h2><ul>"+Object.keys(Q[k]).map(n=>{const l=liv[k+"|"+n],v=Q[k][n];
-  return "<li>"+esc(l?l[2]:C?"Livre retiré de l'appli (fiche "+n+")":"Fiche "+n)+" : <b>"+esc(v)+"</b> ici"+(l?l[3]===v?", pareil dans l'appli":", "+(l[3]==null?"non renseigné":esc(l[3]))+" dans l'appli":"")+(fait(k,n)?" · déjà repris":"")+"</li>"}).join("")+"</ul>").join("");
- $("nb").textContent=total?total+" quantité"+s+" changée"+s+" sur cet appareil."+(C?"":" Les titres n'ont pas pu être chargés, mais tu peux copier la liste."):"Aucune quantité changée sur cet appareil, dans ce navigateur.";
- $("cp").disabled=!total;
- const f=faits.length;$("clr").hidden=!f;$("clr").textContent="Effacer de cet appareil "+(f>1?"les "+f+" chiffres déjà repris":"le chiffre déjà repris")+" par Claude"};
-const js=u=>fetch(u+"?t="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()});
-Promise.all([js("catalogue.json"),js("quantites-reportees.json").catch(()=>({}))]).then(([C,F])=>show(C,F)).catch(()=>show(null,{}));
-$("clr").addEventListener("click",()=>{if(!confirm("Effacer de cet appareil les chiffres déjà repris ? L'appli affichera le stock en ligne pour ces livres. Les autres chiffres restent."))return;
- try{faits.forEach(([k,n])=>{const o=JSON.parse(localStorage.getItem("qte-"+k))||{};if(o[n]!==Q[k][n])return;delete o[n];Object.keys(o).length?localStorage.setItem("qte-"+k,JSON.stringify(o)):localStorage.removeItem("qte-"+k)})}catch(e){}location.reload()});
-$("cp").addEventListener("click",()=>{const t="QUANTITES "+JSON.stringify(out),ko=()=>{$("msg").textContent="Copie refusée : appuie longuement sur le texte ci-dessous pour le copier.";if(!$("brut"))$("ls").insertAdjacentHTML("afterbegin","<p id='brut' style='user-select:all;word-break:break-all'>"+esc(t)+"</p>")};
- if(!navigator.clipboard)return ko();
- navigator.clipboard.writeText(t).then(()=>{$("msg").textContent="Copié. Colle-le maintenant dans le fil avec Claude."},ko)});
+const pl=(n,m)=>n+" "+m.split(" ").map(x=>n>1?x+"s":x).join(" ");
+let C=null,F={},lignes=[],sup=[],dep=[],ed=[],figee=false;
+/* Une saisie déjà reportée par Claude, ou égale au stock en direct, n'a pas à repartir. */
+function trier(){
+ const O=Live.anciennes(),nom={},liv={};C.e.forEach(e=>nom[e.s]=e.nom);C.l.forEach(l=>liv[l[0]+"|"+l[1]]=l);
+ lignes=[];sup=[];dep=[];ed=[];
+ const fiche=l=>({n:l[1],qte:l[3],d0:l[8]});
+ for(const k in O){const v=O[k];
+  if(k==="ed-del"){[].concat(v).forEach(s=>{if(nom[s]&&!Live.maisons().includes(s))ed.push({s,t:nom[s]})});continue}
+  const s=k.slice(4);
+  if(k.startsWith("del-"))[].concat(v).forEach(n=>{const l=liv[s+"|"+n];if(l&&!Live.supprime(s,n))sup.push({s,n,t:l[2],m:nom[s]})});
+  else if(k.startsWith("cat-"))Object.keys(v).forEach(n=>{const l=liv[s+"|"+n];if(l&&!Live.onglet(s,n)&&(v[n]==="J")!==!!l[4])dep.push({s,n,v:v[n]==="J"?"J":"A",t:l[2],m:nom[s]})});
+  else Object.keys(v).forEach(n=>{const l=liv[s+"|"+n],q=v[n];if(!l||typeof q!=="number"||(F[s]&&[].concat(F[s][n]).includes(q)))return;
+   const d=Live.qte(s,fiche(l));if(d===q)return;lignes.push({s,n,q,d,b:fiche(l),t:l[2],m:nom[s],coche:Live.ecart(s,n)==null})})}
+}
+const groupe=(id,l,titre)=>l.length?`<h2><label><input type="checkbox" id="${id}" checked> ${titre}</label></h2><details><summary>Voir la liste</summary><ul>${l.map(x=>`<li>${esc(x.t)}${x.m?" · "+esc(x.m):""}</li>`).join("")}</ul></details>`:"";
+function montrer(){if(!C||!Live.pret||figee)return;
+ const reste=Object.keys(Live.anciennes()).length;trier();
+ const n=lignes.length+sup.length+dep.length+ed.length;
+ $("nb").textContent=!reste?"Rien à faire : tout est déjà en direct sur cet appareil.":n?"Décoche ce qui n'est plus bon. Ce qui est décoché ne change pas le stock.":"Tout ce qui est sur cet appareil est déjà dans le stock. Touche le bouton pour terminer.";
+ $("ls").innerHTML=(lignes.length?`<h2>${pl(lignes.length,"quantité différente")}</h2><ul class="q">${lignes.map((x,i)=>`<li><label><input type="checkbox" data-i="${i}"${x.coche?" checked":""}> ${esc(x.t)} · ${esc(x.m)}<br>mettre <b>${x.q}</b> à la place de <b>${x.d==null?"non renseigné":x.d}</b></label></li>`).join("")}</ul>`:"")
+  +groupe("g-sup",sup,pl(sup.length,"livre supprimé")+" ici : à supprimer partout")+groupe("g-dep",dep,pl(dep.length,"livre déplacé")+" d'onglet ici : à déplacer partout")+groupe("g-ed",ed,pl(ed.length,"maison supprimée")+" ici : à supprimer partout");
+ $("ok").hidden=!reste;$("ok").textContent=n?"Envoyer en direct":"Terminer"}
+$("ls").addEventListener("change",()=>{figee=true});
+$("ok").addEventListener("click",async()=>{
+ if(!Live.autorise())return;
+ if(!Live.enLigne){$("msg").textContent="Pas de réseau : réessaie une fois connecté. Rien n'a été effacé.";return}
+ figee=true;const coche=id=>$(id)&&$(id).checked,D={},met=(s,k,n,v)=>{((D[s]=D[s]||{})[k]=D[s][k]||{})[n]=v};
+ document.querySelectorAll("#ls [data-i]").forEach(c=>{const x=lignes[c.dataset.i];if(c.checked)met(x.s,"q",x.n,Live.ecartPour(x.b,x.q))});
+ if(coche("g-sup"))sup.forEach(x=>met(x.s,"x",x.n,true));
+ if(coche("g-dep"))dep.forEach(x=>met(x.s,"c",x.n,x.v));
+ if(coche("g-ed"))ed.forEach(x=>met(Live.MAISONS,"x",x.s,true));
+ $("ok").disabled=true;$("msg").textContent="Envoi…";
+ try{await Promise.all(Object.keys(D).map(s=>Live.envoyer(s,D[s])));
+  /* une copie reste sur l'appareil : rien n'est jamais vraiment perdu */
+  const O=Live.anciennes();localStorage.setItem("archive-saisies-"+Date.now(),JSON.stringify(O));Object.keys(O).forEach(k=>localStorage.removeItem(k));
+  $("ls").innerHTML="";$("ok").hidden=true;$("nb").textContent="";$("msg").textContent="✅ C'est en direct. Tous tes appareils affichent maintenant le même stock."}
+ catch(e){console.error(e);$("msg").textContent=e.code==="permission-denied"?"Ce compte Google n'a pas le droit de modifier le stock. Rien n'a été effacé de cet appareil.":"L'envoi n'a pas marché. Rien n'a été effacé de cet appareil, tu peux réessayer."}
+ $("ok").disabled=false});
+Promise.all([Live.lire("catalogue.json"),Live.lire("quantites-reportees.json").catch(()=>({}))]).then(([c,f])=>{C=c;F=f;Live.suivre(montrer)}).catch(()=>{$("nb").textContent="Impossible de charger le catalogue. Vérifie la connexion et recharge la page."});
 }
 </script>
 </body>

@@ -1,0 +1,18 @@
+// À coller dans Firebase > Firestore > Règles, en remplaçant ADRESSE_GMAIL par le compte d'Abou.
+// Ne jamais écrire la vraie adresse dans ce dépôt, qui est public.
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Le stock est lisible par tous, comme livres.json. Seul le compte indiqué peut le modifier.
+    match /stock/{editeur} {
+      allow read: if true;
+      allow create, update: if request.auth != null
+        && request.auth.token.email == 'ADRESSE_GMAIL'
+        && request.auth.token.email_verified == true
+        && request.resource.data.keys().hasOnly(['q', 'x', 'c'])
+        && request.resource.data.get('q', {}) is map
+        && request.resource.data.get('x', {}) is map
+        && request.resource.data.get('c', {}) is map;
+    }
+  }
+}

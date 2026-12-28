@@ -4,11 +4,11 @@
 </head><body>
 <header><div class="w"><a class="back noprint" href="./">← Accueil</a><div class="eyebrow">Dépôt de Colomiers</div><h1>Sorties de stock</h1><p class="sub" id="maj"></p></div></header>
 <main class="w"><div id="g"></div></main>
-<script src="stats.js"></script><script src="nav.js"></script>
+<script src="stats.js"></script><script src="live.js"></script><script src="nav.js"></script>
 <script>
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const href=(s,q)=>(s==="al-hadith"?"al-hadith/?q=":"editeur.html?e="+encodeURIComponent(s)+"&q=")+encodeURIComponent(q);
-Promise.all([fetch("catalogue.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()),Stats.load()]).then(([c])=>{c.l=c.l.filter(l=>Stats.inDepot(l[0]));
+Stats.load().then(()=>Live.catalogue(c=>{c.l=c.l.filter(l=>Stats.inDepot(l[0]));
  const R=Stats.releves;maj.textContent=Stats.maj?"Dernier relevé le "+Stats.fr(Stats.maj)+" · "+R.length+" relevé"+(R.length>1?"s":""):"";
  if(!Stats.ready){g.innerHTML=`<div class="note">Premier relevé enregistré le <b>${Stats.fr(Stats.maj)}</b>. Les statistiques (ventes par semaine, par mois, livres qui partent le mieux) apparaissent dès la <b>prochaine mise à jour des quantités</b> : elles sont calculées à partir de la baisse du stock entre deux relevés. Plus les relevés sont réguliers, plus c'est précis.</div>`;return}
  const N={};c.e.forEach(e=>N[e.s]=e.nom);
@@ -18,5 +18,5 @@ Promise.all([fetch("catalogue.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.
  <div class="note">Une « sortie » = une baisse de stock entre deux relevés. Elle comprend les ventes mais aussi les livres transférés en magasin ou retirés du dépôt. Les hausses (réassort) ne comptent pas.${Stats.span<14?" <b>Période encore courte (moins de 14 jours) : les moyennes par semaine/mois sont des estimations fragiles.</b>":""}</div>
  <h2>Livres qui partent le plus</h2><table><tr><th>Livre</th><th class="n">Sorties</th><th class="n">/ sem.</th><th class="n">/ mois</th><th class="n">Part</th></tr>`+
  rows.map(x=>`<tr><td><div style="display:flex;gap:10px;align-items:center">${Stats.th(x.l)}<div><a href="${href(x.l[0],x.l[2])}" style="color:inherit">${esc(x.l[2])}</a><br><small style="color:var(--muted)">${esc(N[x.l[0]])} · ${x.s.label}</small></div></div></td><td class="n">${x.s.tot}</td><td class="n">${x.s.sem}</td><td class="n">${x.s.mois}</td><td class="n">${x.s.pct} %</td></tr>`).join("")+`</table>`+
- (slow.length?`<h2>En stock mais aucune sortie (${slow.length})</h2><div class="list">`+slow.sort((a,b)=>(b.l[3]||0)-(a.l[3]||0)).map(x=>`<a class="it" href="${href(x.l[0],x.l[2])}">${Stats.th(x.l)}<div>${esc(x.l[2])}<small>${esc(N[x.l[0]])}</small></div><span class="tag g">${x.l[3]} en stock</span></a>`).join("")+"</div>":"")});
+ (slow.length?`<h2>En stock mais aucune sortie (${slow.length})</h2><div class="list">`+slow.sort((a,b)=>(b.l[3]||0)-(a.l[3]||0)).map(x=>`<a class="it" href="${href(x.l[0],x.l[2])}">${Stats.th(x.l)}<div>${esc(x.l[2])}<small>${esc(N[x.l[0]])}</small></div><span class="tag g">${x.l[3]} en stock</span></a>`).join("")+"</div>":"")}));
 </script></body></html>

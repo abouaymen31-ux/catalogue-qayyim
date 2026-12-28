@@ -8,7 +8,7 @@ Deux dépôts physiques : Colomiers (éditeurs livres, jeux, parfums) et Bagatel
 Abou envoie : photo + éditeur + quantité (parfois sans éditeur).
 1. `git pull --rebase origin main` AVANT toute écriture (une autre session peut écrire en parallèle : ça a créé des doublons le 17/12). Une seule session à la fois.
 2. Chercher le titre dans TOUS les `docs/depot/*/livres.json` ; regarder la couverture existante.
-   - Même livre/même édition/même couleur -> mettre `qte`, remplacer la couverture par sa photo recadrée.
+   - Même livre/même édition/même couleur -> mettre la quantité avec `outils/stock.py`, remplacer la couverture par sa photo recadrée.
    - Autre couleur/format -> NOUVELLE entrée (titre + « - Couleur »), côte à côte avec l'autre. Pas de fusion.
    - Éditeur inconnu -> éditeur « Coran » (slug `coran`) pour les Corans ; sinon demander. Jamais de rattachement inventé (pas Tawhid).
    - Éditeur absent de l'app -> créer `docs/depot/<slug>/{livres.json,covers/}` + ligne dans `editeurs.json` (`{slug,nom,rempli:true,cat}`).
@@ -20,14 +20,24 @@ Abou envoie : photo + éditeur + quantité (parfois sans éditeur).
 
 ## Règles d'Abou (à ne pas enfreindre)
 - Tout trié A→Z (stock d'abord puis zéro) ; séries/tomes groupés ; poches, formats, couleurs = entrées séparées mais côte à côte.
-- Ne JAMAIS fusionner/supprimer des doublons seul : il supprime lui-même (bouton ✕, local à son téléphone). Je les laisse à 0 et je le signale.
+- Ne JAMAIS fusionner/supprimer des doublons seul : il supprime lui-même (bouton ✕). Je les laisse à 0 et je le signale.
 - Même livre dans plusieurs éditeurs = normal. Doublon = dans un même éditeur seulement.
 - Couverture : chercher titre ET éditeur ; n'accepter que si le vendeur (vendor) correspond. Jamais la couverture d'un autre éditeur.
 - Pas d'éditeur généraliste. Vérifier moi-même, ne pas lui rendre la vérification. Franc et direct, pas de bavardage. Ne jamais écrire dans l'app qu'il n'est « pas un pro ».
 - Ne contourner ni le 403 d'albayyinah.fr ni un blocage de téléchargement.
 - Fermer les onglets Chrome ouverts en fin de travail. Donner le lien live.
-- Ses suppressions locales (localStorage `del-<slug>`, `ed-del`) ne sont pas lisibles côté serveur.
-- Les quantités changées avec −/+ non plus (`qte-<slug>`, {n: valeur}, par appareil) : elles masquent celles du dépôt. `depot/mes-quantites.html` les liste et les copie sous la forme « QUANTITES {...} ». Comparer au stock avant de les reporter. Une fois reportées, les noter dans `depot/quantites-reportees.json` ({slug:{n:valeur saisie}}) : la page propose alors de les effacer de l'appareil, seulement si la valeur est identique.
+
+## Stock en direct (Firebase, projet `depot-qayyim`, depuis le 28/12/2026)
+- Ce qu'Abou change dans l'appli (−/+, total tapé, suppressions, déplacements) part dans Firestore, `stock/<slug>`, et s'affiche sur tous ses appareils. Code : `docs/depot/live.js`. Lecture publique ; seul son compte Google peut écrire (`outils/firebase/firestore.rules`, l'adresse réelle n'est que dans la console).
+- Quantité affichée = `qte` (livres.json) + écart en direct − `d0`. **`qte` seule n'est donc plus le stock réel** : le lire avec `python3 outils/stock.py lire SLUG N`.
+- Ajouter : `stock.py ajouter SLUG N NB` (augmenter `qte` à la main marche aussi). « Au total » : `stock.py total SLUG N TOTAL`, jamais à la main.
+- Ne jamais modifier `d0` à la main ni retirer un `d0` existant.
+- Nouvelle fiche : numéro donné par `stock.py libre SLUG`, pour ne pas hériter d'une ancienne saisie.
+- Avant un relevé de ventes : `stock.py fusionner` puis `build.py`.
+- `build.py` change `version.txt` : les pages ouvertes relisent alors les fiches toutes seules (toutes les minutes).
+- Anciennes saisies restées sur un appareil (`qte-`, `del-`, `cat-`, `ed-del` dans localStorage) : l'appli les signale et `mes-quantites.html` les envoie en direct après vérification par Abou. `quantites-reportees.json` écarte celles déjà reportées.
+- `firebase.js` : SDK 13.5.1 regroupé par `npx esbuild outils/firebase/entree.js --bundle --minify --format=iife --global-name=FB --outfile=docs/depot/firebase.js`. En cas de mise à jour, changer `?v=` dans `live.js` et `sw.js`.
+- Inventaire marché : appli à part (dépôt `inventaire-session-marche`, projet Firebase `inventaire-marche`), déjà en direct et ouverte à toute l’équipe. Abou, 28/12 : ne rien y changer.
 
 ## Points ouverts connus
 - ~391 titres sans couverture (source vérifiée par éditeur requise).
