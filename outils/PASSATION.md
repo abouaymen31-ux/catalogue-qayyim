@@ -27,7 +27,7 @@ Abou envoie : photo + éditeur + quantité (parfois sans éditeur).
 - Ne contourner ni le 403 d'albayyinah.fr ni un blocage de téléchargement.
 - Fermer les onglets Chrome ouverts en fin de travail. Donner le lien live.
 - Ses suppressions locales (localStorage `del-<slug>`, `ed-del`) ne sont pas lisibles côté serveur.
-- Les quantités changées avec −/+ non plus (`qte-<slug>`, {n: valeur}, par appareil) : elles masquent celles du dépôt. `depot/mes-quantites.html` les liste et les copie sous la forme « QUANTITES {...} ». Comparer au stock avant de les reporter.
+- Les quantités changées avec −/+ non plus (`qte-<slug>`, {n: valeur}, par appareil) : elles masquent celles du dépôt. `depot/mes-quantites.html` les liste et les copie sous la forme « QUANTITES {...} ». Comparer au stock avant de les reporter. Une fois reportées, les noter dans `depot/quantites-reportees.json` ({slug:{n:valeur saisie}}) : la page propose alors de les effacer de l'appareil, seulement si la valeur est identique.
 
 ## Points ouverts connus
 - ~391 titres sans couverture (source vérifiée par éditeur requise).

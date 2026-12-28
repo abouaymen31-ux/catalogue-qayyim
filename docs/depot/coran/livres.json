@@ -20,7 +20,7 @@
  {
   "n": 4,
   "titre": "Le Noble Coran et la traduction en langue française de ses sens - Rose clair",
-  "qte": 12,
+  "qte": 10,
   "cover": "covers/004.jpg"
  },
  {
@@ -32,49 +32,49 @@
  {
   "n": 6,
   "titre": "Le Noble Coran et la traduction en langue française de ses sens - Rose foncé",
-  "qte": 1,
+  "qte": 0,
   "cover": "covers/006.jpg"
  },
  {
   "n": 7,
   "titre": "Le Noble Coran et la traduction en langue française de ses sens - Violet",
-  "qte": 1,
+  "qte": 0,
   "cover": "covers/007.jpg"
  },
  {
   "n": 8,
   "titre": "La traduction des sens du Noble Coran en langue française - Zip - Vert",
-  "qte": 9,
+  "qte": 4,
   "cover": "covers/008.jpg"
  },
  {
   "n": 9,
   "titre": "La traduction des sens du Noble Coran en langue française - Zip - Rose",
-  "qte": 9,
+  "qte": 4,
   "cover": "covers/009.jpg"
  },
  {
   "n": 10,
   "titre": "Le Noble Coran et la traduction en langue française de ses sens - Zip - Noir",
-  "qte": 6,
+  "qte": 2,
   "cover": "covers/010.jpg"
  },
  {
   "n": 11,
   "titre": "Le Noble Coran et la traduction en langue française de ses sens - Zip - Rose",
-  "qte": 8,
+  "qte": 4,
   "cover": "covers/011.jpg"
  },
  {
   "n": 12,
   "titre": "Le Noble Coran et la traduction en langue française de ses sens - Zip - Blanc",
-  "qte": 8,
+  "qte": 3,
   "cover": "covers/012.jpg"
  },
  {
   "n": 13,
   "titre": "Le Noble Coran et la traduction en langue française de ses sens - Zip - Marron",
-  "qte": 1,
+  "qte": 0,
   "cover": "covers/013.jpg"
  }
 ]

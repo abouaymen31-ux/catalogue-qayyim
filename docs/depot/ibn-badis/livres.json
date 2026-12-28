@@ -2,7 +2,7 @@
  {
   "n": 1,
   "titre": "Les leçons importantes - Tome 1 : 40 hadiths d'An-Nawawi (Al-Fawzân)",
-  "qte": 5,
+  "qte": 10,
   "cover": "covers/001.jpg",
   "serie": "Les leçons importantes"
  },
@@ -16,14 +16,14 @@
  {
   "n": 3,
   "titre": "Les leçons importantes - Tome 3 : Les fondements de la foi (Al-Fawzân)",
-  "qte": 5,
+  "qte": 6,
   "cover": "covers/003.jpg",
   "serie": "Les leçons importantes"
  },
  {
   "n": 4,
   "titre": "Les leçons importantes - Tome 4 : La profession de foi Al-Wasitiyya (Al-Fawzân)",
-  "qte": 2,
+  "qte": 4,
   "cover": "covers/004.jpg",
   "serie": "Les leçons importantes"
  },
@@ -44,21 +44,21 @@
  {
   "n": 7,
   "titre": "Les leçons importantes - Tome 7 : La dissipation des ambiguïtés (Al-Fawzân)",
-  "qte": 0,
+  "qte": 4,
   "cover": "covers/007.jpg",
   "serie": "Les leçons importantes"
  },
  {
   "n": 8,
   "titre": "Les leçons importantes - Tome 8 : Aspects de l'époque de l'ignorance (Al-Fawzân)",
-  "qte": 4,
+  "qte": 5,
   "cover": "covers/008.jpg",
   "serie": "Les leçons importantes"
  },
  {
   "n": 9,
   "titre": "Les leçons importantes - Tome 9 : Les annulatifs de l'islam (Al-Fawzân)",
-  "qte": 1,
+  "qte": 6,
   "cover": "covers/009.jpg",
   "serie": "Les leçons importantes"
  },
@@ -79,14 +79,14 @@
  {
   "n": 12,
   "titre": "Les leçons importantes - Tome 12 : Al-Fatwâ Al-Hamawiyyah (Al-Fawzân)",
-  "qte": 3,
+  "qte": 4,
   "cover": "covers/012.jpg",
   "serie": "Les leçons importantes"
  },
  {
   "n": 13,
   "titre": "Les leçons importantes - Tome 13 : L'épître de la servitude (Al-Fawzân)",
-  "qte": 3,
+  "qte": 4,
   "cover": "covers/013.jpg",
   "serie": "Les leçons importantes"
  },
@@ -99,13 +99,13 @@
  {
   "n": 15,
   "titre": "Mari et femme : droits et devoirs",
-  "qte": 8,
+  "qte": 48,
   "cover": "covers/015.jpg"
  },
  {
   "n": 16,
   "titre": "20 conseils pour se débarrasser des péchés",
-  "qte": 9,
+  "qte": 12,
   "cover": "covers/016.jpg"
  },
  {
@@ -129,7 +129,7 @@
  {
   "n": 20,
   "titre": "Les noms d'Allah",
-  "qte": 6,
+  "qte": 2,
   "cover": "covers/020.jpg"
  },
  {
@@ -165,7 +165,7 @@
  {
   "n": 27,
   "titre": "La médecine prophétique",
-  "qte": 0,
+  "qte": 15,
   "cover": "covers/027.jpg"
  },
  {
@@ -201,7 +201,7 @@
  {
   "n": 33,
   "titre": "Comportement des mémorisateurs du Coran",
-  "qte": 0,
+  "qte": 5,
   "cover": "covers/033.jpg"
  },
  {
@@ -534,7 +534,7 @@
  {
   "n": 91,
   "titre": "20 précieuses leçons concernant les règles des plus beaux noms d'Allah",
-  "qte": 3,
+  "qte": 14,
   "cover": "covers/091.jpg"
  },
  {
