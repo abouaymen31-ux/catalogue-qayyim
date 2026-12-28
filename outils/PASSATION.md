@@ -37,7 +37,7 @@ Abou envoie : photo + éditeur + quantité (parfois sans éditeur).
 - `build.py` change `version.txt` : les pages ouvertes relisent alors les fiches toutes seules (toutes les minutes).
 - Anciennes saisies restées sur un appareil (`qte-`, `del-`, `cat-`, `ed-del` dans localStorage) : l'appli les signale et `mes-quantites.html` les envoie en direct après vérification par Abou. `quantites-reportees.json` écarte celles déjà reportées.
 - `firebase.js` : SDK 13.5.1 regroupé par `npx esbuild outils/firebase/entree.js --bundle --minify --format=iife --global-name=FB --outfile=docs/depot/firebase.js`. En cas de mise à jour, changer `?v=` dans `live.js` et `sw.js`.
-- Inventaire marché : l'appli en direct est le dépôt `inventaire-session-marche` (projet Firebase `inventaire-marche`). `docs/inventaire-session-marche/` y renvoie.
+- Inventaire marché : appli à part (dépôt `inventaire-session-marche`, projet Firebase `inventaire-marche`), déjà en direct et ouverte à toute l’équipe. Abou, 28/12 : ne rien y changer.
 
 ## Points ouverts connus
 - ~391 titres sans couverture (source vérifiée par éditeur requise).
