@@ -38,20 +38,19 @@ function fichier(u,fn,secours){let d=null;
 const relire=new Set();
 const catalogue=fn=>fichier("catalogue.json",c=>fn(appliquer(c)));
 let version=null;
-const verifier=()=>{if(document.hidden)return;fetch(RACINE+"version.txt?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():null).then(v=>{if(v==null)return;v=v.trim();if(version!=null&&v!==version)relire.forEach(f=>f());version=v}).catch(()=>{})};
-setInterval(verifier,60000);document.addEventListener("visibilitychange",verifier);verifier();
+const verifier=retour=>{if(document.hidden)return;fetch(RACINE+"version.txt?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():null).then(v=>{if(v==null)return;v=v.trim();const neuf=version!=null&&v!==version;version=v;if(neuf)retour&&!attente?location.reload():relire.forEach(f=>f())}).catch(()=>{})};
+setInterval(()=>verifier(false),60000);document.addEventListener("visibilitychange",()=>verifier(true));verifier(false);
 
 /* ---------- écriture ---------- */
 const echec=e=>{console.error(e);alert(e&&e.code==="permission-denied"?"Ce compte Google n'a pas le droit de modifier le stock. Rien n'a été enregistré. Touche « Changer de compte » en haut de la page.":"La dernière modification n'a pas été enregistrée. Vérifie la connexion puis recommence.")};
 const envoyer=(s,data)=>{const l=FB.writeBatch(base);l.set(FB.doc(base,"stock",s),data,{merge:true});return l.commit()};
 const ecrire=(s,data)=>{envoyer(s,data).catch(echec)};
-let pretOk;const authPrete=new Promise(ok=>pretOk=ok);
 /* vrai si on peut écrire ; sinon propose la connexion et rend faux */
 function autorise(){
  if(qui)return true;
  if(!base||panne)alert("Le stock en direct n'est pas chargé : recharge la page avec du réseau. Rien n'a été enregistré.");
  else if(qui===undefined)alert("Connexion en cours, réessaie dans une seconde. Rien n'a été enregistré.");
- else if(confirm("Pour modifier le stock, connecte-toi une fois avec ton compte Google sur cet appareil. Se connecter ?"))connecter();
+ else if(confirm("Seul le responsable du dépôt peut modifier le stock. Se connecter avec son compte Google ? (une seule fois sur cet appareil)"))connecter();
  return false}
 /* − et + : chaque appui s'additionne, même si deux appareils tapent en même temps ou hors réseau */
 function ajouter(s,b,pas){if(!autorise())return false;const v=brute(s,b)||0;
@@ -68,25 +67,55 @@ const deplacer=(s,n,o)=>marquer("c",s,[n],o),replacer=(s,ns)=>marquer("c",s,ns,n
 const LOCAL=/^(qte-|del-|cat-(?!last-)|ed-del$)/;
 function anciennes(){const o={};try{for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(!LOCAL.test(k))continue;let v;try{v=JSON.parse(localStorage.getItem(k))}catch(e){}if(v&&typeof v==="object"&&Object.keys(v).length)o[k]=v}}catch(e){}return o}
 
+/* Reprise automatique, dès que l'appareil est connecté. Une saisie déjà reportée par Claude (quantites-reportees.json)
+   ou égale au stock est seulement rangée. Si la fiche a déjà été changée en direct, c'est le direct, plus récent, qui reste.
+   Rien n'est effacé avant l'accord du serveur, et tout reste dans « reprise-<date> », affiché par mes-quantites.html. */
+let reprise=false,repris=0;
+async function reprendre(){
+ if(reprise||!qui||!recu||cache||panne||!Object.keys(anciennes()).length)return;
+ reprise=true;
+ try{
+  const [C,F]=await Promise.all([lire("catalogue.json"),lire("quantites-reportees.json")]);
+  const O=anciennes(),fiche={},maison=new Set(C.e.map(e=>e.s)),envoi={},lignes=[];
+  C.l.forEach(l=>fiche[l[0]+"|"+l[1]]=l);
+  const met=(s,k,n,v)=>{const d=envoi[s]=envoi[s]||{};(d[k]=d[k]||{})[n]=v};
+  for(const k in O){const v=O[k],s=k.slice(4);
+   if(k==="ed-del"){[].concat(v).forEach(m=>{if(maison.has(m))met(MAISONS,"x",m,true)});continue}
+   if(k.startsWith("del-")){[].concat(v).forEach(n=>{if(fiche[s+"|"+n])met(s,"x",n,true)});continue}
+   for(const n in v){const l=fiche[s+"|"+n];if(!l)continue;
+    if(k.startsWith("cat-")){if(!onglet(s,n))met(s,"c",n,v[n]==="J"?"J":"A");continue}
+    if(typeof v[n]!=="number"||(F[s]&&[].concat(F[s][n]).includes(v[n])))continue;
+    const b={n:l[1],qte:l[3],d0:l[8]},avant=qte(s,b);if(avant===v[n])continue;
+    const garde=ecart(s,n)!=null;if(!garde)met(s,"q",n,ecartPour(b,v[n]));
+    lignes.push({s,n:l[1],t:l[2],tape:v[n],avant,garde})}}
+  await Promise.all(Object.keys(envoi).map(s=>envoyer(s,envoi[s])));
+  localStorage.setItem("reprise-"+Date.now(),JSON.stringify({lignes,copie:O}));
+  /* une saisie faite entre-temps dans un vieil onglet reste en place pour la prochaine fois */
+  Object.keys(O).forEach(k=>{if(localStorage.getItem(k)===JSON.stringify(O[k]))localStorage.removeItem(k)});
+  repris=lignes.length;
+ }catch(e){console.error(e);if(e&&e.code==="permission-denied")echec(e);return}  /* on réessaiera à la prochaine ouverture */
+ reprise=false;etat()}
+
 /* ---------- barre d'état ---------- */
 const el=(t,p,...k)=>{const e=Object.assign(document.createElement(t),p);e.append(...k);return e};
 const barre=el("div",{id:"live",className:"noprint"});
-const css=el("style",{textContent:"#live{max-width:1100px;margin:10px auto 0;padding:0 16px;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;font-size:14px;color:var(--ink)}#live span{flex:1 1 220px}#live button{font:inherit;font-weight:600;min-height:40px;padding:4px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:inherit;cursor:pointer}#live button.p{background:#356456;border-color:#356456;color:#fff}#live a{color:inherit;font-weight:700;flex-basis:100%}@media print{#live{display:none}}"});
+const css=el("style",{textContent:"#live{max-width:1100px;margin:10px auto 0;padding:0 16px;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;font-size:14px;color:var(--ink)}#live span{flex:1 1 220px}#live button{font:inherit;font-weight:600;min-height:40px;padding:4px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:inherit;cursor:pointer}#live button.p{flex:1 1 100%;min-height:56px;font-size:17px;background:#356456;border-color:#356456;color:#fff}#live button.d{min-height:0;padding:2px 6px;border:0;background:none;box-shadow:none;font-size:13px;font-weight:400;color:var(--muted);text-decoration:underline}#live a{color:inherit;font-weight:700;flex-basis:100%}@media print{#live{display:none}}"});
 function etat(){
  const lecture=new URLSearchParams(location.search).get("v")==="1";
  const t=panne||(!recu?"Connexion au stock en direct…":cache&&navigator.onLine&&Date.now()-debut<5000?"Connexion au stock en direct…":cache?"🟠 Hors connexion"+(qui?" : tes saisies partiront dès le retour du réseau":" : derniers chiffres connus"):attente?"🟡 Envoi en cours…":"🟢 Stock en direct");
  const k=[el("span",{textContent:t})];k[0].setAttribute("role","status");
  if(!lecture&&base&&!panne){
-  if(qui===null)k.push(el("button",{type:"button",className:"p",textContent:"Se connecter pour modifier",onclick:connecter}));
+  /* visiteurs : tout se regarde sans connexion, le bouton reste discret. Gros bouton seulement si l'appareil garde d'anciennes saisies, donc chez Abou. */
+  if(qui===null){const abou=Object.keys(anciennes()).length>0;k.push(el("button",{type:"button",className:abou?"p":"d",textContent:abou?"Se connecter avec Google (une seule fois)":"Connexion",onclick:connecter}))}
   else if(qui)k.push(el("button",{type:"button",textContent:"Changer de compte",onclick:()=>{if(attente&&!confirm("Des saisies ne sont pas encore parties. Changer de compte quand même ?"))return;FB.signOut(auth).then(connecter,echec)}}));
-  if(!/mes-quantites/.test(location.pathname)&&Object.keys(anciennes()).length)k.push(el("a",{href:RACINE+"mes-quantites.html",textContent:"⚠️ Des saisies d'avant sont encore seulement sur cet appareil : les vérifier"}));
+  if(repris&&!/mes-quantites/.test(location.pathname))k.push(el("a",{href:RACINE+"mes-quantites.html",textContent:"✅ "+repris+(repris>1?" anciens chiffres repris":" ancien chiffre repris")+" de cet appareil : voir"}));
  }
- barre.replaceChildren(...k)}
+ barre.replaceChildren(...k);reprendre()}
 function connecter(){
  const f=new FB.GoogleAuthProvider();f.setCustomParameters({prompt:"select_account"});
  return FB.signInWithPopup(auth,f).catch(e=>{console.error(e);
   if(e.code==="auth/popup-closed-by-user"||e.code==="auth/cancelled-popup-request")return;
-  alert(e.code==="auth/popup-blocked"?"Le navigateur a bloqué la fenêtre Google. Touche encore « Se connecter pour modifier ».":e.code==="auth/network-request-failed"?"Pas de réseau : la connexion Google a besoin d'internet la première fois.":"La connexion Google n'a pas marché ici. Ouvre l'appli dans Chrome, puis réessaie.")})}
+  alert(e.code==="auth/popup-blocked"?"Le navigateur a bloqué la fenêtre Google. Touche encore le bouton de connexion.":e.code==="auth/network-request-failed"?"Pas de réseau : la connexion Google a besoin d'internet la première fois.":"La connexion Google n'a pas marché ici. Ouvre l'appli dans Chrome, puis réessaie.")})}
 
 /* ---------- démarrage ---------- */
 function poser(){document.head.append(css);const h=document.querySelector("header");h?h.after(barre):document.body.prepend(barre);etat()}
@@ -97,13 +126,13 @@ script.onload=()=>{try{
  const app=FB.initializeApp(CONFIG);
  base=FB.initializeFirestore(app,{localCache:FB.persistentLocalCache({tabManager:FB.persistentMultipleTabManager()})});
  auth=FB.getAuth(app);
- FB.onAuthStateChanged(auth,u=>{qui=u||null;pretOk();etat()});
+ FB.onAuthStateChanged(auth,u=>{qui=u||null;if(u&&navigator.storage&&navigator.storage.persist)navigator.storage.persist().catch(()=>{});etat()});
  FB.onSnapshot(FB.collection(base,"stock"),{includeMetadataChanges:true},snap=>{
   const change=snap.docChanges();if(change.length||!recu){S={};snap.forEach(d=>S[d.id]=d.data());prevenir()}
   recu=true;cache=snap.metadata.fromCache;attente=snap.metadata.hasPendingWrites;etat()},
   e=>{console.error(e);panne="🔴 Stock en direct inaccessible. Les chiffres affichés peuvent être anciens.";etat()});
  }catch(e){console.error(e);script.onerror()}};
 document.head.append(script);setTimeout(()=>etat(),5100);
-return {lire,fichier,catalogue,suivre:f=>{suivis.add(f);f()},qte,ecart,ecartPour,supprime,onglet,maisons,MAISONS,ajouter,fixer,supprimer,restaurer,deplacer,replacer,autorise,envoyer,anciennes,authPrete,
+return {lire,fichier,catalogue,suivre:f=>{suivis.add(f);f()},qte,ecart,ecartPour,supprime,onglet,maisons,MAISONS,ajouter,fixer,supprimer,restaurer,deplacer,replacer,autorise,envoyer,
  supprimerMaison:s=>marquer("x",MAISONS,[s],true),restaurerMaisons:l=>marquer("x",MAISONS,l,null),
  get pret(){return recu},get enLigne(){return recu&&!cache}}})();
