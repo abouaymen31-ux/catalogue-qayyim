@@ -44,7 +44,7 @@ const Q=out.quantites,total=Object.values(Q).reduce((a,o)=>a+Object.keys(o).leng
 let faits=[];
 const show=(C,F)=>{
  // Chiffre déjà repris par Claude : même livre ET même valeur. Tout autre chiffre reste sur l'appareil.
- faits=[];if(C)Object.keys(Q).forEach(k=>Object.keys(Q[k]).forEach(n=>{if(F[k]&&F[k][n]===Q[k][n])faits.push([k,n])}));
+ faits=[];if(C)Object.keys(Q).forEach(k=>Object.keys(Q[k]).forEach(n=>{if(F[k]&&[].concat(F[k][n]).includes(Q[k][n]))faits.push([k,n])}));
  const fait=(k,n)=>faits.some(x=>x[0]===k&&x[1]===n);
  const nom={},liv={};if(C){C.e.forEach(e=>nom[e.s]=e.nom);C.l.forEach(l=>liv[l[0]+"|"+l[1]]=l)}
  $("ls").innerHTML=Object.keys(Q).map(k=>"<h2>"+esc(nom[k]||k)+"</h2><ul>"+Object.keys(Q[k]).map(n=>{const l=liv[k+"|"+n],v=Q[k][n];

@@ -38,7 +38,7 @@
  {
   "n": 7,
   "titre": "Petit cache-cache de l'alphabet arabe",
-  "qte": 4,
+  "qte": 20,
   "cover": "covers/007.jpg",
   "pub": "J"
  },
@@ -728,7 +728,7 @@
  {
   "n": 119,
   "titre": "Titou apprend les lettres arabes",
-  "qte": 5,
+  "qte": 20,
   "cover": "covers/119.jpg",
   "pub": "J"
  },
