@@ -28,15 +28,15 @@ Abou envoie : photo + éditeur + quantité (parfois sans éditeur).
 - Fermer les onglets Chrome ouverts en fin de travail. Donner le lien live.
 
 ## Stock en direct (Firebase, projet `depot-qayyim`, depuis le 28/12/2026)
-- Ce qu'Abou change dans l'appli (−/+, total tapé, suppressions, déplacements) part dans Firestore, `stock/<slug>`, et s'affiche sur tous ses appareils. Code : `docs/depot/live.js`. Lecture publique ; tout le monde regarde sans connexion (Abou y tient), seul son compte Google peut écrire (`outils/firebase/firestore.rules`, l'adresse réelle n'est que dans la console).
+- Ce qu'Abou change dans l'appli (−/+, total tapé, suppressions, déplacements) part dans Firestore, `stock/<slug>`, et s'affiche sur tous ses appareils. Code : `docs/depot/live.js`. Lecture publique ; AUCUN COMPTE (Abou y tient) : tout le monde regarde avec le lien normal, et un appareil peut modifier s'il a ouvert une fois le lien personnel d'Abou, `…/depot/#modifier=CLÉ`. La clé ne doit jamais entrer dans ce dépôt, seulement son empreinte dans `outils/firebase/firestore.rules` (marche à suivre pour la remplacer en tête du fichier).
 - Quantité affichée = `qte` (livres.json) + écart en direct − `d0`. **`qte` seule n'est donc plus le stock réel** : le lire avec `python3 outils/stock.py lire SLUG N`.
 - Ajouter : `stock.py ajouter SLUG N NB` (augmenter `qte` à la main marche aussi). « Au total » : `stock.py total SLUG N TOTAL`, jamais à la main.
 - Ne jamais modifier `d0` à la main ni retirer un `d0` existant.
 - Nouvelle fiche : numéro donné par `stock.py libre SLUG`, pour ne pas hériter d'une ancienne saisie.
 - Avant un relevé de ventes : `stock.py fusionner` puis `build.py`.
 - `build.py` change `version.txt` : les pages ouvertes relisent alors les fiches toutes seules (toutes les minutes).
-- Anciennes saisies d'un appareil (`qte-`, `del-`, `cat-`, `ed-del` dans localStorage) : `live.js` les reprend tout seul à la première connexion, sauf celles de `quantites-reportees.json`, déjà reportées. Copie sur l'appareil, visible dans `mes-quantites.html`. Abou veut n'avoir rien à faire : ne pas lui demander de copier, vider ou vérifier quoi que ce soit.
-- `firebase.js` : SDK 13.5.1 regroupé par `npx esbuild outils/firebase/entree.js --bundle --minify --format=iife --global-name=FB --outfile=docs/depot/firebase.js`. En cas de mise à jour, changer `?v=` dans `live.js` et `sw.js`.
+- Anciennes saisies d'un appareil (`qte-`, `del-`, `cat-`, `ed-del` dans localStorage) : `live.js` les reprend tout seul dès que l'appareil a ouvert le lien d'Abou, sauf celles de `quantites-reportees.json`, déjà reportées. Copie sur l'appareil, visible dans `mes-quantites.html`. Abou veut n'avoir rien à faire : ne pas lui demander de copier, vider ou vérifier quoi que ce soit.
+- `firebase.js` : SDK 13.5.1 regroupé par `npx esbuild outils/firebase/entree.js --bundle --minify --format=iife --global-name=FB --outfile=docs/depot/firebase.js`. En cas de mise à jour, changer `?v=` (actuellement 13.5.1-2) dans `live.js` et `sw.js`.
 - Inventaire marché : appli à part (dépôt `inventaire-session-marche`, projet Firebase `inventaire-marche`), déjà en direct et ouverte à toute l’équipe. Abou, 28/12 : ne rien y changer.
 
 ## Points ouverts connus

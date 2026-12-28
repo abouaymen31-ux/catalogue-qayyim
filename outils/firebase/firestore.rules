@@ -1,14 +1,25 @@
-// À coller dans Firebase > Firestore > Règles, en remplaçant ADRESSE_GMAIL par le compte d'Abou.
-// Ne jamais écrire la vraie adresse dans ce dépôt, qui est public.
+// Règles du projet depot-qayyim (Firebase > Firestore > Règles). Remplacer ADRESSE_GMAIL avant de publier :
+// c'est le compte d'Abou, gardé pour l'appareil connecté avec Google le 28/12/2026. Ne jamais l'écrire ici, le dépôt est public.
+//
+// Regarder : tout le monde. Modifier : les appareils qui ont ouvert le lien d'Abou (…/depot/#modifier=CLÉ).
+// La clé n'est écrite nulle part ici, seulement son empreinte SHA-256. Si le lien fuite : tirer une nouvelle clé,
+// remplacer l'empreinte, publier les règles. Tous les anciens liens et appareils perdent alors le droit de modifier.
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
-    // Le stock est lisible par tous, comme livres.json. Seul le compte indiqué peut le modifier.
+    function bonne(cle) { return cle is string && hashing.sha256(cle).toHexString().lower() == '660194462bd3852bee4af76e16c031b16fb52e2ba4f3cfb0b1432dc0cc6328c3'; }
+    function abou() {
+      return request.auth != null && (
+        (request.auth.token.get('email', '') == 'ADRESSE_GMAIL' && request.auth.token.get('email_verified', false) == true)
+        || bonne(get(/databases/$(database)/documents/acces/$(request.auth.uid)).data.cle));
+    }
+    match /acces/{uid} {
+      allow create, update: if request.auth != null && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['cle']) && bonne(request.resource.data.cle);
+    }
     match /stock/{editeur} {
       allow read: if true;
-      allow create, update: if request.auth != null
-        && request.auth.token.email == 'ADRESSE_GMAIL'
-        && request.auth.token.email_verified == true
+      allow create, update: if abou()
         && request.resource.data.keys().hasOnly(['q', 'x', 'c'])
         && request.resource.data.get('q', {}) is map
         && request.resource.data.get('x', {}) is map
