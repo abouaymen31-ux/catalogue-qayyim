@@ -15,7 +15,7 @@
  {
   "n": 3,
   "titre": "Meriem et mia - tome 1: le secret du monde tentateur - (8-12 ans)",
-  "qte": 0,
+  "qte": 3,
   "cover": "covers/003.jpg",
   "pub": "J"
  },
@@ -43,14 +43,14 @@
  {
   "n": 7,
   "titre": "Mon livret de dhikr, pour bien commencer et finir la journée - version fille",
-  "qte": 0,
+  "qte": 1,
   "cover": "covers/007.jpg",
   "pub": "J"
  },
  {
   "n": 8,
   "titre": "Mon livret de dhikr, pour bien commencer et finir la journée - version garçon",
-  "qte": 0,
+  "qte": 10,
   "cover": "covers/008.jpg",
   "pub": "J"
  },

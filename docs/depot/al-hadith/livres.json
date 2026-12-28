@@ -2,7 +2,7 @@
  {
   "n": 1,
   "titre": "Aïcha et Fatima",
-  "qte": 35,
+  "qte": 32,
   "cover": "covers/01.jpg"
  },
  {
@@ -14,7 +14,7 @@
  {
   "n": 3,
   "titre": "Allah t'éprouve parce qu'il t'aime",
-  "qte": 3,
+  "qte": 10,
   "cover": "covers/03.jpg"
  },
  {
@@ -26,25 +26,25 @@
  {
   "n": 5,
   "titre": "Comment se consoler face à l'épreuve ?",
-  "qte": 41,
+  "qte": 37,
   "cover": "covers/05.jpg"
  },
  {
   "n": 6,
   "titre": "Comprendre les noms d'Allah",
-  "qte": 12,
+  "qte": 10,
   "cover": "covers/06.jpg"
  },
  {
   "n": 7,
   "titre": "Ces femmes musulmanes qui ont marqué l'histoire",
-  "qte": 11,
+  "qte": 8,
   "cover": "covers/07.jpg"
  },
  {
   "n": 8,
   "titre": "Cinquante conseils pour un mariage épanoui",
-  "qte": 11,
+  "qte": 8,
   "cover": "covers/08.jpg"
  },
  {
@@ -631,7 +631,7 @@
  {
   "n": 101,
   "titre": "La croyance du musulman – 200 questions-réponses",
-  "qte": 1,
+  "qte": 7,
   "cover": "covers/101.jpg"
  },
  {
@@ -1123,7 +1123,7 @@
  {
   "n": 180,
   "titre": "La médecine prophétique",
-  "qte": 0,
+  "qte": 20,
   "cover": "covers/180.jpg"
  },
  {
@@ -1299,7 +1299,7 @@
  {
   "n": 208,
   "titre": "L'espoir face aux épreuves",
-  "qte": 11,
+  "qte": 9,
   "cover": "covers/208.jpg"
  },
  {

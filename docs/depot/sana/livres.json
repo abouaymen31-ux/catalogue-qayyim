@@ -94,7 +94,7 @@
  {
   "n": 15,
   "titre": "Histoires des Prophètes racontées par Le Coran : Moussa - Tome 6",
-  "qte": 10,
+  "qte": 7,
   "cover": "covers/015.jpg",
   "pub": "J"
  },
@@ -128,7 +128,7 @@
  {
   "n": 20,
   "titre": "Le Tajwid simplifié - Lecture Hafs - Farid Ouyalize",
-  "qte": 31,
+  "qte": 37,
   "cover": "covers/020.jpg"
  },
  {
@@ -140,7 +140,7 @@
  {
   "n": 22,
   "titre": "Le Tajwid simplifié (Cahier d'exercices) - Niveau 1 & 2 - Farid Ouyalize",
-  "qte": 14,
+  "qte": 10,
   "cover": "covers/s686064.jpg"
  },
  {
@@ -282,7 +282,7 @@
  {
   "n": 45,
   "titre": "Guide de poche pour Omra",
-  "qte": 0,
+  "qte": 42,
   "cover": "covers/045.jpg"
  },
  {
@@ -441,7 +441,7 @@
  {
   "n": 70,
   "titre": "Le manuel complet et illustré de la prière - Mahboubi Moussaoui",
-  "qte": 10,
+  "qte": 20,
   "cover": "covers/070.jpg"
  },
  {
@@ -728,7 +728,7 @@
  {
   "n": 137,
   "titre": "Le bon comportement - L'histoire du petit hicham et de son ami le perroquet",
-  "qte": 0,
+  "qte": 5,
   "cover": "covers/s706887.jpg",
   "pub": "J",
   "serie": "petit hicham"
@@ -816,7 +816,7 @@
  {
   "n": 156,
   "titre": "Les bonnes manieres du petit musulman (tome 2) - l'histoire du petit hicham et de son ami le perroquet",
-  "qte": 0,
+  "qte": 23,
   "cover": "covers/s681391.jpg",
   "pub": "J",
   "serie": "petit hicham"
@@ -824,7 +824,7 @@
  {
   "n": 157,
   "titre": "les bonnes paroles du petit musulman - Tome 3",
-  "qte": 0,
+  "qte": 13,
   "cover": "covers/s681390.jpg",
   "pub": "J"
  },
@@ -837,7 +837,7 @@
  {
   "n": 159,
   "titre": "Les invocations du petit musulman - t1 - l'histoire du petit hicham et de son ami le perroquet",
-  "qte": 0,
+  "qte": 16,
   "cover": "covers/s681392.jpg",
   "pub": "J",
   "serie": "petit hicham"
@@ -894,7 +894,7 @@
  {
   "n": 176,
   "titre": "Apprendre l'arabe : Méthode intensive pour les francophones",
-  "qte": 10,
+  "qte": 26,
   "cover": "covers/176.jpg",
   "pub": "J"
  },
