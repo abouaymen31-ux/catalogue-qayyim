@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>Magasin Qayyim</title><link rel="stylesheet" href="app.css"><meta name="theme-color" content="#b08d57">
+<style>
+.tabs{display:flex;gap:6px;margin:12px 0}.tabs button{flex:1}
+button,input,select{font:inherit;font-size:16px}
+button{border-radius:8px;padding:9px 8px;cursor:pointer}
+button.on{background:var(--ok);border-color:var(--ok);color:#fff}button.non.on{background:var(--warn);border-color:var(--warn)}
+#q{width:100%;box-sizing:border-box;padding:10px;border:1px solid var(--line);border-radius:8px}
+h2{font-size:18px;margin:20px 0 8px}
+.p{display:flex;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px;margin-bottom:8px}
+.p img,.p .vide{width:64px;height:64px;object-fit:contain;flex:none}
+.p>div{flex:1;min-width:0}.p a{color:inherit}.p small{display:block;color:var(--gold);margin-top:2px}
+.act{display:flex;gap:6px;margin-top:8px}.act button{flex:1}.act input{width:64px;padding:6px;border:1px solid var(--line);border-radius:8px}
+#envoi{position:sticky;bottom:0;padding:10px 0;background:var(--paper)}#envoi button{width:100%;background:var(--gold);color:#fff;padding:13px}
+</style></head><body>
+<header><div class="w"><div class="eyebrow">Qayyim</div><h1>Magasin</h1><p class="sub" id="s">Chargement…</p></div></header>
+<main class="w">
+<input id="q" type="search" placeholder="Chercher un produit">
+<div class="tabs"><button data-t="v" class="on">À vérifier</button><button data-t="tout">Tout</button><button data-t="abs">Absents</button></div>
+<div id="l"></div>
+<div id="envoi"><button id="send">Envoyer le résultat</button></div>
+</main>
+<script>
+const K="magasin-releve";let R={};try{R=JSON.parse(localStorage.getItem(K))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(R))}catch(e){}};
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const norm=t=>t.normalize("NFD").replace(/\p{M}/gu,"").toLowerCase();
+let P=[],F={},rayons=[],T="v",date="";
+const lire=u=>fetch(u,{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json()});
+Promise.all([lire("../data/catalogue.json"),lire("magasin.json")]).then(([c,m])=>{P=c.products.filter(p=>!p.gone);F=m.f;date=m.date;rayons=c.rayons;draw()})
+.catch(()=>{s.textContent="Chargement impossible. Vérifie la connexion puis recharge la page."});
+function carte(p){const f=F[p.id],r=R[p.id]||{};
+ return `<div class="p" data-id="${p.id}">${p.img?`<img loading="lazy" src="../${esc(p.img)}" alt="">`:'<span class="vide"></span>'}<div>
+ <a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.name)}</a>
+ ${f?`<small>${esc(f[1])}</small>`:""}${p.stock?"":"<small>Déjà en rupture sur le site</small>"}
+ <div class="act"><button data-e="oui" class="${r.e=="oui"?"on":""}">En rayon</button><button data-e="non" class="non ${r.e=="non"?"on":""}">Absent</button>
+ <input type="number" inputmode="numeric" min="0" placeholder="Qté" value="${esc(r.n??"")}" aria-label="Quantité"></div></div></div>`}
+function compte(){const v=Object.keys(F),f=v.filter(i=>R[i]&&R[i].e).length;
+ s.textContent=`${f} / ${v.length} vérifiés · ${P.length} produits sur le site · liste du ${date}`}
+function draw(){const mot=norm(q.value.trim());
+ const L=P.filter(p=>mot?norm(p.name).includes(mot):T=="tout"||(T=="v"?!!F[p.id]:R[p.id]?.e=="non"));
+ l.innerHTML=rayons.map(y=>{const g=L.filter(p=>p.r==y.k).sort((a,b)=>a.name.localeCompare(b.name,"fr"));
+  return g.length?`<h2>${esc(y.name)} (${g.length})</h2>`+g.map(carte).join(""):""}).join("")||"<p>Aucun produit.</p>";compte()}
+q.oninput=draw;
+document.querySelector(".tabs").onclick=e=>{const b=e.target.closest("button");if(!b)return;T=b.dataset.t;q.value="";
+ document.querySelectorAll(".tabs button").forEach(x=>x.classList.toggle("on",x==b));draw()};
+l.onclick=e=>{const b=e.target.closest("button[data-e]");if(!b)return;const c=b.closest(".p"),r=R[c.dataset.id]||={};
+ r.e=r.e==b.dataset.e?"":b.dataset.e;save();c.querySelectorAll("button").forEach(x=>x.classList.toggle("on",x.dataset.e==r.e));compte()};
+l.oninput=e=>{if(e.target.tagName!="INPUT")return;const i=e.target.closest(".p").dataset.id;(R[i]||={}).n=e.target.value;save()};
+send.onclick=async()=>{const lignes=(t,f)=>{const L=P.filter(p=>f(R[p.id]||{}));return L.length?`\n\n${t} (${L.length})\n`+L.map(p=>`- ${p.name}${R[p.id].n?" : "+R[p.id].n:""}\n  ${p.url}`).join("\n"):""};
+ const txt=lignes("ABSENTS",r=>r.e=="non")+lignes("EN RAYON",r=>r.e=="oui")+lignes("COMPTÉS SANS RÉPONSE",r=>!r.e&&r.n);
+ if(!txt)return alert("Rien à envoyer pour le moment.");
+ const msg="Relevé magasin"+txt;
+ if(navigator.share){try{await navigator.share({text:msg})}catch(e){}}
+ else{try{await navigator.clipboard.writeText(msg);alert("Résultat copié. Colle-le dans un message.")}catch(e){prompt("Copie ce texte :",msg)}}};
+</script></body></html>
