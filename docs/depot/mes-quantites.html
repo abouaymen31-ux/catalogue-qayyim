@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#2f5d50">
+<title>Mes quantités</title>
+<style>
+:root{--paper:#fffcf5;--card:#fff;--ink:#141414;--muted:#6b6457;--line:#ebe1cb;--gold:#b08d57;--ok:#3d6b3a}
+@media (prefers-color-scheme:dark){:root{--paper:#121110;--card:#1c1a17;--ink:#f5efe2;--muted:#a79e8c;--line:#37322a;--gold:#e3c996;--ok:#9cc797}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{border-bottom:3px solid var(--gold);padding:22px 16px 16px}
+main,header>div{max-width:760px;margin:0 auto}
+main{padding:16px}
+h1{margin:0 0 6px;font-size:26px}
+p{margin:6px 0;color:var(--muted)}
+button{font:inherit;font-weight:600;min-height:48px;padding:0 18px;border-radius:10px;border:2px solid var(--ok);background:var(--ok);color:#fff;width:100%;margin:8px 0}
+button:disabled{opacity:.45}
+button.sec{background:none;color:var(--ink);border-color:var(--line)}
+[hidden]{display:none}
+h2{font-size:17px;margin:18px 0 4px}
+ul{margin:0;padding-left:20px}
+li{margin:2px 0}
+#msg{font-weight:600;color:var(--ok);min-height:1.4em}
+</style>
+</head>
+<body>
+<header><div><h1>Mes quantités</h1><p>Les quantités que tu as changées avec − et + sur cet appareil. Touche « Copier » puis colle le texte à Claude : il les mettra dans l'appli pour tous tes appareils. Rien n'est effacé sans ton accord.</p></div></header>
+<main>
+<p id="nb">Chargement…</p>
+<button id="cp" type="button" disabled>Copier la liste</button>
+<p id="msg" role="status"></p>
+<div id="ls"></div>
+<button id="clr" class="sec" type="button" hidden></button>
+</main>
+<script>
+{
+const $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const read=(p,d)=>{const o={};try{Object.keys(localStorage).filter(k=>k.startsWith(p)).sort().forEach(k=>{let v;try{v=JSON.parse(localStorage.getItem(k))}catch(e){}if(v&&Object.keys(v).length)o[k.slice(p.length)]=v})}catch(e){}return o};
+const out={appareil:/Android/i.test(navigator.userAgent)?"Android":/iPhone|iPad/i.test(navigator.userAgent)?"iPhone":/Mac/i.test(navigator.userAgent)?"Mac":"autre",quantites:read("qte-"),supprimes:read("del-")};
+const Q=out.quantites,total=Object.values(Q).reduce((a,o)=>a+Object.keys(o).length,0),s=total>1?"s":"";
+let faits=[];
+const show=(C,F)=>{
+ // Chiffre déjà repris par Claude : même livre ET même valeur. Tout autre chiffre reste sur l'appareil.
+ faits=[];if(C)Object.keys(Q).forEach(k=>Object.keys(Q[k]).forEach(n=>{if(F[k]&&[].concat(F[k][n]).includes(Q[k][n]))faits.push([k,n])}));
+ const fait=(k,n)=>faits.some(x=>x[0]===k&&x[1]===n);
+ const nom={},liv={};if(C){C.e.forEach(e=>nom[e.s]=e.nom);C.l.forEach(l=>liv[l[0]+"|"+l[1]]=l)}
+ $("ls").innerHTML=Object.keys(Q).map(k=>"<h2>"+esc(nom[k]||k)+"</h2><ul>"+Object.keys(Q[k]).map(n=>{const l=liv[k+"|"+n],v=Q[k][n];
+  return "<li>"+esc(l?l[2]:C?"Livre retiré de l'appli (fiche "+n+")":"Fiche "+n)+" : <b>"+esc(v)+"</b> ici"+(l?l[3]===v?", pareil dans l'appli":", "+(l[3]==null?"non renseigné":esc(l[3]))+" dans l'appli":"")+(fait(k,n)?" · déjà repris":"")+"</li>"}).join("")+"</ul>").join("");
+ $("nb").textContent=total?total+" quantité"+s+" changée"+s+" sur cet appareil."+(C?"":" Les titres n'ont pas pu être chargés, mais tu peux copier la liste."):"Aucune quantité changée sur cet appareil, dans ce navigateur.";
+ $("cp").disabled=!total;
+ const f=faits.length;$("clr").hidden=!f;$("clr").textContent="Effacer de cet appareil "+(f>1?"les "+f+" chiffres déjà repris":"le chiffre déjà repris")+" par Claude"};
+const js=u=>fetch(u+"?t="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()});
+Promise.all([js("catalogue.json"),js("quantites-reportees.json").catch(()=>({}))]).then(([C,F])=>show(C,F)).catch(()=>show(null,{}));
+$("clr").addEventListener("click",()=>{if(!confirm("Effacer de cet appareil les chiffres déjà repris ? L'appli affichera le stock en ligne pour ces livres. Les autres chiffres restent."))return;
+ try{faits.forEach(([k,n])=>{const o=JSON.parse(localStorage.getItem("qte-"+k))||{};if(o[n]!==Q[k][n])return;delete o[n];Object.keys(o).length?localStorage.setItem("qte-"+k,JSON.stringify(o)):localStorage.removeItem("qte-"+k)})}catch(e){}location.reload()});
+$("cp").addEventListener("click",()=>{const t="QUANTITES "+JSON.stringify(out),ko=()=>{$("msg").textContent="Copie refusée : appuie longuement sur le texte ci-dessous pour le copier.";if(!$("brut"))$("ls").insertAdjacentHTML("afterbegin","<p id='brut' style='user-select:all;word-break:break-all'>"+esc(t)+"</p>")};
+ if(!navigator.clipboard)return ko();
+ navigator.clipboard.writeText(t).then(()=>{$("msg").textContent="Copié. Colle-le maintenant dans le fil avec Claude."},ko)});
+}
+</script>
+</body>
+</html>

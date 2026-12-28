@@ -973,6 +973,12 @@
     "qte": 0,
     "cover": "covers/s686800.jpg",
     "pub": "J"
+   },
+   {
+    "n": 113,
+    "titre": "Parle",
+    "qte": 0,
+    "cover": "covers/113.jpg"
    }
   ],
   "oryms": [
@@ -1161,6 +1167,12 @@
     "titre": "Comment jeûner - Questions-réponses",
     "qte": 0,
     "cover": "covers/s668821.jpg"
+   },
+   {
+    "n": 173,
+    "titre": "copie : LE SAINT CORAN - CHAPITRE 'AMMA (Blanc cassé)",
+    "qte": 0,
+    "cover": null
    }
   ],
   "turath": [
@@ -1285,6 +1297,14 @@
     "qte": 0,
     "cover": "covers/s704885.jpg",
     "pub": "J"
+   }
+  ],
+  "tabari": [
+   {
+    "n": 78,
+    "titre": "copie : copie : LA CITADELLE DU MUSULMAN TIRÉ DU CORAN ET DE LA SUNNA - bleu foncé - (Arabe, français, phonétique)",
+    "qte": 0,
+    "cover": null
    }
   ]
  }

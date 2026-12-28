@@ -52,7 +52,7 @@
  {
   "n": 10,
   "titre": "Mon premier Coran - Livre d'histoires - Saniyasnain Khan",
-  "qte": 28,
+  "qte": 27,
   "cover": "covers/010.jpg",
   "pub": "J"
  },
@@ -160,7 +160,7 @@
  {
   "n": 28,
   "titre": "Premières histoires de la Sîra du Prophète Mouhammad racontées à mon Bébé (Livre avec pages cartonnées)",
-  "qte": 20,
+  "qte": 32,
   "cover": "covers/028-photo.jpg",
   "pub": "J"
  },
@@ -697,12 +697,6 @@
   "pub": "J"
  },
  {
-  "n": 113,
-  "titre": "Parle",
-  "qte": 0,
-  "cover": "covers/113.jpg"
- },
- {
   "n": 114,
   "titre": "Histoires merveilleuses des Prophètes avec code QR audio, Orientica",
   "qte": 0,
@@ -723,7 +717,7 @@
  {
   "n": 118,
   "titre": "Histoires pour dormir - La Vie du Prophète Muhammad - Saniyasnain Khan",
-  "qte": 6,
+  "qte": 22,
   "cover": "covers/118.jpg"
  },
  {
@@ -1547,7 +1541,7 @@
  {
   "n": 305,
   "titre": "40 Hadiths... 40 Histoires... - souple",
-  "qte": 13,
+  "qte": 23,
   "cover": "covers/305.jpg"
  },
  {

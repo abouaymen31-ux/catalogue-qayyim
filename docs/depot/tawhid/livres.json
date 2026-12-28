@@ -38,7 +38,7 @@
  {
   "n": 7,
   "titre": "Petit cache-cache de l'alphabet arabe",
-  "qte": 4,
+  "qte": 20,
   "cover": "covers/007.jpg",
   "pub": "J"
  },
@@ -127,7 +127,7 @@
  {
   "n": 21,
   "titre": "La Umra pas à pas - Guide pratique - Musapha Brahami",
-  "qte": 8,
+  "qte": 14,
   "cover": "covers/021.jpg"
  },
  {
@@ -197,7 +197,7 @@
  {
   "n": 33,
   "titre": "Pourquoi prier ? - Mostafa Brahami",
-  "qte": 9,
+  "qte": 17,
   "cover": "covers/033.jpg"
  },
  {
@@ -255,7 +255,7 @@
  {
   "n": 42,
   "titre": "Les Prophètes Racontés aux Enfants (Adam, Noûh, Sâlih, Ibrahîm, etc...) - Siham Andalouci",
-  "qte": 5,
+  "qte": 11,
   "cover": "covers/042.jpg",
   "pub": "J"
  },
@@ -326,7 +326,7 @@
  {
   "n": 53,
   "titre": "Mon imagier de l’alphabet arabe",
-  "qte": 0,
+  "qte": 9,
   "cover": "covers/053.jpg",
   "pub": "J"
  },
@@ -339,13 +339,13 @@
  {
   "n": 55,
   "titre": "La Voie du Paradis - Ibn Al Qayyim",
-  "qte": 0,
+  "qte": 10,
   "cover": "covers/055.jpg"
  },
  {
   "n": 56,
   "titre": "Les actes ne valent que par leurs intentions Ibn Taymiyah editions Tawhid",
-  "qte": 0,
+  "qte": 6,
   "cover": "covers/056.jpg"
  },
  {
@@ -728,7 +728,7 @@
  {
   "n": 119,
   "titre": "Titou apprend les lettres arabes",
-  "qte": 5,
+  "qte": 20,
   "cover": "covers/119.jpg",
   "pub": "J"
  },
@@ -778,7 +778,7 @@
  {
   "n": 127,
   "titre": "Mes petits versets du coran",
-  "qte": 0,
+  "qte": 16,
   "cover": "covers/127.jpg",
   "pub": "J"
  },
@@ -836,7 +836,7 @@
  {
   "n": 137,
   "titre": "Sami apprend à dire Bismillah",
-  "qte": 43,
+  "qte": 39,
   "cover": "covers/137.jpg",
   "pub": "J"
  },
@@ -1021,12 +1021,6 @@
   "titre": "Commentaire de la Sourate Al-Fatiha",
   "qte": 0,
   "cover": "covers/s661013.jpg"
- },
- {
-  "n": 173,
-  "titre": "copie : LE SAINT CORAN - CHAPITRE 'AMMA (Blanc cassé)",
-  "qte": 0,
-  "cover": null
  },
  {
   "n": 174,
